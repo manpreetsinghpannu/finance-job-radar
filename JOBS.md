@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sat 28 Nov, 20:28** (UK time) · **1685 open roles** at 999 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sat 28 Nov, 21:26** (UK time) · **1687 open roles** at 1000 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,25 +10,20 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sat 28 Nov, 20:16** · hourly scan · checked 201 boards · **2 new roles**
+**Sat 28 Nov, 21:15** · hourly scan · checked 201 boards · **2 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-11-27 | [Finance Analyst - Research and Grants- Temporary Cover](https://www.linkedin.com/jobs/view/finance-analyst-research-and-grants-temporary-cover-at-university-of-cambridge-4495348309) | University of Cambridge | Cambridge, England, United Kingdom | ✅ |
-
-### Other (fits no CV closely, may still be worth a look): 1
+### Finance (FP&A) CV: 2
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-11-28 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-atkinsr%C3%A9alis-4494155467) | AtkinsRéalis | Cambridge, England, United Kingdom | ❔ |
+| 2026-11-28 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-stryker-4479384719) | Stryker | Newbury, England, United Kingdom | ✅ |
+| 2026-11-28 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-tiptopjob-4495895729) | TipTopJob | Lincoln, England, United Kingdom | ❔ |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days at firms with a sponsor licence, ranked on title fit, junior level, how recent, London and sponsor licence. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (353 matching)
+**Finance (FP&A) CV** (354 matching)
 
 1. [Entry Level Commercial Finance Analyst](https://www.linkedin.com/jobs/view/entry-level-commercial-finance-analyst-at-medpace-4432129089) · Medpace · London, England, United Kingdom · posted 2026-11-23 · ✅
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-michael-page-4494635064) · Michael Page · Manchester, England, United Kingdom · posted 2026-11-25 · ✅
@@ -68,6 +63,18 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Saturday 28 November
+
+<details>
+<summary><b>21:15</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
+
+#### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-11-28 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-stryker-4479384719) | Stryker | Newbury, England, United Kingdom | ✅ |
+| 2026-11-28 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-tiptopjob-4495895729) | TipTopJob | Lincoln, England, United Kingdom | ❔ |
+
+</details>
 
 <details>
 <summary><b>20:16</b> · hourly scan · <b>2 new</b> → Finance 1 · Other 1</summary>
@@ -3047,22 +3054,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 23:28, 22:21</sub>
 
-<details>
-<summary><b>21:13</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-11-21 | [Interim Finance Business Partner](https://www.linkedin.com/jobs/view/interim-finance-business-partner-at-investigo-4487287716) | Investigo | London Area, United Kingdom | ✅ |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1002)](#finance-fpa-cv-1002) · [Credit (196)](#credit-cv-196) · [Equity (71)](#equity-cv-71) · [Investment (176)](#investment-ib--pe-cv-176) · [Consulting (25)](#consulting-cv-25) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (143)](#other-fits-no-cv-closely-may-still-be-worth-a-look-143)
+Everything matched so far, newest first within each CV: [Finance (1004)](#finance-fpa-cv-1004) · [Credit (196)](#credit-cv-196) · [Equity (71)](#equity-cv-71) · [Investment (176)](#investment-ib--pe-cv-176) · [Consulting (25)](#consulting-cv-25) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (143)](#other-fits-no-cv-closely-may-still-be-worth-a-look-143)
 
-### Finance (FP&A) CV: 1002
+### Finance (FP&A) CV: 1004
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3078,8 +3074,10 @@ Everything matched so far, newest first within each CV: [Finance (1002)](#financ
 | 2026-11-28 | [Project Accountant](https://www.linkedin.com/jobs/view/project-accountant-at-jack-morton-worldwide-4486258238) | Jack Morton Worldwide | London, England, United Kingdom | ✅ |
 | 2026-11-28 | [SGA and FP&A Expert](https://www.linkedin.com/jobs/view/sga-and-fp-a-expert-at-sony-europe-4488171943) | Sony Europe | Weybridge, England, United Kingdom | ✅ |
 | 2026-11-28 | [Systems Accountant (3E)](https://www.linkedin.com/jobs/view/systems-accountant-3e-at-ashurst-perkins-coie-4486242861) | Ashurst Perkins Coie | Glasgow, Scotland, United Kingdom | ✅ |
+| 2026-11-28 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-stryker-4479384719) | Stryker | Newbury, England, United Kingdom | ✅ |
 | 2026-11-28 | [Associate Accountant – Healthcare – Edinburgh, UK](https://www.linkedin.com/jobs/view/associate-accountant-%E2%80%93-healthcare-%E2%80%93-edinburgh-uk-at-dexcom-4488183506) | Dexcom | Edinburgh, Scotland, United Kingdom | ❔ |
 | 2026-11-28 | [Interim Accountant](https://scotjobsnet.co.uk/job/interim-accountant/) | via ScotJobsNet | Midlothian, Scotland | ❔ |
+| 2026-11-28 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-tiptopjob-4495895729) | TipTopJob | Lincoln, England, United Kingdom | ❔ |
 | 2026-11-27 | [Interim Finance Business Partner / FP&A Analyst](https://www.adzuna.co.uk/jobs/land/ad/5981108342) | Axon Moore | Fieldhead Business Centre, Bradford | ❔ |
 | — | [Interim Finance Business Partner / FP&A Analyst](https://www.reed.co.uk/jobs/interim-finance-business-partner-fp-a-analyst/57621035) | Axon Moore Group Ltd | Bradford, West Yorkshire | ❔ |
 | 2026-11-27 | [Financial Planning Analyst - FTC](https://www.linkedin.com/jobs/view/financial-planning-analyst-ftc-at-edenbrook-4488208854) | Edenbrook | London Area, United Kingdom | ✅ |

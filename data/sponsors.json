@@ -6207,6 +6207,11 @@
    "register_name": "STRIPE CONSULTING LIMITED",
    "match": "alias"
   },
+  "Stryker": {
+   "licensed": true,
+   "register_name": "Stryker UK Limited",
+   "match": "exact"
+  },
   "Succeed Recruitment Solutions": {
    "licensed": false,
    "register_name": null,

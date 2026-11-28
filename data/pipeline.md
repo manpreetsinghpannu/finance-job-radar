@@ -2836,5 +2836,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://scotjobsnet.co.uk/job/interim-accountant/ | via ScotJobsNet | Interim Accountant | Midlothian, Scotland | posted: 2026-11-28 | note: via ScotJobsNet
 - [ ] https://www.linkedin.com/jobs/view/finance-analyst-research-and-grants-temporary-cover-at-university-of-cambridge-4495348309 | University of Cambridge | Finance Analyst - Research and Grants- Temporary Cover | Cambridge, England, United Kingdom | posted: 2026-11-27 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-at-atkinsr%C3%A9alis-4494155467 | AtkinsRéalis | Quantity Surveyor | Cambridge, England, United Kingdom | posted: 2026-11-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-stryker-4479384719 | Stryker | Financial Accountant | Newbury, England, United Kingdom | posted: 2026-11-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-tiptopjob-4495895729 | TipTopJob | Financial Accountant | Lincoln, England, United Kingdom | posted: 2026-11-28 | note: via LinkedIn
 
 ## Processed
