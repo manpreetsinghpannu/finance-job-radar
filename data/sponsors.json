@@ -6837,6 +6837,11 @@
    "register_name": "University Hospitals of Derby and Burton NHS Foundation Trust",
    "match": "exact"
   },
+  "University of Cambridge": {
+   "licensed": true,
+   "register_name": "The University of Cambridge",
+   "match": "exact"
+  },
   "University of Strathclyde": {
    "licensed": true,
    "register_name": "University of Strathclyde",
