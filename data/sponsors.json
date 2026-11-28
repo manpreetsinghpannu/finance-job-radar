@@ -382,6 +382,11 @@
    "register_name": "AMENTUM (UK) LTD",
    "match": "exact"
   },
+  "American Express": {
+   "licensed": true,
+   "register_name": "American Express Services Europe Limited",
+   "match": "exact"
+  },
   "Ameriprise": {
    "licensed": false,
    "register_name": null,
@@ -2346,6 +2351,11 @@
    "licensed": true,
    "register_name": "Flow Traders UK Services Ltd",
    "match": "alias"
+  },
+  "Flynn and Chase": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Foodbuy Group": {
    "licensed": false,
