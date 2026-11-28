@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sat 28 Nov, 21:26** (UK time) · **1687 open roles** at 1000 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sat 28 Nov, 22:18** (UK time) · **1687 open roles** at 1000 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,14 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sat 28 Nov, 21:15** · hourly scan · checked 201 boards · **2 new roles**
+**Sat 28 Nov, 22:07** · hourly scan · checked 201 boards · **0 new roles**
 
-### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-11-28 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-stryker-4479384719) | Stryker | Newbury, England, United Kingdom | ✅ |
-| 2026-11-28 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-tiptopjob-4495895729) | TipTopJob | Lincoln, England, United Kingdom | ❔ |
+Nothing new this time. The last scan that found something was **Sat 28 Nov, 21:15** (2: Finance 2); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -63,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Saturday 28 November
+
+<sub>Nothing new at: 22:07</sub>
 
 <details>
 <summary><b>21:15</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
