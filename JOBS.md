@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sat 28 Nov, 22:18** (UK time) · **1687 open roles** at 1000 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sat 28 Nov, 22:43** (UK time) · **1688 open roles** at 1001 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,9 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sat 28 Nov, 22:07** · hourly scan · checked 201 boards · **0 new roles**
+**Sat 28 Nov, 22:33** · hourly scan · checked 201 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Sat 28 Nov, 21:15** (2: Finance 2); open it in the scan log below.
+### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-11-28 | [Quantity Surveyor - Construction](https://www.linkedin.com/jobs/view/quantity-surveyor-construction-at-siemens-energy-4434331685) | Siemens Energy | Kingston Upon Hull, England, United Kingdom | ✅ |
 
 ## Top picks for each CV
 
@@ -60,6 +64,17 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Saturday 28 November
 
 <sub>Nothing new at: 22:07</sub>
+
+<details>
+<summary><b>22:33</b> · hourly scan · <b>1 new</b> → Other 1</summary>
+
+#### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-11-28 | [Quantity Surveyor - Construction](https://www.linkedin.com/jobs/view/quantity-surveyor-construction-at-siemens-energy-4434331685) | Siemens Energy | Kingston Upon Hull, England, United Kingdom | ✅ |
+
+</details>
 
 <details>
 <summary><b>21:15</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
@@ -3049,11 +3064,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Saturday 21 November
 
-<sub>Nothing new at: 23:28, 22:21</sub>
+<sub>Nothing new at: 23:28</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1004)](#finance-fpa-cv-1004) · [Credit (196)](#credit-cv-196) · [Equity (71)](#equity-cv-71) · [Investment (176)](#investment-ib--pe-cv-176) · [Consulting (25)](#consulting-cv-25) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (143)](#other-fits-no-cv-closely-may-still-be-worth-a-look-143)
+Everything matched so far, newest first within each CV: [Finance (1004)](#finance-fpa-cv-1004) · [Credit (196)](#credit-cv-196) · [Equity (71)](#equity-cv-71) · [Investment (176)](#investment-ib--pe-cv-176) · [Consulting (25)](#consulting-cv-25) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (144)](#other-fits-no-cv-closely-may-still-be-worth-a-look-144)
 
 ### Finance (FP&A) CV: 1004
 
@@ -4634,7 +4649,7 @@ Everything matched so far, newest first within each CV: [Finance (1004)](#financ
 | 2026-11-03 | [UK Product Team – NAV & Valuation Oversight - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210804341) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 | 2026-10-27 | [Fund and Portfolio Monitoring Accountant](https://aztecgroup.wd103.myworkdayjobs.com/external/job/Southampton/Fund-and-Portfolio-Monitoring-Accountant_R1041) | Aztec Group | Southampton | ✅ |
 
-### Other (fits no CV closely, may still be worth a look): 143
+### Other (fits no CV closely, may still be worth a look): 144
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -4644,6 +4659,7 @@ Everything matched so far, newest first within each CV: [Finance (1004)](#financ
 | 2026-11-28 | [Quantitative DeFi Specialist](https://www.linkedin.com/jobs/view/quantitative-defi-specialist-at-ripple-4486994484) | Ripple | London, England, United Kingdom | ✅ |
 | 2026-11-28 | [0215 Trading Assistant - Shift](https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400101918) | Sainsbury's | Aylesbury, Buckinghamshire, United Kingdom | ✅ |
 | 2026-11-28 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-atkinsr%C3%A9alis-4494155467) | AtkinsRéalis | Cambridge, England, United Kingdom | ❔ |
+| 2026-11-28 | [Quantity Surveyor - Construction](https://www.linkedin.com/jobs/view/quantity-surveyor-construction-at-siemens-energy-4434331685) | Siemens Energy | Kingston Upon Hull, England, United Kingdom | ✅ |
 | 2026-11-27 | [Trader Assistant](https://www.linkedin.com/jobs/view/trader-assistant-at-orla-rose-associates-4495591914) | Orla Rose Associates | London Area, United Kingdom | ❔ |
 | 2026-11-27 | [Quantity Surveyor](https://www.s1jobs.com/job/quantity-surveyor-127812955) | Oliver Smith Recruitment | Glasgow Area, Scotland | ❔ |
 | 2026-11-26 | [Graduate Finance Programme](https://www.linkedin.com/jobs/view/graduate-finance-programme-at-molson-coors-beverage-company-4476490508) | Molson Coors Beverage Company | Burton Upon Trent, England, United Kingdom | ❔ |

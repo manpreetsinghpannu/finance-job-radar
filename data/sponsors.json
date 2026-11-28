@@ -5952,6 +5952,11 @@
    "register_name": "Siemens Holdings plc (including Siemens plc)",
    "match": "exact"
   },
+  "Siemens Energy": {
+   "licensed": true,
+   "register_name": "Siemens Energy Limited",
+   "match": "exact"
+  },
   "Signet Resources": {
    "licensed": false,
    "register_name": null,
