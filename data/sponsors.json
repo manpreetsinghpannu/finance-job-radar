@@ -917,6 +917,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Beckett's Foods Ltd": {
+   "licensed": true,
+   "register_name": "Beckett's Foods Limited",
+   "match": "exact"
+  },
   "Believ": {
    "licensed": false,
    "register_name": null,
@@ -1576,6 +1581,11 @@
    "licensed": true,
    "register_name": "Citizens Advice 1066",
    "match": "prefix"
+  },
+  "City Harvest London": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "City Recruitment Associates": {
    "licensed": false,
@@ -4502,6 +4512,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Network Plus": {
+   "licensed": true,
+   "register_name": "Network Plus Ltd",
+   "match": "exact"
+  },
   "Network Rail": {
    "licensed": true,
    "register_name": "Network Rail Infrastructure",
@@ -5472,6 +5487,11 @@
    "register_name": "Rightmove Group Ltd",
    "match": "alias"
   },
+  "Ripple": {
+   "licensed": true,
+   "register_name": "Ripple+ Limited",
+   "match": "exact"
+  },
   "Rise Resourcing": {
    "licensed": false,
    "register_name": null,
@@ -6006,6 +6026,11 @@
    "licensed": true,
    "register_name": "Sopra Steria Limited",
    "match": "exact"
+  },
+  "South Tyneside College": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "South West London and St. George's Mental Health NHS Trust": {
    "licensed": true,

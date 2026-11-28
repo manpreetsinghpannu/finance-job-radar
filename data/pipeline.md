@@ -2807,5 +2807,13 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/assistant-accountant-at-allied-bakeries-part-of-associated-british-foods-plc-4494249278 | Allied Bakeries | part of Associated British Foods plc | Assistant Accountant | Liverpool, England, United Kingdom | posted: 2026-11-28 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/surveyor-associate-leisure-trade-valuations-at-savills-4373601520 | Savills | Surveyor/Associate - Leisure & Trade - Valuations | Oxford, England, United Kingdom | posted: 2026-11-28 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/project-accountant-at-jack-morton-worldwide-4486258238 | Jack Morton Worldwide | Project Accountant | London, England, United Kingdom | posted: 2026-11-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-hays-4495365830 | Hays | Finance Business Partner | Crawley, England, United Kingdom | posted: 2026-11-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-eaton-4494247400 | Eaton | Finance Business Partner | Dorset, England, United Kingdom | posted: 2026-11-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-network-plus-4495817709 | Network Plus | Finance Business Partner | Worsley, England, United Kingdom | posted: 2026-11-27 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-south-tyneside-college-4495824467 | South Tyneside College | Finance Business Partner | South Shields, England, United Kingdom | posted: 2026-11-27 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-city-harvest-london-4495802299 | City Harvest London | Finance Business Partner | London, England, United Kingdom | posted: 2026-11-27 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-integrations-%E2%80%93-global-business-services-fixed-term-contract-at-ivc-evidensia-4460981986 | IVC Evidensia | Management Accountant, Integrations – Global Business Services - Fixed Term Contract | Bristol, England, United Kingdom | posted: 2026-11-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quantitative-defi-specialist-at-ripple-4486994484 | Ripple | Quantitative DeFi Specialist | London, England, United Kingdom | posted: 2026-11-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-6-month-ftc-at-beckett-s-foods-ltd-4495825905 | Beckett's Foods Ltd | Finance Business Partner - 6 month FTC | Coventry, England, United Kingdom | posted: 2026-11-27 | note: via LinkedIn
 
 ## Processed
