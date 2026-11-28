@@ -2839,5 +2839,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-stryker-4479384719 | Stryker | Financial Accountant | Newbury, England, United Kingdom | posted: 2026-11-28 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-tiptopjob-4495895729 | TipTopJob | Financial Accountant | Lincoln, England, United Kingdom | posted: 2026-11-28 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-construction-at-siemens-energy-4434331685 | Siemens Energy | Quantity Surveyor - Construction | Kingston Upon Hull, England, United Kingdom | posted: 2026-11-28 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/finance-business-partner/57619703 | Next Best Move | Finance Business Partner | West London, London | posted: 2026-11-27 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/accountant/57612627 | Reed | Accountant | Godstone, Surrey | note: via Reed
 
 ## Processed

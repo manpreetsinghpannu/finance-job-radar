@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T22:43:07.827Z",
+ "generated_at": "2026-11-28T23:25:03.898Z",
  "order": [
   "finance",
   "credit",
@@ -8687,6 +8687,16 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
+  },
+  "https://www.reed.co.uk/jobs/finance-business-partner/57619703": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 15
+  },
+  "https://www.reed.co.uk/jobs/accountant/57612627": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 4
   }
  }
 }

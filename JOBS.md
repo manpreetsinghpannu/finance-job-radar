@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sat 28 Nov, 22:43** (UK time) · **1688 open roles** at 1001 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sat 28 Nov, 23:25** (UK time) · **1690 open roles** at 1002 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,14 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sat 28 Nov, 22:33** · hourly scan · checked 201 boards · **1 new role**
+**Sat 28 Nov, 23:13** · hourly scan · checked 201 boards · **2 new roles**
 
-### Other (fits no CV closely, may still be worth a look): 1
+### Finance (FP&A) CV: 2
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-11-28 | [Quantity Surveyor - Construction](https://www.linkedin.com/jobs/view/quantity-surveyor-construction-at-siemens-energy-4434331685) | Siemens Energy | Kingston Upon Hull, England, United Kingdom | ✅ |
+| 2026-11-27 | [Finance Business Partner](https://www.reed.co.uk/jobs/finance-business-partner/57619703) | Next Best Move | West London, London | ❔ |
+| — | [Accountant](https://www.reed.co.uk/jobs/accountant/57612627) | Reed | Godstone, Surrey | ❔ |
 
 ## Top picks for each CV
 
@@ -63,7 +64,17 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Saturday 28 November
 
-<sub>Nothing new at: 22:07</sub>
+<details>
+<summary><b>23:13</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
+
+#### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-11-27 | [Finance Business Partner](https://www.reed.co.uk/jobs/finance-business-partner/57619703) | Next Best Move | West London, London | ❔ |
+| — | [Accountant](https://www.reed.co.uk/jobs/accountant/57612627) | Reed | Godstone, Surrey | ❔ |
+
+</details>
 
 <details>
 <summary><b>22:33</b> · hourly scan · <b>1 new</b> → Other 1</summary>
@@ -3068,9 +3079,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1004)](#finance-fpa-cv-1004) · [Credit (196)](#credit-cv-196) · [Equity (71)](#equity-cv-71) · [Investment (176)](#investment-ib--pe-cv-176) · [Consulting (25)](#consulting-cv-25) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (144)](#other-fits-no-cv-closely-may-still-be-worth-a-look-144)
+Everything matched so far, newest first within each CV: [Finance (1006)](#finance-fpa-cv-1006) · [Credit (196)](#credit-cv-196) · [Equity (71)](#equity-cv-71) · [Investment (176)](#investment-ib--pe-cv-176) · [Consulting (25)](#consulting-cv-25) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (144)](#other-fits-no-cv-closely-may-still-be-worth-a-look-144)
 
-### Finance (FP&A) CV: 1004
+### Finance (FP&A) CV: 1006
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3090,6 +3101,7 @@ Everything matched so far, newest first within each CV: [Finance (1004)](#financ
 | 2026-11-28 | [Associate Accountant – Healthcare – Edinburgh, UK](https://www.linkedin.com/jobs/view/associate-accountant-%E2%80%93-healthcare-%E2%80%93-edinburgh-uk-at-dexcom-4488183506) | Dexcom | Edinburgh, Scotland, United Kingdom | ❔ |
 | 2026-11-28 | [Interim Accountant](https://scotjobsnet.co.uk/job/interim-accountant/) | via ScotJobsNet | Midlothian, Scotland | ❔ |
 | 2026-11-28 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-tiptopjob-4495895729) | TipTopJob | Lincoln, England, United Kingdom | ❔ |
+| — | [Accountant](https://www.reed.co.uk/jobs/accountant/57612627) | Reed | Godstone, Surrey | ❔ |
 | 2026-11-27 | [Interim Finance Business Partner / FP&A Analyst](https://www.adzuna.co.uk/jobs/land/ad/5981108342) | Axon Moore | Fieldhead Business Centre, Bradford | ❔ |
 | — | [Interim Finance Business Partner / FP&A Analyst](https://www.reed.co.uk/jobs/interim-finance-business-partner-fp-a-analyst/57621035) | Axon Moore Group Ltd | Bradford, West Yorkshire | ❔ |
 | 2026-11-27 | [Financial Planning Analyst - FTC](https://www.linkedin.com/jobs/view/financial-planning-analyst-ftc-at-edenbrook-4488208854) | Edenbrook | London Area, United Kingdom | ✅ |
@@ -3128,6 +3140,7 @@ Everything matched so far, newest first within each CV: [Finance (1004)](#financ
 | 2026-11-27 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-hyerhub-4494219077) | Hyerhub | London Area, United Kingdom | ❔ |
 | 2026-11-27 | [Management Accountant](https://www.adzuna.co.uk/jobs/land/ad/5981108312) | Vivid Resourcing Ltd | Farringdon, Central London | ❔ |
 | 2026-11-27 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-city-harvest-london-4495802299) | City Harvest London | London, England, United Kingdom | ❔ |
+| 2026-11-27 | [Finance Business Partner](https://www.reed.co.uk/jobs/finance-business-partner/57619703) | Next Best Move | West London, London | ❔ |
 | 2026-11-27 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-destination-sport-4493879690) | Destination Sport | Manchester, England, United Kingdom | ❔ |
 | 2026-11-27 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-grainger-worrall-4485845165) | Grainger & Worrall | Bridgnorth, England, United Kingdom | ❔ |
 | 2026-11-27 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-tiptopjob-4495803942) | TipTopJob | Lincoln, England, United Kingdom | ❔ |
