@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sat 28 Nov, 15:29** (UK time) · **1669 open roles** at 990 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sat 28 Nov, 16:25** (UK time) · **1672 open roles** at 993 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,24 +10,31 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sat 28 Nov, 15:20** · hourly scan · checked 201 boards · **1 new role**
+**Sat 28 Nov, 16:17** · hourly scan · checked 201 boards · **3 new roles**
+
+### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-11-28 | [SGA and FP&A Expert](https://www.linkedin.com/jobs/view/sga-and-fp-a-expert-at-sony-europe-4488171943) | Sony Europe | Weybridge, England, United Kingdom | ✅ |
+| 2026-11-28 | [Associate Accountant – Healthcare – Edinburgh, UK](https://www.linkedin.com/jobs/view/associate-accountant-%E2%80%93-healthcare-%E2%80%93-edinburgh-uk-at-dexcom-4488183506) | Dexcom | Edinburgh, Scotland, United Kingdom | ❔ |
 
 ### Credit CV: 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-11-28 | [Risk Officer – Wealth Management Structured Credit](https://www.linkedin.com/jobs/view/risk-officer-%E2%80%93-wealth-management-structured-credit-at-deutsche-bank-4480529518) | Deutsche Bank | London, England, United Kingdom | ❔ |
+| 2026-11-28 | [Operational Risk Associate](https://www.linkedin.com/jobs/view/operational-risk-associate-at-barclay-simpson-4494264093) | Barclay Simpson | London Area, United Kingdom | ✅ |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days at firms with a sponsor licence, ranked on title fit, junior level, how recent, London and sponsor licence. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (347 matching)
+**Finance (FP&A) CV** (348 matching)
 
 1. [Entry Level Commercial Finance Analyst](https://www.linkedin.com/jobs/view/entry-level-commercial-finance-analyst-at-medpace-4432129089) · Medpace · London, England, United Kingdom · posted 2026-11-23 · ✅
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-michael-page-4494635064) · Michael Page · Manchester, England, United Kingdom · posted 2026-11-25 · ✅
 
-**Credit CV** (108 matching)
+**Credit CV** (109 matching)
 
 1. [Wholesale Credit Risk - London - 2027 ReEntry Program](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210811157) · JPMorgan Chase · LONDON, United Kingdom · posted 2026-11-24 · ✅
 2. [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-aramco-trading-limited-atl-4493601095) · Aramco Trading Limited · London Area, United Kingdom · posted 2026-11-22 · ✅
@@ -62,6 +69,26 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Saturday 28 November
+
+<details>
+<summary><b>16:17</b> · hourly scan · <b>3 new</b> → Finance 2 · Credit 1</summary>
+
+#### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-11-28 | [SGA and FP&A Expert](https://www.linkedin.com/jobs/view/sga-and-fp-a-expert-at-sony-europe-4488171943) | Sony Europe | Weybridge, England, United Kingdom | ✅ |
+| 2026-11-28 | [Associate Accountant – Healthcare – Edinburgh, UK](https://www.linkedin.com/jobs/view/associate-accountant-%E2%80%93-healthcare-%E2%80%93-edinburgh-uk-at-dexcom-4488183506) | Dexcom | Edinburgh, Scotland, United Kingdom | ❔ |
+
+#### Credit CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-11-28 | [Operational Risk Associate](https://www.linkedin.com/jobs/view/operational-risk-associate-at-barclay-simpson-4494264093) | Barclay Simpson | London Area, United Kingdom | ✅ |
+
+<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
+
+</details>
 
 <details>
 <summary><b>15:20</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
@@ -3049,28 +3076,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>16:13</b> · hourly scan · <b>2 new</b> → Finance 1 · Other 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-11-20 | [Commercial Analyst](https://www.linkedin.com/jobs/view/commercial-analyst-at-cazoo-4491955084) | Cazoo | Richmond Upon Thames, England, United Kingdom | ❔ |
-
-#### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-11-20 | [Trading Assistant - Interest Rate Derivatives](https://www.linkedin.com/jobs/view/trading-assistant-interest-rate-derivatives-at-tempest-vane-partners-4483540403) | Tempest Vane Partners | London Area, United Kingdom | ❔ |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (995)](#finance-fpa-cv-995) · [Credit (192)](#credit-cv-192) · [Equity (70)](#equity-cv-70) · [Investment (175)](#investment-ib--pe-cv-175) · [Consulting (24)](#consulting-cv-24) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (141)](#other-fits-no-cv-closely-may-still-be-worth-a-look-141)
+Everything matched so far, newest first within each CV: [Finance (997)](#finance-fpa-cv-997) · [Credit (193)](#credit-cv-193) · [Equity (70)](#equity-cv-70) · [Investment (175)](#investment-ib--pe-cv-175) · [Consulting (24)](#consulting-cv-24) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (141)](#other-fits-no-cv-closely-may-still-be-worth-a-look-141)
 
-### Finance (FP&A) CV: 995
+### Finance (FP&A) CV: 997
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3080,6 +3090,8 @@ Everything matched so far, newest first within each CV: [Finance (995)](#finance
 | 2026-11-28 | [Management Accountant, Integrations – Global Business Services - Fixed Term Contract](https://www.linkedin.com/jobs/view/management-accountant-integrations-%E2%80%93-global-business-services-fixed-term-contract-at-ivc-evidensia-4460981986) | IVC Evidensia | Bristol, England, United Kingdom | ❔ |
 | 2026-11-28 | [Trainee Accountant](https://www.linkedin.com/jobs/view/trainee-accountant-at-gen-ii-fund-services-4486224795) | Gen II Fund Services | Whitley, England, United Kingdom | ❔ |
 | 2026-11-28 | [Project Accountant](https://www.linkedin.com/jobs/view/project-accountant-at-jack-morton-worldwide-4486258238) | Jack Morton Worldwide | London, England, United Kingdom | ✅ |
+| 2026-11-28 | [SGA and FP&A Expert](https://www.linkedin.com/jobs/view/sga-and-fp-a-expert-at-sony-europe-4488171943) | Sony Europe | Weybridge, England, United Kingdom | ✅ |
+| 2026-11-28 | [Associate Accountant – Healthcare – Edinburgh, UK](https://www.linkedin.com/jobs/view/associate-accountant-%E2%80%93-healthcare-%E2%80%93-edinburgh-uk-at-dexcom-4488183506) | Dexcom | Edinburgh, Scotland, United Kingdom | ❔ |
 | 2026-11-27 | [Interim Finance Business Partner / FP&A Analyst](https://www.adzuna.co.uk/jobs/land/ad/5981108342) | Axon Moore | Fieldhead Business Centre, Bradford | ❔ |
 | — | [Interim Finance Business Partner / FP&A Analyst](https://www.reed.co.uk/jobs/interim-finance-business-partner-fp-a-analyst/57621035) | Axon Moore Group Ltd | Bradford, West Yorkshire | ❔ |
 | 2026-11-27 | [Financial Planning Analyst - FTC](https://www.linkedin.com/jobs/view/financial-planning-analyst-ftc-at-edenbrook-4488208854) | Edenbrook | London Area, United Kingdom | ✅ |
@@ -4070,10 +4082,11 @@ Everything matched so far, newest first within each CV: [Finance (995)](#finance
 | 2026-10-20 | [Financial Planning & Analytics (FP&A) Analyst](https://capitalone.wd12.myworkdayjobs.com/capital_one/job/Nottingham--Eng/Financial-Planning---Analytics--FP-A--Analyst_R1004022) | Capital One UK | Nottingham, Eng | ✅ |
 | 2026-10-15 | [Management Accountant](https://jobs.lever.co/octoenergy/bb539cb7-8925-4292-b0c9-6da250488429) | Octopus Energy | Sheffield (GB) | ✅ |
 
-### Credit CV: 192
+### Credit CV: 193
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| 2026-11-28 | [Operational Risk Associate](https://www.linkedin.com/jobs/view/operational-risk-associate-at-barclay-simpson-4494264093) | Barclay Simpson | London Area, United Kingdom | ✅ |
 | 2026-11-28 | [Western Europe/NAM Public Sector Credit Officer](https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/Western-Europe-NAM-Public-Sector-Credit-Officer---VP_261011320) | Citi | London United Kingdom | ✅ |
 | 2026-11-28 | [Risk Officer – Wealth Management Structured Credit](https://www.linkedin.com/jobs/view/risk-officer-%E2%80%93-wealth-management-structured-credit-at-deutsche-bank-4480529518) | Deutsche Bank | London, England, United Kingdom | ❔ |
 | 2026-11-27 | [Market Risk Analyst](https://www.linkedin.com/jobs/view/market-risk-analyst-at-yorkshire-building-society-4495808555) | Yorkshire Building Society | Leeds, England, United Kingdom | ✅ |
@@ -4782,7 +4795,7 @@ Everything matched so far, newest first within each CV: [Finance (995)](#finance
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>566 roles taken off the list because the firm closed the posting</summary>
+<summary>564 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -5350,7 +5363,5 @@ Everything matched so far, newest first within each CV: [Finance (995)](#finance
 | Sun 22 Nov, 09:15 | Associate, Real Estate Asset Management Operations | Ares Management |
 | Sun 22 Nov, 09:14 | Corporate Finance Analyst (Remote) | Joblet-AI |
 | Sun 22 Nov, 00:15 | Capital Modelling Risk Analyst | AIG |
-| Sat 21 Nov, 16:15 | Financial Research Analyst (Remote) | Joblet-AI |
-| Sat 21 Nov, 16:14 | Management Accountant | Astra Asset Management |
 
 </details>

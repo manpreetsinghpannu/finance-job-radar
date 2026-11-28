@@ -2816,5 +2816,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/quantitative-defi-specialist-at-ripple-4486994484 | Ripple | Quantitative DeFi Specialist | London, England, United Kingdom | posted: 2026-11-28 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-business-partner-6-month-ftc-at-beckett-s-foods-ltd-4495825905 | Beckett's Foods Ltd | Finance Business Partner - 6 month FTC | Coventry, England, United Kingdom | posted: 2026-11-27 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/risk-officer-%E2%80%93-wealth-management-structured-credit-at-deutsche-bank-4480529518 | Deutsche Bank | Risk Officer – Wealth Management Structured Credit | London, England, United Kingdom | posted: 2026-11-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/sga-and-fp-a-expert-at-sony-europe-4488171943 | Sony Europe | SGA and FP&A Expert | Weybridge, England, United Kingdom | posted: 2026-11-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/operational-risk-associate-at-barclay-simpson-4494264093 | Barclay Simpson | Operational Risk Associate | London Area, United Kingdom | posted: 2026-11-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-trace-expert-accountancy-finance-recruitment-4494211570 | Trace | Expert Accountancy & Finance Recruitment | Management Accountant | London Area, United Kingdom | posted: 2026-11-27 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-accountant-%E2%80%93-healthcare-%E2%80%93-edinburgh-uk-at-dexcom-4488183506 | Dexcom | Associate Accountant – Healthcare – Edinburgh, UK | Edinburgh, Scotland, United Kingdom | posted: 2026-11-28 | note: via LinkedIn
 
 ## Processed
