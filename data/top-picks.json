@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T14:59:47.589Z",
+ "generated_at": "2026-11-28T15:29:55.409Z",
  "order": [
   "finance",
   "credit",
@@ -8587,6 +8587,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 17
+  },
+  "https://www.linkedin.com/jobs/view/risk-officer-%E2%80%93-wealth-management-structured-credit-at-deutsche-bank-4480529518": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 9
   }
  }
 }

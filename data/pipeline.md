@@ -2815,5 +2815,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/management-accountant-integrations-%E2%80%93-global-business-services-fixed-term-contract-at-ivc-evidensia-4460981986 | IVC Evidensia | Management Accountant, Integrations – Global Business Services - Fixed Term Contract | Bristol, England, United Kingdom | posted: 2026-11-28 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/quantitative-defi-specialist-at-ripple-4486994484 | Ripple | Quantitative DeFi Specialist | London, England, United Kingdom | posted: 2026-11-28 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-business-partner-6-month-ftc-at-beckett-s-foods-ltd-4495825905 | Beckett's Foods Ltd | Finance Business Partner - 6 month FTC | Coventry, England, United Kingdom | posted: 2026-11-27 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/risk-officer-%E2%80%93-wealth-management-structured-credit-at-deutsche-bank-4480529518 | Deutsche Bank | Risk Officer – Wealth Management Structured Credit | London, England, United Kingdom | posted: 2026-11-28 | note: via LinkedIn
 
 ## Processed
