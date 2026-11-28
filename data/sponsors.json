@@ -617,6 +617,11 @@
    "register_name": "AstraZeneca UK Limited",
    "match": "alias"
   },
+  "AtkinsRéalis": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Atkinson Moss": {
    "licensed": false,
    "register_name": null,

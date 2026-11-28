@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T17:24:17.057Z",
+ "generated_at": "2026-11-28T19:24:48.550Z",
  "order": [
   "finance",
   "credit",
@@ -3117,11 +3117,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10
-  },
-  "https://scotjobsnet.co.uk/job/junior-finance-transformation-analyst-cigna-healthcare-2/": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
   },
   "https://morganstanley.eightfold.ai/careers?pid=549800576733&domain=morganstanley.com": {
    "id": "finance",
@@ -8616,6 +8611,41 @@
   "https://www.reed.co.uk/jobs/western-europe-nam-public-sector-credit-officer-citi/57621730": {
    "id": "credit",
    "cv": "Credit CV",
+   "score": 8
+  },
+  "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400101918": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/finance-business-partner-at-new-avenues-4496039386": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/research-analyst-aca-acca-qualified-or-metals-mining-experience-required-at-chemanager-international-4495379718": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/quantity-surveyor-at-atkinsr%C3%A9alis-4494155467": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://scotjobsnet.co.uk/job/management-consultant-finance-transformation/": {
+   "id": "consulting",
+   "cv": "Consulting CV",
+   "score": 18
+  },
+  "https://scotjobsnet.co.uk/job/financial-analyst-inpost-uk-offices-finance-edinburgh-office/": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://scotjobsnet.co.uk/job/interim-accountant/": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
    "score": 8
   }
  }

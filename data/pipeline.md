@@ -2823,4 +2823,12 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/corporate-finance-accountant-at-michael-page-4495845224 | Michael Page | Corporate Finance Accountant | Bromsgrove, England, United Kingdom | posted: 2026-11-27 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/western-europe-nam-public-sector-credit-officer-citi/57621730 | eFinancialCareers | Western Europe/NAM Public Sector Credit Officer - Citi | London | note: via Reed
 
+- [ ] https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400101918 | Sainsbury's | 0215 Trading Assistant - Shift | Aylesbury, Buckinghamshire, United Kingdom | posted: 2026-11-28
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-new-avenues-4496039386 | New Avenues | Finance Business Partner | Croydon, England, United Kingdom | posted: 2026-11-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/research-analyst-aca-acca-qualified-or-metals-mining-experience-required-at-chemanager-international-4495379718 | CHEManager International | Research Analyst (ACA/ACCA Qualified or Metals & Mining experience required) | London, England, United Kingdom | posted: 2026-11-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-at-atkinsr%C3%A9alis-4494155467 | AtkinsRéalis | Quantity Surveyor | Cambridge, England, United Kingdom | posted: 2026-11-28 | note: via LinkedIn
+- [ ] https://scotjobsnet.co.uk/job/management-consultant-finance-transformation/ | via ScotJobsNet | Management Consultant – Finance Transformation | Midlothian, Scotland | posted: 2026-11-28 | note: via ScotJobsNet
+- [ ] https://scotjobsnet.co.uk/job/financial-analyst-inpost-uk-offices-finance-edinburgh-office/ | via ScotJobsNet | Financial Analyst InPost UK Offices Finance Edinburgh Office | Midlothian, Scotland | posted: 2026-11-28 | note: via ScotJobsNet
+- [ ] https://scotjobsnet.co.uk/job/interim-accountant/ | via ScotJobsNet | Interim Accountant | Midlothian, Scotland | posted: 2026-11-28 | note: via ScotJobsNet
+
 ## Processed
