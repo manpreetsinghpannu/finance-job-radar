@@ -2820,5 +2820,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/operational-risk-associate-at-barclay-simpson-4494264093 | Barclay Simpson | Operational Risk Associate | London Area, United Kingdom | posted: 2026-11-28 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/management-accountant-at-trace-expert-accountancy-finance-recruitment-4494211570 | Trace | Expert Accountancy & Finance Recruitment | Management Accountant | London Area, United Kingdom | posted: 2026-11-27 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/associate-accountant-%E2%80%93-healthcare-%E2%80%93-edinburgh-uk-at-dexcom-4488183506 | Dexcom | Associate Accountant – Healthcare – Edinburgh, UK | Edinburgh, Scotland, United Kingdom | posted: 2026-11-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/corporate-finance-accountant-at-michael-page-4495845224 | Michael Page | Corporate Finance Accountant | Bromsgrove, England, United Kingdom | posted: 2026-11-27 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/western-europe-nam-public-sector-credit-officer-citi/57621730 | eFinancialCareers | Western Europe/NAM Public Sector Credit Officer - Citi | London | note: via Reed
 
 ## Processed
