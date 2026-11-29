@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sun 29 Nov, 01:01** (UK time) · **1694 open roles** at 1005 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sun 29 Nov, 01:27** (UK time) · **1694 open roles** at 1005 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sun 29 Nov, 00:50** · hourly scan · checked 201 boards · **0 new roles**
+**Sun 29 Nov, 01:14** · hourly scan · checked 201 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sun 29 Nov, 00:17** (18: Finance 14 · Equity 2 · Consulting 1 · Other 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Sunday 29 November
 
-<sub>Nothing new at: 00:50</sub>
+<sub>Nothing new at: 01:14</sub>
 
 <details>
 <summary><b>00:17</b> · hourly scan · <b>18 new</b> → Finance 14 · Equity 2 · Consulting 1 · Other 1</summary>
@@ -3046,31 +3046,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>01:14</b> · hourly scan · <b>3 new</b> → Finance 1 · Fund 1 · Other 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| — | [Commercial Analyst Role](https://www.reed.co.uk/jobs/commercial-analyst-role/57590392) | DHL | Slough, Berkshire | ✅ |
-
-#### Fund CV (written for India; tweak the header for UK roles): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| — | [Top Tier Debt Fund, Portfolio monitoring- Valuations - Eximius Finance](https://www.reed.co.uk/jobs/top-tier-debt-fund-portfolio-monitoring-valuations-eximius-finance/57593605) | eFinancialCareers | London | ✅ |
-
-#### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-11-22 | [Graduate - Structured Quant (m/f/d)](https://www.linkedin.com/jobs/view/graduate-structured-quant-m-f-d-at-targetjobs-uk-4493114574) | targetjobs UK | Manchester, England, United Kingdom | ❔ |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
 Everything matched so far, newest first within each CV: [Finance (1012)](#finance-fpa-cv-1012) · [Credit (193)](#credit-cv-193) · [Equity (72)](#equity-cv-72) · [Investment (175)](#investment-ib--pe-cv-175) · [Consulting (25)](#consulting-cv-25) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (145)](#other-fits-no-cv-closely-may-still-be-worth-a-look-145)
@@ -4816,7 +4791,7 @@ Everything matched so far, newest first within each CV: [Finance (1012)](#financ
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Sun 29 Nov, 00:51 | Industry Accountant - Fixed Term Maternity Cover | Peak Venues |
+| Sun 29 Nov, 01:16 | Industry Accountant - Fixed Term Maternity Cover | Peak Venues |
 | Sun 29 Nov, 00:28 | Financial Accountant - Growing Tech Business | Hays Senior Finance |
 | Sun 29 Nov, 00:28 | Credit Risk Analyst - Bruin | Bruin |
 | Sun 29 Nov, 00:28 | Analyst - Corporate Credit - Man Group plc | Man Group plc |
