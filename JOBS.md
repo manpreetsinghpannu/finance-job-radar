@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sun 29 Nov, 18:36** (UK time) · **1707 open roles** at 1010 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sun 29 Nov, 19:27** (UK time) · **1709 open roles** at 1012 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,15 +10,19 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sun 29 Nov, 18:25** · hourly scan · checked 201 boards · **0 new roles**
+**Sun 29 Nov, 19:14** · hourly scan · checked 201 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Sun 29 Nov, 17:15** (3: Finance 2 · Other 1); open it in the scan log below.
+### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-11-29 | [Finance Business Partner - Service Charges](https://www.linkedin.com/jobs/view/finance-business-partner-service-charges-at-notting-hill-genesis-4494291424) | Notting Hill Genesis | London Area, United Kingdom | ✅ |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days at firms with a sponsor licence, ranked on title fit, junior level, how recent, London and sponsor licence. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (350 matching)
+**Finance (FP&A) CV** (351 matching)
 
 1. [Entry Level Commercial Finance Analyst](https://www.linkedin.com/jobs/view/entry-level-commercial-finance-analyst-at-medpace-4432129089) · Medpace · London, England, United Kingdom · posted 2026-11-23 · ✅
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-michael-page-4494635064) · Michael Page · Manchester, England, United Kingdom · posted 2026-11-25 · ✅
@@ -59,19 +63,18 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Sunday 29 November
 
-<sub>Nothing new at: 18:25</sub>
-
 <details>
-<summary><b>18:02</b> · hourly scan · <b>2 new</b> → Other 2</summary>
+<summary><b>19:14</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
 
-#### Other (fits no CV closely, may still be worth a look): 2
+#### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-11-29 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-rse-4413628350) | RSE | Cumbernauld, Scotland, United Kingdom | ❔ |
-| 2026-11-29 | [Quantity Surveyor Defence](https://www.linkedin.com/jobs/view/quantity-surveyor-defence-at-turner-townsend-4453599313) | Turner & Townsend | London, England, United Kingdom | ✅ |
+| 2026-11-29 | [Finance Business Partner - Service Charges](https://www.linkedin.com/jobs/view/finance-business-partner-service-charges-at-notting-hill-genesis-4494291424) | Notting Hill Genesis | London Area, United Kingdom | ✅ |
 
 </details>
+
+<sub>Nothing new at: 18:25</sub>
 
 <details>
 <summary><b>17:15</b> · hourly scan · <b>3 new</b> → Finance 2 · Other 1</summary>
@@ -2958,29 +2961,17 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>19:13</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-11-22 | [Project Accountant](https://www.linkedin.com/jobs/view/project-accountant-at-l3harris-technologies-4469513908) | L3Harris Technologies | Brighton, England, United Kingdom | ❔ |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1019)](#finance-fpa-cv-1019) · [Credit (191)](#credit-cv-191) · [Equity (72)](#equity-cv-72) · [Investment (176)](#investment-ib--pe-cv-176) · [Consulting (25)](#consulting-cv-25) · [Real Estate (24)](#real-estate-cv-24) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (153)](#other-fits-no-cv-closely-may-still-be-worth-a-look-153)
+Everything matched so far, newest first within each CV: [Finance (1020)](#finance-fpa-cv-1020) · [Credit (191)](#credit-cv-191) · [Equity (72)](#equity-cv-72) · [Investment (176)](#investment-ib--pe-cv-176) · [Consulting (25)](#consulting-cv-25) · [Real Estate (24)](#real-estate-cv-24) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (152)](#other-fits-no-cv-closely-may-still-be-worth-a-look-152)
 
-### Finance (FP&A) CV: 1019
+### Finance (FP&A) CV: 1020
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-11-29 | [Assistant Management Accountant](https://www.linkedin.com/jobs/view/assistant-management-accountant-at-cedar-4495612553) | Cedar | London, England, United Kingdom | ✅ |
 | 2026-11-29 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-goodman-masson-4495611210) | Goodman Masson | Greater London, England, United Kingdom | ✅ |
+| 2026-11-29 | [Finance Business Partner - Service Charges](https://www.linkedin.com/jobs/view/finance-business-partner-service-charges-at-notting-hill-genesis-4494291424) | Notting Hill Genesis | London Area, United Kingdom | ✅ |
 | 2026-11-29 | [Technical & Reporting Accountant](https://www.linkedin.com/jobs/view/technical-reporting-accountant-at-canonical-4434708896) | Canonical | London, England, United Kingdom | ✅ |
 | 2026-11-29 | [Logistics Management Accountant](https://scotjobsnet.co.uk/job/logistics-management-accountant/) | via ScotJobsNet | West Lothian, Scotland | ❔ |
 | 2026-11-29 | [Graduate Commercial Analyst](https://www.linkedin.com/jobs/view/graduate-commercial-analyst-at-targetjobs-uk-4495613495) | targetjobs UK | London Area, United Kingdom | ❔ |
@@ -4566,7 +4557,7 @@ Everything matched so far, newest first within each CV: [Finance (1019)](#financ
 | 2026-11-03 | [UK Product Team – NAV & Valuation Oversight - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210804341) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 | 2026-10-27 | [Fund and Portfolio Monitoring Accountant](https://aztecgroup.wd103.myworkdayjobs.com/external/job/Southampton/Fund-and-Portfolio-Monitoring-Accountant_R1041) | Aztec Group | Southampton | ✅ |
 
-### Other (fits no CV closely, may still be worth a look): 153
+### Other (fits no CV closely, may still be worth a look): 152
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -4670,7 +4661,6 @@ Everything matched so far, newest first within each CV: [Finance (1019)](#financ
 | 2026-11-17 | [Finance Graduate](https://www.linkedin.com/jobs/view/finance-graduate-at-harbour-energy-4491136603) | Harbour Energy | London, England, United Kingdom | ✅ |
 | 2026-11-17 | [Analyst, Portfolio Valuations](https://www.linkedin.com/jobs/view/analyst-portfolio-valuations-4491179811) | Valuations | London Area, United Kingdom | ❔ |
 | — | [Graduate Finance Assistant](https://www.reed.co.uk/jobs/graduate-finance-assistant/57584419) | Reed | Cambridge, Cambridgeshire | ❔ |
-| 2026-11-16 | [Finance Graduate](https://www.linkedin.com/jobs/view/finance-graduate-at-targetjobs-uk-4490265104) | targetjobs UK | Hemel Hempstead, England, United Kingdom | ❔ |
 | 2026-11-16 | [2027 Quantitative Analytics Associate Graduate Programme](https://www.linkedin.com/jobs/view/2027-quantitative-analytics-associate-graduate-programme-at-targetjobs-uk-4490247886) | targetjobs UK | London, England, United Kingdom | ❔ |
 | 2026-11-16 | [Quantitative Trading & Research - London - 2027 ReEntry Program](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210807232) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 | 2026-11-16 | [Finance Graduate](https://www.linkedin.com/jobs/view/finance-graduate-at-macgregor-black-4489722710) | MacGregor Black | Grimsby, England, United Kingdom | ❔ |
@@ -4727,10 +4717,11 @@ Everything matched so far, newest first within each CV: [Finance (1019)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>579 roles taken off the list because the firm closed the posting</summary>
+<summary>578 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sun 29 Nov, 19:20 | Finance Graduate | targetjobs UK |
 | Sun 29 Nov, 13:15 | 0215 Trading Assistant - Shift | Sainsbury's |
 | Sun 29 Nov, 11:16 | Risk Analyst | Hiscox |
 | Sun 29 Nov, 09:36 | Associate Accountant Healthcare | S1Jobs |
@@ -5308,7 +5299,5 @@ Everything matched so far, newest first within each CV: [Finance (1019)](#financ
 | Sun 22 Nov, 23:11 | Credit Risk Analyst - 12 month FTC | Next |
 | Sun 22 Nov, 22:14 | Corporate Banking Global Capital Management (GCM) - Associate/Senior Associate - LONDON | Citi |
 | Sun 22 Nov, 22:14 | Project Financial Analyst | NBCUniversal |
-| Sun 22 Nov, 19:16 | Associate - Financial Restructuring | Houlihan Lokey |
-| Sun 22 Nov, 19:15 | Research Analyst - Financial Services & M&A | Dyer Baade & Company |
 
 </details>
