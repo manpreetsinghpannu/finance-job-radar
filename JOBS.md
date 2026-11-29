@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sun 29 Nov, 18:13** (UK time) · **1709 open roles** at 1011 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sun 29 Nov, 18:36** (UK time) · **1707 open roles** at 1010 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,14 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sun 29 Nov, 18:02** · hourly scan · checked 201 boards · **2 new roles**
+**Sun 29 Nov, 18:25** · hourly scan · checked 201 boards · **0 new roles**
 
-### Other (fits no CV closely, may still be worth a look): 2
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-11-29 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-rse-4413628350) | RSE | Cumbernauld, Scotland, United Kingdom | ❔ |
-| 2026-11-29 | [Quantity Surveyor Defence](https://www.linkedin.com/jobs/view/quantity-surveyor-defence-at-turner-townsend-4453599313) | Turner & Townsend | London, England, United Kingdom | ✅ |
+Nothing new this time. The last scan that found something was **Sun 29 Nov, 17:15** (3: Finance 2 · Other 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -63,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Sunday 29 November
+
+<sub>Nothing new at: 18:25</sub>
 
 <details>
 <summary><b>18:02</b> · hourly scan · <b>2 new</b> → Other 2</summary>
@@ -2971,23 +2968,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | 2026-11-22 | [Project Accountant](https://www.linkedin.com/jobs/view/project-accountant-at-l3harris-technologies-4469513908) | L3Harris Technologies | Brighton, England, United Kingdom | ❔ |
 
 <sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
-<details>
-<summary><b>18:31</b> · hourly scan · <b>2 new</b> → Finance 1 · Other 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-11-22 | [Management Accountant - Family Office](https://www.linkedin.com/jobs/view/management-accountant-family-office-at-aria-partners-4490314348) | Aria Partners | London Area, United Kingdom | ❔ |
-
-#### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-11-22 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-colas-rail-uk-4491645050) | Colas Rail UK | Birmingham, England, United Kingdom | ✅ |
 
 </details>
 
