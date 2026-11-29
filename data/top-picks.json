@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T12:30:30.921Z",
+ "generated_at": "2026-11-29T13:02:22.837Z",
  "order": [
   "finance",
   "credit",
@@ -8518,11 +8518,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 8
-  },
-  "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400101918": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
   },
   "https://www.linkedin.com/jobs/view/finance-business-partner-at-new-avenues-4496039386": {
    "id": "finance",

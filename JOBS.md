@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sun 29 Nov, 12:30** (UK time) · **1698 open roles** at 1006 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sun 29 Nov, 13:02** (UK time) · **1697 open roles** at 1005 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,19 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sun 29 Nov, 12:18** · hourly scan · checked 201 boards · **2 new roles**
+**Sun 29 Nov, 12:49** · hourly scan · checked 201 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-11-29 | [Recently Qualified Accountant](https://www.linkedin.com/jobs/view/recently-qualified-accountant-at-hays-4495613327) | Hays | Belfast, Northern Ireland, United Kingdom | ✅ |
-
-### Real Estate CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-11-29 | [Chartered Surveyor (Valuation, Commercial Real Estate or Minerals Pathway)](https://www.linkedin.com/jobs/view/chartered-surveyor-valuation-commercial-real-estate-or-minerals-pathway-at-hm-revenue-customs-4486639819) | HM Revenue & Customs | Bristol, England, United Kingdom | ✅ |
+Nothing new this time. The last scan that found something was **Sun 29 Nov, 12:18** (2: Finance 1 · Real Estate 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -68,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Sunday 29 November
+
+<sub>Nothing new at: 12:49</sub>
 
 <details>
 <summary><b>12:18</b> · hourly scan · <b>2 new</b> → Finance 1 · Real Estate 1</summary>
@@ -243,7 +235,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <details>
-<summary><b>19:40</b> · hourly scan · <b>11 new</b> → Finance 6 · Credit 2 · Equity 1 · Consulting 1 · Other 1</summary>
+<summary><b>19:40</b> · hourly scan · <b>10 new</b> → Finance 6 · Credit 2 · Equity 1 · Consulting 1</summary>
 
 #### Finance (FP&A) CV: 6
 
@@ -275,11 +267,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 |---|---|---|---|---|
 | 2026-11-28 | [Management Consultant – Finance Transformation](https://scotjobsnet.co.uk/job/management-consultant-finance-transformation/) | via ScotJobsNet | Midlothian, Scotland | ❔ |
 
-#### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-11-28 | [0215 Trading Assistant - Shift](https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400101918) | Sainsbury's | Aylesbury, Buckinghamshire, United Kingdom | ✅ |
+<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -2985,7 +2973,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1015)](#finance-fpa-cv-1015) · [Credit (191)](#credit-cv-191) · [Equity (72)](#equity-cv-72) · [Investment (176)](#investment-ib--pe-cv-176) · [Consulting (25)](#consulting-cv-25) · [Real Estate (24)](#real-estate-cv-24) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (146)](#other-fits-no-cv-closely-may-still-be-worth-a-look-146)
+Everything matched so far, newest first within each CV: [Finance (1015)](#finance-fpa-cv-1015) · [Credit (191)](#credit-cv-191) · [Equity (72)](#equity-cv-72) · [Investment (176)](#investment-ib--pe-cv-176) · [Consulting (25)](#consulting-cv-25) · [Real Estate (24)](#real-estate-cv-24) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (145)](#other-fits-no-cv-closely-may-still-be-worth-a-look-145)
 
 ### Finance (FP&A) CV: 1015
 
@@ -4574,7 +4562,7 @@ Everything matched so far, newest first within each CV: [Finance (1015)](#financ
 | 2026-11-03 | [UK Product Team – NAV & Valuation Oversight - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210804341) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 | 2026-10-27 | [Fund and Portfolio Monitoring Accountant](https://aztecgroup.wd103.myworkdayjobs.com/external/job/Southampton/Fund-and-Portfolio-Monitoring-Accountant_R1041) | Aztec Group | Southampton | ✅ |
 
-### Other (fits no CV closely, may still be worth a look): 146
+### Other (fits no CV closely, may still be worth a look): 145
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -4583,7 +4571,6 @@ Everything matched so far, newest first within each CV: [Finance (1015)](#financ
 | — | [Quantity Surveyor](https://www.s1jobs.com/job/quantity-surveyor-127814088) | S1Jobs | Scotland | ❔ |
 | 2026-11-28 | [Surveyor/Associate - Leisure & Trade - Valuations](https://www.linkedin.com/jobs/view/surveyor-associate-leisure-trade-valuations-at-savills-4373601520) | Savills | Oxford, England, United Kingdom | ✅ |
 | 2026-11-28 | [Quantitative DeFi Specialist](https://www.linkedin.com/jobs/view/quantitative-defi-specialist-at-ripple-4486994484) | Ripple | London, England, United Kingdom | ✅ |
-| 2026-11-28 | [0215 Trading Assistant - Shift](https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400101918) | Sainsbury's | Aylesbury, Buckinghamshire, United Kingdom | ✅ |
 | 2026-11-28 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-atkinsr%C3%A9alis-4494155467) | AtkinsRéalis | Cambridge, England, United Kingdom | ❔ |
 | 2026-11-28 | [Quantity Surveyor - Construction](https://www.linkedin.com/jobs/view/quantity-surveyor-construction-at-siemens-energy-4434331685) | Siemens Energy | Kingston Upon Hull, England, United Kingdom | ✅ |
 | 2026-11-28 | [Portfolio Management Operations Associate - Meredith Brown Associates](https://www.reed.co.uk/jobs/portfolio-management-operations-associate-meredith-brown-associates/57621175) | eFinancialCareers | London | ✅ |
@@ -4728,10 +4715,11 @@ Everything matched so far, newest first within each CV: [Finance (1015)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>580 roles taken off the list because the firm closed the posting</summary>
+<summary>581 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sun 29 Nov, 12:50 | 0215 Trading Assistant - Shift | Sainsbury's |
 | Sun 29 Nov, 11:16 | Risk Analyst | Hiscox |
 | Sun 29 Nov, 09:36 | Associate Accountant Healthcare | S1Jobs |
 | Sun 29 Nov, 09:25 | UK Corporate Banking Graduate Programme 2027 Leeds | Barclays |
