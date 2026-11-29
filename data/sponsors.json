@@ -2747,6 +2747,11 @@
    "register_name": null,
    "match": "none"
   },
+  "HM Revenue & Customs": {
+   "licensed": true,
+   "register_name": "HM Revenue & Customs",
+   "match": "exact"
+  },
   "HOPWOOD HALL COLLEGE": {
    "licensed": false,
    "register_name": null,
