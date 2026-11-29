@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T17:26:29.746Z",
+ "generated_at": "2026-11-29T18:13:22.944Z",
  "order": [
   "finance",
   "credit",
@@ -8780,6 +8780,16 @@
    "score": 16
   },
   "https://www.linkedin.com/jobs/view/european-graduate-programme-finance-at-targetjobs-uk-4495605886": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/quantity-surveyor-at-rse-4413628350": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/quantity-surveyor-defence-at-turner-townsend-4453599313": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0

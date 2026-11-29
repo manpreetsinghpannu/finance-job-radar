@@ -2877,5 +2877,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/graduate-commercial-analyst-at-targetjobs-uk-4495613495 | targetjobs UK | Graduate Commercial Analyst | London Area, United Kingdom | posted: 2026-11-29 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/technical-reporting-accountant-at-canonical-4434708896 | Canonical | Technical & Reporting Accountant | London, England, United Kingdom | posted: 2026-11-29 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/european-graduate-programme-finance-at-targetjobs-uk-4495605886 | targetjobs UK | European Graduate Programme - Finance | Rotherham, England, United Kingdom | posted: 2026-11-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-at-rse-4413628350 | RSE | Quantity Surveyor | Cumbernauld, Scotland, United Kingdom | posted: 2026-11-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-defence-at-turner-townsend-4453599313 | Turner & Townsend | Quantity Surveyor Defence | London, England, United Kingdom | posted: 2026-11-29 | note: via LinkedIn
 
 ## Processed
