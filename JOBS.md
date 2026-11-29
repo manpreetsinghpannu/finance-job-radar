@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sun 29 Nov, 08:28** (UK time) · **1696 open roles** at 1005 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sun 29 Nov, 09:11** (UK time) · **1695 open roles** at 1005 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sun 29 Nov, 08:16** · hourly scan · checked 201 boards · **0 new roles**
+**Sun 29 Nov, 08:59** · hourly scan · checked 201 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sun 29 Nov, 07:15** (1: Finance 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Sunday 29 November
 
-<sub>Nothing new at: 08:16</sub>
+<sub>Nothing new at: 08:59, 08:16</sub>
 
 <details>
 <summary><b>07:15</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -3003,9 +3003,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1012)](#finance-fpa-cv-1012) · [Credit (193)](#credit-cv-193) · [Equity (72)](#equity-cv-72) · [Investment (176)](#investment-ib--pe-cv-176) · [Consulting (25)](#consulting-cv-25) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (146)](#other-fits-no-cv-closely-may-still-be-worth-a-look-146)
+Everything matched so far, newest first within each CV: [Finance (1011)](#finance-fpa-cv-1011) · [Credit (193)](#credit-cv-193) · [Equity (72)](#equity-cv-72) · [Investment (176)](#investment-ib--pe-cv-176) · [Consulting (25)](#consulting-cv-25) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (146)](#other-fits-no-cv-closely-may-still-be-worth-a-look-146)
 
-### Finance (FP&A) CV: 1012
+### Finance (FP&A) CV: 1011
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3851,7 +3851,6 @@ Everything matched so far, newest first within each CV: [Finance (1012)](#financ
 | — | [Assistant Accountant (Insurance)](https://www.reed.co.uk/jobs/assistant-accountant-insurance/57558777) | Hays Specialist Recruitment Limited | London | ❔ |
 | 2026-11-11 | [Graduate - Treasury & Trade Solutions](https://www.linkedin.com/jobs/view/graduate-treasury-trade-solutions-at-hsbc-innovation-banking-4490008019) | HSBC Innovation Banking | London, England, United Kingdom | ❔ |
 | 2026-11-11 | [Financial Controller](https://job-boards.greenhouse.io/liberis/jobs/8378630) | Liberis | London | ✅ |
-| — | [Associate Accountant Healthcare](https://www.s1jobs.com/job/associate-accountant-healthcare-127713960) | S1Jobs | Scotland | ❔ |
 | 2026-11-11 | [Newly Qualified Accountant](https://scotjobsnet.co.uk/job/newly-qualified-accountant-2/) | via ScotJobsNet | Lanarkshire, Scotland | ❔ |
 | — | [Financial Accountant](https://www.reed.co.uk/jobs/financial-accountant/57545500) | Hays Specialist Recruitment Limited | Birmingham, West Midlands (County) | ❔ |
 | 2026-11-11 | [Part Qualified / Qualified by Experience Accountant](https://scotjobsnet.co.uk/job/part-qualified-qualified-by-experience-accountant/) | via ScotJobsNet | Roxburghshire, Scotland | ❔ |
@@ -4744,10 +4743,11 @@ Everything matched so far, newest first within each CV: [Finance (1012)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>580 roles taken off the list because the firm closed the posting</summary>
+<summary>581 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sun 29 Nov, 09:10 | Associate Accountant Healthcare | S1Jobs |
 | Sun 29 Nov, 08:17 | Assistant Accountant - Multi Franchise | Stoneacre Motor Group |
 | Sun 29 Nov, 01:16 | Industry Accountant - Fixed Term Maternity Cover | Peak Venues |
 | Sun 29 Nov, 00:28 | Financial Accountant - Growing Tech Business | Hays Senior Finance |
