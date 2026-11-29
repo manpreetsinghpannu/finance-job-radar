@@ -2863,5 +2863,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/corporate-graduate-etf-capital-markets-product-at-targetjobs-uk-4495395573 | targetjobs UK | Corporate Graduate - ETF Capital Markets & Product | London Area, United Kingdom | posted: 2026-11-29 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/management-accountant-at-pratap-partnership-4496021415 | Pratap Partnership | Management Accountant | Scunthorpe, England, United Kingdom | posted: 2026-11-28 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-goodman-masson-4495611210 | Goodman Masson | Finance Business Partner | Greater London, England, United Kingdom | posted: 2026-11-29 | note: via LinkedIn
+- [ ] https://scotjobsnet.co.uk/job/r2r-accountant/ | via ScotJobsNet | R2R Accountant | Perth Kinross, Scotland | posted: 2026-11-29 | note: via ScotJobsNet
+- [ ] https://scotjobsnet.co.uk/job/logistics-management-accountant/ | via ScotJobsNet | Logistics Management Accountant | West Lothian, Scotland | posted: 2026-11-29 | note: via ScotJobsNet
 
 ## Processed

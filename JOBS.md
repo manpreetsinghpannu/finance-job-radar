@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sun 29 Nov, 10:25** (UK time) · **1695 open roles** at 1005 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sun 29 Nov, 11:24** (UK time) · **1696 open roles** at 1005 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,9 +10,14 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sun 29 Nov, 10:15** · hourly scan · checked 201 boards · **0 new roles**
+**Sun 29 Nov, 11:15** · hourly scan · checked 201 boards · **2 new roles**
 
-Nothing new this time. The last scan that found something was **Sun 29 Nov, 09:25** (1: Finance 1); open it in the scan log below.
+### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-11-29 | [Logistics Management Accountant](https://scotjobsnet.co.uk/job/logistics-management-accountant/) | via ScotJobsNet | West Lothian, Scotland | ❔ |
+| 2026-11-29 | [R2R Accountant](https://scotjobsnet.co.uk/job/r2r-accountant/) | via ScotJobsNet | Perth Kinross, Scotland | ❔ |
 
 ## Top picks for each CV
 
@@ -58,6 +63,18 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Sunday 29 November
+
+<details>
+<summary><b>11:15</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
+
+#### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-11-29 | [Logistics Management Accountant](https://scotjobsnet.co.uk/job/logistics-management-accountant/) | via ScotJobsNet | West Lothian, Scotland | ❔ |
+| 2026-11-29 | [R2R Accountant](https://scotjobsnet.co.uk/job/r2r-accountant/) | via ScotJobsNet | Perth Kinross, Scotland | ❔ |
+
+</details>
 
 <sub>Nothing new at: 10:15</sub>
 
@@ -2974,41 +2991,17 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 11:13</sub>
-
-<details>
-<summary><b>10:29</b> · hourly scan · <b>4 new</b> → Finance 1 · Credit 1 · Other 2</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-11-22 | [Interim Syndicate Accountant](https://www.linkedin.com/jobs/view/interim-syndicate-accountant-at-grant-thornton-uk-4476814846) | Grant Thornton UK | Birmingham, England, United Kingdom | ✅ |
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-11-22 | [Credit Portfolio Group - XVA Pricing & Capital Solutions EMEA - Analyst or Associate](https://www.linkedin.com/jobs/view/credit-portfolio-group-xva-pricing-capital-solutions-emea-analyst-or-associate-at-jpmorganchase-4477860979) | JPMorganChase | Greater London, England, United Kingdom | ❔ |
-
-#### Other (fits no CV closely, may still be worth a look): 2
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-11-22 | [Quantitative Trading Analyst](https://www.linkedin.com/jobs/view/quantitative-trading-analyst-at-drw-4449215701) | DRW | London, England, United Kingdom | ✅ |
-| 2026-11-22 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-mercury-4467837987) | Mercury | Oxford, England, United Kingdom | ✅ |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1012)](#finance-fpa-cv-1012) · [Credit (192)](#credit-cv-192) · [Equity (72)](#equity-cv-72) · [Investment (176)](#investment-ib--pe-cv-176) · [Consulting (25)](#consulting-cv-25) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (146)](#other-fits-no-cv-closely-may-still-be-worth-a-look-146)
+Everything matched so far, newest first within each CV: [Finance (1014)](#finance-fpa-cv-1014) · [Credit (191)](#credit-cv-191) · [Equity (72)](#equity-cv-72) · [Investment (176)](#investment-ib--pe-cv-176) · [Consulting (25)](#consulting-cv-25) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (146)](#other-fits-no-cv-closely-may-still-be-worth-a-look-146)
 
-### Finance (FP&A) CV: 1012
+### Finance (FP&A) CV: 1014
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-11-29 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-goodman-masson-4495611210) | Goodman Masson | Greater London, England, United Kingdom | ✅ |
+| 2026-11-29 | [Logistics Management Accountant](https://scotjobsnet.co.uk/job/logistics-management-accountant/) | via ScotJobsNet | West Lothian, Scotland | ❔ |
+| 2026-11-29 | [R2R Accountant](https://scotjobsnet.co.uk/job/r2r-accountant/) | via ScotJobsNet | Perth Kinross, Scotland | ❔ |
 | — | [Finance Accountant](https://www.reed.co.uk/jobs/finance-accountant/57615296) | Consula Group LTD | Greater Manchester, Lancashire | ❔ |
 | 2026-11-28 | [Interim Commercial Finance Business Partner](https://www.linkedin.com/jobs/view/interim-commercial-finance-business-partner-at-investigo-4496044054) | Investigo | London Area, United Kingdom | ✅ |
 | 2026-11-28 | [Financial Reporting Accountant](https://www.linkedin.com/jobs/view/financial-reporting-accountant-at-hays-4495364507) | Hays | Guildford, England, United Kingdom | ✅ |
@@ -4021,7 +4014,7 @@ Everything matched so far, newest first within each CV: [Finance (1012)](#financ
 | 2026-10-20 | [Financial Planning & Analytics (FP&A) Analyst](https://capitalone.wd12.myworkdayjobs.com/capital_one/job/Nottingham--Eng/Financial-Planning---Analytics--FP-A--Analyst_R1004022) | Capital One UK | Nottingham, Eng | ✅ |
 | 2026-10-15 | [Management Accountant](https://jobs.lever.co/octoenergy/bb539cb7-8925-4292-b0c9-6da250488429) | Octopus Energy | Sheffield (GB) | ✅ |
 
-### Credit CV: 192
+### Credit CV: 191
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -4208,7 +4201,6 @@ Everything matched so far, newest first within each CV: [Finance (1012)](#financ
 | 2026-11-06 | [Credit Analyst](https://www.reed.co.uk/jobs/credit-analyst/57540471) | Reed | City of London, London | ❔ |
 | 2026-11-06 | [Associate, Credit Analysis](https://icg.wd3.myworkdayjobs.com/external_careers/job/London/Associate--Credit-Analysis_R3367-1) | ICG | London | ✅ |
 | 2026-11-06 | [Credit Operations Support Graduate](https://www.reed.co.uk/jobs/credit-operations-support-graduate/57536031) | Connect Recruitment Consultants Ltd. | Slough, Berkshire | ❔ |
-| 2026-11-05 | [Risk Analyst](https://hiscox.wd3.myworkdayjobs.com/hiscox_external_site/job/London/Risk-Analyst_R0020743) | Hiscox | London · York | ✅ |
 | 2026-11-03 | [Risk Analyst](https://job-boards.greenhouse.io/liberis/jobs/8349067) | Liberis | London | ✅ |
 | 2026-11-03 | [Corporate Banking Associate](https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/Corporate-Banking-Associate_261004010) | Citi | London United Kingdom | ✅ |
 | 2026-11-02 | [Credit Analyst](https://rothschildandco.wd3.myworkdayjobs.com/rothschildandco_lateral/job/London/Credit-Analyst_JR016652) | Rothschild & Co | London | ✅ |
@@ -4742,10 +4734,11 @@ Everything matched so far, newest first within each CV: [Finance (1012)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>579 roles taken off the list because the firm closed the posting</summary>
+<summary>580 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sun 29 Nov, 11:16 | Risk Analyst | Hiscox |
 | Sun 29 Nov, 09:36 | Associate Accountant Healthcare | S1Jobs |
 | Sun 29 Nov, 09:25 | UK Corporate Banking Graduate Programme 2027 Leeds | Barclays |
 | Sun 29 Nov, 08:17 | Assistant Accountant - Multi Franchise | Stoneacre Motor Group |

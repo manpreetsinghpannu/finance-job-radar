@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T10:25:31.798Z",
+ "generated_at": "2026-11-29T11:24:10.581Z",
  "order": [
   "finance",
   "credit",
@@ -412,11 +412,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://hiscox.wd3.myworkdayjobs.com/hiscox_external_site/job/London/Risk-Analyst_R0020743": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 12
   },
   "https://hiscox.wd3.myworkdayjobs.com/hiscox_external_site/job/London/FP-A-Analyst_R0020634": {
    "id": "finance",
@@ -8722,6 +8717,16 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
+  },
+  "https://scotjobsnet.co.uk/job/r2r-accountant/": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://scotjobsnet.co.uk/job/logistics-management-accountant/": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
   }
  }
 }
