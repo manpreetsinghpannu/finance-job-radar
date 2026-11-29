@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sun 29 Nov, 13:26** (UK time) · **1698 open roles** at 1006 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sun 29 Nov, 14:29** (UK time) · **1698 open roles** at 1006 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sun 29 Nov, 13:15** · hourly scan · checked 201 boards · **1 new role**
+**Sun 29 Nov, 14:17** · hourly scan · checked 201 boards · **0 new roles**
 
-### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-11-29 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-barratt-redrow-4496072443) | Barratt Redrow | Cardiff, Wales, United Kingdom | ❔ |
+Nothing new this time. The last scan that found something was **Sun 29 Nov, 13:15** (1: Other 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -63,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Sunday 29 November
 
-<sub>Nothing new at: 12:49</sub>
+<sub>Nothing new at: 14:17</sub>
 
 <details>
 <summary><b>13:15</b> · hourly scan · <b>1 new</b> → Other 1</summary>
@@ -2984,11 +2980,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 14:11</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1015)](#finance-fpa-cv-1015) · [Credit (191)](#credit-cv-191) · [Equity (72)](#equity-cv-72) · [Investment (176)](#investment-ib--pe-cv-176) · [Consulting (25)](#consulting-cv-25) · [Real Estate (24)](#real-estate-cv-24) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (145)](#other-fits-no-cv-closely-may-still-be-worth-a-look-145)
+Everything matched so far, newest first within each CV: [Finance (1015)](#finance-fpa-cv-1015) · [Credit (191)](#credit-cv-191) · [Equity (72)](#equity-cv-72) · [Investment (176)](#investment-ib--pe-cv-176) · [Consulting (25)](#consulting-cv-25) · [Real Estate (24)](#real-estate-cv-24) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (146)](#other-fits-no-cv-closely-may-still-be-worth-a-look-146)
 
 ### Finance (FP&A) CV: 1015
 
@@ -4577,7 +4571,7 @@ Everything matched so far, newest first within each CV: [Finance (1015)](#financ
 | 2026-11-03 | [UK Product Team – NAV & Valuation Oversight - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210804341) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 | 2026-10-27 | [Fund and Portfolio Monitoring Accountant](https://aztecgroup.wd103.myworkdayjobs.com/external/job/Southampton/Fund-and-Portfolio-Monitoring-Accountant_R1041) | Aztec Group | Southampton | ✅ |
 
-### Other (fits no CV closely, may still be worth a look): 145
+### Other (fits no CV closely, may still be worth a look): 146
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -4731,7 +4725,7 @@ Everything matched so far, newest first within each CV: [Finance (1015)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>581 roles taken off the list because the firm closed the posting</summary>
+<summary>580 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -5315,6 +5309,5 @@ Everything matched so far, newest first within each CV: [Finance (1015)](#financ
 | Sun 22 Nov, 19:16 | Associate - Financial Restructuring | Houlihan Lokey |
 | Sun 22 Nov, 19:15 | Research Analyst - Financial Services & M&A | Dyer Baade & Company |
 | Sun 22 Nov, 16:16 | Trainee ICAEW Chartered Accountant – ACA (Graduate Scheme) | targetjobs UK |
-| Sun 22 Nov, 14:13 | FP&A Analyst (Remote) | Joblet-AI |
 
 </details>
