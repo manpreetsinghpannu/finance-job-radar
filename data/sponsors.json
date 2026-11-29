@@ -67,6 +67,11 @@
    "register_name": null,
    "match": "none"
   },
+  "ADM": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "AEJ Consulting Ltd": {
    "licensed": false,
    "register_name": null,
@@ -2406,6 +2411,11 @@
    "licensed": true,
    "register_name": "Form3 Technology Limited",
    "match": "prefix"
+  },
+  "Fortis Search": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Fox's Burton's Companies (FBC) UK": {
    "licensed": true,
@@ -5566,6 +5576,11 @@
    "licensed": true,
    "register_name": "Rider Levett Bucknall UK Limited",
    "match": "similar (0.92)"
+  },
+  "Ridge and Partners LLP": {
+   "licensed": true,
+   "register_name": "Ridge and Partners LLP",
+   "match": "exact"
   },
   "Right People Recruitment Solutions": {
    "licensed": false,

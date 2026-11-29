@@ -2868,5 +2868,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/recently-qualified-accountant-at-hays-4495613327 | Hays | Recently Qualified Accountant | Belfast, Northern Ireland, United Kingdom | posted: 2026-11-29 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/chartered-surveyor-valuation-commercial-real-estate-or-minerals-pathway-at-hm-revenue-customs-4486639819 | HM Revenue & Customs | Chartered Surveyor (Valuation, Commercial Real Estate or Minerals Pathway) | Bristol, England, United Kingdom | posted: 2026-11-29 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-at-barratt-redrow-4496072443 | Barratt Redrow | Quantity Surveyor | Cardiff, Wales, United Kingdom | posted: 2026-11-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-cedar-4495612553 | Cedar | Assistant Management Accountant | London, England, United Kingdom | posted: 2026-11-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-analyst-at-adm-4464430797 | ADM | Commercial Analyst | Chelmsford, England, United Kingdom | posted: 2026-11-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-at-ridge-and-partners-llp-4451903925 | Ridge and Partners LLP | Quantity Surveyor | Winchester, England, United Kingdom | posted: 2026-11-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-quantity-surveyor-at-targetjobs-uk-4495609004 | targetjobs UK | Graduate Quantity Surveyor | Newcastle Upon Tyne, England, United Kingdom | posted: 2026-11-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-at-fortis-search-4494278726 | Fortis Search | Quantity Surveyor | London Area, United Kingdom | posted: 2026-11-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-at-galliford-try-4434371232 | Galliford Try | Quantity Surveyor | Surrey, England, United Kingdom | posted: 2026-11-29 | note: via LinkedIn
 
 ## Processed
