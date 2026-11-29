@@ -2859,5 +2859,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/accountant/57621605 | Hays Specialist Recruitment Limited | Accountant | Slough, Berkshire | posted: 2026-11-28 | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/group-accountant/57618416 | Adele Carr Recruitment Limited | Group Accountant | Preston, Lancashire | posted: 2026-11-28 | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/portfolio-management-operations-associate-meredith-brown-associates/57621175 | eFinancialCareers | Portfolio Management Operations Associate - Meredith Brown Associates | London | posted: 2026-11-28 | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/graduate-finance-programme-data-digital-ai-at-targetjobs-uk-4495387830 | targetjobs UK | Graduate Finance Programme - Data, Digital & AI | Coventry, England, United Kingdom | posted: 2026-11-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/corporate-graduate-etf-capital-markets-product-at-targetjobs-uk-4495395573 | targetjobs UK | Corporate Graduate - ETF Capital Markets & Product | London Area, United Kingdom | posted: 2026-11-29 | note: via LinkedIn
 
 ## Processed

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T01:27:18.380Z",
+ "generated_at": "2026-11-29T04:28:52.873Z",
  "order": [
   "finance",
   "credit",
@@ -8717,6 +8717,16 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/graduate-finance-programme-data-digital-ai-at-targetjobs-uk-4495387830": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/corporate-graduate-etf-capital-markets-product-at-targetjobs-uk-4495395573": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 13
   }
  }
 }
