@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T13:02:22.837Z",
+ "generated_at": "2026-11-29T13:26:04.501Z",
  "order": [
   "finance",
   "credit",
@@ -8733,6 +8733,11 @@
    "id": "real_estate",
    "cv": "Real Estate CV",
    "score": 21
+  },
+  "https://www.linkedin.com/jobs/view/quantity-surveyor-at-barratt-redrow-4496072443": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }

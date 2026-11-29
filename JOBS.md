@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sun 29 Nov, 13:02** (UK time) · **1697 open roles** at 1005 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sun 29 Nov, 13:26** (UK time) · **1698 open roles** at 1006 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,9 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sun 29 Nov, 12:49** · hourly scan · checked 201 boards · **0 new roles**
+**Sun 29 Nov, 13:15** · hourly scan · checked 201 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Sun 29 Nov, 12:18** (2: Finance 1 · Real Estate 1); open it in the scan log below.
+### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-11-29 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-barratt-redrow-4496072443) | Barratt Redrow | Cardiff, Wales, United Kingdom | ❔ |
 
 ## Top picks for each CV
 
@@ -60,6 +64,17 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Sunday 29 November
 
 <sub>Nothing new at: 12:49</sub>
+
+<details>
+<summary><b>13:15</b> · hourly scan · <b>1 new</b> → Other 1</summary>
+
+#### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-11-29 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-barratt-redrow-4496072443) | Barratt Redrow | Cardiff, Wales, United Kingdom | ❔ |
+
+</details>
 
 <details>
 <summary><b>12:18</b> · hourly scan · <b>2 new</b> → Finance 1 · Real Estate 1</summary>
@@ -2969,7 +2984,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 14:11, 13:15</sub>
+<sub>Nothing new at: 14:11</sub>
 
 ## All open roles by CV
 
@@ -4567,6 +4582,7 @@ Everything matched so far, newest first within each CV: [Finance (1015)](#financ
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-11-29 | [Graduate Finance Programme - Data, Digital & AI](https://www.linkedin.com/jobs/view/graduate-finance-programme-data-digital-ai-at-targetjobs-uk-4495387830) | targetjobs UK | Coventry, England, United Kingdom | ❔ |
+| 2026-11-29 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-barratt-redrow-4496072443) | Barratt Redrow | Cardiff, Wales, United Kingdom | ❔ |
 | 2026-11-28 | [Business Risk Services Core Graduate Programme (Autumn 2027)](https://www.linkedin.com/jobs/view/business-risk-services-core-graduate-programme-autumn-2027-at-targetjobs-uk-4495344909) | targetjobs UK | London Area, United Kingdom | ❔ |
 | — | [Quantity Surveyor](https://www.s1jobs.com/job/quantity-surveyor-127814088) | S1Jobs | Scotland | ❔ |
 | 2026-11-28 | [Surveyor/Associate - Leisure & Trade - Valuations](https://www.linkedin.com/jobs/view/surveyor-associate-leisure-trade-valuations-at-savills-4373601520) | Savills | Oxford, England, United Kingdom | ✅ |
@@ -4719,7 +4735,7 @@ Everything matched so far, newest first within each CV: [Finance (1015)](#financ
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Sun 29 Nov, 12:50 | 0215 Trading Assistant - Shift | Sainsbury's |
+| Sun 29 Nov, 13:15 | 0215 Trading Assistant - Shift | Sainsbury's |
 | Sun 29 Nov, 11:16 | Risk Analyst | Hiscox |
 | Sun 29 Nov, 09:36 | Associate Accountant Healthcare | S1Jobs |
 | Sun 29 Nov, 09:25 | UK Corporate Banking Graduate Programme 2027 Leeds | Barclays |

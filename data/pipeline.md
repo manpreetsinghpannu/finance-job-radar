@@ -2867,5 +2867,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://scotjobsnet.co.uk/job/logistics-management-accountant/ | via ScotJobsNet | Logistics Management Accountant | West Lothian, Scotland | posted: 2026-11-29 | note: via ScotJobsNet
 - [ ] https://www.linkedin.com/jobs/view/recently-qualified-accountant-at-hays-4495613327 | Hays | Recently Qualified Accountant | Belfast, Northern Ireland, United Kingdom | posted: 2026-11-29 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/chartered-surveyor-valuation-commercial-real-estate-or-minerals-pathway-at-hm-revenue-customs-4486639819 | HM Revenue & Customs | Chartered Surveyor (Valuation, Commercial Real Estate or Minerals Pathway) | Bristol, England, United Kingdom | posted: 2026-11-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-at-barratt-redrow-4496072443 | Barratt Redrow | Quantity Surveyor | Cardiff, Wales, United Kingdom | posted: 2026-11-29 | note: via LinkedIn
 
 ## Processed
