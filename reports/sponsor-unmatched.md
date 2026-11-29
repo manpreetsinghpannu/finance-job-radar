@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1493 firms checked, 686 matched, 807 not found.
+Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1506 firms checked, 689 matched, 817 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (807)
+## Not found (817)
 
 - 01Health
 - 7IM
@@ -148,6 +148,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - CMS UK
 - CONTRACT SCOTLAND LIMITED
 - COREcruitment Ltd
+- CORPORATE TRAVEL MANAGEMENT NORTH AMERICA
 - CSL Plasma
 - CV SCREEN LTD.
 - CV-BRIDGE LTD
@@ -168,6 +169,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - CassonX
 - Castrol
 - Cazoo
+- Centene
 - Centralis Group
 - Centrica Energy
 - Chalk Hill Group
@@ -189,6 +191,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Coinbase
 - Collective.work
 - Collins Aerospace
+- Computershare
 - Computershare UK
 - Confidential
 - Confidential Careers
@@ -196,6 +199,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Connect2Hackney
 - Connells Survey and Valuation
 - Conrad Consulting
+- Consula Group LTD
 - Consumer Additions and Consumer Exec
 - Cooper Parry Finance Recruitment
 - Core3
@@ -233,6 +237,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Eaton Syalon Limited
 - Eaton Syalon Ltd
 - Echo
+- Edelman
 - Eden Scott
 - Edgworth Partners
 - Edward Mann
@@ -409,6 +414,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Larbey Evans
 - Latus Group
 - Latymer Search
+- Leisure
 - Lemonade
 - Lightsource bp
 - Lightspeed Commerce
@@ -464,6 +470,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Mason Blake
 - Matched Group
 - Mayfair & Mayfair
+- McBride
 - McGinnis Loy Associates Ltd
 - McKesson
 - Medlock Partners
@@ -596,6 +603,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Randstad Finance
 - Raymond James, Thorpe Park Leeds
 - Reckitt
+- Record Currency Management
 - RecruitME
 - Redress Scotland
 - Reed
@@ -645,6 +653,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Searchability Ltd
 - Seccl
 - Sectora Group
+- SeeAbility Careers
 - Selby Jennings
 - Select Tech
 - Sellick Partnership
@@ -713,6 +722,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - The RP Research
 - The Scottish National Investment Bank
 - The Sterling Choice
+- The Wallich
 - The Wow Company
 - TheyDo - Journey Management
 - Think Accountancy and Finance
@@ -814,7 +824,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - via ScotJobsNet
 - Şişecam
 
-## Matched automatically by close name; worth a glance (94)
+## Matched automatically by close name; worth a glance (95)
 
 - 3S Money → 3S Money Club Limited (prefix)
 - AVEVA → AVEVA Solutions Ltd (prefix)
@@ -869,6 +879,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Metro → METRO BANK PLC (prefix)
 - Michael Page → Michael Page International Recruitment Ltd (prefix)
 - Moody's Corporation → Moody's Analytics UK Ltd (prefix)
+- NEXT → Next Retail Ltd (prefix)
 - Network Rail → Network Rail Infrastructure (prefix)
 - Nium → Nium Fintech Ltd (prefix)
 - Norfolk and Norwich University Hospital → Norfolk and Norwich University Hospitals NHS Foundation Trust (prefix)

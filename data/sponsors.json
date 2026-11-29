@@ -1317,6 +1317,11 @@
    "register_name": null,
    "match": "none"
   },
+  "CORPORATE TRAVEL MANAGEMENT NORTH AMERICA": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "CSC": {
    "licensed": true,
    "register_name": "CSC MANAGEMENT SERVICES (UK) LIMITED",
@@ -1496,6 +1501,11 @@
    "licensed": true,
    "register_name": "CENTALION UK LIMITED",
    "match": "exact"
+  },
+  "Centene": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Centralis Group": {
    "licensed": false,
@@ -1712,6 +1722,11 @@
    "register_name": "Compass Group UK & Ireland Limited Registered Office",
    "match": "prefix"
   },
+  "Computershare": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Computershare UK": {
    "licensed": false,
    "register_name": null,
@@ -1743,6 +1758,11 @@
    "match": "none"
   },
   "Conrad Consulting": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Consula Group LTD": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -2076,6 +2096,11 @@
    "licensed": true,
    "register_name": "Ecotricity Group Limited",
    "match": "exact"
+  },
+  "Edelman": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Eden Scott": {
    "licensed": false,
@@ -2967,6 +2992,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Hilti": {
+   "licensed": true,
+   "register_name": "Hilti (Gt. Britain) Limited",
+   "match": "exact"
+  },
   "Hire Rightt - Executive Search & HR Advisory": {
    "licensed": false,
    "register_name": null,
@@ -3657,6 +3687,11 @@
    "register_name": "Leigh Day",
    "match": "exact"
   },
+  "Leisure": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Leisure Employment Services": {
    "licensed": true,
    "register_name": "Leisure Employment Services",
@@ -4147,6 +4182,11 @@
    "register_name": null,
    "match": "none"
   },
+  "McBride": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "McGinnis Loy Associates Ltd": {
    "licensed": false,
    "register_name": null,
@@ -4486,6 +4526,11 @@
    "licensed": true,
    "register_name": "NET-A-PORTER GROUP Ltd",
    "match": "exact"
+  },
+  "NEXT": {
+   "licensed": true,
+   "register_name": "Next Retail Ltd",
+   "match": "prefix"
   },
   "NEXT Wholly Owned Brands": {
    "licensed": false,
@@ -5432,6 +5477,11 @@
    "register_name": "Recognise Bank Limited",
    "match": "exact"
   },
+  "Record Currency Management": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "RecruitME": {
    "licensed": false,
    "register_name": null,
@@ -5868,6 +5918,11 @@
    "match": "none"
   },
   "Sectora Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "SeeAbility Careers": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -6332,6 +6387,11 @@
    "register_name": null,
    "match": "none"
   },
+  "TELUS Health Ltd.": {
+   "licensed": true,
+   "register_name": "TELUS HEALTH (UK) LTD",
+   "match": "exact"
+  },
   "THG": {
    "licensed": true,
    "register_name": "THG PLC",
@@ -6586,6 +6646,11 @@
    "licensed": true,
    "register_name": "The University of Manchester",
    "match": "exact"
+  },
+  "The Wallich": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "The Wow Company": {
    "licensed": false,

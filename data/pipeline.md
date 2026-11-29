@@ -2841,5 +2841,23 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-construction-at-siemens-energy-4434331685 | Siemens Energy | Quantity Surveyor - Construction | Kingston Upon Hull, England, United Kingdom | posted: 2026-11-28 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/finance-business-partner/57619703 | Next Best Move | Finance Business Partner | West London, London | posted: 2026-11-27 | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/accountant/57612627 | Reed | Accountant | Godstone, Surrey | note: via Reed
+- [ ] https://www.adzuna.co.uk/jobs/details/5981973996 | SeeAbility Careers | Finance Business Partner | UK | posted: 2026-11-28 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5981972853 | Leisure | Finance Business partner | UK | posted: 2026-11-28 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5981971629 | The Wallich | Financial Controller - 15 Month Fixed Term Contract | UK | posted: 2026-11-28 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5981890622 | NEXT | Finance Accountant - Travel & Expenses | Leicester, Leicestershire | posted: 2026-11-28 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5981871990 | TELUS Health Ltd. | Investment Analyst | UK | posted: 2026-11-28 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5981871829 | Edelman | Finance Analyst | UK | posted: 2026-11-28 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5981871558 | Centene | Accountant II - Healthcare | UK | posted: 2026-11-28 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5981871559 | USAA | Treasury Management Analyst (Mid-Level) | UK | posted: 2026-11-28 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5981651750 | McBride | Interim Finance Business Partner - Central Services & Supply Chain FTC 12 Months | Manchester, Greater Manchester | posted: 2026-11-28 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5981645649 | Veolia | Finance Strategy Analyst | UK | posted: 2026-11-28 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5981645090 | Record Currency Management | Investment Analyst | London, UK | posted: 2026-11-28 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5981644728 | Computershare | Treasury Analyst | Bristol, South West England | posted: 2026-11-28 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5981643576 | Hilti | Finance Business Partner | UK | posted: 2026-11-28 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5981641805 | CORPORATE TRAVEL MANAGEMENT NORTH AMERICA | Financial Accountant | Blackfriars, Central London | posted: 2026-11-28 | note: via Adzuna
+- [ ] https://www.reed.co.uk/jobs/finance-accountant/57615296 | Consula Group LTD | Finance Accountant | Greater Manchester, Lancashire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/accountant/57621605 | Hays Specialist Recruitment Limited | Accountant | Slough, Berkshire | posted: 2026-11-28 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/group-accountant/57618416 | Adele Carr Recruitment Limited | Group Accountant | Preston, Lancashire | posted: 2026-11-28 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/portfolio-management-operations-associate-meredith-brown-associates/57621175 | eFinancialCareers | Portfolio Management Operations Associate - Meredith Brown Associates | London | posted: 2026-11-28 | note: via Reed
 
 ## Processed
