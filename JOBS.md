@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sun 29 Nov, 07:25** (UK time) · **1697 open roles** at 1006 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sun 29 Nov, 08:28** (UK time) · **1696 open roles** at 1005 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sun 29 Nov, 07:15** · hourly scan · checked 201 boards · **1 new role**
+**Sun 29 Nov, 08:16** · hourly scan · checked 201 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-11-28 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-pratap-partnership-4496021415) | Pratap Partnership | Scunthorpe, England, United Kingdom | ❔ |
+Nothing new this time. The last scan that found something was **Sun 29 Nov, 07:15** (1: Finance 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Sunday 29 November
+
+<sub>Nothing new at: 08:16</sub>
 
 <details>
 <summary><b>07:15</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -3003,13 +3001,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 08:11</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1013)](#finance-fpa-cv-1013) · [Credit (193)](#credit-cv-193) · [Equity (72)](#equity-cv-72) · [Investment (176)](#investment-ib--pe-cv-176) · [Consulting (25)](#consulting-cv-25) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (146)](#other-fits-no-cv-closely-may-still-be-worth-a-look-146)
+Everything matched so far, newest first within each CV: [Finance (1012)](#finance-fpa-cv-1012) · [Credit (193)](#credit-cv-193) · [Equity (72)](#equity-cv-72) · [Investment (176)](#investment-ib--pe-cv-176) · [Consulting (25)](#consulting-cv-25) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (146)](#other-fits-no-cv-closely-may-still-be-worth-a-look-146)
 
-### Finance (FP&A) CV: 1013
+### Finance (FP&A) CV: 1012
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3465,7 +3461,6 @@ Everything matched so far, newest first within each CV: [Finance (1013)](#financ
 | 2026-11-22 | [Finance Business Partner (FTSE 250- multi role campaign)](https://www.linkedin.com/jobs/view/finance-business-partner-ftse-250-multi-role-campaign-at-jss-4492359398) | JSS | Hertfordshire, England, United Kingdom | ❔ |
 | 2026-11-22 | [Management Accountant FTC](https://www.reed.co.uk/jobs/management-accountant-ftc/57599741) | Reed | Bristol, Avon | ❔ |
 | — | [Commercial Analyst Role](https://www.reed.co.uk/jobs/commercial-analyst-role/57590392) | DHL | Slough, Berkshire | ✅ |
-| 2026-11-22 | [Assistant Accountant - Multi Franchise](https://www.linkedin.com/jobs/view/assistant-accountant-multi-franchise-at-stoneacre-motor-group-4493117630) | Stoneacre Motor Group | Cleckheaton, England, United Kingdom | ❔ |
 | 2026-11-22 | [Division Assistant Accountant](https://www.linkedin.com/jobs/view/division-assistant-accountant-at-lookers-motor-group-limited-4439220813) | Lookers Motor Group Limited | Stoke-On-Trent, England, United Kingdom | ❔ |
 | 2026-11-22 | [Divison Assistant Accountant](https://www.linkedin.com/jobs/view/divison-assistant-accountant-at-lookers-motor-group-limited-4448444862) | Lookers Motor Group Limited | Newcastle Upon Tyne, England, United Kingdom | ❔ |
 | 2026-11-22 | [Client Accountant](https://www.linkedin.com/jobs/view/client-accountant-at-csc-4466692857) | CSC | London, England, United Kingdom | ✅ |
@@ -4749,10 +4744,11 @@ Everything matched so far, newest first within each CV: [Finance (1013)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>579 roles taken off the list because the firm closed the posting</summary>
+<summary>580 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sun 29 Nov, 08:17 | Assistant Accountant - Multi Franchise | Stoneacre Motor Group |
 | Sun 29 Nov, 01:16 | Industry Accountant - Fixed Term Maternity Cover | Peak Venues |
 | Sun 29 Nov, 00:28 | Financial Accountant - Growing Tech Business | Hays Senior Finance |
 | Sun 29 Nov, 00:28 | Credit Risk Analyst - Bruin | Bruin |
