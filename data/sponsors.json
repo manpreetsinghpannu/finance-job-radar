@@ -1392,6 +1392,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Canonical": {
+   "licensed": true,
+   "register_name": "Canonical UK Limited",
+   "match": "exact"
+  },
   "Capco": {
    "licensed": false,
    "register_name": null,
