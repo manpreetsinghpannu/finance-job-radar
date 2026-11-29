@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sun 29 Nov, 19:27** (UK time) · **1709 open roles** at 1012 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sun 29 Nov, 20:26** (UK time) · **1709 open roles** at 1012 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sun 29 Nov, 19:14** · hourly scan · checked 201 boards · **1 new role**
+**Sun 29 Nov, 20:15** · hourly scan · checked 201 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-11-29 | [Finance Business Partner - Service Charges](https://www.linkedin.com/jobs/view/finance-business-partner-service-charges-at-notting-hill-genesis-4494291424) | Notting Hill Genesis | London Area, United Kingdom | ✅ |
+Nothing new this time. The last scan that found something was **Sun 29 Nov, 19:14** (1: Finance 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Sunday 29 November
+
+<sub>Nothing new at: 20:15</sub>
 
 <details>
 <summary><b>19:14</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -2946,20 +2944,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 22:12, 21:11, 20:11</sub>
-
-<details>
-<summary><b>19:48</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-11-22 | [Commercial Analyst](https://www.linkedin.com/jobs/view/commercial-analyst-at-capital-one-4469104807) | Capital One | London, England, United Kingdom | ✅ |
-
-<sub>12 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
+<sub>Nothing new at: 22:12, 21:11</sub>
 
 ## All open roles by CV
 
