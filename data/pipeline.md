@@ -2880,5 +2880,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-at-rse-4413628350 | RSE | Quantity Surveyor | Cumbernauld, Scotland, United Kingdom | posted: 2026-11-29 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-defence-at-turner-townsend-4453599313 | Turner & Townsend | Quantity Surveyor Defence | London, England, United Kingdom | posted: 2026-11-29 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-business-partner-service-charges-at-notting-hill-genesis-4494291424 | Notting Hill Genesis | Finance Business Partner - Service Charges | London Area, United Kingdom | posted: 2026-11-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/interim-finance-business-partner-%C2%A3400-500-per-day-at-we-do-group-4496087663 | We Do Group | Interim Finance Business Partner - £400-500 Per Day | Farnborough, England, United Kingdom | posted: 2026-11-29 | note: via LinkedIn
 
 ## Processed
