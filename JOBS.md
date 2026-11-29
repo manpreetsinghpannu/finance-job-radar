@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sun 29 Nov, 00:28** (UK time) · **1695 open roles** at 1006 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sun 29 Nov, 01:01** (UK time) · **1694 open roles** at 1005 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,45 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sun 29 Nov, 00:17** · hourly scan · checked 201 boards · **18 new roles**
+**Sun 29 Nov, 00:50** · hourly scan · checked 201 boards · **0 new roles**
 
-### Finance (FP&A) CV: 14
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-11-28 | [Finance Analyst](https://www.adzuna.co.uk/jobs/details/5981871829) | Edelman | UK | ❔ |
-| 2026-11-28 | [Finance Business Partner](https://www.adzuna.co.uk/jobs/details/5981643576) | Hilti | UK | ✅ |
-| 2026-11-28 | [Finance Business Partner](https://www.adzuna.co.uk/jobs/details/5981973996) | SeeAbility Careers | UK | ❔ |
-| 2026-11-28 | [Finance Business partner](https://www.adzuna.co.uk/jobs/details/5981972853) | Leisure | UK | ❔ |
-| 2026-11-28 | [Interim Finance Business Partner - Central Services & Supply Chain FTC 12 Months](https://www.adzuna.co.uk/jobs/details/5981651750) | McBride | Manchester, Greater Manchester | ❔ |
-| 2026-11-28 | [Treasury Management Analyst (Mid-Level)](https://www.adzuna.co.uk/jobs/details/5981871559) | USAA | UK | ❔ |
-| 2026-11-28 | [Treasury Analyst](https://www.adzuna.co.uk/jobs/details/5981644728) | Computershare | Bristol, South West England | ❔ |
-| 2026-11-28 | [Finance Accountant - Travel & Expenses](https://www.adzuna.co.uk/jobs/details/5981890622) | NEXT | Leicester, Leicestershire | ✅ |
-| 2026-11-28 | [Financial Accountant](https://www.adzuna.co.uk/jobs/details/5981641805) | CORPORATE TRAVEL MANAGEMENT NORTH AMERICA | Blackfriars, Central London | ❔ |
-| 2026-11-28 | [Financial Controller - 15 Month Fixed Term Contract](https://www.adzuna.co.uk/jobs/details/5981971629) | The Wallich | UK | ❔ |
-| 2026-11-28 | [Accountant II - Healthcare](https://www.adzuna.co.uk/jobs/details/5981871558) | Centene | UK | ❔ |
-| 2026-11-28 | [Accountant](https://www.reed.co.uk/jobs/accountant/57621605) | Hays Specialist Recruitment Limited | Slough, Berkshire | ❔ |
-| 2026-11-28 | [Group Accountant](https://www.reed.co.uk/jobs/group-accountant/57618416) | Adele Carr Recruitment Limited | Preston, Lancashire | ❔ |
-| — | [Finance Accountant](https://www.reed.co.uk/jobs/finance-accountant/57615296) | Consula Group LTD | Greater Manchester, Lancashire | ❔ |
-
-### Equity CV: 2
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-11-28 | [Investment Analyst](https://www.adzuna.co.uk/jobs/details/5981871990) | TELUS Health Ltd. | UK | ✅ |
-| 2026-11-28 | [Investment Analyst](https://www.adzuna.co.uk/jobs/details/5981645090) | Record Currency Management | London, UK | ❔ |
-
-### Consulting CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-11-28 | [Finance Strategy Analyst](https://www.adzuna.co.uk/jobs/details/5981645649) | Veolia | UK | ❔ |
-
-### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-11-28 | [Portfolio Management Operations Associate - Meredith Brown Associates](https://www.reed.co.uk/jobs/portfolio-management-operations-associate-meredith-brown-associates/57621175) | eFinancialCareers | London | ✅ |
+Nothing new this time. The last scan that found something was **Sun 29 Nov, 00:17** (18: Finance 14 · Equity 2 · Consulting 1 · Other 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -94,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Sunday 29 November
+
+<sub>Nothing new at: 00:50</sub>
 
 <details>
 <summary><b>00:17</b> · hourly scan · <b>18 new</b> → Finance 14 · Equity 2 · Consulting 1 · Other 1</summary>
@@ -2699,9 +2665,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <details>
-<summary><b>09:32</b> · hourly scan · <b>10 new</b> → Finance 7 · Credit 3</summary>
+<summary><b>09:32</b> · hourly scan · <b>9 new</b> → Finance 6 · Credit 3</summary>
 
-#### Finance (FP&A) CV: 7
+#### Finance (FP&A) CV: 6
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2711,7 +2677,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | 2026-11-23 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-workplace-futures-group-4492959952) | Workplace Futures Group | London, England, United Kingdom | ❔ |
 | 2026-11-23 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-ivy-rock-partners-4493627260) | Ivy Rock Partners | Maidenhead, England, United Kingdom | ❔ |
 | 2026-11-23 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-accountable-recruitment-limited-4493618574) | Accountable Recruitment Limited | Liverpool, England, United Kingdom | ❔ |
-| 2026-11-23 | [Industry Accountant - Fixed Term Maternity Cover](https://www.linkedin.com/jobs/view/industry-accountant-fixed-term-maternity-cover-at-peak-venues-4493613756) | Peak Venues | Bakewell, England, United Kingdom | ❔ |
 
 #### Credit CV: 3
 
@@ -2721,7 +2686,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | 2026-11-23 | [Private Credit - Middle Office](https://www.linkedin.com/jobs/view/private-credit-middle-office-at-one-ten-associates-4481692243) | One Ten Associates | London Area, United Kingdom | ❔ |
 | 2026-11-23 | [Corporate Risk Analyst](https://www.linkedin.com/jobs/view/corporate-risk-analyst-at-bnp-paribas-personal-finance-4493618452) | BNP Paribas Personal Finance | Solihull, England, United Kingdom | ❔ |
 
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
+<sub>2 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -3108,9 +3073,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1013)](#finance-fpa-cv-1013) · [Credit (193)](#credit-cv-193) · [Equity (72)](#equity-cv-72) · [Investment (175)](#investment-ib--pe-cv-175) · [Consulting (25)](#consulting-cv-25) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (145)](#other-fits-no-cv-closely-may-still-be-worth-a-look-145)
+Everything matched so far, newest first within each CV: [Finance (1012)](#finance-fpa-cv-1012) · [Credit (193)](#credit-cv-193) · [Equity (72)](#equity-cv-72) · [Investment (175)](#investment-ib--pe-cv-175) · [Consulting (25)](#consulting-cv-25) · [Real Estate (23)](#real-estate-cv-23) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (145)](#other-fits-no-cv-closely-may-still-be-worth-a-look-145)
 
-### Finance (FP&A) CV: 1013
+### Finance (FP&A) CV: 1012
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3547,7 +3512,6 @@ Everything matched so far, newest first within each CV: [Finance (1013)](#financ
 | 2026-11-23 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-l-q-4493620750) | L&Q | London Area, United Kingdom | ❔ |
 | 2026-11-23 | [Group Accountant (Newly Qualified)](https://www.linkedin.com/jobs/view/group-accountant-newly-qualified-at-equifind-4493914262) | Equifind | City Of London, England, United Kingdom | ❔ |
 | 2026-11-23 | [FP&A Specialist, AI Expert (Remote, EMEA)](https://www.linkedin.com/jobs/view/fp-a-specialist-ai-expert-remote-emea-at-weekday-ai-yc-w21-4493618407) | Weekday AI | United Kingdom | ❔ |
-| 2026-11-23 | [Industry Accountant - Fixed Term Maternity Cover](https://www.linkedin.com/jobs/view/industry-accountant-fixed-term-maternity-cover-at-peak-venues-4493613756) | Peak Venues | Bakewell, England, United Kingdom | ❔ |
 | 2026-11-23 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-sf-partners-4492620332) | SF Partners | Nottingham, England, United Kingdom | ❔ |
 | 2026-11-23 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-the-sterling-choice-4493667406) | The Sterling Choice | Blackburn, England, United Kingdom | ❔ |
 | 2026-11-23 | [Financial Controller](https://www.s1jobs.com/job/financial-controller-127793540) | GREENE KING BREWING & RETAILING | Highland, Scotland | ❔ |
@@ -4848,10 +4812,11 @@ Everything matched so far, newest first within each CV: [Finance (1013)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>578 roles taken off the list because the firm closed the posting</summary>
+<summary>579 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sun 29 Nov, 00:51 | Industry Accountant - Fixed Term Maternity Cover | Peak Venues |
 | Sun 29 Nov, 00:28 | Financial Accountant - Growing Tech Business | Hays Senior Finance |
 | Sun 29 Nov, 00:28 | Credit Risk Analyst - Bruin | Bruin |
 | Sun 29 Nov, 00:28 | Analyst - Corporate Credit - Man Group plc | Man Group plc |
