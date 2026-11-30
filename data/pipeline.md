@@ -3032,5 +3032,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/junior-financial-planning-associate-at-atomos-wealth-4496370643 | atomos wealth | Junior Financial Planning Associate | City Of London, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-banking-associate-industrial-consumer-at-baird-4496209465 | Baird | Investment Banking Associate - Industrial & Consumer | London, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/finance-analyst/57626426 | Manpower | Finance Analyst | Northampton, Northamptonshire | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-driver-and-vehicle-standards-agency-dvsa-4496509454 | Driver and Vehicle Standards Agency (DVSA) | Management Accountant | Newcastle Upon Tyne, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/trainee-fee-analyst-investment-operations-client-data-wealth-management-edinburgh-at-jj-search-limited-4496217517 | JJ SEARCH LIMITED | Trainee Fee Analyst , Investment Operations & Client Data , Wealth Management , Edinburgh | Edinburgh, Scotland, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-associate-venture-capital-at-fram-search-4496519293 | Fram Search | Investment Associate - Venture Capital | London Area, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
 
 ## Processed

@@ -2117,6 +2117,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Driver and Vehicle Standards Agency": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Duco": {
    "licensed": true,
    "register_name": "Duco Technology Limited",
@@ -2546,6 +2551,11 @@
    "licensed": true,
    "register_name": "Fox's Burton's Companies (FBC) UK Limited",
    "match": "exact"
+  },
+  "Fram Search": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Franklin Templeton": {
    "licensed": true,

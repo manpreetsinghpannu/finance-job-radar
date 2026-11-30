@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T20:28:48.188Z",
+ "generated_at": "2026-11-30T21:28:28.504Z",
  "order": [
   "finance",
   "credit",
@@ -4199,11 +4199,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 4
   },
-  "https://www.linkedin.com/jobs/view/junior-finance-business-partner-at-haas-f1-team-4492566897": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
   "https://www.linkedin.com/jobs/view/trainee-accountant-at-acca-careers-4492906822": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -6195,11 +6190,6 @@
    "score": 10
   },
   "https://www.linkedin.com/jobs/view/management-accountant-at-pertemps-network-group-4493020989": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 12
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-platinum-recruitment-group-ltd-4493025745": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 12
@@ -9068,6 +9058,21 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 17
+  },
+  "https://www.linkedin.com/jobs/view/management-accountant-at-driver-and-vehicle-standards-agency-dvsa-4496509454": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/trainee-fee-analyst-investment-operations-client-data-wealth-management-edinburgh-at-jj-search-limited-4496217517": {
+   "id": "fund",
+   "cv": "Fund CV (written for India; tweak the header for UK roles)",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/investment-associate-venture-capital-at-fram-search-4496519293": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 10
   }
  }
 }
