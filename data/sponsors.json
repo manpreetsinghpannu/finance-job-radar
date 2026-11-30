@@ -122,6 +122,11 @@
    "register_name": "ASSA ABLOY Ltd",
    "match": "exact"
   },
+  "AUSTIN MATLEY": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "AVEVA": {
    "licensed": true,
    "register_name": "AVEVA Solutions Ltd",
@@ -1838,6 +1843,11 @@
    "match": "none"
   },
   "Corpay": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Corriculo Ltd": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -6592,6 +6602,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Tailored Search Recruitment": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Talan": {
    "licensed": false,
    "register_name": null,
@@ -6695,6 +6710,11 @@
   "The Citco Group Limited": {
    "licensed": true,
    "register_name": "Citco London Ltd",
+   "match": "exact"
+  },
+  "The Commercial Branch": {
+   "licensed": true,
+   "register_name": "Commercial Ltd",
    "match": "exact"
   },
   "The Consultancy Group": {

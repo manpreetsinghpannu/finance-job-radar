@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1539 firms checked, 703 matched, 836 not found.
+Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1543 firms checked, 704 matched, 839 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (836)
+## Not found (839)
 
 - 01Health
 - 7IM
@@ -21,6 +21,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - AMS Public Sector Resourcing
 - ASC Connections Ltd
 - ASDA
+- AUSTIN MATLEY
 - Abacus Consulting
 - Abound
 - Absolute Recruit
@@ -210,6 +211,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Corecruitment International
 - Cornell Search
 - Corpay
+- Corriculo Ltd
 - Cpl Life Sciences
 - Cross Path
 - Crossing Hurdles
@@ -722,6 +724,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - TRP Recruitment ltd
 - TUI
 - TVF Media
+- Tailored Search Recruitment
 - Talan
 - Talent Guardian
 - Talentedge

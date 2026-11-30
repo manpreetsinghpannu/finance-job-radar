@@ -2925,5 +2925,18 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/equity-research-associate-pharma-coverage-global-bank-at-greenwich-partners-4496313939 | Greenwich Partners | Equity Research Associate, Pharma coverage, Global Bank | Greater London, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-analyst-alternatives-at-lgps-central-4495914919 | LGPS Central | Investment Analyst - Alternatives | Wolverhampton, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-associate-global-private-equity-secondaries-fund-at-greenwich-partners-4496334271 | Greenwich Partners | Investment Associate - Global Private Equity Secondaries Fund | Greater London, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-analyst-at-anne-corder-recruitment-4496345011 | Anne Corder Recruitment | Financial Planning Analyst | Peterborough, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/revenue-pricing-analyst-at-investigo-4496327771 | Investigo | Revenue & Pricing Analyst | Leicester, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-austin-matley-4496334469 | AUSTIN MATLEY | Management Accountant | Portsmouth, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-analyst-at-monzo-4495924728 | Monzo | Credit Analyst | London, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/equity-research-associate-listed-online-internet-coverage-global-at-greenwich-partners-4496317889 | Greenwich Partners | Equity Research Associate, Listed Online/ Internet Coverage, Global | Greater London, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-financial-controller-at-tailored-search-recruitment-4494514944 | Tailored Search Recruitment | Assistant Financial Controller | Birmingham, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-keepmoat-4495919968 | Keepmoat | Assistant Management Accountant | Leeds, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-trainee-real-estate-finance-broker-%E2%80%93-london-at-the-commercial-branch-4496334436 | The Commercial Branch | Graduate Trainee Real Estate Finance Broker – London | Cheltenham, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/financial-planning-analyst/57623815 | Reed | Financial Planning Analyst | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/strategy-consultant-workstream-ownership-qualitative-research-ai-prototyping/57623700 | Corriculo Ltd | Strategy Consultant, Workstream Ownership, Qualitative Research, AI Prototyping | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/interim-dsg-accountant-early-years/57623681 | MLC Partners | Interim DSG Accountant - Early Years | London | note: via Reed
+- [ ] https://scotjobsnet.co.uk/job/finance-systems-accountant/ | via ScotJobsNet | Finance Systems Accountant | Midlothian, Scotland | posted: 2026-11-30 | note: via ScotJobsNet
+- [ ] https://scotjobsnet.co.uk/job/transaction-risk-analyst/ | via ScotJobsNet | Transaction Risk Analyst | Aberdeenshire, Scotland | posted: 2026-11-30 | note: via ScotJobsNet
 
 ## Processed
