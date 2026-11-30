@@ -2910,5 +2910,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://careers.ey.com/ey/job/Valencia-Abogadoa-Corporate-M&A-%28Valencia%29-46023/1402220733/ | EY | Abogado/a Corporate M&A (Valencia)
 - [ ] https://www.linkedin.com/jobs/view/regional-finance-business-partner-at-dpd-uk-4484448413 | DPD UK | Regional Finance Business Partner | Bristol, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/quantitative-risk-analyst-graduate-at-swiss-re-4495903436 | Swiss Re | Quantitative Risk Analyst - Graduate | London, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-controller-at-greentree-advisory-services-pvt-ltd-4494518163 | GreenTree Advisory Services Pvt Ltd | Financial Controller | Suffolk, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
 
 ## Processed
