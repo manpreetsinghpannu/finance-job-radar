@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T22:26:34.336Z",
+ "generated_at": "2026-11-30T22:58:12.291Z",
  "order": [
   "finance",
   "credit",
@@ -3313,11 +3313,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 17
-  },
-  "https://www.linkedin.com/jobs/view/quantitative-researcher-%E2%80%93-systematic-equity-long-short-at-octavius-finance-4491862063": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 5
   },
   "https://www.reed.co.uk/jobs/risk-analyst/57589616": {
    "id": "credit",
