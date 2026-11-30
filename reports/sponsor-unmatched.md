@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1550 firms checked, 706 matched, 844 not found.
+Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1554 firms checked, 707 matched, 847 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (844)
+## Not found (847)
 
 - 01Health
 - 7IM
@@ -75,6 +75,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Armstrong Watson
 - Artemis Human Capital
 - Arup
+- Ascent Recruitment Limited
 - Ashbury
 - Ashdown Group
 - Ashley Kate HR & Finance
@@ -116,6 +117,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Blockchain.com
 - Blood Cancer UK
 - Bloom Money
+- Blue Arrow Ltd. Edinburgh
 - BoF Careers
 - Booker
 - Booker Group
@@ -842,6 +844,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - abrdn
 - deverellsmith
 - e.surv Chartered Surveyors
+- euNetworks
 - hireful.
 - iMultiply
 - ivee

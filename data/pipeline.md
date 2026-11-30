@@ -2954,4 +2954,14 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/group-management-accountant/57623977 | Broster Buchanan | Group Management Accountant | Leeds, West Yorkshire | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/assistant-financial-accountant/57624038 | MERJE Ltd | Assistant Financial Accountant | West London, London | note: via Reed
 
+- [ ] https://ekeq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/78439 | Next | Junior Stock Accountant | London, London, United Kingdom | posted: 2026-11-30
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-retail-at-new-avenues-4496337578 | New Avenues | Finance Business Partner - Retail | Croydon, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-ascent-recruitment-limited-4496352296 | Ascent Recruitment Limited | Management Accountant | Stockport, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-asset-management-onsite-london-at-welltower%E2%84%A2-inc-nyse-well-4428143709 | Welltower™ Inc. (NYSE:WELL) | Associate, Asset Management - onsite London | London, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/interim-fp-a-specialist-at-dartmouth-partners-4495950587 | Dartmouth Partners | Interim FP&A Specialist | London Area, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-eunetworks-4490873861 | euNetworks | Management Accountant | London Area, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/project-finance-structured-finance-analyst/57624277 | People First | Project Finance / Structured Finance Analyst | London | note: via Reed
+- [ ] https://www.s1jobs.com/job/interim-group-financial-controller-127819373 | Rutherford Cross | Interim Group Financial Controller | Glasgow Area, Scotland | posted: 2026-11-30 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/quantity-surveyor-127819367 | Blue Arrow Ltd. Edinburgh | Quantity Surveyor | West Lothian, Scotland | posted: 2026-11-30 | note: via S1Jobs
+
 ## Processed

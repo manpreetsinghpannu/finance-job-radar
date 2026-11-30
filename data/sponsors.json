@@ -597,6 +597,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Ascent Recruitment Limited": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Ascot Group": {
    "licensed": true,
    "register_name": "ASCOT INTERNATIONAL (1996) LIMITED",
@@ -1056,6 +1061,11 @@
    "licensed": true,
    "register_name": "Bloomberg LP",
    "match": "exact"
+  },
+  "Blue Arrow Ltd. Edinburgh": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "BlueCrest Capital": {
    "licensed": true,
@@ -7492,6 +7502,11 @@
    "register_name": "Wellington Management International Limited",
    "match": "alias"
   },
+  "Welltower™ Inc.": {
+   "licensed": true,
+   "register_name": "HCN UK Management Services Limited T/a Welltower",
+   "match": "trading name"
+  },
   "Wesco": {
    "licensed": false,
    "register_name": null,
@@ -7691,6 +7706,11 @@
    "licensed": true,
    "register_name": "EMH Global Ltd",
    "match": "prefix"
+  },
+  "euNetworks": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "hireful.": {
    "licensed": false,
