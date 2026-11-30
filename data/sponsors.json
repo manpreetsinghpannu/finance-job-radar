@@ -987,6 +987,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Bidvest Noonan": {
+   "licensed": true,
+   "register_name": "Bidvest Noonan",
+   "match": "exact"
+  },
   "Bield Housing Association": {
    "licensed": false,
    "register_name": null,
@@ -1617,6 +1622,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Citigroup": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Citizens Advice": {
    "licensed": true,
    "register_name": "Citizens Advice 1066",
@@ -1781,6 +1791,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Construction Industry Training Board": {
+   "licensed": true,
+   "register_name": "Construction Industry Training Board (CITB)",
+   "match": "exact"
   },
   "Consula Group LTD": {
    "licensed": false,
@@ -2083,6 +2098,11 @@
    "match": "alias"
   },
   "Eaglecliff Recruitment": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "EarnIn": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -2607,6 +2627,11 @@
    "register_name": "Glencore UK Ltd",
    "match": "exact"
   },
+  "Glenholme Specialist Healthcare": {
+   "licensed": true,
+   "register_name": "Glenholme Specialist Healthcare (Saltdean) Limited",
+   "match": "exact"
+  },
   "Global Accounting Network": {
    "licensed": false,
    "register_name": null,
@@ -2751,6 +2776,11 @@
    "licensed": true,
    "register_name": "Guggenheim Securities International Ltd",
    "match": "exact"
+  },
+  "Guinness": {
+   "licensed": true,
+   "register_name": "Guinness Asset Management",
+   "match": "prefix"
   },
   "HARMAN International": {
    "licensed": true,
@@ -3802,6 +3832,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Live Nation": {
+   "licensed": true,
+   "register_name": "Live Nation (Music) UK Ltd",
+   "match": "exact"
+  },
   "Liverpool City Region Combined Authority": {
    "licensed": true,
    "register_name": "Liverpool City Region Combined Authority",
@@ -4063,6 +4098,11 @@
    "match": "none"
   },
   "Macklin Care Homes Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Macleod Accounting": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -5113,6 +5153,11 @@
    "match": "none"
   },
   "Peace Recruitment": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Peace Recruitment Group Ltd": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -6232,6 +6277,11 @@
    "register_name": "Sphere Digital Recruitment Limited",
    "match": "exact"
   },
+  "Spinwell Global": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Spire Healthcare": {
    "licensed": true,
    "register_name": "Spire Healthcare Ltd",
@@ -6652,6 +6702,11 @@
    "register_name": null,
    "match": "none"
   },
+  "The Guinness Partnership": {
+   "licensed": true,
+   "register_name": "The Guinness Partnership",
+   "match": "exact"
+  },
   "The Honourable Society of the Middle Temple": {
    "licensed": false,
    "register_name": null,
@@ -6975,6 +7030,11 @@
   "Universities Superannuation Scheme Limited": {
    "licensed": true,
    "register_name": "Universities Superannuation Scheme Limited",
+   "match": "exact"
+  },
+  "University Hospitals Plymouth NHS Trust": {
+   "licensed": true,
+   "register_name": "University Hospitals Plymouth NHS Trust",
    "match": "exact"
   },
   "University Hospitals Tees": {

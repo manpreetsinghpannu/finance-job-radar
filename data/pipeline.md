@@ -2890,5 +2890,21 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/management-accountant-media/57618840 | Media Geeks Recruitment | Management Accountant - Media | London | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/interim-financial-accountant/57619678 | Absolute Recruit | Interim Financial Accountant | London | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/client-accountant/57618387 | Journey recruitment | Client Accountant | Wokingham, Berkshire | note: via Reed
+- [ ] https://www.adzuna.co.uk/jobs/details/5982741891 | WM Morrisons | Wholesale Finance Business Partner | Bradford, West Yorkshire | posted: 2026-11-29 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5982701213 | EarnIn | M&A Analyst | UK | posted: 2026-11-29 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5982630722 | The Guinness Partnership | Financial Accountant | London, UK | posted: 2026-11-29 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5982630289 | Peace Recruitment Group Ltd | Financial Analyst | UK | posted: 2026-11-29 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5982532615 | Guinness | Financial Accountant | Oldham, Greater Manchester | posted: 2026-11-29 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5982530545 | Blackstone | Blackstone Credit & Insurance – Asset Based Finance, Analyst | London, UK | posted: 2026-11-29 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5982529824 | Construction Industry Training Board | Systems Accountant - Permanent | Cambridgeshire, Eastern England | posted: 2026-11-29 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5982529055 | Bidvest Noonan | FP&A Analyst | UK | posted: 2026-11-29 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5982521648 | University Hospitals Plymouth NHS Trust | Management Accountant | Derriford, Plymouth | posted: 2026-11-29 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5982516938 | Spinwell Global | Assistant Accountant - Council | Solihull, West Midlands | posted: 2026-11-29 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5982350604 | Macleod Accounting | Accountant | Altrincham, Greater Manchester | posted: 2026-11-29 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5982290700 | Citigroup | Corporate Banking Associate - Power, Energy and Commodity Traders (UK Natural Resources) | London, UK | posted: 2026-11-29 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5982242478 | Live Nation | Managed Pricing Analyst | UK | posted: 2026-11-29 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5982241391 | Pilgrim's Europe | Assistant Accountant | Linton, Cambridge | posted: 2026-11-29 | note: via Adzuna
+- [ ] https://www.linkedin.com/jobs/view/financial-controller-at-glenholme-specialist-healthcare-4495652355 | Glenholme Specialist Healthcare | Financial Controller | Slough, England, United Kingdom | posted: 2026-11-29 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/corporate-banking-associate-power-energy-and-commodity-traders-uk-natural-resources-citi/57620609 | eFinancialCareers | Corporate Banking Associate - Power, Energy and Commodity Traders UK Natural Resources - Citi | London | note: via Reed
 
 ## Processed
