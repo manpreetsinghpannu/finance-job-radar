@@ -2347,6 +2347,11 @@
    "register_name": "FIL Investment Management Limited",
    "match": "alias"
   },
+  "Fin Search": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Finalto": {
    "licensed": true,
    "register_name": "Finalto Financial Services Ltd",
