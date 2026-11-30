@@ -1512,6 +1512,11 @@
    "register_name": "Catalyst Corporation Ltd",
    "match": "exact"
   },
+  "Catch Group": {
+   "licensed": true,
+   "register_name": "Catch Digital",
+   "match": "prefix"
+  },
   "Cazoo": {
    "licensed": false,
    "register_name": null,
@@ -1972,6 +1977,11 @@
    "register_name": "DE BEERS UK LIMITED",
    "match": "exact"
   },
+  "Debenhams Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Deliveroo": {
    "licensed": true,
    "register_name": "Roofoods Ltd t/a Deliveroo",
@@ -2413,6 +2423,11 @@
    "match": "none"
   },
   "Flex": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Fleximize": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -6467,6 +6482,11 @@
    "register_name": "Synthesia Limited",
    "match": "exact"
   },
+  "Sysco": {
+   "licensed": true,
+   "register_name": "Sysco GB Ltd",
+   "match": "exact"
+  },
   "T. Rowe Price": {
    "licensed": true,
    "register_name": "T Rowe Price  International Ltd",
@@ -7093,6 +7113,11 @@
    "match": "exact"
   },
   "VNI Finance": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "VWA Ltd": {
    "licensed": false,
    "register_name": null,
    "match": "none"

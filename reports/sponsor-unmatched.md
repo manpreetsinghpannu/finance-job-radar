@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1534 firms checked, 701 matched, 833 not found.
+Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1539 firms checked, 703 matched, 836 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (833)
+## Not found (836)
 
 - 01Health
 - 7IM
@@ -222,6 +222,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Dana Incorporated
 - Datalink Recruitment
 - Day Lewis Pharmacy
+- Debenhams Group
 - Destination Sport
 - Deutsche Asset Management
 - Deutsche Bank
@@ -276,6 +277,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Fisher Careers
 - Fletcher George Recruitment Ltd
 - Flex
+- Fleximize
 - Flynn and Chase
 - Foodbuy Group
 - Fordham Talent Partnership
@@ -771,6 +773,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - VANRATH
 - VIA MATCH LIMITED
 - VNI Finance
+- VWA Ltd
 - Valeo Foods UK
 - Valuations
 - Vecta
@@ -840,7 +843,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - via ScotJobsNet
 - Şişecam
 
-## Matched automatically by close name; worth a glance (96)
+## Matched automatically by close name; worth a glance (97)
 
 - 3S Money → 3S Money Club Limited (prefix)
 - AVEVA → AVEVA Solutions Ltd (prefix)
@@ -859,6 +862,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Brookfield → Brookfield Global Asset Management Limited (prefix)
 - CSC → CSC MANAGEMENT SERVICES (UK) LIMITED (prefix)
 - Carter Jonas → Carter Jonas Service Company (prefix)
+- Catch Group → Catch Digital (prefix)
 - Cedar → Cedar Capital Partners Ltd (prefix)
 - Citizens Advice → Citizens Advice 1066 (prefix)
 - Cobalt → Cobalt Labs UK Limited (prefix)

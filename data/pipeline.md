@@ -2914,4 +2914,16 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-fin-search-4494527003 | Fin Search | Commercial Finance Analyst | Bradford, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/fp-a-partner-at-sf-partners-4494501996 | SF Partners | FP&A Partner | Leeds, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
 
+- [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/Nottingham--Eng/Strategy-Analyst-Graduate_R999265 | Capital One UK | Strategy Analyst Graduate | Nottingham, Eng · London, Eng | posted: 2026-11-30
+- [ ] https://www.linkedin.com/jobs/view/group-management-accountant-at-fleximize-4494510898 | Fleximize | Group Management Accountant | Ipswich, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-marks-sattin-4490440404 | Marks Sattin | Financial Accountant | London Area, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-associate-at-sysco-4496313946 | Sysco | Finance Associate | England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-debenhams-group-4495931319 | Debenhams Group | Management Accountant | Manchester, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-analyst-at-vwa-ltd-4474760888 | VWA Ltd | Financial Planning Analyst | London Area, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/netsuite-systems-accountant-at-catch-group-4494503998 | Catch Group | NetSuite Systems Accountant | London Area, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/wmam-fig-m-a-associate-at-alvarez-marsal-4494512877 | Alvarez & Marsal | WMAM FIG M&A - Associate | London Area, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/equity-research-associate-pharma-coverage-global-bank-at-greenwich-partners-4496313939 | Greenwich Partners | Equity Research Associate, Pharma coverage, Global Bank | Greater London, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-analyst-alternatives-at-lgps-central-4495914919 | LGPS Central | Investment Analyst - Alternatives | Wolverhampton, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-associate-global-private-equity-secondaries-fund-at-greenwich-partners-4496334271 | Greenwich Partners | Investment Associate - Global Private Equity Secondaries Fund | Greater London, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+
 ## Processed
