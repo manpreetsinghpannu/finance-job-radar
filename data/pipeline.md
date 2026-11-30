@@ -2881,5 +2881,14 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-defence-at-turner-townsend-4453599313 | Turner & Townsend | Quantity Surveyor Defence | London, England, United Kingdom | posted: 2026-11-29 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-business-partner-service-charges-at-notting-hill-genesis-4494291424 | Notting Hill Genesis | Finance Business Partner - Service Charges | London Area, United Kingdom | posted: 2026-11-29 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/interim-finance-business-partner-%C2%A3400-500-per-day-at-we-do-group-4496087663 | We Do Group | Interim Finance Business Partner - £400-500 Per Day | Farnborough, England, United Kingdom | posted: 2026-11-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-at-costain-group-plc-4328955525 | Costain Group PLC | Quantity Surveyor | Camberley, England, United Kingdom | posted: 2026-11-29 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/finance-business-partner/57621671 | Hays Specialist Recruitment Limited | Finance Business Partner | Crawley, West Sussex | posted: 2026-11-29 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/finance-business-partner/57620157 | Axon Moore Group Ltd | Finance Business Partner | Liverpool, Merseyside | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/financial-accountant-vc-backed-tech-company/57621653 | eFinancialCareers | Financial Accountant - VC-Backed Tech Company | London | posted: 2026-11-29 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/financial-controller-selby-jennings/57621179 | eFinancialCareers | Financial Controller - Selby Jennings | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/group-management-accountant/57620695 | Otto James Consulting | Group Management Accountant | Manchester, Lancashire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/management-accountant-media/57618840 | Media Geeks Recruitment | Management Accountant - Media | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/interim-financial-accountant/57619678 | Absolute Recruit | Interim Financial Accountant | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/client-accountant/57618387 | Journey recruitment | Client Accountant | Wokingham, Berkshire | note: via Reed
 
 ## Processed

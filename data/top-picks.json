@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T22:25:15.181Z",
+ "generated_at": "2026-11-30T00:28:48.712Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 352,
+   "matching": 348,
    "picks": [
     {
      "title": "Entry Level Commercial Finance Analyst",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 107,
+   "matching": 106,
    "picks": [
     {
      "title": "Wholesale Credit Risk - London - 2027 ReEntry Program",
@@ -90,7 +90,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 44,
+   "matching": 43,
    "picks": [
     {
      "title": "Equity Research Analyst (Graduate or 1 years' experience buy/sell side)",
@@ -122,7 +122,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 94,
+   "matching": 93,
    "picks": [
     {
      "title": "French speaking Investment Banking M&A Generalist Analyst & Associate",
@@ -219,7 +219,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 32,
+   "matching": 31,
    "picks": [
     {
      "title": "Investment Operations Analyst",
@@ -2603,11 +2603,6 @@
    "id": "real_estate",
    "cv": "Real Estate CV",
    "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/2027-quantitative-analytics-associate-graduate-programme-at-targetjobs-uk-4490247886": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
   },
   "https://www.linkedin.com/jobs/view/group-financial-accountant-at-michael-page-4491289954": {
    "id": "finance",
@@ -7694,66 +7689,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 10
   },
-  "https://www.adzuna.co.uk/jobs/details/5979979860": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 17
-  },
-  "https://www.adzuna.co.uk/jobs/land/ad/5979963026": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 6
-  },
-  "https://www.adzuna.co.uk/jobs/details/5979959654": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 17
-  },
-  "https://www.adzuna.co.uk/jobs/details/5979792401": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 13
-  },
-  "https://www.adzuna.co.uk/jobs/land/ad/5979790675": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 6
-  },
-  "https://www.adzuna.co.uk/jobs/land/ad/5979790318": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 13
-  },
-  "https://www.adzuna.co.uk/jobs/details/5979783789": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 17
-  },
-  "https://www.adzuna.co.uk/jobs/details/5979673900": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 7
-  },
-  "https://www.adzuna.co.uk/jobs/details/5979542473": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
-  "https://www.adzuna.co.uk/jobs/details/5979427503": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 13
-  },
-  "https://www.adzuna.co.uk/jobs/details/5979426933": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 6
-  },
-  "https://www.adzuna.co.uk/jobs/details/5979406615": {
-   "id": "consulting",
-   "cv": "Consulting CV",
-   "score": 16
-  },
   "https://www.linkedin.com/jobs/view/management-accountant-at-hsl-compliance-4495061100": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -8798,6 +8733,51 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 17
+  },
+  "https://www.linkedin.com/jobs/view/quantity-surveyor-at-costain-group-plc-4328955525": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.reed.co.uk/jobs/finance-business-partner/57621671": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.reed.co.uk/jobs/finance-business-partner/57620157": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 10
+  },
+  "https://www.reed.co.uk/jobs/financial-accountant-vc-backed-tech-company/57621653": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.reed.co.uk/jobs/financial-controller-selby-jennings/57621179": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.reed.co.uk/jobs/group-management-accountant/57620695": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 10
+  },
+  "https://www.reed.co.uk/jobs/management-accountant-media/57618840": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 11
+  },
+  "https://www.reed.co.uk/jobs/interim-financial-accountant/57619678": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 5
+  },
+  "https://www.reed.co.uk/jobs/client-accountant/57618387": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 4
   }
  }
 }

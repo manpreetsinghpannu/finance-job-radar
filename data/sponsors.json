@@ -152,6 +152,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Absolute Recruit": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Accenture": {
    "licensed": false,
    "register_name": null,
@@ -1817,6 +1822,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Costain Group PLC": {
+   "licensed": true,
+   "register_name": "Costain Limited",
+   "match": "exact"
+  },
   "Coventry City Council": {
    "licensed": true,
    "register_name": "Coventry City Council",
@@ -3442,6 +3452,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Journey recruitment": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Julius Baer": {
    "licensed": true,
    "register_name": "Julius Baer International Limited",
@@ -4227,6 +4242,11 @@
    "register_name": "Mears Group PLC",
    "match": "exact"
   },
+  "Media Geeks Recruitment": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "MediaKind": {
    "licensed": true,
    "register_name": "MediaKind Systems UK Limited",
@@ -4918,6 +4938,11 @@
    "match": "exact"
   },
   "Orla Rose Associates": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Otto James Consulting": {
    "licensed": false,
    "register_name": null,
    "match": "none"
