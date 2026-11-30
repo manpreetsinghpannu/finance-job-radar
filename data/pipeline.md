@@ -2987,4 +2987,20 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/quantitative-analyst-at-spectrum-it-recruitment-4495933705 | Spectrum IT Recruitment | Quantitative Analyst | City Of London, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/management-accountant/57625113 | Macildowie Recruitment and Retention | Management Accountant | Northampton, Northamptonshire | note: via Reed
 
+- [ ] https://wellington.wd5.myworkdayjobs.com/external/job/London-United-Kingdom/EMEA-Emerging-Market-Debt-Trader_R94597-1 | Wellington Management | EMEA Emerging Market Debt Trader | London, United Kingdom | posted: 2026-11-30
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-b-braun-group-4495974754 | B. Braun Group | Management Accountant | Sheffield, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/workforce-finance-analyst-at-bmj-4496353900 | BMJ | Workforce Finance Analyst | London Area, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-analyst-at-brock-decker-4496356663 | Brock & Decker | Investment Analyst | London Area, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-abacus-careers-4496367194 | Abacus Careers | Management Accountant | Belfast Metropolitan Area | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-theatre-accountant-at-visionfr-limited-4494545541 | VisionFR Limited | Assistant Theatre Accountant | London Area, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/assistant-accountant/57625515 | Wade Macdonald | Assistant Accountant | Wokingham, Berkshire | note: via Reed
+- [ ] https://www.s1jobs.com/job/strategy-analyst-127799434 | S1Jobs | Strategy Analyst | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/debt-recovery-officer-non-domestic-rates-nay18168-127795830 | S1Jobs | Debt Recovery Officer Non Domestic Rates Nay18168 | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/management-accountant-127786047 | S1Jobs | Management Accountant | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/management-accountant-cla04494-127783234 | S1Jobs | Management Accountant Cla04494 | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/alternatives-fund-accounting-associate-127779423 | S1Jobs | Alternatives Fund Accounting Associate | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/accountant-xero-127819426 | Connect Appointments | Accountant Xero | Fife, Scotland | posted: 2026-11-30 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/financial-controller-127819420 | Connect Appointments | Financial Controller | Scotland | posted: 2026-11-30 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/assistant-accountant-127819414 | Connect Appointments | Assistant Accountant | Scotland | note: via S1Jobs
+
 ## Processed

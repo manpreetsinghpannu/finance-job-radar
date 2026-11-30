@@ -137,6 +137,11 @@
    "register_name": "AXA UK Plc",
    "match": "exact"
   },
+  "Abacus Careers": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Abacus Consulting": {
    "licensed": false,
    "register_name": null,
@@ -803,6 +808,11 @@
    "match": "exact"
   },
   "BHP, Chartered Accountants": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "BMJ": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -1798,6 +1808,11 @@
    "match": "none"
   },
   "Confidential Careers": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Connect Appointments": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -7366,6 +7381,11 @@
    "licensed": true,
    "register_name": "VISA EUROPE LIMITED",
    "match": "alias"
+  },
+  "VisionFR Limited": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Vistry Group": {
    "licensed": false,
