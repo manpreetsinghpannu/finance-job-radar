@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T19:50:18.068Z",
+ "generated_at": "2026-11-30T20:28:48.188Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 363,
+   "matching": 362,
    "picks": [
     {
      "title": "Entry Level Commercial Finance Analyst",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 92,
+   "matching": 91,
    "picks": [
     {
      "title": "Wholesale Credit Risk - London - 2027 ReEntry Program",
@@ -123,7 +123,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 90,
+   "matching": 89,
    "picks": [
     {
      "title": "Investment Banking (M&A) Associate - Business Services",
@@ -6219,11 +6219,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 9
   },
-  "https://www.linkedin.com/jobs/view/treasury-execution-dealer-banking-at-montpellier-resourcing-4493036494": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 7
-  },
   "https://www.linkedin.com/jobs/view/corporate-treasury-funding-execution-trader-associate-london-at-goldman-sachs-4486045523": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -8723,11 +8718,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 15
-  },
-  "https://www.reed.co.uk/jobs/project-finance-structured-finance-analyst/57624277": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 18
   },
   "https://www.s1jobs.com/job/interim-group-financial-controller-127819373": {
    "id": "finance",
