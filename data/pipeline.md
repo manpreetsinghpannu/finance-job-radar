@@ -2907,4 +2907,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-controller-at-glenholme-specialist-healthcare-4495652355 | Glenholme Specialist Healthcare | Financial Controller | Slough, England, United Kingdom | posted: 2026-11-29 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/corporate-banking-associate-power-energy-and-commodity-traders-uk-natural-resources-citi/57620609 | eFinancialCareers | Corporate Banking Associate - Power, Energy and Commodity Traders UK Natural Resources - Citi | London | note: via Reed
 
+- [ ] https://careers.ey.com/ey/job/Valencia-Abogadoa-Corporate-M&A-%28Valencia%29-46023/1402220733/ | EY | Abogado/a Corporate M&A (Valencia)
+- [ ] https://www.linkedin.com/jobs/view/regional-finance-business-partner-at-dpd-uk-4484448413 | DPD UK | Regional Finance Business Partner | Bristol, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+
 ## Processed
