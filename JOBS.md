@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Mon 30 Nov, 19:27** (UK time) · **1766 open roles** at 1063 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Mon 30 Nov, 19:50** (UK time) · **1766 open roles** at 1063 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,29 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Mon 30 Nov, 19:17** · hourly scan · checked 201 boards · **7 new roles**
+**Mon 30 Nov, 19:50** · new firms added: roles already open at firms added this day (no alerts sent) · checked 201 boards · **0 new roles**
 
-### Finance (FP&A) CV: 5
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-11-30 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-generator-4496506167) | Generator | London, England, United Kingdom | ❔ |
-| 2026-11-30 | [Junior Financial Planning Associate](https://www.linkedin.com/jobs/view/junior-financial-planning-associate-at-atomos-wealth-4496370643) | atomos wealth | City Of London, England, United Kingdom | ❔ |
-| — | [Finance Analyst](https://www.reed.co.uk/jobs/finance-analyst/57626426) | Manpower | Northampton, Northamptonshire | ✅ |
-| 2026-11-30 | [Accountant - Financial Reporting & Strategy](https://www.linkedin.com/jobs/view/accountant-financial-reporting-strategy-at-nottingham-city-council-4494564096) | Nottingham City Council | Nottinghamshire, England, United Kingdom | ✅ |
-| 2026-11-30 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-lutyens-advisory-4496393718) | Lutyens Advisory | London Area, United Kingdom | ❔ |
-
-### Credit CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-11-30 | [Credit Research Analyst- IG Corporates](https://www.linkedin.com/jobs/view/credit-research-analyst-ig-corporates-at-fidelity-international-4496515050) | Fidelity International | London, England, United Kingdom | ✅ |
-
-### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-11-30 | [Investment Banking Associate - Industrial & Consumer](https://www.linkedin.com/jobs/view/investment-banking-associate-industrial-consumer-at-baird-4496209465) | Baird | London, England, United Kingdom | ✅ |
+Nothing new this time. The last scan that found something was **Mon 30 Nov, 19:17** (7: Finance 5 · Credit 1 · Investment 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -78,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Monday 30 November
+
+<sub>Nothing new at: 19:50</sub>
 
 <details>
 <summary><b>19:17</b> · hourly scan · <b>7 new</b> → Finance 5 · Credit 1 · Investment 1</summary>
