@@ -2963,5 +2963,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/project-finance-structured-finance-analyst/57624277 | People First | Project Finance / Structured Finance Analyst | London | note: via Reed
 - [ ] https://www.s1jobs.com/job/interim-group-financial-controller-127819373 | Rutherford Cross | Interim Group Financial Controller | Glasgow Area, Scotland | posted: 2026-11-30 | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-127819367 | Blue Arrow Ltd. Edinburgh | Quantity Surveyor | West Lothian, Scotland | posted: 2026-11-30 | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/financial-controller-at-jss-4494526765 | JSS | Financial Controller | Central Bedfordshire, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/entry-level-assistant-accountant-at-westminster-commercial-finance-4496339702 | Westminster Commercial Finance | Entry-Level Assistant Accountant | London Area, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-uk-m-f-d-at-numa-4496351612 | Numa | Finance Business Partner - UK (m/f/d) | United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/portfolio-services-analyst-asset-management-at-merje-4494516502 | MERJE | Portfolio Services Analyst - Asset Management | London Area, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/assistant-accountant/57624695 | Office Angels | Assistant Accountant | Tonbridge, Kent | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/interim-qualified-accountant/57624594 | Michael Page Finance | Interim Qualified Accountant | Southampton, Hampshire | note: via Reed
 
 ## Processed
