@@ -3015,5 +3015,15 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/assistant-management-accountant/57625731 | B. Braun Medical Limited | Assistant Management Accountant | Sheffield, South Yorkshire | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/assistant-accountant/57625754 | No1 Legal and Professional | Assistant Accountant | London | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/assistant-management-accountant/57625625 | Mitchell Adam | Assistant Management Accountant | Birmingham, West Midlands (County) | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/commercial-analyst-at-booker-4496209349 | Booker | Commercial Analyst | Wellingborough, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-finance-analyst-at-vistry-group-4494561389 | Vistry Group | Assistant Finance Analyst | Stratford, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/structured-finance-analyst-at-u-s-bank-4496359807 | U.S. Bank | Structured Finance Analyst | London, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-analyst-associate-greece-cyprus-coverage-at-bank-of-america-4496500107 | Bank of America | Investment Banking Analyst/ Associate - Greece & Cyprus Coverage | London, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/real-estate-investment-analyst-associate-european-investor-london-at-edgworth-partners-4496390485 | Edgworth Partners | Real Estate Investment Analyst/Associate, European Investor, London | London Area, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/corporate-finance-specialist-at-abacus-careers-4496368170 | Abacus Careers | Corporate Finance Specialist | Belfast, Northern Ireland, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fund-accountant-macro-hedge-fund-at-ocr-alpha-4496381646 | OCR Alpha | Fund Accountant, Macro Hedge Fund | London Area, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-portfolio-accountant-at-rendall-rittner-4496389028 | Rendall & Rittner | Assistant Portfolio Accountant | England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-alfa-ai-4494555694 | Alfa AI | Assistant Management Accountant | Birmingham, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57626173 | BTG Recruitment | Management Accountant | Nottingham, Nottinghamshire | note: via Reed
 
 ## Processed

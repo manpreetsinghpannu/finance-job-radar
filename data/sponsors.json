@@ -887,6 +887,11 @@
    "register_name": null,
    "match": "none"
   },
+  "BTG Recruitment": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Babcock International Group": {
    "licensed": true,
    "register_name": "Babcock International Limited",
@@ -7126,6 +7131,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "U.S. Bank": {
+   "licensed": true,
+   "register_name": "U.S. Bank Europe DAC",
+   "match": "prefix"
   },
   "UBS": {
    "licensed": false,

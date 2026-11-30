@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1573 firms checked, 713 matched, 860 not found.
+Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1575 firms checked, 714 matched, 861 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (860)
+## Not found (861)
 
 - 01Health
 - 7IM
@@ -103,6 +103,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - BOLDSCIENCE
 - BRD Search Limited
 - BTG Eddisons
+- BTG Recruitment
 - Baker Charles
 - Barbara Houghton Associates Limited
 - Barker Ross Group
@@ -867,7 +868,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - via ScotJobsNet
 - Şişecam
 
-## Matched automatically by close name; worth a glance (98)
+## Matched automatically by close name; worth a glance (99)
 
 - 3S Money → 3S Money Club Limited (prefix)
 - AVEVA → AVEVA Solutions Ltd (prefix)
@@ -959,6 +960,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - The Hyde Group → Hyde Global Ltd (prefix)
 - The ONE Group Ltd → One Retail Group Limited (prefix)
 - Triple Point → Triple Point Servco Limited (prefix)
+- U.S. Bank → U.S. Bank Europe DAC (prefix)
 - United Infrastructure Ltd → United Infrastructure Management Limited (prefix)
 - Universal Music Group → Universal Music Operations Ltd (prefix)
 - Universal Music Group UK → Universal Music Operations Ltd (prefix)
