@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1543 firms checked, 704 matched, 839 not found.
+Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1550 firms checked, 706 matched, 844 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (839)
+## Not found (844)
 
 - 01Health
 - 7IM
@@ -51,6 +51,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Allianz Trade in UK & Ireland
 - Allotment Productions Ltd
 - Altum Consulting
+- Amakor Capital
 - Ameriprise
 - Ampa - Legal & Professional Services
 - Ancient + Brave
@@ -269,6 +270,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - FT Recruitment Group
 - Faith Recruitment
 - Fane Valley Cooperative Society Ltd
+- Farrer Barnes Limited
 - Fin Search
 - Financial Control
 - Financial Divisions
@@ -291,6 +293,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Frontier Agriculture
 - FryerMiles
 - Futures
+- G-Research
 - GC Partners
 - GH Resourcing limited
 - GIC
@@ -627,6 +630,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Redress Scotland
 - Reed
 - Referment
+- Refresco
 - Rendall & Rittner
 - Resilience Global Capital Partners Ltd.
 - Resourcery Group
@@ -765,6 +769,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Trident International Associates
 - Trinity Estates
 - Trostan Dene
+- Twinings
 - UBS
 - UCEA - Family Office Group
 - UKPHARM LIMITED

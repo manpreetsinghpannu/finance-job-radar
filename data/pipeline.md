@@ -2939,4 +2939,19 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://scotjobsnet.co.uk/job/finance-systems-accountant/ | via ScotJobsNet | Finance Systems Accountant | Midlothian, Scotland | posted: 2026-11-30 | note: via ScotJobsNet
 - [ ] https://scotjobsnet.co.uk/job/transaction-risk-analyst/ | via ScotJobsNet | Transaction Risk Analyst | Aberdeenshire, Scotland | posted: 2026-11-30 | note: via ScotJobsNet
 
+- [ ] https://job-boards.eu.greenhouse.io/winton/jobs/4990113101 | Winton | Quantitative Researcher, Chinese Futures | Hong Kong; London, United Kingdom; Shanghai, China | posted: 2026-11-30
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210811909 | JPMorgan Chase | EMEA Equity Research – Oil & Gas: Oil Services and Exploration & Production Sector – Analyst or Associate | LONDON, LONDON, United Kingdom | posted: 2026-11-30
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-analyst-at-marks-sattin-4494532405 | Marks Sattin | Financial Planning Analyst | London Area, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-at-twinings-4495938339 | Twinings | FP&A Analyst | Andover, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-productions-at-ivy-rock-partners-4496336474 | Ivy Rock Partners | Management Accountant (Productions) | Surrey, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/research-analyst-with-private-equity-experience-london-based-candidates-at-amakor-capital-4496346167 | Amakor Capital | Research Analyst with Private Equity Experience - London based Candidates | London Area, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fig-m-a-associate-at-alvarez-marsal-4496347253 | Alvarez & Marsal | FIG M&A - Associate | London, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/project-accountant-at-zinc-network-4496335482 | Zinc Network | Project Accountant | London, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-refresco-4496332758 | Refresco | Financial Accountant | Kegworth, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quantitative-researcher-%E2%80%93-fundamental-equity-research-at-g-research-4411887086 | G-Research | Quantitative Researcher – Fundamental Equity Research | London Area, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/fp-a-analyst/57624080 | STONEMONT PARTNERS LIMITED | FP&A Analyst | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57624097 | Farrer Barnes Limited | Management Accountant | Tunbridge Wells, Kent | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/group-management-accountant/57623977 | Broster Buchanan | Group Management Accountant | Leeds, West Yorkshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/assistant-financial-accountant/57624038 | MERJE Ltd | Assistant Financial Accountant | West London, London | note: via Reed
+
 ## Processed

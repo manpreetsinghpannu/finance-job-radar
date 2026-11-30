@@ -387,6 +387,11 @@
    "register_name": "Alvarez & Marsal Europe, LLP",
    "match": "exact"
   },
+  "Amakor Capital": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Ambition Europe Limited": {
    "licensed": true,
    "register_name": "Ambition Europe Limited",
@@ -2352,6 +2357,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Farrer Barnes Limited": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Fauna & Flora": {
    "licensed": true,
    "register_name": "Fauna & Flora International",
@@ -2548,6 +2558,11 @@
    "match": "exact"
   },
   "Futures": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "G-Research": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -4066,6 +4081,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "MERJE Ltd": {
+   "licensed": true,
+   "register_name": "MERJE Limited",
+   "match": "exact"
   },
   "MFS": {
    "licensed": true,
@@ -5647,6 +5667,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Refresco": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Regent College London": {
    "licensed": true,
    "register_name": "Regent College",
@@ -7012,6 +7037,11 @@
    "register_name": "Turning Point",
    "match": "exact"
   },
+  "Twinings": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "UBS": {
    "licensed": false,
    "register_name": null,
@@ -7626,6 +7656,11 @@
    "licensed": true,
    "register_name": "Zilch Technology Limited",
    "match": "alias"
+  },
+  "Zinc Network": {
+   "licensed": true,
+   "register_name": "Zinc Network Limited",
+   "match": "exact"
   },
   "Zopa": {
    "licensed": true,
