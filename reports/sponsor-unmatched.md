@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1556 firms checked, 708 matched, 848 not found.
+Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1563 firms checked, 712 matched, 851 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (848)
+## Not found (851)
 
 - 01Health
 - 7IM
@@ -623,6 +623,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - RSE
 - RSPB
 - Radiant
+- Radley Green
 - Radley James
 - Ramsey Portia
 - Randstad Finance
@@ -768,6 +769,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Trainline
 - TransUnion
 - Transaction Recruitment
+- Trexon Packaging
 - Trial Balance Consulting
 - Trident International Associates
 - Trinity Estates
@@ -828,6 +830,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Weekday AI
 - Wesco
 - Westminster Commercial Finance
+- Whitetree
 - Wilkinson and Associates
 - Workforce Staffing
 - Workplace Futures Group
@@ -855,7 +858,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - via ScotJobsNet
 - Şişecam
 
-## Matched automatically by close name; worth a glance (97)
+## Matched automatically by close name; worth a glance (98)
 
 - 3S Money → 3S Money Club Limited (prefix)
 - AVEVA → AVEVA Solutions Ltd (prefix)
@@ -951,6 +954,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Universal Music Group → Universal Music Operations Ltd (prefix)
 - Universal Music Group UK → Universal Music Operations Ltd (prefix)
 - Vanquis → Vanquis Bank Limited (prefix)
+- Venn Group → Venn Partners LLP (prefix)
 - Vitality → VITALITY TRADING LIMITED (prefix)
 - We Do Group → WE DO CARE (LONDON) LTD (prefix)
 - emh → EMH Global Ltd (prefix)

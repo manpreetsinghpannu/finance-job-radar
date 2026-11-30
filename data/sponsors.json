@@ -492,6 +492,11 @@
    "register_name": null,
    "match": "none"
   },
+  "ApprovalMax": {
+   "licensed": true,
+   "register_name": "ApprovalMax Limited",
+   "match": "exact"
+  },
   "Aptic Groupe": {
    "licensed": false,
    "register_name": null,
@@ -4517,6 +4522,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Mitie": {
+   "licensed": true,
+   "register_name": "Mitie Group Plc",
+   "match": "exact"
+  },
   "Mizuho": {
    "licensed": true,
    "register_name": "Mizuho Bank, Ltd.",
@@ -5157,6 +5167,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Pangea": {
+   "licensed": true,
+   "register_name": "Pangea Group UK Limited",
+   "match": "exact"
+  },
   "Panmure Liberum": {
    "licensed": true,
    "register_name": "Panmure Liberum Limited",
@@ -5621,6 +5636,11 @@
    "licensed": true,
    "register_name": "Radius Systems Limited",
    "match": "prefix"
+  },
+  "Radley Green": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Radley James": {
    "licensed": false,
@@ -7002,6 +7022,11 @@
    "register_name": "Trelleborg Sealing Solutions UK Ltd",
    "match": "exact"
   },
+  "Trexon Packaging": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Trial Balance Consulting": {
    "licensed": false,
    "register_name": null,
@@ -7231,6 +7256,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Venn Group": {
+   "licensed": true,
+   "register_name": "Venn Partners LLP",
+   "match": "prefix"
   },
   "Ventula Consulting": {
    "licensed": false,
@@ -7523,6 +7553,11 @@
    "match": "none"
   },
   "Westminster Commercial Finance": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Whitetree": {
    "licensed": false,
    "register_name": null,
    "match": "none"

@@ -2969,5 +2969,20 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/portfolio-services-analyst-asset-management-at-merje-4494516502 | MERJE | Portfolio Services Analyst - Asset Management | London Area, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/assistant-accountant/57624695 | Office Angels | Assistant Accountant | Tonbridge, Kent | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/interim-qualified-accountant/57624594 | Michael Page Finance | Interim Qualified Accountant | Southampton, Hampshire | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-at-radley-green-4496354420 | Radley Green | FP&A Analyst | London Area, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-mitie-4495981302 | Mitie | Finance Business Partner | Cheltenham, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-mecc-alte-uk-limited-4496349640 | MECC ALTE (UK) LIMITED | Management Accountant | Oakham, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/leveraged-finance-analyst-associate-at-pearse-partners-4495969543 | Pearse Partners | Leveraged Finance Analyst/Associate | London Area, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/lng-trading-analyst-at-pangea-4496358214 | Pangea | LNG Trading Analyst | London Area, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-consumer-health-m-a-at-eaton-recruitment-4494541422 | Eaton Recruitment | Associate - Consumer Health - M&A | London Area, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-financial-accountant-at-merje-4494550061 | MERJE | Assistant Financial Accountant | Hammersmith, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-whitetree-4496341321 | Whitetree | Finance Business Partner | South West, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-accountant-pe-backed-retail-group-at-altum-consulting-4496360065 | Altum Consulting | Assistant Accountant - PE Backed Retail Group | London, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-approvalmax-4496352646 | ApprovalMax | Assistant Management Accountant | Greater London, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-trexon-packaging-4496349731 | Trexon Packaging | Financial Accountant | London, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-associate-%E2%80%93-tmt-at-dartmouth-partners-4495968621 | Dartmouth Partners | Investment Banking Associate – TMT | London Area, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/equity-financial-accountant-at-triple-point-4496350759 | Triple Point | Equity Financial Accountant | London Area, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/branch-accountant/57624938 | Venn Group | Branch Accountant | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/assistant-management-accountant-renewable-energy/57624968 | Hays Specialist Recruitment Limited | Assistant Management Accountant *RENEWABLE ENERGY* | South West London, London | note: via Reed
 
 ## Processed
