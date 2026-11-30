@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T21:28:28.504Z",
+ "generated_at": "2026-11-30T22:26:34.336Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 362,
+   "matching": 361,
    "picks": [
     {
      "title": "Entry Level Commercial Finance Analyst",
@@ -91,7 +91,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 36,
+   "matching": 35,
    "picks": [
     {
      "title": "Equity Research Analyst (Graduate or 1 years' experience buy/sell side)",
@@ -123,7 +123,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 89,
+   "matching": 90,
    "picks": [
     {
      "title": "Investment Banking (M&A) Associate - Business Services",
@@ -187,7 +187,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 31,
+   "matching": 29,
    "picks": [
     {
      "title": "Investment Analyst - Real Estate",
@@ -1553,11 +1553,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 12
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-elevation-recruitment-group-4487467872": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
   },
   "https://www.reed.co.uk/jobs/treasury-analyst-edinburgh/57552369": {
    "id": "finance",
@@ -5259,11 +5254,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 18
   },
-  "https://www.reed.co.uk/jobs/property-accountant-fixed-term-contract/57601591": {
-   "id": "real_estate",
-   "cv": "Real Estate CV",
-   "score": 14
-  },
   "https://www.reed.co.uk/jobs/assistant-financial-accountant/57601738": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5283,11 +5273,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/m-a-advisor-at-vero-recruitment-4493769757": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 12
   },
   "https://www.linkedin.com/jobs/view/treasury-and-securitisation-reporting-partner-at-nottingham-building-society-4493630838": {
    "id": "finance",
@@ -6044,11 +6029,6 @@
    "cv": "Consulting CV",
    "score": 19
   },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-mac-recruit-group-ltd-4494150527": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 12
-  },
   "https://www.linkedin.com/jobs/view/client-treasury-accounts-assistant-at-trafalgar-house-pensions-administration-4494387455": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -6118,11 +6098,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 16
-  },
-  "https://www.linkedin.com/jobs/view/investment-analyst-at-intellipro-4494142849": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/treasury-transformation-analyst-at-tradeweb-4494141989": {
    "id": "finance",
@@ -9073,6 +9048,11 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 10
+  },
+  "https://www.linkedin.com/jobs/view/m-a-execution-associate-at-pearse-partners-4495997136": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 19
   }
  }
 }
