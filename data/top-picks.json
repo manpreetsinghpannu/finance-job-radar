@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T14:51:14.555Z",
+ "generated_at": "2026-11-30T15:27:19.548Z",
  "order": [
   "finance",
   "credit",
@@ -8882,6 +8882,16 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/quantitative-analyst-at-spectrum-it-recruitment-4495933705": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.reed.co.uk/jobs/management-accountant/57625113": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 10
   }
  }
 }

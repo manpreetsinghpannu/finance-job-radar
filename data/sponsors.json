@@ -4167,6 +4167,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Macildowie Recruitment and Retention": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Mackie Myers": {
    "licensed": false,
    "register_name": null,
@@ -6366,6 +6371,11 @@
    "licensed": true,
    "register_name": "Spectrum Brands (UK) Limited",
    "match": "exact"
+  },
+  "Spectrum IT Recruitment": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Spencer Clarke Group": {
    "licensed": false,

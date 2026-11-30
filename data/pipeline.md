@@ -2984,5 +2984,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/equity-financial-accountant-at-triple-point-4496350759 | Triple Point | Equity Financial Accountant | London Area, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/branch-accountant/57624938 | Venn Group | Branch Accountant | London | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/assistant-management-accountant-renewable-energy/57624968 | Hays Specialist Recruitment Limited | Assistant Management Accountant *RENEWABLE ENERGY* | South West London, London | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/quantitative-analyst-at-spectrum-it-recruitment-4495933705 | Spectrum IT Recruitment | Quantitative Analyst | City Of London, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57625113 | Macildowie Recruitment and Retention | Management Accountant | Northampton, Northamptonshire | note: via Reed
 
 ## Processed

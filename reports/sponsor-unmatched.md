@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1563 firms checked, 712 matched, 851 not found.
+Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1565 firms checked, 712 matched, 853 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (851)
+## Not found (853)
 
 - 01Health
 - 7IM
@@ -469,6 +469,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - MONTPELLIER RESOURCING ASSOCIATES LIMITED
 - MacGregor Black
 - Maceo Search Limited
+- Macildowie Recruitment and Retention
 - Mackie Myers
 - Macklin Care Homes Ltd
 - Macleod Accounting
@@ -704,6 +705,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - South West Water
 - Sowena Group
 - Spectacled Bear AI
+- Spectrum IT Recruitment
 - Spencer Clarke Group
 - Spinwell Global
 - St. Helens and Knowsley Teaching Hospitals NHS Trust
