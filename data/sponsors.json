@@ -4057,6 +4057,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Lutyens Advisory": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Lyons Recruitment": {
    "licensed": false,
    "register_name": null,
@@ -4245,6 +4250,11 @@
   "Man Group plc": {
    "licensed": true,
    "register_name": "MAN CORPORATION LIMITED",
+   "match": "exact"
+  },
+  "Manpower": {
+   "licensed": true,
+   "register_name": "Manpower UK Limited",
    "match": "exact"
   },
   "ManpowerGroup Talent Solutions": {
@@ -4915,6 +4925,11 @@
   "Nottingham Building Society": {
    "licensed": true,
    "register_name": "Nottingham Building Society",
+   "match": "exact"
+  },
+  "Nottingham City Council": {
+   "licensed": true,
+   "register_name": "Nottingham City Council",
    "match": "exact"
   },
   "Nottingham Trent University": {
@@ -7788,6 +7803,11 @@
    "match": "alias"
   },
   "abrdn": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "atomos wealth": {
    "licensed": false,
    "register_name": null,
    "match": "none"

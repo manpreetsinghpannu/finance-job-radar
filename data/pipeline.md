@@ -3025,5 +3025,12 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/assistant-portfolio-accountant-at-rendall-rittner-4496389028 | Rendall & Rittner | Assistant Portfolio Accountant | England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-alfa-ai-4494555694 | Alfa AI | Assistant Management Accountant | Birmingham, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/management-accountant/57626173 | BTG Recruitment | Management Accountant | Nottingham, Nottinghamshire | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-at-generator-4496506167 | Generator | FP&A Analyst | London, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-research-analyst-ig-corporates-at-fidelity-international-4496515050 | Fidelity International | Credit Research Analyst- IG Corporates | London, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-controller-at-lutyens-advisory-4496393718 | Lutyens Advisory | Financial Controller | London Area, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-financial-reporting-strategy-at-nottingham-city-council-4494564096 | Nottingham City Council | Accountant - Financial Reporting & Strategy | Nottinghamshire, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/junior-financial-planning-associate-at-atomos-wealth-4496370643 | atomos wealth | Junior Financial Planning Associate | City Of London, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-associate-industrial-consumer-at-baird-4496209465 | Baird | Investment Banking Associate - Industrial & Consumer | London, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/finance-analyst/57626426 | Manpower | Finance Analyst | Northampton, Northamptonshire | note: via Reed
 
 ## Processed
