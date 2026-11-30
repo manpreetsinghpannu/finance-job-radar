@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Mon 30 Nov, 08:25** (UK time) · **1686 open roles** at 1021 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Mon 30 Nov, 08:53** (UK time) · **1686 open roles** at 1021 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Mon 30 Nov, 08:12** · hourly scan · checked 201 boards · **1 new role**
+**Mon 30 Nov, 08:39** · hourly scan · checked 201 boards · **1 new role**
 
 ### Finance (FP&A) CV: 1
 
@@ -64,7 +64,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Monday 30 November
 
 <details>
-<summary><b>08:12</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+<summary><b>08:39</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
 
 #### Finance (FP&A) CV: 1
 
@@ -2887,23 +2887,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>08:29</b> · hourly scan · <b>2 new</b> → Finance 1 · Credit 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-11-23 | [FP&A Specialist, AI Expert (Remote, EMEA)](https://www.linkedin.com/jobs/view/fp-a-specialist-ai-expert-remote-emea-at-weekday-ai-yc-w21-4493618407) | Weekday AI | United Kingdom | ❔ |
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-11-23 | [Hedge Fund Ops Analyst - Credit](https://www.linkedin.com/jobs/view/hedge-fund-ops-analyst-credit-at-one-ten-associates-4479359310) | One Ten Associates | London Area, United Kingdom | ❔ |
-
-</details>
-
 ## All open roles by CV
 
 Everything matched so far, newest first within each CV: [Finance (1026)](#finance-fpa-cv-1026) · [Credit (181)](#credit-cv-181) · [Equity (68)](#equity-cv-68) · [Investment (171)](#investment-ib--pe-cv-171) · [Consulting (24)](#consulting-cv-24) · [Real Estate (24)](#real-estate-cv-24) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (145)](#other-fits-no-cv-closely-may-still-be-worth-a-look-145)
@@ -4641,12 +4624,12 @@ Everything matched so far, newest first within each CV: [Finance (1026)](#financ
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Mon 30 Nov, 08:22 | Financial Controller | eFinancialCareers |
-| Mon 30 Nov, 08:22 | Finance Analyst (Pensions) | Hays Specialist Recruitment Limited |
-| Mon 30 Nov, 08:22 | Liquidity Analyst 18-month fixed-term contract - Treasury - Global Financial Services PLC - £40,000 - £50,000 Bonus Benefits - City/London with hybrid working | eFinancialCareers |
-| Mon 30 Nov, 08:22 | Quantitative Researcher Systematic Equities Hedge Fund | eFinancialCareers |
-| Mon 30 Nov, 08:22 | Credit Modeller II Based in Mauritius - The Mauritius Commercial Bank Limited | eFinancialCareers |
-| Mon 30 Nov, 08:15 | Private Equity Associate (Mid-Market) | Pearse Partners |
+| Mon 30 Nov, 08:50 | Financial Controller | eFinancialCareers |
+| Mon 30 Nov, 08:50 | Finance Analyst (Pensions) | Hays Specialist Recruitment Limited |
+| Mon 30 Nov, 08:50 | Liquidity Analyst 18-month fixed-term contract - Treasury - Global Financial Services PLC - £40,000 - £50,000 Bonus Benefits - City/London with hybrid working | eFinancialCareers |
+| Mon 30 Nov, 08:50 | Quantitative Researcher Systematic Equities Hedge Fund | eFinancialCareers |
+| Mon 30 Nov, 08:49 | Credit Modeller II Based in Mauritius - The Mauritius Commercial Bank Limited | eFinancialCareers |
+| Mon 30 Nov, 08:42 | Private Equity Associate (Mid-Market) | Pearse Partners |
 | Mon 30 Nov, 07:25 | Investment Associate - Public Sector Resourcing | eFinancialCareers |
 | Mon 30 Nov, 07:24 | Interim Finance Analyst | eFinancialCareers |
 | Mon 30 Nov, 07:24 | Portfolio Management Operations Associate - Meredith Brown Associates | eFinancialCareers |
