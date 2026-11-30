@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T16:29:24.378Z",
+ "generated_at": "2026-11-30T17:27:54.649Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 356,
+   "matching": 358,
    "picks": [
     {
      "title": "Entry Level Commercial Finance Analyst",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 90,
+   "matching": 91,
    "picks": [
     {
      "title": "Wholesale Credit Risk - London - 2027 ReEntry Program",
@@ -73,15 +73,16 @@
      "sponsor": true
     },
     {
-     "title": "Customer Master Data and Credit Risk Analyst",
-     "company": "Safran",
-     "location": "West Midlands, England, United Kingdom",
-     "posted": "2026-11-23",
-     "url": "https://www.linkedin.com/jobs/view/customer-master-data-and-credit-risk-analyst-at-safran-4493739611",
-     "score": 23,
+     "title": "Credit/Market/Liquidity Risk Analyst - Consulting",
+     "company": "Robert Walters",
+     "location": "London, England, United Kingdom",
+     "posted": "2026-11-30",
+     "url": "https://www.linkedin.com/jobs/view/credit-market-liquidity-risk-analyst-consulting-at-robert-walters-4495985633",
+     "score": 24,
      "why": [
-      "Credit Risk",
-      "Risk Analyst"
+      "Credit",
+      "Risk Analyst",
+      "Liquidity Risk"
      ],
      "sponsor": true
     }
@@ -155,7 +156,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 26,
+   "matching": 27,
    "picks": [
     {
      "title": "Strategy Analyst Graduate",
@@ -1257,11 +1258,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.s1jobs.com/job/finance-business-partner-865790-127720799": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 13
   },
   "https://www.linkedin.com/jobs/view/finance-analyst-at-eaton-4487144504": {
    "id": "finance",
@@ -3566,11 +3562,6 @@
   "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/London-United-Kingdom/Securities-Lending-Trader--Specialist_183958-2": {
    "id": "credit",
    "cv": "Credit CV",
-   "score": 8
-  },
-  "https://jobs.ashbyhq.com/smarkets/a6739603-2085-4059-b3e9-f828db2e9a64": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
    "score": 8
   },
   "https://www.linkedin.com/jobs/view/finance-analyst-at-phmg-4491615747": {
@@ -8962,6 +8953,71 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/assistant-management-accountant-at-b-braun-group-4495974754": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 21
+  },
+  "https://www.linkedin.com/jobs/view/investment-grade-credit-analyst-european-global-corporates-at-berkeley-croft-4496371426": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/credit-market-liquidity-risk-analyst-consulting-at-robert-walters-4495985633": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 24
+  },
+  "https://www.linkedin.com/jobs/view/management-accountant-at-zigup-4494551486": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/management-accountant-at-emj-4495981713": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/graduate-accountant-at-citygrad-4496362084": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 13
+  },
+  "https://www.linkedin.com/jobs/view/financial-accountant-at-investigo-4496368648": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/junior-stock-accountant-victoria-s-secret-at-next-wholly-owned-brands-4496370667": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 13
+  },
+  "https://www.reed.co.uk/jobs/mandarin-speaking-finance-analyst-financial-reporting-accounting/57625879": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 22
+  },
+  "https://www.reed.co.uk/jobs/assistant-accountant/57625751": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.reed.co.uk/jobs/assistant-management-accountant/57625731": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 17
+  },
+  "https://www.reed.co.uk/jobs/assistant-accountant/57625754": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 9
+  },
+  "https://www.reed.co.uk/jobs/assistant-management-accountant/57625625": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
   }
  }
 }

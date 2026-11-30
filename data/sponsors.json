@@ -777,6 +777,11 @@
    "register_name": "B. Braun Medical UK Ltd",
    "match": "prefix"
   },
+  "B. Braun Medical Limited": {
+   "licensed": true,
+   "register_name": "B. Braun Medical UK Ltd",
+   "match": "exact"
+  },
   "BAE Systems": {
    "licensed": true,
    "register_name": "BAE Systems Plc",
@@ -996,6 +1001,11 @@
    "licensed": true,
    "register_name": "Joh. Berenberg, Gossler & Co. KG, London Branch",
    "match": "alias"
+  },
+  "Berkeley Croft": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Berkeley Research Group": {
    "licensed": true,
@@ -2128,6 +2138,11 @@
    "match": "none"
   },
   "EFG Private Banking": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "EMJ": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -7716,6 +7731,11 @@
    "licensed": true,
    "register_name": "Yorkshire Building Society",
    "match": "exact"
+  },
+  "ZIGUP": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Zachary Daniels": {
    "licensed": false,

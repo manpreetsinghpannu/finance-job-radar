@@ -3002,5 +3002,18 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/accountant-xero-127819426 | Connect Appointments | Accountant Xero | Fife, Scotland | posted: 2026-11-30 | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/financial-controller-127819420 | Connect Appointments | Financial Controller | Scotland | posted: 2026-11-30 | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/assistant-accountant-127819414 | Connect Appointments | Assistant Accountant | Scotland | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-b-braun-group-4495974754 | B. Braun Group | Assistant Management Accountant | Sheffield, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-grade-credit-analyst-european-global-corporates-at-berkeley-croft-4496371426 | Berkeley Croft | Investment Grade Credit Analyst - European/Global Corporates | London Area, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-market-liquidity-risk-analyst-consulting-at-robert-walters-4495985633 | Robert Walters | Credit/Market/Liquidity Risk Analyst - Consulting | London, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-zigup-4494551486 | ZIGUP | Management Accountant | Darlington, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-emj-4495981713 | EMJ | Management Accountant | London, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-accountant-at-citygrad-4496362084 | CityGrad | Graduate Accountant | London Area, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-investigo-4496368648 | Investigo | Financial Accountant | London Area, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/junior-stock-accountant-victoria-s-secret-at-next-wholly-owned-brands-4496370667 | NEXT Wholly Owned Brands | Junior Stock Accountant (Victoria's Secret) | London, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/mandarin-speaking-finance-analyst-financial-reporting-accounting/57625879 | People First | Mandarin speaking Finance Analyst (Financial Reporting & Accounting) | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/assistant-accountant/57625751 | RG Consultancy Ltd | Assistant Accountant | Halifax, West Yorkshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/assistant-management-accountant/57625731 | B. Braun Medical Limited | Assistant Management Accountant | Sheffield, South Yorkshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/assistant-accountant/57625754 | No1 Legal and Professional | Assistant Accountant | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/assistant-management-accountant/57625625 | Mitchell Adam | Assistant Management Accountant | Birmingham, West Midlands (County) | note: via Reed
 
 ## Processed
