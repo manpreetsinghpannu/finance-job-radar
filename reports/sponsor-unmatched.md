@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1627 firms checked, 734 matched, 893 not found.
+Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1635 firms checked, 739 matched, 896 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (893)
+## Not found (896)
 
 - 01Health
 - 7IM
@@ -234,6 +234,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Cpl Life Sciences
 - CreditFlow
 - Cross Path
+- CrossTalent
 - Crossing Hurdles
 - Culina
 - Cumberland Farms UK
@@ -253,6 +254,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Diocese of Lincoln
 - Distinct Recruitment
 - DiverseJobsMatter
+- Doherty & Lafferty Ltd
 - Dojo
 - Doncaster Racecourse and Exhibition Centre
 - Dot Partners
@@ -641,6 +643,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Prospect Us
 - Public Sector Resourcing
 - Public Sector Resourcing CWS
+- Publicis Groupe UK
 - Puma Capital Group
 - Punch Pubs & Co
 - Pure Resourcing Solutions
@@ -900,7 +903,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - via ScotJobsNet
 - Şişecam
 
-## Matched automatically by close name; worth a glance (102)
+## Matched automatically by close name; worth a glance (103)
 
 - 3S Money → 3S Money Club Limited (prefix)
 - AVEVA → AVEVA Solutions Ltd (prefix)
@@ -934,6 +937,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Finalto → Finalto Financial Services Ltd (prefix)
 - Form3 → Form3 Technology Limited (prefix)
 - Global Payment Holding Company → Global Payments UK Ltd (similar (0.96))
+- Great British Energy → Great British Energy - Nuclear (prefix)
 - Griffin → Griffin Bank Ltd (prefix)
 - Ground Control → Ground Control Studios (prefix)
 - Guinness → Guinness Asset Management (prefix)

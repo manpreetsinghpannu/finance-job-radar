@@ -257,6 +257,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Affinia": {
+   "licensed": true,
+   "register_name": "Affinia Limited",
+   "match": "exact"
+  },
   "Aggreko": {
    "licensed": true,
    "register_name": "Aggreko UK Limited",
@@ -2007,6 +2012,11 @@
    "register_name": null,
    "match": "none"
   },
+  "CrossTalent": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Crossing Hurdles": {
    "licensed": false,
    "register_name": null,
@@ -2182,6 +2192,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Doherty & Lafferty Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Dojo": {
    "licensed": false,
    "register_name": null,
@@ -2241,6 +2256,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "END.": {
+   "licensed": true,
+   "register_name": "Ashworth and Parker Limited (Trading as END.)",
+   "match": "trading name"
   },
   "EQT": {
    "licensed": true,
@@ -2917,6 +2937,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Great British Energy": {
+   "licensed": true,
+   "register_name": "Great British Energy - Nuclear",
+   "match": "prefix"
+  },
   "Great Places Housing Association": {
    "licensed": false,
    "register_name": null,
@@ -3536,6 +3561,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Inspiring Vet Care": {
+   "licensed": true,
+   "register_name": "Inspiring Vet Care Ltd",
+   "match": "exact"
   },
   "Integra Talent Group": {
    "licensed": false,
@@ -5747,6 +5777,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Publicis Groupe UK": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Puma Capital Group": {
    "licensed": false,
    "register_name": null,
@@ -6728,6 +6763,11 @@
    "match": "none"
   },
   "Stellantis &You": {
+   "licensed": true,
+   "register_name": "Stellantis &You UK Limited",
+   "match": "exact"
+  },
+  "Stellantis &You UK": {
    "licensed": true,
    "register_name": "Stellantis &You UK Limited",
    "match": "exact"

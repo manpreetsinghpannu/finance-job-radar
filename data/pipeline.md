@@ -3130,4 +3130,23 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/finance-analyst/57631703 | Stellantis &You | Finance Analyst | London | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/treasury-assistant/57630861 | Huntress | Treasury Assistant | London | note: via Reed
 
+- [ ] https://lbg.wd3.myworkdayjobs.com/lbg_careers/job/Cardiff/Financial-Risk-Analyst_166927-1 | Lloyds Banking Group | Financial Risk Analyst | 6 Locations | posted: 2026-12-01
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210812813 | JPMorgan Chase | EMEA Equity Flow Derivatives Product Control – Associate | LONDON, LONDON, United Kingdom | posted: 2026-12-01
+- [ ] https://jobs.royallondon.com/job/Cost-Accountant/15136-en_GB | Royal London | Cost Accountant | Alderley Edge, United Kingdom | posted: 2026-12-01
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-stellantis-you-uk-4494867602 | Stellantis &You UK | Financial Analyst | London Area, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-analyst-at-crosstalent-4496778495 | CrossTalent | Credit Analyst | United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/business-risk-analyst-operational-at-great-british-energy-4494869774 | Great British Energy | Business Risk Analyst (Operational) | Aberdeen, Scotland, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/media-communications-investment-banking-analyst-ldn-global-advisory-at-rothschild-co-4496771720 | Rothschild & Co | Media & Communications Investment Banking, Analyst, LDN, Global Advisory | London Area, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/economist-asset-management-firm-at-mason-blake-4496634420 | Mason Blake | Economist - Asset Management Firm | London Area, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-controller-%E2%80%93-enhanced-debt-loan-asset-management-at-bnp-paribas-4496767576 | BNP Paribas | Financial Controller – Enhanced Debt (Loan Asset Management) | London, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-integrations-%E2%80%93-global-business-services-fixed-term-contract-at-inspiring-vet-care-4496780077 | Inspiring Vet Care | Management Accountant, Integrations – Global Business Services - Fixed Term Contract | Bristol, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-publicis-groupe-uk-4487930306 | Publicis Groupe UK | Management Accountant | London, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-end-4494858991 | END. | Management Accountant | Washington, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/cost-accountant-at-targetjobs-uk-4496622422 | targetjobs UK | Cost Accountant | Derby, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-bookkeeper-at-affinia-4496773315 | Affinia | Accountant / Bookkeeper | Cambridge, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-estates-valuation-surveyor-at-leicester-city-council-4496617722 | Leicester City Council | Assistant Estates Valuation Surveyor | Leicester, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/assistant-finance-business-partner/57632264 | Elevation Recruitment Group | Assistant Finance Business Partner | Sheffield, South Yorkshire | note: via Reed
+- [ ] https://www.s1jobs.com/job/financial-planning-support-assistant-127821371 | Office Angels Limited | Financial Planning Support Assistant | North Ayrshire, Scotland | posted: 2026-12-01 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/assistant-quantity-surveyor-127821578 | Doherty & Lafferty Ltd | Assistant Quantity Surveyor | West Dunbartonshire, Scotland | posted: 2026-12-01 | note: via S1Jobs
+
 ## Processed
