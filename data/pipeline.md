@@ -3080,5 +3080,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/assistant-theatre-accountant/57628714 | VisionFR Ltd | Assistant Theatre Accountant | London | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/qualified-management-accountant-top-50-firm/57628588 | Atomic Practice Recruitment | Qualified Management Accountant - Top 50 Firm | London | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/qualified-accountant/57628658 | Sheridan Maine | Qualified Accountant | London | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-lagard%C3%A8re-travel-retail-4494840332 | Lagardère Travel Retail | Commercial Finance Analyst | London Area, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/research-analyst-at-vwa-ltd-4475814583 | VWA Ltd | Research Analyst | London Area, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-controller-%E2%80%93-enhanced-debt-loan-asset-management-at-bnp-paribas-asset-management-4496711930 | BNP Paribas Asset Management | Financial Controller – Enhanced Debt (Loan Asset Management) | London, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-graduate-at-jd-sports-fashion-4496708924 | JD Sports Fashion | Finance Graduate | Bury, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/surveyor-valuation-at-avison-young-%E2%94%82-uk-4436590941 | Avison Young │ UK | Surveyor - Valuation | Glasgow, Scotland, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/assistant-financial-accountant/57629492 | Wade Macdonald | Assistant Financial Accountant | Woking, Surrey | note: via Reed
 
 ## Processed

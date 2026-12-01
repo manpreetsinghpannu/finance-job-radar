@@ -737,6 +737,11 @@
    "register_name": "Autotrader Limited",
    "match": "exact"
   },
+  "Avison Young │ UK": {
+   "licensed": true,
+   "register_name": "Avison Young (UK) Limited",
+   "match": "exact"
+  },
   "Aviva": {
    "licensed": true,
    "register_name": "Aviva plc",
@@ -3547,6 +3552,11 @@
    "register_name": "JAC Recruitment (UK) Limited",
    "match": "exact"
   },
+  "JD Sports Fashion": {
+   "licensed": true,
+   "register_name": "J D Sports Fashion PLC",
+   "match": "exact"
+  },
   "JD.COM": {
    "licensed": true,
    "register_name": "JD.COM International UK Ltd",
@@ -3846,6 +3856,11 @@
    "licensed": true,
    "register_name": "Lacoste UK Limited",
    "match": "exact"
+  },
+  "Lagardère Travel Retail": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Laing O'Rourke": {
    "licensed": true,
