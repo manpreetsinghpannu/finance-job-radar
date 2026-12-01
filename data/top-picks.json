@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T10:24:18.152Z",
+ "generated_at": "2026-12-01T11:23:37.512Z",
  "order": [
   "finance",
   "credit",
@@ -91,7 +91,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 33,
+   "matching": 35,
    "picks": [
     {
      "title": "Equity Research Analyst (Graduate or 1 years' experience buy/sell side)",
@@ -107,14 +107,14 @@
      "sponsor": true
     },
     {
-     "title": "EMEA Equity Research – Oil & Gas: Oil Services and Exploration & Production Sector – Analyst or Associate",
-     "company": "JPMorgan Chase",
-     "location": "LONDON, LONDON, United Kingdom",
-     "posted": "2026-11-30",
-     "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210811909",
+     "title": "Economic Research Analyst",
+     "company": "MRA Search",
+     "location": "London Area, United Kingdom",
+     "posted": "2026-12-01",
+     "url": "https://www.linkedin.com/jobs/view/economic-research-analyst-at-mra-search-4494823883",
      "score": 22,
      "why": [
-      "Equity Research"
+      "Research Analyst"
      ],
      "sponsor": true
     }
@@ -156,7 +156,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 28,
+   "matching": 29,
    "picks": [
     {
      "title": "Strategy Analyst Graduate",
@@ -187,7 +187,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 28,
+   "matching": 29,
    "picks": [
     {
      "title": "Investment Analyst - Real Estate",
@@ -219,7 +219,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 21,
+   "matching": 20,
    "picks": [
     {
      "title": "Investment Operations Analyst",
@@ -2839,11 +2839,6 @@
    "cv": "Credit CV",
    "score": 15
   },
-  "https://www.linkedin.com/jobs/view/investment-operations-associate-%E2%80%93-model-portfolio-service-mps-at-cameron-kennedy-4480650397": {
-   "id": "fund",
-   "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 15
-  },
   "https://www.reed.co.uk/jobs/management-accountant/57581424": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -4948,11 +4943,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
-  },
-  "https://www.linkedin.com/jobs/view/fund-accountant-i-iii-at-the-global-institute-for-health-and-human-rights-4493603355": {
-   "id": "fund",
-   "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 12
   },
   "https://www.linkedin.com/jobs/view/credit-hire-technical-specialist-at-keoghs-4442828346": {
    "id": "credit",
@@ -9043,6 +9033,51 @@
    "id": "real_estate",
    "cv": "Real Estate CV",
    "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/graduate-finance-analyst-at-ncr-atleos-4496292344": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/investment-analyst-at-lgps-central-4474286072": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/economic-research-analyst-at-mra-search-4494823883": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 22
+  },
+  "https://www.linkedin.com/jobs/view/commercial-finance-associate-at-artscapy-4496598856": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 20
+  },
+  "https://www.reed.co.uk/jobs/finance-analyst/57628701": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 15
+  },
+  "https://www.reed.co.uk/jobs/management-accountant/57628651": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 10
+  },
+  "https://www.reed.co.uk/jobs/assistant-theatre-accountant/57628714": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 9
+  },
+  "https://www.reed.co.uk/jobs/qualified-management-accountant-top-50-firm/57628588": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 11
+  },
+  "https://www.reed.co.uk/jobs/qualified-accountant/57628658": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 5
   }
  }
 }

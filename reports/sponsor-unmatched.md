@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1596 firms checked, 720 matched, 876 not found.
+Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1602 firms checked, 721 matched, 881 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (876)
+## Not found (881)
 
 - 01Health
 - 7IM
@@ -76,6 +76,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Arlington Resource Management
 - Armstrong Watson
 - Artemis Human Capital
+- Artscapy
 - Arup
 - Ascent Recruitment Limited
 - Ashbury
@@ -87,6 +88,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Atkinson Moss
 - Atlassian Williams F1 Team
 - Atom Bank
+- Atomic Practice Recruitment
 - Augean
 - Auricoe
 - Avove Utilities
@@ -246,6 +248,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Distinct Recruitment
 - Dojo
 - Doncaster Racecourse and Exhibition Centre
+- Dot Partners
 - Dove & Hawk
 - Driver and Vehicle Standards Agency
 - Dŵr Cymru Welsh Water
@@ -546,6 +549,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Motorway
 - Murphy
 - NC Associates
+- NCR Atleos
 - NEXT Wholly Owned Brands
 - NFU
 - Natixis Corporate & Investment Banking
@@ -827,6 +831,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - VervLife
 - Viatris
 - VisionFR Limited
+- VisionFR Ltd
 - Vistry Group
 - Vistry Group PLC
 - Vistry Homes Ltd

@@ -3071,5 +3071,14 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-planning-analyst-at-venture-recruitment-partners-4496599848 | Venture Recruitment Partners | Financial Planning Analyst | Fareham, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/qualified-accountant/57628358 | Trial Balance Consulting | Qualified Accountant | Exeter, Devon | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/property-valuation-consultant/57628070 | Appcast Enterprise | Property Valuation Consultant | London | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/graduate-finance-analyst-at-ncr-atleos-4496292344 | NCR Atleos | Graduate Finance Analyst | Dundee, Scotland, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-analyst-at-lgps-central-4474286072 | LGPS Central | Investment Analyst | Wolverhampton, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/economic-research-analyst-at-mra-search-4494823883 | MRA Search | Economic Research Analyst | London Area, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-finance-associate-at-artscapy-4496598856 | Artscapy | Commercial Finance Associate | London Area, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/finance-analyst/57628701 | Spencer Clarke Group | Finance Analyst | North London, London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57628651 | Dot Partners | Management Accountant | Preston, Lancashire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/assistant-theatre-accountant/57628714 | VisionFR Ltd | Assistant Theatre Accountant | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/qualified-management-accountant-top-50-firm/57628588 | Atomic Practice Recruitment | Qualified Management Accountant - Top 50 Firm | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/qualified-accountant/57628658 | Sheridan Maine | Qualified Accountant | London | note: via Reed
 
 ## Processed

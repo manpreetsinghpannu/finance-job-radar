@@ -607,6 +607,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Artscapy": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Arup": {
    "licensed": false,
    "register_name": null,
@@ -683,6 +688,11 @@
    "match": "none"
   },
   "Atom Bank": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Atomic Practice Recruitment": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -2128,6 +2138,11 @@
    "match": "none"
   },
   "Doncaster Racecourse and Exhibition Centre": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Dot Partners": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -4242,6 +4257,11 @@
    "register_name": null,
    "match": "none"
   },
+  "MRA Search": {
+   "licensed": true,
+   "register_name": "MRA Search Limited",
+   "match": "exact"
+  },
   "MS Amlin": {
    "licensed": true,
    "register_name": "MS Amlin Corporate Services Limited",
@@ -4803,6 +4823,11 @@
    "match": "exact"
   },
   "NC Associates": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "NCR Atleos": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -7508,6 +7533,11 @@
    "match": "alias"
   },
   "VisionFR Limited": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "VisionFR Ltd": {
    "licensed": false,
    "register_name": null,
    "match": "none"
