@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T05:50:21.913Z",
+ "generated_at": "2026-12-01T06:25:18.394Z",
  "order": [
   "finance",
   "credit",
@@ -7774,11 +7774,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 6
   },
-  "https://www.linkedin.com/jobs/view/assistant-management-accountant-%E2%80%93-consumer-brands-at-growth-drivers-4495851827": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 16
-  },
   "https://www.linkedin.com/jobs/view/group-accountant-at-investigo-4495845086": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -9063,6 +9058,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
+  },
+  "https://www.reed.co.uk/jobs/financial-accountant/57627277": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 4
   }
  }
 }

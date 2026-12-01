@@ -3063,5 +3063,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://scotjobsnet.co.uk/job/construction-accountant/ | via ScotJobsNet | Construction Accountant | Lanarkshire, Scotland | posted: 2026-12-01 | note: via ScotJobsNet
 - [ ] https://www.linkedin.com/jobs/view/capula-analyst-programme-at-capula-investment-management-llp-4494807742 | Capula Investment Management LLP | Capula Analyst Programme | London, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/finance-analyst/57627025 | Appcastenterprise | Finance Analyst | Northampton, Northamptonshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/financial-accountant/57627277 | Michael Page Scotland | Financial Accountant | Glasgow, Lanarkshire | note: via Reed
 
 ## Processed
