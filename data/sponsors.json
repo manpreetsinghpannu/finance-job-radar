@@ -1497,6 +1497,11 @@
    "register_name": "Capital Com (UK) Limited T/A Capital.Com",
    "match": "trading name"
   },
+  "Capula Investment Management LLP": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Caravel": {
    "licensed": false,
    "register_name": null,

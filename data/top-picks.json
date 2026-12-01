@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T03:25:15.087Z",
+ "generated_at": "2026-12-01T04:26:04.436Z",
  "order": [
   "finance",
   "credit",
@@ -4078,11 +4078,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 5
-  },
-  "https://www.linkedin.com/jobs/view/investment-banking-associate-at-hireiq-4492792946": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 12
   },
   "https://www.linkedin.com/jobs/view/fund-accountant-at-gen-ii-fund-services-4418775609": {
    "id": "fund",
@@ -9058,6 +9053,16 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/capula-analyst-programme-at-capula-investment-management-llp-4494807742": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.reed.co.uk/jobs/finance-analyst/57627025": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
   }
  }
 }
