@@ -3164,4 +3164,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-ascent-recruitment-limited-4497052878 | Ascent Recruitment Limited | Commercial Finance Analyst | Manchester, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/management-accountant/57632883 | SNG (Sovereign Network Group) | Management Accountant | Basingstoke, Hampshire | note: via Reed
 
+- [ ] https://aztecgroup.wd103.myworkdayjobs.com/external/job/Southampton/Finance-Business-Partner---6-month-FTC_R1211 | Aztec Group | Finance Business Partner - 6 month FTC | 3 Locations | posted: 2026-12-01
+
 ## Processed

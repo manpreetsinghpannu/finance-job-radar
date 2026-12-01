@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Tue 1 Dec, 20:23** (UK time) · **1814 open roles** at 1088 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Tue 1 Dec, 21:25** (UK time) · **1812 open roles** at 1086 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,14 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Tue 1 Dec, 20:12** · hourly scan · checked 201 boards · **2 new roles**
+**Tue 1 Dec, 21:15** · hourly scan · checked 201 boards · **0 new roles**
 
-### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-01 | [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-ascent-recruitment-limited-4497052878) | Ascent Recruitment Limited | Manchester, England, United Kingdom | ❔ |
-| — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57632883) | SNG | Basingstoke, Hampshire | ❔ |
+Nothing new this time. The last scan that found something was **Tue 1 Dec, 20:12** (2: Finance 2); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -63,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Tuesday 1 December
+
+<sub>Nothing new at: 21:15</sub>
 
 <details>
 <summary><b>20:12</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
@@ -766,15 +763,14 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <details>
-<summary><b>13:17</b> · hourly scan · <b>8 new</b> → Finance 6 · Real Estate 1 · Other 1</summary>
+<summary><b>13:17</b> · hourly scan · <b>7 new</b> → Finance 5 · Real Estate 1 · Other 1</summary>
 
-#### Finance (FP&A) CV: 6
+#### Finance (FP&A) CV: 5
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-11-30 | [Junior Stock Accountant](https://ekeq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/78439) | Next | London, London, United Kingdom | ✅ |
 | 2026-11-30 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-eunetworks-4490873861) | euNetworks | London Area, United Kingdom | ❔ |
-| 2026-11-30 | [Finance Business Partner - Retail](https://www.linkedin.com/jobs/view/finance-business-partner-retail-at-new-avenues-4496337578) | New Avenues | Croydon, England, United Kingdom | ❔ |
 | 2026-11-30 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-ascent-recruitment-limited-4496352296) | Ascent Recruitment Limited | Stockport, England, United Kingdom | ❔ |
 | 2026-11-30 | [Interim FP&A Specialist](https://www.linkedin.com/jobs/view/interim-fp-a-specialist-at-dartmouth-partners-4495950587) | Dartmouth Partners | London Area, United Kingdom | ✅ |
 | 2026-11-30 | [Interim Group Financial Controller](https://www.s1jobs.com/job/interim-group-financial-controller-127819373) | Rutherford Cross | Glasgow Area, Scotland | ❔ |
@@ -791,7 +787,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 |---|---|---|---|---|
 | 2026-11-30 | [Quantity Surveyor](https://www.s1jobs.com/job/quantity-surveyor-127819367) | Blue Arrow Ltd. Edinburgh | West Lothian, Scotland | ❔ |
 
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
+<sub>2 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -2805,32 +2801,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>21:14</b> · hourly scan · <b>4 new</b> → Finance 3 · Credit 1</summary>
-
-#### Finance (FP&A) CV: 3
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-11-24 | [Assistant Finance Business Partner - Denton](https://www.linkedin.com/jobs/view/assistant-finance-business-partner-denton-at-partou-childcare-4494199785) | Partou Childcare | Denton, England, United Kingdom | ❔ |
-| 2026-11-24 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-the-university-of-edinburgh-4493045343) | The University of Edinburgh | Edinburgh, Scotland, United Kingdom | ✅ |
-| 2026-11-24 | [Finance Business Partner - Supply Chain](https://www.linkedin.com/jobs/view/finance-business-partner-supply-chain-at-neal-s-yard-remedies-4493039372) | Neal's Yard Remedies | Gillingham, England, United Kingdom | ❔ |
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-11-24 | [Credit Management Adviser](https://skipton.wd3.myworkdayjobs.com/careers-skipton/job/Skipton-England/Credit-Management-Adviser_JR4395) | Skipton Building Society | Skipton, England | ✅ |
-
-<sub>11 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1129)](#finance-fpa-cv-1129) · [Credit (181)](#credit-cv-181) · [Equity (74)](#equity-cv-74) · [Investment (175)](#investment-ib--pe-cv-175) · [Consulting (26)](#consulting-cv-26) · [Real Estate (30)](#real-estate-cv-30) · [Fund (45)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-45) · [Other (154)](#other-fits-no-cv-closely-may-still-be-worth-a-look-154)
+Everything matched so far, newest first within each CV: [Finance (1127)](#finance-fpa-cv-1127) · [Credit (181)](#credit-cv-181) · [Equity (74)](#equity-cv-74) · [Investment (175)](#investment-ib--pe-cv-175) · [Consulting (26)](#consulting-cv-26) · [Real Estate (30)](#real-estate-cv-30) · [Fund (45)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-45) · [Other (154)](#other-fits-no-cv-closely-may-still-be-worth-a-look-154)
 
-### Finance (FP&A) CV: 1129
+### Finance (FP&A) CV: 1127
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2940,7 +2915,6 @@ Everything matched so far, newest first within each CV: [Finance (1129)](#financ
 | 2026-11-30 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-debenhams-group-4495931319) | Debenhams Group | Manchester, England, United Kingdom | ❔ |
 | 2026-11-30 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-austin-matley-4496334469) | AUSTIN MATLEY | Portsmouth, England, United Kingdom | ❔ |
 | 2026-11-30 | [Management Accountant (Productions)](https://www.linkedin.com/jobs/view/management-accountant-productions-at-ivy-rock-partners-4496336474) | Ivy Rock Partners | Surrey, England, United Kingdom | ❔ |
-| 2026-11-30 | [Finance Business Partner - Retail](https://www.linkedin.com/jobs/view/finance-business-partner-retail-at-new-avenues-4496337578) | New Avenues | Croydon, England, United Kingdom | ❔ |
 | 2026-11-30 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-ascent-recruitment-limited-4496352296) | Ascent Recruitment Limited | Stockport, England, United Kingdom | ❔ |
 | 2026-11-30 | [Finance Business Partner - UK (m/f/d)](https://www.linkedin.com/jobs/view/finance-business-partner-uk-m-f-d-at-numa-4496351612) | Numa | United Kingdom | ❔ |
 | 2026-11-30 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-mecc-alte-uk-limited-4496349640) | MECC ALTE (UK) LIMITED | Oakham, England, United Kingdom | ❔ |
@@ -3476,7 +3450,6 @@ Everything matched so far, newest first within each CV: [Finance (1129)](#financ
 | 2026-11-20 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-rspb-4491914120) | RSPB | United Kingdom | ❔ |
 | — | [Finance Analyst](https://www.reed.co.uk/jobs/finance-analyst/57597959) | Cobb & Jones Recruitment Limited | Gillingham, Kent, Kent | ❔ |
 | 2026-11-20 | [EMEA FP&A Analyst](https://www.linkedin.com/jobs/view/emea-fp-a-analyst-at-f5-4477408814) | F5 | Addlestone, England, United Kingdom | ❔ |
-| 2026-11-20 | [Assistant Management Accountant](https://www.linkedin.com/jobs/view/assistant-management-accountant-at-roberts-bakery-1887-4492806751) | Roberts Bakery 1887 | Rudheath, England, United Kingdom | ❔ |
 | 2026-11-20 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-isembard-4483052859) | Isembard | London, England, United Kingdom | ✅ |
 | 2026-11-20 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-stanton-house-4492829499) | Stanton House | London Area, United Kingdom | ✅ |
 | — | [Management Accountant - Partially Qualified](https://www.reed.co.uk/jobs/management-accountant-partially-qualified/57583258) | Robert Half | Royston, Hertfordshire | ✅ |
@@ -4687,10 +4660,12 @@ Everything matched so far, newest first within each CV: [Finance (1129)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>396 roles taken off the list because the firm closed the posting</summary>
+<summary>393 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Tue 1 Dec, 21:18 | Finance Business Partner - Retail | New Avenues |
+| Tue 1 Dec, 21:16 | Assistant Management Accountant | Roberts Bakery 1887 |
 | Tue 1 Dec, 20:18 | Credit Adminstrator | Booker |
 | Tue 1 Dec, 20:14 | Investment Banking Associate | Everet Marsh |
 | Tue 1 Dec, 20:14 | Risk Analyst | Brit Insurance |
@@ -5082,10 +5057,5 @@ Everything matched so far, newest first within each CV: [Finance (1129)](#financ
 | Tue 24 Nov, 23:21 | Accountancy and Finance Graduate | targetjobs UK |
 | Tue 24 Nov, 22:14 | Assistant Accountant | CMC Consulting Ltd |
 | Tue 24 Nov, 22:13 | Transfer Pricing Analyst | Robert Half |
-| Tue 24 Nov, 21:20 | Management Accountant | EA First |
-| Tue 24 Nov, 21:18 | Equity Research Analyst, European Leisure Companies | Greenwich Partners |
-| Tue 24 Nov, 21:17 | Fund Accountant | Hays |
-| Tue 24 Nov, 21:16 | Accountant | Hays |
-| Tue 24 Nov, 21:16 | Wholesale Credit Risk Reporting - Analyst | JPMorganChase |
 
 </details>

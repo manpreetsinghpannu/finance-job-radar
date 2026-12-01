@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T20:23:36.461Z",
+ "generated_at": "2026-12-01T21:25:19.638Z",
  "order": [
   "finance",
   "credit",
@@ -4274,11 +4274,6 @@
    "cv": "Credit CV",
    "score": 9
   },
-  "https://www.linkedin.com/jobs/view/assistant-management-accountant-at-roberts-bakery-1887-4492806751": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
   "https://www.linkedin.com/jobs/view/management-accountant-at-vertu-motors-plc-4492819352": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -8328,11 +8323,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 16
-  },
-  "https://www.linkedin.com/jobs/view/finance-business-partner-retail-at-new-avenues-4496337578": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/management-accountant-at-ascent-recruitment-limited-4496352296": {
    "id": "finance",
