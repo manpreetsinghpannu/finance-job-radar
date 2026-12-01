@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1614 firms checked, 725 matched, 889 not found.
+Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1621 firms checked, 729 matched, 892 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (889)
+## Not found (892)
 
 - 01Health
 - 7IM
@@ -12,6 +12,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - AAA Global
 - ACCA Careers
 - ACL Partners
+- ACS Recruitment Solutions Ltd
 - AD Finance
 - ADAPRO TALENT PARTNERS LTD
 - ADM
@@ -34,6 +35,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Addington Ball
 - Addington Ball Recruitment Ltd
 - Adele Carr Recruitment Limited
+- Adhesion
 - Adyen
 - Agility
 - Agratas – A Tata Enterprise
@@ -230,6 +232,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Corpay
 - Corriculo Ltd
 - Cpl Life Sciences
+- CreditFlow
 - Cross Path
 - Crossing Hurdles
 - Culina
@@ -896,7 +899,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - via ScotJobsNet
 - Şişecam
 
-## Matched automatically by close name; worth a glance (100)
+## Matched automatically by close name; worth a glance (101)
 
 - 3S Money → 3S Money Club Limited (prefix)
 - AVEVA → AVEVA Solutions Ltd (prefix)
@@ -956,6 +959,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Moody's Corporation → Moody's Analytics UK Ltd (prefix)
 - NEXT → Next Retail Ltd (prefix)
 - Network Rail → Network Rail Infrastructure (prefix)
+- Nigel Wright Group → Nigel Wright Consultancy Limited (prefix)
 - Nium → Nium Fintech Ltd (prefix)
 - Norfolk and Norwich University Hospital → Norfolk and Norwich University Hospitals NHS Foundation Trust (prefix)
 - Nottingham Trent University → Nottingham Trent University - Human Resources (prefix)

@@ -57,6 +57,11 @@
    "register_name": null,
    "match": "none"
   },
+  "ACS Recruitment Solutions Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "AD Finance": {
    "licensed": false,
    "register_name": null,
@@ -228,6 +233,11 @@
    "match": "exact"
   },
   "Adele Carr Recruitment Limited": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Adhesion": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -1981,6 +1991,11 @@
    "licensed": true,
    "register_name": "Creative Artists Agency UK Ltd",
    "match": "exact"
+  },
+  "CreditFlow": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Cross Path": {
    "licensed": false,
@@ -5007,6 +5022,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Nigel Wright Group": {
+   "licensed": true,
+   "register_name": "Nigel Wright Consultancy Limited",
+   "match": "prefix"
+  },
   "Nigel Wright Recruitment": {
    "licensed": false,
    "register_name": null,
@@ -5872,6 +5892,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Randstad UK": {
+   "licensed": true,
+   "register_name": "Randstad UK Holding Ltd",
+   "match": "exact"
+  },
   "Raylo": {
    "licensed": true,
    "register_name": "Raylo Group Limited",
@@ -6005,6 +6030,11 @@
   "Riverlane": {
    "licensed": true,
    "register_name": "Riverlane Ltd",
+   "match": "exact"
+  },
+  "Riverside Group": {
+   "licensed": true,
+   "register_name": "RIVERSIDE (BOURNEMOUTH) LTD",
    "match": "exact"
   },
   "Robert Half": {
@@ -7741,6 +7771,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "WaterAid": {
+   "licensed": true,
+   "register_name": "WaterAid",
+   "match": "exact"
   },
   "Waters Corporation": {
    "licensed": true,

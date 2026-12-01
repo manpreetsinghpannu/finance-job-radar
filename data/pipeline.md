@@ -3108,5 +3108,17 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-%E2%80%93-power-bi-fp-a-private-credit-fund-1-year-ftc-%C2%A390k-%C2%A3110k-%2B-bonus-west-end-at-autumnal-partners-4496610325 | Autumnal Partners | FP&A Analyst – Power BI & FP&A - Private Credit Fund - 1 year FTC - £90k-£110k + Bonus - West End | London Area, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/etf-capital-markets-associate-at-deutsche-asset-management-4494814861 | Deutsche Asset Management | ETF Capital Markets - Associate | London Area, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/private-credit-investment-specialist-macquarie-group/57629976 | eFinancialCareers | Private Credit Investment Specialist - Macquarie Group | London | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/fp-a-advisor-board-at-castrol-4494835543 | Castrol | FP&A Advisor, Board | Pangbourne, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finsight-%C2%A0european-creditflow-market-analyst-at-creditflow-4479370348 | CreditFlow | FINSIGHT - European CreditFlow Market Analyst | London Area, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-wateraid-4496618319 | WaterAid | Management Accountant | London, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-graduate-at-targetjobs-uk-4496607914 | targetjobs UK | Financial Planning Graduate | Leeds, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-accountant-at-adhesion-4494871214 | Adhesion | Assistant Accountant | London Area, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/junior-commercial-finance-analyst-at-rise-resourcing-4496759131 | Rise Resourcing | Junior Commercial Finance Analyst | United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-randstad-uk-4494848903 | Randstad UK | Management Accountant | Ipswich, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/graduate-finance-broker/57630418 | ACS Recruitment Solutions Ltd | Graduate Finance Broker | Northampton, Northamptonshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/assistant-financial-accountant/57630578 | Riverside Group | Assistant Financial Accountant | Liverpool, Merseyside | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/assistant-accountant/57630450 | Gleeson Recruitment Group | Assistant Accountant | Telford, Shropshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/assistant-management-accountant/57630527 | Nigel Wright Group | Assistant Management Accountant | Newcastle Upon Tyne, Tyne and Wear | note: via Reed
+- [ ] https://www.myjobscotland.gov.uk/apply?jobId=PXOFK026203F3VBQB798M8MZY-664934 | Scottish public sector | Gaelic Evaluation & Information Officer, Stornoway (11352) - FIXED TERM | Scotland | posted: 2026-12-01 | note: via MyJobScotland
 
 ## Processed
