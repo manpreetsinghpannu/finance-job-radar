@@ -3064,5 +3064,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/capula-analyst-programme-at-capula-investment-management-llp-4494807742 | Capula Investment Management LLP | Capula Analyst Programme | London, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/finance-analyst/57627025 | Appcastenterprise | Finance Analyst | Northampton, Northamptonshire | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/financial-accountant/57627277 | Michael Page Scotland | Financial Accountant | Glasgow, Lanarkshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/part-qualified-management-accountant/57627531 | Platinum Recruitment Group | Part-Qualified Management Accountant | Manchester, Lancashire | note: via Reed
 
 ## Processed
