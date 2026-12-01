@@ -3120,5 +3120,14 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/assistant-accountant/57630450 | Gleeson Recruitment Group | Assistant Accountant | Telford, Shropshire | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/assistant-management-accountant/57630527 | Nigel Wright Group | Assistant Management Accountant | Newcastle Upon Tyne, Tyne and Wear | note: via Reed
 - [ ] https://www.myjobscotland.gov.uk/apply?jobId=PXOFK026203F3VBQB798M8MZY-664934 | Scottish public sector | Gaelic Evaluation & Information Officer, Stornoway (11352) - FIXED TERM | Scotland | posted: 2026-12-01 | note: via MyJobScotland
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-lgh-hotels-management-ltd-4496756672 | LGH Hotels Management Ltd | Management Accountant | West Drayton, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-klipboard-4481454173 | Klipboard | Commercial Finance Analyst | Leeds, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-operations-ftc-up-to-12-months-at-pernod-ricard-4494938280 | Pernod Ricard | Finance Analyst - Operations (FTC up to 12 months) | Glasgow, Scotland, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-risk-at-targetjobs-uk-4496613740 | targetjobs UK | Graduate - Risk | Manchester, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/group-finance-analyst-at-tennent-caledonian-breweries-ltd-4494858895 | Tennent Caledonian Breweries Ltd. | Group Finance Analyst | Glasgow, Scotland, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-graduate-at-carlsberg-britvic-4478298529 | Carlsberg Britvic | Finance Graduate | Hemel Hempstead, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/group-finance-analyst-at-c-c-group-4494872180 | C&C Group | Group Finance Analyst | Glasgow, Scotland, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/finance-analyst/57631703 | Stellantis &You | Finance Analyst | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/treasury-assistant/57630861 | Huntress | Treasury Assistant | London | note: via Reed
 
 ## Processed

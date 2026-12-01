@@ -1312,6 +1312,11 @@
    "register_name": null,
    "match": "none"
   },
+  "C&C Group": {
+   "licensed": true,
+   "register_name": "C & C ALPHA GROUP LIMITED",
+   "match": "prefix"
+  },
   "CAMMACH BRYANT LIMITED": {
    "licensed": false,
    "register_name": null,
@@ -3357,6 +3362,11 @@
    "register_name": "HUNTER BOND LIMITED",
    "match": "exact"
   },
+  "Huntress": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Hyered": {
    "licensed": false,
    "register_name": null,
@@ -3875,6 +3885,11 @@
   "LEGO Digital Play": {
    "licensed": true,
    "register_name": "Lego Digital Play Limited",
+   "match": "exact"
+  },
+  "LGH Hotels Management Ltd": {
+   "licensed": true,
+   "register_name": "LGH Hotels Management Limited",
    "match": "exact"
   },
   "LGPS Central": {
@@ -5542,6 +5557,11 @@
    "register_name": "PERIGUS ENERGY UK LIMITED",
    "match": "exact"
   },
+  "Pernod Ricard": {
+   "licensed": true,
+   "register_name": "Pernod Ricard UK Ltd",
+   "match": "exact"
+  },
   "Pertemps Glasgow Perms": {
    "licensed": false,
    "register_name": null,
@@ -6707,6 +6727,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Stellantis &You": {
+   "licensed": true,
+   "register_name": "Stellantis &You UK Limited",
+   "match": "exact"
+  },
   "StepStone Group": {
    "licensed": true,
    "register_name": "STEPSTONE GROUP EUROPE LLP",
@@ -6991,6 +7016,11 @@
    "licensed": true,
    "register_name": "Teneo Business Consulting Ltd",
    "match": "alias"
+  },
+  "Tennent Caledonian Breweries Ltd.": {
+   "licensed": true,
+   "register_name": "Tennent Caledonian Breweries (UK) Ltd",
+   "match": "exact"
   },
   "Tether.io": {
    "licensed": false,

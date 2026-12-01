@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1621 firms checked, 729 matched, 892 not found.
+Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1627 firms checked, 734 matched, 893 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (892)
+## Not found (893)
 
 - 01Health
 - 7IM
@@ -391,6 +391,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Hoop Recruitment
 - Howden, A Chart Industries Company
 - Howmet Aerospace
+- Huntress
 - Hyered
 - Hyerhub
 - IAG Transform
@@ -899,7 +900,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - via ScotJobsNet
 - Şişecam
 
-## Matched automatically by close name; worth a glance (101)
+## Matched automatically by close name; worth a glance (102)
 
 - 3S Money → 3S Money Club Limited (prefix)
 - AVEVA → AVEVA Solutions Ltd (prefix)
@@ -916,6 +917,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Barclay Simpson → Barclay Simpson Solutions (prefix)
 - BlueCrest Capital → BlueCrest Capital Management (UK) LLP (prefix)
 - Brookfield → Brookfield Global Asset Management Limited (prefix)
+- C&C Group → C & C ALPHA GROUP LIMITED (prefix)
 - CSC → CSC MANAGEMENT SERVICES (UK) LIMITED (prefix)
 - Carter Jonas → Carter Jonas Service Company (prefix)
 - Catch Group → Catch Digital (prefix)
