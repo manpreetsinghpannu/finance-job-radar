@@ -3154,5 +3154,12 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/group-risk-analyst-at-iga-talent-solutions-4497029674 | IGA Talent Solutions | Group Risk Analyst | United Kingdom | posted: 2026-12-01 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/emea-equity-research-oil-gas-oil-services-and-exploration-production-sector-analyst-or-associate-at-jpmorganchase-4496783679 | JPMorganChase | EMEA Equity Research - Oil & Gas: Oil Services and Exploration & Production Sector - Analyst or Associate | Greater London, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/finance-business-partner-fundraising/57632563 | Next Best Move | Finance Business Partner - Fundraising | West London, London | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/global-investment-research-global-macro-research-interest-rates-strategy-london-associate-at-goldman-sachs-4487938503 | Goldman Sachs | Global Investment Research, Global Macro Research, Interest Rates Strategy, London, Associate | London, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-associate-at-cloud-capital-4496649535 | Cloud Capital | Investment Associate | Greater London, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-splendid-hospitality-group-4497024091 | Splendid Hospitality Group | Management Accountant | Watford, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-accountant-at-beauty-bay-4494867977 | BEAUTY BAY | Assistant Accountant | Salford, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-analyst-fig-at-liberty-bridge-partners-4497028999 | Liberty Bridge Partners | Investment Banking Analyst - FIG | London Area, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-associate-fig-at-liberty-bridge-partners-4497033770 | Liberty Bridge Partners | Investment Banking Associate - FIG | London Area, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://scotjobsnet.co.uk/job/snr-finance-analyst-2/ | via ScotJobsNet | Snr Finance Analyst | Aberdeenshire, Scotland | posted: 2026-12-01 | note: via ScotJobsNet
 
 ## Processed

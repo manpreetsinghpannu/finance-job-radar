@@ -862,6 +862,11 @@
    "register_name": "BDO LLP",
    "match": "alias"
   },
+  "BEAUTY BAY": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "BGF": {
    "licensed": true,
    "register_name": "BGF Services Ltd",
@@ -1816,6 +1821,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Cloud Capital": {
+   "licensed": true,
+   "register_name": "Cloud Capital LLP",
+   "match": "exact"
   },
   "Club L London": {
    "licensed": true,
@@ -4091,6 +4101,11 @@
    "licensed": true,
    "register_name": "Liberis Ltd",
    "match": "alias"
+  },
+  "Liberty Bridge Partners": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Lightfoot": {
    "licensed": true,
@@ -6710,6 +6725,11 @@
   "Spire Healthcare Group plc": {
    "licensed": true,
    "register_name": "Spire Healthcare Ltd",
+   "match": "exact"
+  },
+  "Splendid Hospitality Group": {
+   "licensed": true,
+   "register_name": "Splendid Hospitality Group LLP",
    "match": "exact"
   },
   "Squarepoint Capital": {

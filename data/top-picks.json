@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T18:24:15.134Z",
+ "generated_at": "2026-12-01T19:27:51.091Z",
  "order": [
   "finance",
   "credit",
@@ -91,7 +91,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 36,
+   "matching": 37,
    "picks": [
     {
      "title": "Equity Research Analyst (Graduate or 1 years' experience buy/sell side)",
@@ -123,7 +123,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 94,
+   "matching": 95,
    "picks": [
     {
      "title": "Investment Banking (M&A) Associate - Business Services",
@@ -156,7 +156,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 30,
+   "matching": 31,
    "picks": [
     {
      "title": "Strategy Analyst Graduate",
@@ -1319,11 +1319,6 @@
    "cv": "Equity CV",
    "score": 12
   },
-  "https://www.linkedin.com/jobs/view/investment-analyst-private-credit-at-pearse-partners-4487919299": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 16
-  },
   "https://www.linkedin.com/jobs/view/accounting-finance-graduate-warwick-at-national-grid-4487154539": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -2269,11 +2264,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 8
   },
-  "https://www.linkedin.com/jobs/view/asset-management-%E2%80%93-investment-operations-middle-office-fund-administration-fund-accounting-associate-%E2%80%93-12-month-ftc-cash-equities-private-equity-strong-possibility-to-permanent-at-martis-search-4482484116": {
-   "id": "fund",
-   "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 36
-  },
   "https://www.linkedin.com/jobs/view/portfolio-accountant-at-carter-jonas-4477094233": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -2428,11 +2418,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 9
-  },
-  "https://www.linkedin.com/jobs/view/finance-business-partner-at-vitae-financial-recruitment-4488959358": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
   },
   "https://www.linkedin.com/jobs/view/finance-business-partner-at-lego-digital-play-4491028985": {
    "id": "finance",
@@ -2975,31 +2960,6 @@
    "score": 0
   },
   "https://www.s1jobs.com/job/financial-accountant-127766618": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
-  },
-  "https://www.s1jobs.com/job/finance-analyst-127766612": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
-  "https://www.s1jobs.com/job/financial-accountant-127766440": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
-  },
-  "https://www.s1jobs.com/job/corporate-finance-specialist-127766439": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 4
-  },
-  "https://www.s1jobs.com/job/accountant-xero-127766454": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
-  },
-  "https://www.s1jobs.com/job/financial-controller-127766449": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
@@ -5578,11 +5538,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 9
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-lacoste-4486173898": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 16
   },
   "https://www.linkedin.com/jobs/view/finance-graduate-2027-at-ocado-group-4486413086": {
    "id": "other",
@@ -8274,11 +8229,6 @@
    "cv": "Credit CV",
    "score": 22
   },
-  "https://www.linkedin.com/jobs/view/equity-research-associate-listed-online-internet-coverage-global-at-greenwich-partners-4496317889": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 20
-  },
   "https://www.linkedin.com/jobs/view/assistant-financial-controller-at-tailored-search-recruitment-4494514944": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -9338,6 +9288,41 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 11
+  },
+  "https://www.linkedin.com/jobs/view/global-investment-research-global-macro-research-interest-rates-strategy-london-associate-at-goldman-sachs-4487938503": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/investment-associate-at-cloud-capital-4496649535": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 13
+  },
+  "https://www.linkedin.com/jobs/view/management-accountant-at-splendid-hospitality-group-4497024091": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 17
+  },
+  "https://www.linkedin.com/jobs/view/assistant-accountant-at-beauty-bay-4494867977": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/investment-banking-analyst-fig-at-liberty-bridge-partners-4497028999": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/investment-banking-associate-fig-at-liberty-bridge-partners-4497033770": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 16
+  },
+  "https://scotjobsnet.co.uk/job/snr-finance-analyst-2/": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
   }
  }
 }
