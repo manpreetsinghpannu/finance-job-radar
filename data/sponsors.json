@@ -4732,6 +4732,11 @@
    "register_name": "METRO BANK PLC",
    "match": "exact"
   },
+  "Metropolitan Gaming": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Michael Page": {
    "licensed": true,
    "register_name": "Michael Page International Recruitment Ltd",
