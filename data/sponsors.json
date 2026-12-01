@@ -127,6 +127,11 @@
    "register_name": "ASSA ABLOY Ltd",
    "match": "exact"
   },
+  "ATG": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "AUSTIN MATLEY": {
    "licensed": false,
    "register_name": null,
@@ -3426,6 +3431,11 @@
    "licensed": true,
    "register_name": "IG Group Holdings plc",
    "match": "alias"
+  },
+  "IGA Talent Solutions": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "IMC Trading": {
    "licensed": false,

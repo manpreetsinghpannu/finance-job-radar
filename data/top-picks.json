@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T17:25:46.728Z",
+ "generated_at": "2026-12-01T18:24:15.134Z",
  "order": [
   "finance",
   "credit",
@@ -1654,11 +1654,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 18
   },
-  "https://www.linkedin.com/jobs/view/real-estate-investment-analyst-global-real-estate-investor-london-at-edgworth-partners-4489630112": {
-   "id": "real_estate",
-   "cv": "Real Estate CV",
-   "score": 19
-  },
   "https://www.linkedin.com/jobs/view/bloomberg-intelligence-european-quantitative-equity-research-strategist-at-bloomberg-4487806859": {
    "id": "equity",
    "cv": "Equity CV",
@@ -3068,11 +3063,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.reed.co.uk/jobs/financial-accountant/57582961": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 7
   },
   "https://www.linkedin.com/jobs/view/credit-analyst-at-octus-4474602560": {
    "id": "credit",
@@ -8259,20 +8249,10 @@
    "cv": "Investment (IB / PE) CV",
    "score": 19
   },
-  "https://www.linkedin.com/jobs/view/equity-research-associate-pharma-coverage-global-bank-at-greenwich-partners-4496313939": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 20
-  },
   "https://www.linkedin.com/jobs/view/investment-analyst-alternatives-at-lgps-central-4495914919": {
    "id": "equity",
    "cv": "Equity CV",
    "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/investment-associate-global-private-equity-secondaries-fund-at-greenwich-partners-4496334271": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 20
   },
   "https://www.linkedin.com/jobs/view/financial-planning-analyst-at-anne-corder-recruitment-4496345011": {
    "id": "finance",
@@ -9333,6 +9313,31 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
+  },
+  "https://msamlin.wd3.myworkdayjobs.com/msamlincareers/job/London/Regulatory-Reporting-Accountant--6-month-FTC-_RQ14437": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 20
+  },
+  "https://www.linkedin.com/jobs/view/graduate-fp-a-analyst-at-atg-auction-technology-group-4494885408": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/group-risk-analyst-at-iga-talent-solutions-4497029674": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/emea-equity-research-oil-gas-oil-services-and-exploration-production-sector-analyst-or-associate-at-jpmorganchase-4496783679": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 19
+  },
+  "https://www.reed.co.uk/jobs/finance-business-partner-fundraising/57632563": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 11
   }
  }
 }

@@ -3149,4 +3149,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/financial-planning-support-assistant-127821371 | Office Angels Limited | Financial Planning Support Assistant | North Ayrshire, Scotland | posted: 2026-12-01 | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/assistant-quantity-surveyor-127821578 | Doherty & Lafferty Ltd | Assistant Quantity Surveyor | West Dunbartonshire, Scotland | posted: 2026-12-01 | note: via S1Jobs
 
+- [ ] https://msamlin.wd3.myworkdayjobs.com/msamlincareers/job/London/Regulatory-Reporting-Accountant--6-month-FTC-_RQ14437 | MS Amlin | Regulatory Reporting Accountant (6 month FTC) | London | posted: 2026-12-01
+- [ ] https://www.linkedin.com/jobs/view/graduate-fp-a-analyst-at-atg-auction-technology-group-4494885408 | ATG (Auction Technology Group) | Graduate FP&A Analyst | London Area, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/group-risk-analyst-at-iga-talent-solutions-4497029674 | IGA Talent Solutions | Group Risk Analyst | United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/emea-equity-research-oil-gas-oil-services-and-exploration-production-sector-analyst-or-associate-at-jpmorganchase-4496783679 | JPMorganChase | EMEA Equity Research - Oil & Gas: Oil Services and Exploration & Production Sector - Analyst or Associate | Greater London, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/finance-business-partner-fundraising/57632563 | Next Best Move | Finance Business Partner - Fundraising | West London, London | note: via Reed
+
 ## Processed
