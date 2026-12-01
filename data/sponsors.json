@@ -1802,6 +1802,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Company Confidential": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Compass Group UK & Ireland Ltd": {
    "licensed": true,
    "register_name": "Compass Group UK & Ireland Limited Registered Office",

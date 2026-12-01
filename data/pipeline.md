@@ -3036,5 +3036,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/trainee-fee-analyst-investment-operations-client-data-wealth-management-edinburgh-at-jj-search-limited-4496217517 | JJ SEARCH LIMITED | Trainee Fee Analyst , Investment Operations & Client Data , Wealth Management , Edinburgh | Edinburgh, Scotland, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-associate-venture-capital-at-fram-search-4496519293 | Fram Search | Investment Associate - Venture Capital | London Area, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/m-a-execution-associate-at-pearse-partners-4495997136 | Pearse Partners | M&A Execution - Associate | London Area, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-accountant-part-qualified-at-haven-4491155301 | Haven | Assistant Accountant, Part-Qualified | Hemel Hempstead, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/group-accountant-junior-at-company-confidential-4494574380 | Company Confidential | Group Accountant (Junior) | London Area, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
 
 ## Processed
