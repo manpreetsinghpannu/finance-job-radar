@@ -3066,5 +3066,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/financial-accountant/57627277 | Michael Page Scotland | Financial Accountant | Glasgow, Lanarkshire | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/part-qualified-management-accountant/57627531 | Platinum Recruitment Group | Part-Qualified Management Accountant | Manchester, Lancashire | note: via Reed
 - [ ] https://www.linkedin.com/jobs/view/mergers-and-acquisitions-analyst-at-sharp-consultancy-4496707169 | Sharp Consultancy | Mergers and Acquisitions Analyst | Manchester, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-m-f-at-kersia-inventing-a-food-safe-world-4494819736 | Kersia, inventing a food safe world | Management Accountant (M/F) | Bury, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-analyst-at-sonoco-4454527394 | Sonoco | Commercial Analyst | Chesterfield, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-analyst-at-venture-recruitment-partners-4496599848 | Venture Recruitment Partners | Financial Planning Analyst | Fareham, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/qualified-accountant/57628358 | Trial Balance Consulting | Qualified Accountant | Exeter, Devon | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/property-valuation-consultant/57628070 | Appcast Enterprise | Property Valuation Consultant | London | note: via Reed
 
 ## Processed

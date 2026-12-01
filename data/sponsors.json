@@ -482,6 +482,11 @@
    "register_name": "Apollo Management International LLP",
    "match": "exact"
   },
+  "Appcast Enterprise": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Appcastenterprise": {
    "licensed": false,
    "register_name": null,
@@ -3717,6 +3722,11 @@
    "register_name": "KEPLIN GROUP LIMITED",
    "match": "exact"
   },
+  "Kersia, inventing a food safe world": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Kier Group": {
    "licensed": true,
    "register_name": "Kier Group plc",
@@ -6436,6 +6446,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Sonoco": {
+   "licensed": true,
+   "register_name": "Sonoco Limited",
+   "match": "exact"
   },
   "Sony Europe": {
    "licensed": true,
