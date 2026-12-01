@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T19:27:51.091Z",
+ "generated_at": "2026-12-01T20:23:36.461Z",
  "order": [
   "finance",
   "credit",
@@ -1204,11 +1204,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 24
   },
-  "https://www.linkedin.com/jobs/view/investment-banking-associate-at-everet-marsh-4488841226": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 12
-  },
   "https://www.reed.co.uk/jobs/management-accountant/57543746": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -2303,11 +2298,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 13
-  },
-  "https://www.linkedin.com/jobs/view/risk-analyst-at-brit-insurance-4488977853": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 9
   },
   "https://www.reed.co.uk/jobs/commercial-analyst/57566232": {
    "id": "finance",
@@ -6899,11 +6889,6 @@
    "cv": "Credit CV",
    "score": 9
   },
-  "https://www.linkedin.com/jobs/view/credit-adminstrator-at-booker-4495030514": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 6
-  },
   "https://www.linkedin.com/jobs/view/market-risk-control-specialist-structured-rates-at-ubs-4474978358": {
    "id": "credit",
    "cv": "Credit CV",
@@ -9323,6 +9308,16 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-ascent-recruitment-limited-4497052878": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 28
+  },
+  "https://www.reed.co.uk/jobs/management-accountant/57632883": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 10
   }
  }
 }

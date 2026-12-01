@@ -3161,5 +3161,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/investment-banking-analyst-fig-at-liberty-bridge-partners-4497028999 | Liberty Bridge Partners | Investment Banking Analyst - FIG | London Area, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-banking-associate-fig-at-liberty-bridge-partners-4497033770 | Liberty Bridge Partners | Investment Banking Associate - FIG | London Area, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
 - [ ] https://scotjobsnet.co.uk/job/snr-finance-analyst-2/ | via ScotJobsNet | Snr Finance Analyst | Aberdeenshire, Scotland | posted: 2026-12-01 | note: via ScotJobsNet
+- [ ] https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-ascent-recruitment-limited-4497052878 | Ascent Recruitment Limited | Commercial Finance Analyst | Manchester, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57632883 | SNG (Sovereign Network Group) | Management Accountant | Basingstoke, Hampshire | note: via Reed
 
 ## Processed
