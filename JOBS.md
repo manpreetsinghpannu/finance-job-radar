@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Tue 1 Dec, 21:25** (UK time) · **1812 open roles** at 1086 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Tue 1 Dec, 22:26** (UK time) · **1814 open roles** at 1088 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,9 +10,14 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Tue 1 Dec, 21:15** · hourly scan · checked 201 boards · **0 new roles**
+**Tue 1 Dec, 22:17** · hourly scan · checked 201 boards · **2 new roles**
 
-Nothing new this time. The last scan that found something was **Tue 1 Dec, 20:12** (2: Finance 2); open it in the scan log below.
+### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-01 | [Risk Pricing Analyst](https://www.linkedin.com/jobs/view/risk-pricing-analyst-at-policy-expert-4496780395) | Policy Expert | London, England, United Kingdom | ❔ |
+| — | [Finance Business Partner](https://www.reed.co.uk/jobs/finance-business-partner/57633015) | Executive Talent Solutions | London | ❔ |
 
 ## Top picks for each CV
 
@@ -58,6 +63,18 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Tuesday 1 December
+
+<details>
+<summary><b>22:17</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
+
+#### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-01 | [Risk Pricing Analyst](https://www.linkedin.com/jobs/view/risk-pricing-analyst-at-policy-expert-4496780395) | Policy Expert | London, England, United Kingdom | ❔ |
+| — | [Finance Business Partner](https://www.reed.co.uk/jobs/finance-business-partner/57633015) | Executive Talent Solutions | London | ❔ |
+
+</details>
 
 <sub>Nothing new at: 21:15</sub>
 
@@ -2777,35 +2794,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>22:12</b> · hourly scan · <b>4 new</b> → Finance 1 · Credit 2 · Other 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-11-24 | [Commodity Trading Accountant](https://centrica.wd3.myworkdayjobs.com/centrica/job/Greater-London/Commodity-Trading-Accountant_R0092302) | Centrica | Greater London | ✅ |
-
-#### Credit CV: 2
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-11-24 | [Debt Strategy and Performance Analyst](https://centrica.wd3.myworkdayjobs.com/centrica/job/Leicester/Debt-Strategy-and-Performance-Analyst_R0090149-1) | Centrica | Leicester | ✅ |
-| 2026-11-24 | [Fund Controller - Private Credit](https://www.linkedin.com/jobs/view/fund-controller-private-credit-at-aria-partners-4494416304) | Aria Partners | London Area, United Kingdom | ❔ |
-
-#### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-11-24 | [Assistant Quantity Surveyor](https://www.s1jobs.com/job/assistant-quantity-surveyor-127795811) | Gibson Recruitment Limited | North Lanarkshire, Scotland | ❔ |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1127)](#finance-fpa-cv-1127) · [Credit (181)](#credit-cv-181) · [Equity (74)](#equity-cv-74) · [Investment (175)](#investment-ib--pe-cv-175) · [Consulting (26)](#consulting-cv-26) · [Real Estate (30)](#real-estate-cv-30) · [Fund (45)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-45) · [Other (154)](#other-fits-no-cv-closely-may-still-be-worth-a-look-154)
+Everything matched so far, newest first within each CV: [Finance (1129)](#finance-fpa-cv-1129) · [Credit (181)](#credit-cv-181) · [Equity (74)](#equity-cv-74) · [Investment (175)](#investment-ib--pe-cv-175) · [Consulting (26)](#consulting-cv-26) · [Real Estate (30)](#real-estate-cv-30) · [Fund (45)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-45) · [Other (154)](#other-fits-no-cv-closely-may-still-be-worth-a-look-154)
 
-### Finance (FP&A) CV: 1127
+### Finance (FP&A) CV: 1129
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2849,6 +2842,7 @@ Everything matched so far, newest first within each CV: [Finance (1127)](#financ
 | 2026-12-01 | [EMEA Junior Accountant](https://www.linkedin.com/jobs/view/emea-junior-accountant-at-jimmy-choo-4494860258) | Jimmy Choo | Greater London, England, United Kingdom | ❔ |
 | 2026-12-01 | [Assistant Accountant](https://www.linkedin.com/jobs/view/assistant-accountant-at-adhesion-4494871214) | Adhesion | London Area, United Kingdom | ❔ |
 | 2026-12-01 | [EMEA Equity Flow Derivatives Product Control – Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210812813) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
+| 2026-12-01 | [Risk Pricing Analyst](https://www.linkedin.com/jobs/view/risk-pricing-analyst-at-policy-expert-4496780395) | Policy Expert | London, England, United Kingdom | ❔ |
 | 2026-12-01 | [Financial Controller – Enhanced Debt (Loan Asset Management)](https://www.linkedin.com/jobs/view/financial-controller-%E2%80%93-enhanced-debt-loan-asset-management-at-bnp-paribas-asset-management-4496711930) | BNP Paribas Asset Management | London, England, United Kingdom | ✅ |
 | 2026-12-01 | [Treasury Operations Analyst](https://www.linkedin.com/jobs/view/treasury-operations-analyst-at-hw-finance-4494847933) | HW Finance | West Yorkshire, England, United Kingdom | ❔ |
 | 2026-12-01 | [Financial Controller – Enhanced Debt (Loan Asset Management)](https://www.linkedin.com/jobs/view/financial-controller-%E2%80%93-enhanced-debt-loan-asset-management-at-bnp-paribas-4496767576) | BNP Paribas | London, England, United Kingdom | ✅ |
@@ -2859,6 +2853,7 @@ Everything matched so far, newest first within each CV: [Finance (1127)](#financ
 | 2026-12-01 | [Cost Accountant](https://jobs.royallondon.com/job/Cost-Accountant/15136-en_GB) | Royal London | Alderley Edge, United Kingdom | ✅ |
 | 2026-12-01 | [Accountant / Bookkeeper](https://www.linkedin.com/jobs/view/accountant-bookkeeper-at-affinia-4496773315) | Affinia | Cambridge, England, United Kingdom | ✅ |
 | — | [Finance Business Partner - Fundraising](https://www.reed.co.uk/jobs/finance-business-partner-fundraising/57632563) | Next Best Move | West London, London | ❔ |
+| — | [Finance Business Partner](https://www.reed.co.uk/jobs/finance-business-partner/57633015) | Executive Talent Solutions | London | ❔ |
 | — | [Part-Qualified Management Accountant](https://www.reed.co.uk/jobs/part-qualified-management-accountant/57627531) | Platinum Recruitment Group | Manchester, Lancashire | ❔ |
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57628651) | Dot Partners | Preston, Lancashire | ❔ |
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57629801) | Resourcery Group | Warrington, Cheshire | ❔ |
@@ -4660,7 +4655,7 @@ Everything matched so far, newest first within each CV: [Finance (1127)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>393 roles taken off the list because the firm closed the posting</summary>
+<summary>391 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -5055,7 +5050,5 @@ Everything matched so far, newest first within each CV: [Finance (1127)](#financ
 | Wed 25 Nov, 00:17 | Pricing Analyst | ivee |
 | Wed 25 Nov, 00:16 | Management Accountant | Retirement Villages Group Ltd |
 | Tue 24 Nov, 23:21 | Accountancy and Finance Graduate | targetjobs UK |
-| Tue 24 Nov, 22:14 | Assistant Accountant | CMC Consulting Ltd |
-| Tue 24 Nov, 22:13 | Transfer Pricing Analyst | Robert Half |
 
 </details>

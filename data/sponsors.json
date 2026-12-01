@@ -5707,6 +5707,11 @@
    "register_name": "Police Federation of England and Wales",
    "match": "exact"
   },
+  "Policy Expert": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Pontoon Solutions": {
    "licensed": false,
    "register_name": null,

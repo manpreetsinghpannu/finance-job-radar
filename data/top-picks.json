@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T21:25:19.638Z",
+ "generated_at": "2026-12-01T22:26:30.642Z",
  "order": [
   "finance",
   "credit",
@@ -9308,6 +9308,16 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10
+  },
+  "https://www.linkedin.com/jobs/view/risk-pricing-analyst-at-policy-expert-4496780395": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 13
+  },
+  "https://www.reed.co.uk/jobs/finance-business-partner/57633015": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 11
   }
  }
 }
