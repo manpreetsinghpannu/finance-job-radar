@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T02:28:43.483Z",
+ "generated_at": "2026-12-01T03:25:15.087Z",
  "order": [
   "finance",
   "credit",
@@ -5409,11 +5409,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 12
   },
-  "https://www.linkedin.com/jobs/view/finance-associate-nq-aca-ca-at-aria-partners-4493644917": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
-  },
   "https://www.linkedin.com/jobs/view/finance-graduate-at-alexander-lloyd-4492615545": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -7048,11 +7043,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 19
-  },
-  "https://www.linkedin.com/jobs/view/financial-analyst-costing-management-reporting-at-mecc-alte-uk-limited-4495299449": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 16
   },
   "https://www.linkedin.com/jobs/view/commercial-management-accountant-at-the-british-psychological-society-4495027601": {
    "id": "finance",
@@ -9063,6 +9053,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 12
+  },
+  "https://scotjobsnet.co.uk/job/construction-accountant/": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   }
  }
 }

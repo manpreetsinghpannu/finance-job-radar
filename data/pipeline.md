@@ -3060,5 +3060,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.adzuna.co.uk/jobs/land/ad/5983554145 | Equans | Management Accountant | Lewisham, South East London | posted: 2026-11-30 | note: via Adzuna
 - [ ] https://www.adzuna.co.uk/jobs/land/ad/5983468283 | Hays Accounts and Finance | Assistant Management Accountant *RENEWABLE ENERGY | Covent Garden, Central London | posted: 2026-11-30 | note: via Adzuna
 - [ ] https://www.adzuna.co.uk/jobs/land/ad/5983467388 | First Recruitment Group | Statutory and Regulatory Accountant | Victoria, South West London | posted: 2026-11-30 | note: via Adzuna
+- [ ] https://scotjobsnet.co.uk/job/construction-accountant/ | via ScotJobsNet | Construction Accountant | Lanarkshire, Scotland | posted: 2026-12-01 | note: via ScotJobsNet
 
 ## Processed
