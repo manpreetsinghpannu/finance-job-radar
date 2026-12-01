@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Tue 1 Dec, 00:30** (UK time) · **1743 open roles** at 1044 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Tue 1 Dec, 01:27** (UK time) · **1746 open roles** at 1046 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,14 +10,20 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Tue 1 Dec, 00:17** · hourly scan · checked 201 boards · **2 new roles**
+**Tue 1 Dec, 01:15** · hourly scan · checked 201 boards · **3 new roles**
 
-### Finance (FP&A) CV: 2
+### Credit CV: 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-11-30 | [Assistant Accountant, Part-Qualified](https://www.linkedin.com/jobs/view/assistant-accountant-part-qualified-at-haven-4491155301) | Haven | Hemel Hempstead, England, United Kingdom | ✅ |
-| 2026-11-30 | [Group Accountant (Junior)](https://www.linkedin.com/jobs/view/group-accountant-junior-at-company-confidential-4494574380) | Company Confidential | London Area, United Kingdom | ❔ |
+| 2026-12-01 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-hsbc-4496565290) | HSBC | Birmingham, England, United Kingdom | ✅ |
+
+### Equity CV: 2
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| — | [Junior Quant, Equity Derivatives - CITIC Securities International Company Limited](https://www.reed.co.uk/jobs/junior-quant-equity-derivatives-citic-securities-international-company-limited/57626816) | eFinancialCareers | London | ✅ |
+| — | [Associate, Index Exotic Trader, Equity Derivatives Trading, Equity Derivatives - CITIC Securities International Company Limited](https://www.reed.co.uk/jobs/associate-index-exotic-trader-equity-derivatives-trading-equity-derivatives-citic-securities-international-company-limited/57626799) | eFinancialCareers | London | ✅ |
 
 ## Top picks for each CV
 
@@ -28,12 +34,12 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 1. [Entry Level Commercial Finance Analyst](https://www.linkedin.com/jobs/view/entry-level-commercial-finance-analyst-at-medpace-4432129089) · Medpace · London, England, United Kingdom · posted 2026-11-23 · ✅
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-michael-page-4494635064) · Michael Page · Manchester, England, United Kingdom · posted 2026-11-25 · ✅
 
-**Credit CV** (83 matching)
+**Credit CV** (84 matching)
 
 1. [Wholesale Credit Risk - London - 2027 ReEntry Program](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210811157) · JPMorgan Chase · LONDON, United Kingdom · posted 2026-11-24 · ✅
 2. [Credit/Market/Liquidity Risk Analyst - Consulting](https://www.linkedin.com/jobs/view/credit-market-liquidity-risk-analyst-consulting-at-robert-walters-4495985633) · Robert Walters · London, England, United Kingdom · posted 2026-11-30 · ✅
 
-**Equity CV** (32 matching)
+**Equity CV** (34 matching)
 
 1. [Equity Research Analyst (Graduate or 1 years' experience buy/sell side)](https://rothschildandco.wd3.myworkdayjobs.com/rothschildandco_lateral/job/London/Equity-Research-Analyst--1-years--experience-buy-or-sell-side-_JR016544) · Rothschild & Co · London · posted 2026-11-18 · ✅
 2. [EMEA Equity Research – Oil & Gas: Oil Services and Exploration & Production Sector – Analyst or Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210811909) · JPMorgan Chase · LONDON, LONDON, United Kingdom · posted 2026-11-30 · ✅
@@ -63,6 +69,24 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Tuesday 1 December
+
+<details>
+<summary><b>01:15</b> · hourly scan · <b>3 new</b> → Credit 1 · Equity 2</summary>
+
+#### Credit CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-01 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-hsbc-4496565290) | HSBC | Birmingham, England, United Kingdom | ✅ |
+
+#### Equity CV: 2
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| — | [Junior Quant, Equity Derivatives - CITIC Securities International Company Limited](https://www.reed.co.uk/jobs/junior-quant-equity-derivatives-citic-securities-international-company-limited/57626816) | eFinancialCareers | London | ✅ |
+| — | [Associate, Index Exotic Trader, Equity Derivatives Trading, Equity Derivatives - CITIC Securities International Company Limited](https://www.reed.co.uk/jobs/associate-index-exotic-trader-equity-derivatives-trading-equity-derivatives-citic-securities-international-company-limited/57626799) | eFinancialCareers | London | ✅ |
+
+</details>
 
 <details>
 <summary><b>00:17</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
@@ -2819,20 +2843,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 03:10, 02:12</sub>
 
-<details>
-<summary><b>01:12</b> · hourly scan · <b>1 new</b> → Consulting 1</summary>
-
-#### Consulting CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-11-24 | [Strategy Associate](https://rbs.wd3.myworkdayjobs.com/rbs/job/London/Strategy-Associate_R-00286987-1) | NatWest Group | London | ✅ |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1078)](#finance-fpa-cv-1078) · [Credit (178)](#credit-cv-178) · [Equity (69)](#equity-cv-69) · [Investment (171)](#investment-ib--pe-cv-171) · [Consulting (26)](#consulting-cv-26) · [Real Estate (27)](#real-estate-cv-27) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (145)](#other-fits-no-cv-closely-may-still-be-worth-a-look-145)
+Everything matched so far, newest first within each CV: [Finance (1078)](#finance-fpa-cv-1078) · [Credit (179)](#credit-cv-179) · [Equity (71)](#equity-cv-71) · [Investment (171)](#investment-ib--pe-cv-171) · [Consulting (26)](#consulting-cv-26) · [Real Estate (27)](#real-estate-cv-27) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (145)](#other-fits-no-cv-closely-may-still-be-worth-a-look-145)
 
 ### Finance (FP&A) CV: 1078
 
@@ -3917,10 +3930,11 @@ Everything matched so far, newest first within each CV: [Finance (1078)](#financ
 | 2026-10-20 | [Financial Planning & Analytics (FP&A) Analyst](https://capitalone.wd12.myworkdayjobs.com/capital_one/job/Nottingham--Eng/Financial-Planning---Analytics--FP-A--Analyst_R1004022) | Capital One UK | Nottingham, Eng | ✅ |
 | 2026-10-15 | [Management Accountant](https://jobs.lever.co/octoenergy/bb539cb7-8925-4292-b0c9-6da250488429) | Octopus Energy | Sheffield (GB) | ✅ |
 
-### Credit CV: 178
+### Credit CV: 179
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| 2026-12-01 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-hsbc-4496565290) | HSBC | Birmingham, England, United Kingdom | ✅ |
 | 2026-11-30 | [Credit/Market/Liquidity Risk Analyst - Consulting](https://www.linkedin.com/jobs/view/credit-market-liquidity-risk-analyst-consulting-at-robert-walters-4495985633) | Robert Walters | London, England, United Kingdom | ✅ |
 | 2026-11-30 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-monzo-4495924728) | Monzo | London, England, United Kingdom | ✅ |
 | 2026-11-30 | [Credit Research Analyst- IG Corporates](https://www.linkedin.com/jobs/view/credit-research-analyst-ig-corporates-at-fidelity-international-4496515050) | Fidelity International | London, England, United Kingdom | ✅ |
@@ -4100,10 +4114,12 @@ Everything matched so far, newest first within each CV: [Finance (1078)](#financ
 | 2026-10-27 | [Graduate Credit Policy Analyst](https://ayvens.wd3.myworkdayjobs.com/ayvenscareers/job/Bristol-CEC/Credit-Policy-Analyst_JR_10039776-1) | Ayvens | Bristol CEC | ✅ |
 | 2026-10-09 | [Credit Portfolio Group – XVA Pricing & Capital Solutions EMEA - Analyst or Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210798397) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 
-### Equity CV: 69
+### Equity CV: 71
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| — | [Junior Quant, Equity Derivatives - CITIC Securities International Company Limited](https://www.reed.co.uk/jobs/junior-quant-equity-derivatives-citic-securities-international-company-limited/57626816) | eFinancialCareers | London | ✅ |
+| — | [Associate, Index Exotic Trader, Equity Derivatives Trading, Equity Derivatives - CITIC Securities International Company Limited](https://www.reed.co.uk/jobs/associate-index-exotic-trader-equity-derivatives-trading-equity-derivatives-citic-securities-international-company-limited/57626799) | eFinancialCareers | London | ✅ |
 | 2026-11-30 | [Research Analyst with Private Equity Experience - London based Candidates](https://www.linkedin.com/jobs/view/research-analyst-with-private-equity-experience-london-based-candidates-at-amakor-capital-4496346167) | Amakor Capital | London Area, United Kingdom | ❔ |
 | 2026-11-30 | [EMEA Equity Research – Oil & Gas: Oil Services and Exploration & Production Sector – Analyst or Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210811909) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 | 2026-11-30 | [Equity Research Associate, Pharma coverage, Global Bank](https://www.linkedin.com/jobs/view/equity-research-associate-pharma-coverage-global-bank-at-greenwich-partners-4496313939) | Greenwich Partners | Greater London, England, United Kingdom | ❔ |
@@ -4620,7 +4636,7 @@ Everything matched so far, newest first within each CV: [Finance (1078)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>380 roles taken off the list because the firm closed the posting</summary>
+<summary>379 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -5003,6 +5019,5 @@ Everything matched so far, newest first within each CV: [Finance (1078)](#financ
 | Tue 24 Nov, 06:32 | Financial Analyst | Equity House |
 | Tue 24 Nov, 05:33 | Graduate Accountant | targetjobs UK |
 | Tue 24 Nov, 03:12 | FP&A Analyst | Catalyst |
-| Tue 24 Nov, 01:14 | Management Accountant - GFP | MAGMAS |
 
 </details>

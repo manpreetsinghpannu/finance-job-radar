@@ -3038,5 +3038,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/m-a-execution-associate-at-pearse-partners-4495997136 | Pearse Partners | M&A Execution - Associate | London Area, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/assistant-accountant-part-qualified-at-haven-4491155301 | Haven | Assistant Accountant, Part-Qualified | Hemel Hempstead, England, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/group-accountant-junior-at-company-confidential-4494574380 | Company Confidential | Group Accountant (Junior) | London Area, United Kingdom | posted: 2026-11-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-analyst-at-hsbc-4496565290 | HSBC | Credit Analyst | Birmingham, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/associate-index-exotic-trader-equity-derivatives-trading-equity-derivatives-citic-securities-international-company-limited/57626799 | eFinancialCareers | Associate, Index Exotic Trader, Equity Derivatives Trading, Equity Derivatives - CITIC Securities International Company Limited | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/junior-quant-equity-derivatives-citic-securities-international-company-limited/57626816 | eFinancialCareers | Junior Quant, Equity Derivatives - CITIC Securities International Company Limited | London | note: via Reed
 
 ## Processed
