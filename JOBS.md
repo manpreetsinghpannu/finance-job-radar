@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Tue 1 Dec, 05:25** (UK time) · **1763 open roles** at 1054 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Tue 1 Dec, 05:50** (UK time) · **1763 open roles** at 1054 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Tue 1 Dec, 05:15** · hourly scan · checked 201 boards · **0 new roles**
+**Tue 1 Dec, 05:39** · hourly scan · checked 201 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Tue 1 Dec, 04:15** (2: Finance 1 · Other 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Tuesday 1 December
 
-<sub>Nothing new at: 05:15</sub>
+<sub>Nothing new at: 05:39</sub>
 
 <details>
 <summary><b>04:15</b> · hourly scan · <b>2 new</b> → Finance 1 · Other 1</summary>
@@ -2890,17 +2890,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 07:13, 06:30</sub>
 
-<details>
-<summary><b>05:31</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-11-24 | [Cost Finance Business Partner](https://www.linkedin.com/jobs/view/cost-finance-business-partner-at-premium-credit-ltd-4494096738) | Premium Credit Ltd | London, England, United Kingdom | ✅ |
-
-</details>
-
 ## All open roles by CV
 
 Everything matched so far, newest first within each CV: [Finance (1087)](#finance-fpa-cv-1087) · [Credit (180)](#credit-cv-180) · [Equity (73)](#equity-cv-73) · [Investment (172)](#investment-ib--pe-cv-172) · [Consulting (26)](#consulting-cv-26) · [Real Estate (28)](#real-estate-cv-28) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (148)](#other-fits-no-cv-closely-may-still-be-worth-a-look-148)
@@ -4711,7 +4700,7 @@ Everything matched so far, newest first within each CV: [Finance (1087)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>383 roles taken off the list because the firm closed the posting</summary>
+<summary>382 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -5097,6 +5086,5 @@ Everything matched so far, newest first within each CV: [Finance (1087)](#financ
 | Tue 24 Nov, 09:15 | 3rd Level Treasury Systems Support Consultant with FIS Integrity Treasury Application | Nexus Jobs |
 | Tue 24 Nov, 07:15 | Credit Risk Analyst | CFP Energy - France |
 | Tue 24 Nov, 06:32 | Financial Analyst | Equity House |
-| Tue 24 Nov, 05:33 | Graduate Accountant | targetjobs UK |
 
 </details>
