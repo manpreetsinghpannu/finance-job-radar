@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T13:28:41.627Z",
+ "generated_at": "2026-12-01T14:28:26.426Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 353,
+   "matching": 354,
    "picks": [
     {
      "title": "Commercial Finance Analyst",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 86,
+   "matching": 87,
    "picks": [
     {
      "title": "Wholesale Credit Risk - London - 2027 ReEntry Program",
@@ -3669,11 +3669,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 15
   },
-  "https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-rise-resourcing-4492435701": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 24
-  },
   "https://www.linkedin.com/jobs/view/junior-finance-business-partner-at-camino-search-4491394568": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -3738,11 +3733,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 12
-  },
-  "https://www.linkedin.com/jobs/view/quantitative-researcher-%E2%80%93-mid-high-frequency-%E2%80%93-equities-futures-at-aptic-groupe-4492402632": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 5
   },
   "https://www.linkedin.com/jobs/view/investment-banking-france-fig-associate-at-morgan-stanley-4466877888": {
    "id": "investment",
@@ -8844,11 +8834,6 @@
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 18
   },
-  "https://www.linkedin.com/jobs/view/investment-associate-venture-capital-at-fram-search-4496519293": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 10
-  },
   "https://www.linkedin.com/jobs/view/m-a-execution-associate-at-pearse-partners-4495997136": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -9168,6 +9153,36 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
+  },
+  "https://www.linkedin.com/jobs/view/risk-analyst-at-diversejobsmatter-4496754283": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 13
+  },
+  "https://www.linkedin.com/jobs/view/assistant-accountant-assistant-accountant-at-pilgrim-s-europe-4487953626": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/treasury-operations-analyst-at-hw-finance-4494847933": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/fp-a-analyst-%E2%80%93-power-bi-fp-a-private-credit-fund-1-year-ftc-%C2%A390k-%C2%A3110k-%2B-bonus-west-end-at-autumnal-partners-4496610325": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/etf-capital-markets-associate-at-deutsche-asset-management-4494814861": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 10
+  },
+  "https://www.reed.co.uk/jobs/private-credit-investment-specialist-macquarie-group/57629976": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 6
   }
  }
 }

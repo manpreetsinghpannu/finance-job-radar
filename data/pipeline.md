@@ -3101,5 +3101,12 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/graduate-trainee-finance-broker/57629694 | Charles and Dean Limited | Graduate Trainee Finance Broker | London | note: via Reed
 - [ ] https://www.s1jobs.com/job/assistant-management-accountant-127821330 | FT Recruitment Group | Assistant Management Accountant | Aberdeen Area, Scotland | posted: 2026-12-01 | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/financial-accountant-127821318 | S1Jobs | Financial Accountant | Scotland | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/risk-analyst-at-diversejobsmatter-4496754283 | DiverseJobsMatter | Risk Analyst | London Area, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-central-belt-%C2%A342k-hybrid-at-meraki-talent-4496615379 | Meraki Talent | Financial Accountant | Central Belt | £42k | Hybrid | Falkirk, Scotland, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-accountant-assistant-accountant-at-pilgrim-s-europe-4487953626 | Pilgrim's Europe | Assistant Accountant, Assistant Accountant | Cambridge, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-operations-analyst-at-hw-finance-4494847933 | HW Finance | Treasury Operations Analyst | West Yorkshire, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-%E2%80%93-power-bi-fp-a-private-credit-fund-1-year-ftc-%C2%A390k-%C2%A3110k-%2B-bonus-west-end-at-autumnal-partners-4496610325 | Autumnal Partners | FP&A Analyst – Power BI & FP&A - Private Credit Fund - 1 year FTC - £90k-£110k + Bonus - West End | London Area, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/etf-capital-markets-associate-at-deutsche-asset-management-4494814861 | Deutsche Asset Management | ETF Capital Markets - Associate | London Area, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/private-credit-investment-specialist-macquarie-group/57629976 | eFinancialCareers | Private Credit Investment Specialist - Macquarie Group | London | note: via Reed
 
 ## Processed

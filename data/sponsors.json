@@ -742,6 +742,11 @@
    "register_name": "Autotrader Limited",
    "match": "exact"
   },
+  "Autumnal Partners": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Aviary Consulting": {
    "licensed": false,
    "register_name": null,
@@ -2148,6 +2153,11 @@
    "match": "exact"
   },
   "Distinct Recruitment": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "DiverseJobsMatter": {
    "licensed": false,
    "register_name": null,
    "match": "none"
