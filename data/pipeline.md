@@ -3041,5 +3041,24 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/credit-analyst-at-hsbc-4496565290 | HSBC | Credit Analyst | Birmingham, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/associate-index-exotic-trader-equity-derivatives-trading-equity-derivatives-citic-securities-international-company-limited/57626799 | eFinancialCareers | Associate, Index Exotic Trader, Equity Derivatives Trading, Equity Derivatives - CITIC Securities International Company Limited | London | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/junior-quant-equity-derivatives-citic-securities-international-company-limited/57626816 | eFinancialCareers | Junior Quant, Equity Derivatives - CITIC Securities International Company Limited | London | note: via Reed
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5983726346 | Manpower UK | Finance Analyst | Semilong, Northampton | posted: 2026-12-01 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5983698750 | CITIC Securities International Company Limited | Associate, Index Exotic Trader, Equity Derivatives Trading, Equity Derivatives - CITIC Securities International Company Limited | London, UK | posted: 2026-12-01 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5983698744 | Leverton Search | Portfolio Analyst | London, UK | posted: 2026-12-01 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5983698751 | CITIC Securities International Company Limited | Junior Trader, Equity Derivatives - CITIC Securities International Company Limited | London, UK | posted: 2026-12-01 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5983698722 | Northern Trust | RFP Writer, Asset Management - Northern Trust | London, UK | posted: 2026-12-01 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5983698658 | Goodman Masson | Business Services M&A (Analyst 3 to Associate 2) - global boutique investment bank - Goodman Masson | London, UK | posted: 2026-12-01 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5983698544 | Morgan McKinley | Financial Accountant - Fixed term contract | Bristol, South West England | posted: 2026-12-01 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5983698571 | Goodman Masson | Associate 3 to VP2 - Consumer (inc Consumer Health) & Retail investment banking - Goodman Masson | London, UK | posted: 2026-12-01 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5983698503 | Citi | Corporate Banking Associate - Power, Energy and Commodity Traders (UK Natural Resources) - Citi | London, UK | posted: 2026-12-01 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5983667544 | Smurfit Westrock | Financial Controller | Norwich, Norfolk | posted: 2026-11-30 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5983667009 | People First | Mandarin Speaking Assistant FX Trader-Banking | London, UK | posted: 2026-11-30 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5983665941 | Equans | Quantity Surveyor | Stanley, Liverpool | posted: 2026-11-30 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5983613864 | Equans | Finance Analyst | North West England, UK | posted: 2026-11-30 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5983611429 | Vistry Group PLC | Assistant Finance Analyst | Stratford, East London | posted: 2026-11-30 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5983555467 | Michael Page | Assistant Finance Business Partner | Yorkshire And The Humber, UK | posted: 2026-11-30 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5983555460 | The Portfolio Group | Reporting Accountant | Rusholme, Manchester | posted: 2026-11-30 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5983554145 | Equans | Management Accountant | Lewisham, South East London | posted: 2026-11-30 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5983468283 | Hays Accounts and Finance | Assistant Management Accountant *RENEWABLE ENERGY | Covent Garden, Central London | posted: 2026-11-30 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5983467388 | First Recruitment Group | Statutory and Regulatory Accountant | Victoria, South West London | posted: 2026-11-30 | note: via Adzuna
 
 ## Processed

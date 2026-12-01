@@ -1332,6 +1332,11 @@
    "register_name": "CIBT UK Ltd",
    "match": "exact"
   },
+  "CITIC Securities International Company Limited": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "CLARC Recruitment": {
    "licensed": false,
    "register_name": null,
@@ -2302,6 +2307,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Equans": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Equifind": {
    "licensed": false,
    "register_name": null,
@@ -2481,6 +2491,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "First Recruitment Group": {
+   "licensed": true,
+   "register_name": "FIRST RECRUITMENT LIMITED",
+   "match": "exact"
   },
   "Fisher Careers": {
    "licensed": false,
@@ -3101,6 +3116,11 @@
    "licensed": true,
    "register_name": "Hays PLC",
    "match": "alias"
+  },
+  "Hays Accounts and Finance": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Hays Senior Finance": {
    "licensed": false,
@@ -3902,6 +3922,11 @@
    "register_name": "Leonardo UK Ltd",
    "match": "exact"
   },
+  "Leverton Search": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Levy": {
    "licensed": true,
    "register_name": "LEVY + PARTNERS LIMITED",
@@ -4273,6 +4298,11 @@
    "match": "exact"
   },
   "Manpower": {
+   "licensed": true,
+   "register_name": "Manpower UK Limited",
+   "match": "exact"
+  },
+  "Manpower UK": {
    "licensed": true,
    "register_name": "Manpower UK Limited",
    "match": "exact"
@@ -6377,6 +6407,11 @@
    "register_name": "SmartestEnergy Limited",
    "match": "exact"
   },
+  "Smurfit Westrock": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Social Care Locums": {
    "licensed": false,
    "register_name": null,
@@ -6936,6 +6971,11 @@
    "licensed": true,
    "register_name": "One Retail Group Limited",
    "match": "prefix"
+  },
+  "The Portfolio Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "The RP Research": {
    "licensed": false,

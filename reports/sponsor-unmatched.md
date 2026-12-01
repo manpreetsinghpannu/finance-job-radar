@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1583 firms checked, 717 matched, 866 not found.
+Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1591 firms checked, 719 matched, 872 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (866)
+## Not found (872)
 
 - 01Health
 - 7IM
@@ -150,6 +150,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - CFP Energy - France
 - CHEManager International
 - CIBC
+- CITIC Securities International Company Limited
 - CLARC Recruitment
 - CM Law Recruitment
 - CMA Recruitment Group
@@ -264,6 +265,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Embat
 - Empirical Search
 - Equals One
+- Equans
 - Equifind
 - Equifind Group
 - Equity House
@@ -357,6 +359,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Havering Schools
 - Hawke Search
 - Hawthorn One
+- Hays Accounts and Finance
 - Hays Senior Finance
 - Hays Specialist Recruitment Limited
 - Headstar
@@ -443,6 +446,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Latymer Search
 - Leisure
 - Lemonade
+- Leverton Search
 - Lightsource bp
 - Lightspeed Commerce
 - Lime Talent
@@ -709,6 +713,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Singular Recruitment
 - SitusAMC
 - Small Batch Standard
+- Smurfit Westrock
 - Social Care Locums
 - Societe Generale Corporate and Investment Banking - SGCIB
 - South Tyneside College
@@ -760,6 +765,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - The Honourable Society of the Middle Temple
 - The Newt in Somerset
 - The Niche Partnership
+- The Portfolio Group
 - The RP Research
 - The Scottish National Investment Bank
 - The Sterling Choice
