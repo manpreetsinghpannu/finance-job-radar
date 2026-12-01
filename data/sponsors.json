@@ -637,6 +637,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Ashe Consulting": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Ashley Kate HR & Finance": {
    "licensed": false,
    "register_name": null,
@@ -736,6 +741,11 @@
    "licensed": true,
    "register_name": "Autotrader Limited",
    "match": "exact"
+  },
+  "Aviary Consulting": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Avison Young │ UK": {
    "licensed": true,
@@ -1657,6 +1667,11 @@
    "register_name": "Charles Hurst Limited",
    "match": "exact"
   },
+  "Charles and Dean Limited": {
+   "licensed": true,
+   "register_name": "Charles and Dean Limited",
+   "match": "exact"
+  },
   "Checkatrade": {
    "licensed": false,
    "register_name": null,
@@ -2291,6 +2306,11 @@
    "licensed": true,
    "register_name": "ELEMENT MATERIALS TECHNOLOGY SHARED SERVICES LIMITED",
    "match": "prefix"
+  },
+  "Element Recruitment UK": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Elevation Recruitment Group": {
    "licensed": false,
@@ -3437,6 +3457,11 @@
    "register_name": "InPost UK Limited",
    "match": "exact"
   },
+  "Inchcape plc": {
+   "licensed": true,
+   "register_name": "Inchcape Management (Services) Limited",
+   "match": "prefix"
+  },
   "Independent Office for Police Conduct": {
    "licensed": false,
    "register_name": null,
@@ -3636,6 +3661,11 @@
    "licensed": true,
    "register_name": "Jefferies International Limited",
    "match": "exact"
+  },
+  "Jimmy Choo": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Joblet-AI": {
    "licensed": false,
@@ -5516,6 +5546,11 @@
    "licensed": true,
    "register_name": "Pilgrims Group Ltd",
    "match": "exact"
+  },
+  "Pineapple Recruitment Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "PingPong Payments": {
    "licensed": true,

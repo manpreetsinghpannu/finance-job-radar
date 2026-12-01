@@ -3087,4 +3087,19 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/surveyor-valuation-at-avison-young-%E2%94%82-uk-4436590941 | Avison Young │ UK | Surveyor - Valuation | Glasgow, Scotland, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/assistant-financial-accountant/57629492 | Wade Macdonald | Assistant Financial Accountant | Woking, Surrey | note: via Reed
 
+- [ ] https://morganstanley.eightfold.ai/careers?pid=549801638468&domain=morganstanley.com | Morgan Stanley | Investment Banking Division - Media & Communications - Associate/Senior Analyst | London, United Kingdom | posted: 2026-12-01
+- [ ] https://www.linkedin.com/jobs/view/group-fp-a-analyst-at-inchcape-plc-4494864260 | Inchcape plc | Group FP&A Analyst | London Area, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-pineapple-recruitment-ltd-4496720978 | Pineapple Recruitment Ltd | Management Accountant | Worcestershire, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-element-recruitment-uk-4496720554 | Element Recruitment UK | Finance Business Partner | Evesham, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-analyst-associate-%E2%80%93-pan-european-real-estate-private-equity-spanish-speaker-at-aviary-consulting-4496729423 | Aviary Consulting | Investment Analyst / Associate – Pan-European Real Estate Private Equity (Spanish Speaker) | London Area, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/private-credit-investment-specialist-at-macquarie-group-4494845196 | Macquarie Group | Private Credit Investment Specialist | London Area, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/emea-junior-accountant-at-jimmy-choo-4494860258 | Jimmy Choo | EMEA Junior Accountant | Greater London, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-analyst-treasury-analyst-at-pilgrim-s-europe-4487957561 | Pilgrim's Europe | Treasury Analyst, Treasury Analyst | Craigavon, Northern Ireland, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/group-risk-associate-consultant/57629632 | Ashe Consulting | Group Risk Associate Consultant | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/emea-emerging-market-debt-trader-wellington-management-company-llp/57629984 | eFinancialCareers | EMEA Emerging Market Debt Trader - Wellington Management Company, LLP | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57629801 | Resourcery Group | Management Accountant | Warrington, Cheshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/graduate-trainee-finance-broker/57629694 | Charles and Dean Limited | Graduate Trainee Finance Broker | London | note: via Reed
+- [ ] https://www.s1jobs.com/job/assistant-management-accountant-127821330 | FT Recruitment Group | Assistant Management Accountant | Aberdeen Area, Scotland | posted: 2026-12-01 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/financial-accountant-127821318 | S1Jobs | Financial Accountant | Scotland | note: via S1Jobs
+
 ## Processed

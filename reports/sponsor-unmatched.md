@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1605 firms checked, 723 matched, 882 not found.
+Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1612 firms checked, 725 matched, 887 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (882)
+## Not found (887)
 
 - 01Health
 - 7IM
@@ -81,6 +81,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Ascent Recruitment Limited
 - Ashbury
 - Ashdown Group
+- Ashe Consulting
 - Ashley Kate HR & Finance
 - Aster Group
 - Aster Group UK
@@ -91,6 +92,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Atomic Practice Recruitment
 - Augean
 - Auricoe
+- Aviary Consulting
 - Avove Utilities
 - Axon Moore
 - Axon Moore Group Ltd
@@ -266,6 +268,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Eden Scott
 - Edgworth Partners
 - Edward Mann
+- Element Recruitment UK
 - Elevation Recruitment Group
 - Embat
 - Empirical Search
@@ -418,6 +421,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Janus Henderson Investors
 - JasperRose
 - Jazz FM
+- Jimmy Choo
 - Joblet-AI
 - Johnson Controls
 - Johnsons Workwear
@@ -616,6 +620,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Pertemps Network Group
 - Pertemps Scotland
 - Pestana Hotel Group
+- Pineapple Recruitment Ltd
 - Places Leisure
 - Platinum Recruitment Group
 - Platinum Recruitment Group Ltd
@@ -889,7 +894,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - via ScotJobsNet
 - Şişecam
 
-## Matched automatically by close name; worth a glance (99)
+## Matched automatically by close name; worth a glance (100)
 
 - 3S Money → 3S Money Club Limited (prefix)
 - AVEVA → AVEVA Solutions Ltd (prefix)
@@ -932,6 +937,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Holland & Barrett → Holland & Barrett Retail Limited (prefix)
 - ICF → ICF Consulting Services Limited (prefix)
 - Ikarus Capital → Ikarus Capital Advisory (prefix)
+- Inchcape plc → Inchcape Management (Services) Limited (prefix)
 - Investec → Investec Bank PLC (prefix)
 - Janus Henderson → JANUS HENDERSON ADMINISTRATION UK LIMITED (prefix)
 - Kainos → Kainos Software Ltd (prefix)
