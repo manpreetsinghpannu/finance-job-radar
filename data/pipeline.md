@@ -3170,5 +3170,23 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-metropolitan-gaming-4495101657 | Metropolitan Gaming | Assistant Management Accountant | London, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/analyst-leveraged-finance-capital-markets-at-wells-fargo-4497234594 | Wells Fargo | Analyst, Leveraged Finance Capital Markets | City Of London, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/treasury-consultant-banking-licence-fintech-series-c-remote-first-at-zanda-4495103091 | Zanda | Treasury Consultant (Banking Licence) | Fintech | Series C | Remote first | United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5985534667 | Downey Osborne Limited | Financial Accountant | London, UK | posted: 2026-12-02 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5985510737 | Data Careers | Workday Adaptive Planning Finance Analyst | The City, Central London | posted: 2026-12-02 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5985324671 | Harper May | Finance Analyst | The City, Central London | posted: 2026-12-01 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5985146625 | Hays | Newly Qual Accountant / IATI Qual | Belfast, Northern Ireland | posted: 2026-12-01 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5985146550 | HireIQ | Junior Accountant - 12 Month Contract | Cookstown, Northern Ireland | posted: 2026-12-01 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5985146552 | VANRATH | Part Qualified Accountant (Finalist) | Belfast, Northern Ireland | posted: 2026-12-01 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5985146610 | Hays | Forensic Accountant | Belfast, Northern Ireland | posted: 2026-12-01 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5985146541 | HireIQ | Assistant Accountant | Belfast, Northern Ireland | posted: 2026-12-01 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5985117850 | Copthorne Tara Hotel London Kensington | Assistant Financial Controller | Monument, Central London | posted: 2026-12-01 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5985114295 | Atomic Recruitment | Qualified Management Accountant - Top 50 Firm | The City, Central London | posted: 2026-12-01 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5985114291 | Atomic Recruitment | Management Accountant- Independent Firm | The City, Central London | posted: 2026-12-01 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5985105845 | Altum Consulting | Financial Accountant | London, UK | posted: 2026-12-01 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5985082379 | Anderson Knight | Reporting Accountant | Glasgow, Scotland | posted: 2026-12-01 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5985082222 | Four Squared Recruitment Ltd | Financial Controller | West Midlands, UK | posted: 2026-12-01 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5984982296 | Stellantis &You | Deputy Dealership Accountant | UK | posted: 2026-12-01 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5984959026 | The Independent Football Regulator | Finance Associate | Rusholme, Manchester | posted: 2026-12-01 | note: via Adzuna
+- [ ] https://www.linkedin.com/jobs/view/finance-associate-at-uk-regulators-%E2%80%8B-network-4495125434 | UK Regulators' Network | Finance Associate | Salford, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://scotjobsnet.co.uk/job/reporting-accountant/ | via ScotJobsNet | Reporting Accountant | Glasgow, Scotland | posted: 2026-12-02 | note: via ScotJobsNet
 
 ## Processed

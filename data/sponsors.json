@@ -722,6 +722,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Atomic Recruitment": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Atomos": {
    "licensed": true,
    "register_name": "Atomos Investments Limited",
@@ -1967,6 +1972,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Copthorne Tara Hotel London Kensington": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Core3": {
    "licensed": false,
    "register_name": null,
@@ -2122,6 +2132,11 @@
    "register_name": "Dartmouth Partners Limited",
    "match": "exact"
   },
+  "Data Careers": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Datalink Recruitment": {
    "licensed": false,
    "register_name": null,
@@ -2228,6 +2243,11 @@
    "match": "none"
   },
   "Dove & Hawk": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Downey Osborne Limited": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -2678,6 +2698,11 @@
    "match": "prefix"
   },
   "Fortis Search": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Four Squared Recruitment Ltd": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -3178,6 +3203,11 @@
    "match": "none"
   },
   "Harnham - Data & Analytics Recruitment": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Harper May": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -7197,6 +7227,11 @@
    "register_name": "Hyde Global Ltd",
    "match": "prefix"
   },
+  "The Independent Football Regulator": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "The Newt in Somerset": {
    "licensed": false,
    "register_name": null,
@@ -7468,6 +7503,11 @@
    "match": "none"
   },
   "UCEA - Family Office Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "UK Regulators' Network": {
    "licensed": false,
    "register_name": null,
    "match": "none"

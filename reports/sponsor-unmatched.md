@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1645 firms checked, 742 matched, 903 not found.
+Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1653 firms checked, 742 matched, 911 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (903)
+## Not found (911)
 
 - 01Health
 - 7IM
@@ -93,6 +93,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Atlassian Williams F1 Team
 - Atom Bank
 - Atomic Practice Recruitment
+- Atomic Recruitment
 - Augean
 - Auricoe
 - Autumnal Partners
@@ -228,6 +229,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Consula Group LTD
 - Consumer Additions and Consumer Exec
 - Cooper Parry Finance Recruitment
+- Copthorne Tara Hotel London Kensington
 - Core3
 - Corecruitment International
 - Cornell Search
@@ -245,6 +247,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - DJH
 - DV8fashion
 - Dana Incorporated
+- Data Careers
 - Datalink Recruitment
 - Day Lewis Pharmacy
 - Debenhams Group
@@ -261,6 +264,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Doncaster Racecourse and Exhibition Centre
 - Dot Partners
 - Dove & Hawk
+- Downey Osborne Limited
 - Driver and Vehicle Standards Agency
 - Dŵr Cymru Welsh Water
 - EA First
@@ -316,6 +320,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Fordham Talent Partnership
 - Forge Talent
 - Fortis Search
+- Four Squared Recruitment Ltd
 - Fram Search
 - Free-Work UK
 - Front Row Recruitment
@@ -369,6 +374,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Harley-Davidson Motor Company
 - Harnham
 - Harnham - Data & Analytics Recruitment
+- Harper May
 - Harper May Ltd
 - Harrow Council
 - Harvey John
@@ -792,6 +798,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - The Fidelis Partnership
 - The Global Institute for Health and Human Rights
 - The Honourable Society of the Middle Temple
+- The Independent Football Regulator
 - The Newt in Somerset
 - The Niche Partnership
 - The Portfolio Group
@@ -824,6 +831,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Twinings
 - UBS
 - UCEA - Family Office Group
+- UK Regulators' Network
 - UKPHARM LIMITED
 - USAA
 - Undisclosed
