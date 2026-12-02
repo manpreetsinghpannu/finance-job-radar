@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T00:47:53.123Z",
+ "generated_at": "2026-12-02T01:19:46.328Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 354,
+   "matching": 353,
    "picks": [
     {
      "title": "Commercial Finance Analyst",
@@ -123,7 +123,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 91,
+   "matching": 90,
    "picks": [
     {
      "title": "Analyst, Leveraged Finance Capital Markets",
@@ -219,7 +219,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 19,
+   "matching": 18,
    "picks": [
     {
      "title": "Investment Operations Analyst",
@@ -1509,11 +1509,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 7
   },
-  "https://www.linkedin.com/jobs/view/associate-credit-risk-consultant-at-harnham-4488300888": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 12
-  },
   "https://aig.wd1.myworkdayjobs.com/aig/job/London/Capital-Modeling-Risk-Analyst---Model-Development_JR2604272": {
    "id": "credit",
    "cv": "Credit CV",
@@ -2634,11 +2629,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 11
   },
-  "https://www.linkedin.com/jobs/view/consumer-credit-underwriter-at-market-harborough-building-society-4490654663": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 4
-  },
   "https://www.linkedin.com/jobs/view/ratings-analyst-credit-at-brookfield-4483554191": {
    "id": "credit",
    "cv": "Credit CV",
@@ -2733,11 +2723,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
-  },
-  "https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Glasgow-Campus/Investment-Operations-Analyst_JR-0000129312-1": {
-   "id": "fund",
-   "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 17
   },
   "https://www.linkedin.com/jobs/view/allianz-uk-graduate-finance-scheme-2027-at-allianz-uk-4487533028": {
    "id": "other",
@@ -3414,11 +3399,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 12
   },
-  "https://www.linkedin.com/jobs/view/investment-banking-associate-telco-digital-infra-m-a-at-dartmouth-partners-4466859063": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 25
-  },
   "https://www.linkedin.com/jobs/view/assistant-management-accountant-at-alexander-daniels-finance-recruitment-4492432414": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -4000,11 +3980,6 @@
    "score": 4
   },
   "https://www.linkedin.com/jobs/view/analyst-financial-planning-analysis-at-e-l-f-beauty-4466533411": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 18
-  },
-  "https://www.linkedin.com/jobs/view/finance-analyst-leasing-retail-at-landsec-4491908583": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18

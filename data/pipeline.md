@@ -3169,5 +3169,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/finance-business-partner/57633015 | Executive Talent Solutions | Finance Business Partner | London | note: via Reed
 - [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-metropolitan-gaming-4495101657 | Metropolitan Gaming | Assistant Management Accountant | London, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/analyst-leveraged-finance-capital-markets-at-wells-fargo-4497234594 | Wells Fargo | Analyst, Leveraged Finance Capital Markets | City Of London, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-consultant-banking-licence-fintech-series-c-remote-first-at-zanda-4495103091 | Zanda | Treasury Consultant (Banking Licence) | Fintech | Series C | Remote first | United Kingdom | posted: 2026-12-01 | note: via LinkedIn
 
 ## Processed
