@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1688 firms checked, 750 matched, 938 not found.
+Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1694 firms checked, 753 matched, 941 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (938)
+## Not found (941)
 
 - &Dine
 - 01Health
@@ -49,6 +49,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Alan Mitchell
 - Aldermore Bank
 - Aldi UK
+- Aldrich & Co
 - Alexander Chapman
 - Alexander Daniels Finance Recruitment
 - Alexander Lloyd
@@ -506,6 +507,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Lottie
 - Lucy Developments
 - Lucy Group
+- Lucy Group Ltd
 - Lutyens Advisory
 - Lyons Recruitment
 - Lyreco
@@ -793,6 +795,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Summit Energy Europe
 - Super Retail Group
 - Superdrug
+- Sure Exec Search
 - Swoop Funding
 - Sytner Group
 - T2M Resourcing
@@ -945,7 +948,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - via ScotJobsNet
 - Şişecam
 
-## Matched automatically by close name; worth a glance (106)
+## Matched automatically by close name; worth a glance (107)
 
 - 3S Money → 3S Money Club Limited (prefix)
 - AVEVA → AVEVA Solutions Ltd (prefix)
@@ -960,6 +963,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Balfour Beatty plc → Balfour Beatty Group Employment Limited (prefix)
 - Bank of America → Bank of America, N.A. (prefix)
 - Barclay Simpson → Barclay Simpson Solutions (prefix)
+- Bauer Media Group → Bauer Media Outdoor International Limited (prefix)
 - BlueCrest Capital → BlueCrest Capital Management (UK) LLP (prefix)
 - Brookfield → Brookfield Global Asset Management Limited (prefix)
 - C&C Group → C & C ALPHA GROUP LIMITED (prefix)

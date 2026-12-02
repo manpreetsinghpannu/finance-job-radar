@@ -3277,4 +3277,26 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/group-accountant/57642557 | Halliday Marx | Group Accountant | London | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/investor-relations-associate-private-markets/57643368 | eFinancialCareers | Investor Relations Associate Private Markets | London | note: via Reed
 
+- [ ] https://marex.breezy.hr/p/d634d8cbc70f01-product-control-analyst-marex-solutions-12-month-ftc | Marex | Product Control Analyst: Marex Solutions (12 month FTC) | London, GB, United Kingdom | posted: 2026-12-02
+- [ ] https://www.linkedin.com/jobs/view/junior-finance-analyst-at-bauer-media-group-4495407662 | Bauer Media Group | Junior Finance Analyst | London, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/global-banking-markets-credit-exotic-desk-strats-analyst-associate-london-at-goldman-sachs-4480487780 | Goldman Sachs | Global Banking & Markets, Credit Exotic Desk Strats, Analyst / Associate, London | London, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/iba-accountant-at-sure-exec-search-4497695764 | Sure Exec Search | IBA Accountant | Birmingham, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-controller-at-deverellsmith-4495421151 | deverellsmith | Financial Controller | London, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-group-energy-at-morrisons-4495188573 | Morrisons | Accountant - Group Energy | Bradford, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-core3-b-corp%E2%84%A2-4497681760 | Core3 | B Corp™ | Management Accountant | Greater Bristol Area, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-sowena-group-4497803632 | Sowena Group | Assistant Management Accountant | Bolton, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-responsible-investment-programme-london-2026-at-legal-general-4497687285 | Legal & General | Graduate - Responsible Investment Programme - London - 2026 | London, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-accountant-music-entertainment-at-hyered-4497696423 | Hyered | Assistant Accountant | Music & Entertainment | London Area, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-analyst-at-fiserv-4496934670 | Fiserv | Commercial Analyst | Basildon, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-assistant-at-lucy-group-ltd-4462200722 | Lucy Group Ltd | Treasury Assistant | Oxford, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/systems-accountant-oracle-at-investigo-4497681589 | Investigo | Systems Accountant (Oracle) | Hertfordshire, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-analyst-social-impact-real-estate-at-madison-berkeley-4495411571 | Madison Berkeley | Investment Analyst - Social Impact - Real Estate | London Area, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/portfolio-pricing-valuations-analyst-global-hedge-fund-at-mondrian-alpha-4495423264 | Mondrian Alpha | Portfolio Pricing & Valuations Analyst [Global Hedge Fund] | London Area, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/aim-research-analyst-at-chemanager-international-4496951187 | CHEManager International | AIM Research Analyst | London, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fund-admin-client-services-assistant-investment-management-23013-at-aldrich-co-4497632955 | Aldrich & Co | Fund Admin & Client Services Assistant, Investment Management 23013 | London Area, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/treasury-settlements-analyst-g-mass-consulting/57644198 | eFinancialCareers | Treasury Settlements Analyst - G MASS Consulting | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/treasury-settlements/57642825 | eFinancialCareers | Treasury Settlements | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/treasury-financial-controller/57643696 | eFinancialCareers | Treasury Financial Controller | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/process-modelling-ba-private-equity-twe46799/57643676 | eFinancialCareers | Process Modelling - BA - Private Equity - TWE46799 | London | note: via Reed
+
 ## Processed

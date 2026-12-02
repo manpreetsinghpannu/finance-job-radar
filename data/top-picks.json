@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T17:22:20.766Z",
+ "generated_at": "2026-12-02T18:22:53.611Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 374,
+   "matching": 382,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -92,7 +92,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 36,
+   "matching": 38,
    "picks": [
     {
      "title": "Equity Research Analyst (Graduate or 1 years' experience buy/sell side)",
@@ -124,7 +124,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 91,
+   "matching": 92,
    "picks": [
     {
      "title": "Analyst, Leveraged Finance Capital Markets",
@@ -157,7 +157,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 32,
+   "matching": 33,
    "picks": [
     {
      "title": "Strategy Analyst Graduate",
@@ -188,8 +188,21 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 32,
+   "matching": 33,
    "picks": [
+    {
+     "title": "Investment Analyst - Social Impact - Real Estate",
+     "company": "Madison Berkeley",
+     "location": "London Area, United Kingdom",
+     "posted": "2026-12-02",
+     "url": "https://www.linkedin.com/jobs/view/investment-analyst-social-impact-real-estate-at-madison-berkeley-4495411571",
+     "score": 26,
+     "why": [
+      "Real Estate",
+      "Investment Analyst"
+     ],
+     "sponsor": true
+    },
     {
      "title": "Investment Analyst - Real Estate",
      "company": "London LGPS CIV Limited",
@@ -202,25 +215,13 @@
       "Investment Analyst"
      ],
      "sponsor": true
-    },
-    {
-     "title": "Graduate Trainee Real Estate Finance Broker – London",
-     "company": "The Commercial Branch",
-     "location": "Cheltenham, England, United Kingdom",
-     "posted": "2026-11-30",
-     "url": "https://www.linkedin.com/jobs/view/graduate-trainee-real-estate-finance-broker-%E2%80%93-london-at-the-commercial-branch-4496334436",
-     "score": 21,
-     "why": [
-      "Real Estate"
-     ],
-     "sponsor": true
     }
    ]
   },
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 18,
+   "matching": 19,
    "picks": [
     {
      "title": "Investment Operations Analyst",
@@ -3060,11 +3061,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 10
   },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-heap-co-accountancy-finance-recruitment-specialists-4490882748": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
   "https://www.reed.co.uk/jobs/graduate-junior-practice-accountant/57587350": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -3236,11 +3232,6 @@
    "score": 18
   },
   "https://scotjobsnet.co.uk/job/interim-finance-business-partner/": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-care-visions-group-4492043170": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10
@@ -3894,11 +3885,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/investment-associate-at-public-sector-resourcing-4492917067": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 5
   },
   "https://www.linkedin.com/jobs/view/fund-accountant-at-gen-ii-fund-services-4418775609": {
    "id": "fund",
@@ -8810,11 +8796,6 @@
    "cv": "Credit CV",
    "score": 6
   },
-  "https://www.reed.co.uk/jobs/emea-emerging-market-debt-trader-wellington-management-company-llp/57629984": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 8
-  },
   "https://www.reed.co.uk/jobs/management-accountant/57629801": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -9634,6 +9615,101 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 9
+  },
+  "https://marex.breezy.hr/p/d634d8cbc70f01-product-control-analyst-marex-solutions-12-month-ftc": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 16
+  },
+  "https://www.linkedin.com/jobs/view/junior-finance-analyst-at-bauer-media-group-4495407662": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 22
+  },
+  "https://www.linkedin.com/jobs/view/global-banking-markets-credit-exotic-desk-strats-analyst-associate-london-at-goldman-sachs-4480487780": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 16
+  },
+  "https://www.linkedin.com/jobs/view/iba-accountant-at-sure-exec-search-4497695764": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/financial-controller-at-deverellsmith-4495421151": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/accountant-group-energy-at-morrisons-4495188573": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 11
+  },
+  "https://www.linkedin.com/jobs/view/assistant-management-accountant-at-sowena-group-4497803632": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/graduate-responsible-investment-programme-london-2026-at-legal-general-4497687285": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/commercial-analyst-at-fiserv-4496934670": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/treasury-assistant-at-lucy-group-ltd-4462200722": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/systems-accountant-oracle-at-investigo-4497681589": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 11
+  },
+  "https://www.linkedin.com/jobs/view/investment-analyst-social-impact-real-estate-at-madison-berkeley-4495411571": {
+   "id": "real_estate",
+   "cv": "Real Estate CV",
+   "score": 26
+  },
+  "https://www.linkedin.com/jobs/view/portfolio-pricing-valuations-analyst-global-hedge-fund-at-mondrian-alpha-4495423264": {
+   "id": "fund",
+   "cv": "Fund CV (written for India; tweak the header for UK roles)",
+   "score": 16
+  },
+  "https://www.linkedin.com/jobs/view/aim-research-analyst-at-chemanager-international-4496951187": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/fund-admin-client-services-assistant-investment-management-23013-at-aldrich-co-4497632955": {
+   "id": "fund",
+   "cv": "Fund CV (written for India; tweak the header for UK roles)",
+   "score": 13
+  },
+  "https://www.reed.co.uk/jobs/treasury-settlements-analyst-g-mass-consulting/57644198": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.reed.co.uk/jobs/treasury-settlements/57642825": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.reed.co.uk/jobs/treasury-financial-controller/57643696": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.reed.co.uk/jobs/process-modelling-ba-private-equity-twe46799/57643676": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 14
   }
  }
 }

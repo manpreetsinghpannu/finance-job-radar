@@ -347,6 +347,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Aldrich & Co": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Alexander Chapman": {
    "licensed": false,
    "register_name": null,
@@ -1071,6 +1076,11 @@
    "licensed": true,
    "register_name": "Bath and North East Somerset Council",
    "match": "exact"
+  },
+  "Bauer Media Group": {
+   "licensed": true,
+   "register_name": "Bauer Media Outdoor International Limited",
+   "match": "prefix"
   },
   "Beamery": {
    "licensed": true,
@@ -2685,6 +2695,11 @@
   "First Recruitment Group": {
    "licensed": true,
    "register_name": "FIRST RECRUITMENT LIMITED",
+   "match": "exact"
+  },
+  "Fiserv": {
+   "licensed": true,
+   "register_name": "Fiserv (Europe) Ltd.",
    "match": "exact"
   },
   "Fisher Careers": {
@@ -4382,6 +4397,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Lucy Group Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Lutyens Advisory": {
    "licensed": false,
    "register_name": null,
@@ -4561,6 +4581,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Madison Berkeley": {
+   "licensed": true,
+   "register_name": "MADISON BERKELEY LIMITED",
+   "match": "exact"
   },
   "Malaberg": {
    "licensed": true,
@@ -7058,6 +7083,11 @@
    "match": "none"
   },
   "Superdrug": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Sure Exec Search": {
    "licensed": false,
    "register_name": null,
    "match": "none"
