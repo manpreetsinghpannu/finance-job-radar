@@ -3267,5 +3267,14 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-trusted-growth-partners-4494887046 | Trusted Growth Partners | Finance Business Partner | Sheffield, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/commercial-finance-business-partner/57642283 | Accountable Recruitment | Commercial Finance Business Partner | Manchester, Lancashire | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/part-qualified-management-accountant/57642285 | Reed | Part Qualified Management Accountant | Brighton, East Sussex | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-performance-steering-at-aldi-uk-4495409347 | Aldi UK | Finance Business Partner (Performance Steering) | Atherstone, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/risk-analyst-at-rwe-4497680733 | RWE | Risk Analyst | Swindon, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/security-grc-analyst-mergers-acquisitions-at-payward-4497618088 | Payward | Security GRC Analyst, Mergers & Acquisitions | London, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-investment-programme-london-2027-at-legal-general-4497675621 | Legal & General | Graduate - Investment Programme - London - 2027 | London, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/interim-corporate-finance-consultant-fp-a-fdd-at-stanton-house-4496944204 | Stanton House | Interim Corporate Finance Consultant (FP&A FDD) | London Area, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/commercial-finance-analyst/57642456 | Wade Macdonald | Commercial Finance Analyst | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/emea-financing-trader-wellington-management-company-llp/57643061 | eFinancialCareers | EMEA Financing Trader - Wellington Management Company, LLP | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/group-accountant/57642557 | Halliday Marx | Group Accountant | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/investor-relations-associate-private-markets/57643368 | eFinancialCareers | Investor Relations Associate Private Markets | London | note: via Reed
 
 ## Processed

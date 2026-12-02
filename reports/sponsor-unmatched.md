@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1685 firms checked, 750 matched, 935 not found.
+Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1688 firms checked, 750 matched, 938 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (935)
+## Not found (938)
 
 - &Dine
 - 01Health
@@ -48,6 +48,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - AlTi Tiedemann Global
 - Alan Mitchell
 - Aldermore Bank
+- Aldi UK
 - Alexander Chapman
 - Alexander Daniels Finance Recruitment
 - Alexander Lloyd
@@ -640,6 +641,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Pave Bank
 - Pavilion Recruitment Solutions
 - Payhawk
+- Payward
 - Peabody
 - Peace Recruitment
 - Peace Recruitment Group Ltd
@@ -685,6 +687,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - RM Recruit
 - RSE
 - RSPB
+- RWE
 - Radiant
 - Radley Green
 - Radley James

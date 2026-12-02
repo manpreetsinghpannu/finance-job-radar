@@ -342,6 +342,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Aldi UK": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Alexander Chapman": {
    "licensed": false,
    "register_name": null,
@@ -5647,6 +5652,11 @@
    "register_name": "PAYONEER (UK) LIMITED",
    "match": "exact"
   },
+  "Payward": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Peabody": {
    "licensed": false,
    "register_name": null,
@@ -6063,6 +6073,11 @@
    "match": "none"
   },
   "RSPB": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "RWE": {
    "licensed": false,
    "register_name": null,
    "match": "none"
