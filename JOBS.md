@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Wed 2 Dec, 20:25** (UK time) · **1890 open roles** at 1120 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Wed 2 Dec, 21:20** (UK time) · **1889 open roles** at 1120 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Wed 2 Dec, 20:15** · hourly scan · checked 201 boards · **1 new role**
+**Wed 2 Dec, 21:11** · hourly scan · checked 201 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-02 | [Cost Accountant](https://www.linkedin.com/jobs/view/cost-accountant-at-michael-page-4497825332) | Michael Page | Chester, England, United Kingdom | ✅ |
+Nothing new this time. The last scan that found something was **Wed 2 Dec, 20:15** (1: Finance 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Wednesday 2 December
+
+<sub>Nothing new at: 21:11</sub>
 
 <details>
 <summary><b>20:15</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -2724,33 +2722,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>21:12</b> · hourly scan · <b>1 new</b> → Investment 1</summary>
-
-#### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-11-25 | [Capital Markets Analyst](https://nasdaq.wd1.myworkdayjobs.com/global_external_site/job/CA-Toronto-York-St-2425/Capital-Markets-Analyst_R0027362) | Nasdaq | CA-Toronto-York St 24/25 | ✅ |
-
-</details>
-
-<details>
-<summary><b>20:31</b> · hourly scan · <b>1 new</b> → Investment 1</summary>
-
-#### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-11-25 | [Restructuring and Insolvency Graduate Programme - Leeds](https://www.linkedin.com/jobs/view/restructuring-and-insolvency-graduate-programme-leeds-at-alvarez-marsal-4478719121) | Alvarez & Marsal | Leeds, England, United Kingdom | ✅ |
-
-<sub>2 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1190)](#finance-fpa-cv-1190) · [Credit (182)](#credit-cv-182) · [Equity (76)](#equity-cv-76) · [Investment (179)](#investment-ib--pe-cv-179) · [Consulting (25)](#consulting-cv-25) · [Real Estate (30)](#real-estate-cv-30) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (162)](#other-fits-no-cv-closely-may-still-be-worth-a-look-162)
+Everything matched so far, newest first within each CV: [Finance (1190)](#finance-fpa-cv-1190) · [Credit (182)](#credit-cv-182) · [Equity (76)](#equity-cv-76) · [Investment (179)](#investment-ib--pe-cv-179) · [Consulting (25)](#consulting-cv-25) · [Real Estate (29)](#real-estate-cv-29) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (162)](#other-fits-no-cv-closely-may-still-be-worth-a-look-162)
 
 ### Finance (FP&A) CV: 1190
 
@@ -4429,7 +4403,7 @@ Everything matched so far, newest first within each CV: [Finance (1190)](#financ
 | 2026-10-07 | [Oracle ERP Finance Transformation Consultant](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/London/Oracle-ERP-Finance-Transformation-Consultant_R00361406) | Accenture | London | ❔ |
 | 2026-10-06 | [Intercompany Finance Transformation Consultant](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/London/Intercompany-Finance-Transformation-Consultant_R00359314) | Accenture | London | ❔ |
 
-### Real Estate CV: 30
+### Real Estate CV: 29
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -4443,7 +4417,6 @@ Everything matched so far, newest first within each CV: [Finance (1190)](#financ
 | 2026-11-30 | [Portfolio Services Analyst - Asset Management](https://www.linkedin.com/jobs/view/portfolio-services-analyst-asset-management-at-merje-4494516502) | MERJE | London Area, United Kingdom | ✅ |
 | 2026-11-30 | [Associate, Asset Management - onsite London](https://www.linkedin.com/jobs/view/associate-asset-management-onsite-london-at-welltower%E2%84%A2-inc-nyse-well-4428143709) | Welltower™ Inc. | London, England, United Kingdom | ✅ |
 | 2026-11-29 | [Chartered Surveyor (Valuation, Commercial Real Estate or Minerals Pathway)](https://www.linkedin.com/jobs/view/chartered-surveyor-valuation-commercial-real-estate-or-minerals-pathway-at-hm-revenue-customs-4486639819) | HM Revenue & Customs | Bristol, England, United Kingdom | ✅ |
-| 2026-11-25 | [Graduate - Asset Management - Operations](https://www.linkedin.com/jobs/view/graduate-asset-management-operations-at-targetjobs-uk-4494929166) | targetjobs UK | Cardiff, Wales, United Kingdom | ❔ |
 | 2026-11-24 | [Investment Analyst/Associate - Real Estate Debt](https://www.linkedin.com/jobs/view/investment-analyst-associate-real-estate-debt-at-belmont-search-ltd-4494320535) | Belmont Search Ltd | Greater London, England, United Kingdom | ❔ |
 | 2026-11-24 | [Securitised Products (SP), Financing Trader (Commercial Real Estate (CRE)](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Canary-Wharf-1-Churchill-Place/Securitised-Products--SP---Financing-Trader--Commercial-Real-Estate--CRE-_JR-0000139004) | Barclays | Canary Wharf, 1 Churchill Place | ✅ |
 | — | [Assistant Property Accountant](https://www.reed.co.uk/jobs/assistant-property-accountant/57606286) | Reed | Norwich, Norfolk | ❔ |
@@ -4685,10 +4658,11 @@ Everything matched so far, newest first within each CV: [Finance (1190)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>393 roles taken off the list because the firm closed the posting</summary>
+<summary>392 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Wed 2 Dec, 21:16 | Graduate - Asset Management - Operations | targetjobs UK |
 | Wed 2 Dec, 20:18 | Financial Planning Analyst | Finatal |
 | Wed 2 Dec, 20:16 | Finance Business Partner – Global Functions (Technology & Central Functions) | Castrol |
 | Wed 2 Dec, 19:22 | Financial Controller | Cooper Parry Finance Recruitment |
@@ -5080,7 +5054,5 @@ Everything matched so far, newest first within each CV: [Finance (1190)](#financ
 | Wed 25 Nov, 22:18 | Project Finance Credit Analyst | Carr Lyons Search & Selection |
 | Wed 25 Nov, 22:18 | Financial Accountant - Gross Margin Accounting (9-12M FTC) | Sainsbury's |
 | Wed 25 Nov, 22:18 | Debt Capital Markets Analyst | Together |
-| Wed 25 Nov, 20:34 | Equity Derivatives Trading Services - Efficiency Strategy Associate | JPMorgan Chase |
-| Wed 25 Nov, 20:34 | Customer Data Strategy Consultant | Accenture |
 
 </details>

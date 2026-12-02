@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T20:25:09.654Z",
+ "generated_at": "2026-12-02T21:20:27.178Z",
  "order": [
   "finance",
   "credit",
@@ -6240,11 +6240,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/graduate-asset-management-operations-at-targetjobs-uk-4494929166": {
-   "id": "real_estate",
-   "cv": "Real Estate CV",
-   "score": 10
   },
   "https://www.reed.co.uk/jobs/analyst-for-valuations-disputes-bilingual-english-german/57612167": {
    "id": "other",
