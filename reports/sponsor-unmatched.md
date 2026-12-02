@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1675 firms checked, 749 matched, 926 not found.
+Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1685 firms checked, 750 matched, 935 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (926)
+## Not found (935)
 
 - &Dine
 - 01Health
@@ -22,6 +22,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - AMA Accountancy
 - AMS Public Sector Resourcing
 - ASC Connections Ltd
+- ASCO - Workforce Solutions
 - ASDA
 - ATG
 - AUSTIN MATLEY
@@ -92,6 +93,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Ashley Kate HR & Finance
 - Aster Group
 - Aster Group UK
+- Atari
 - AtkinsRéalis
 - Atkinson Moss
 - Atlassian Williams F1 Team
@@ -177,11 +179,13 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - CONTRACT SCOTLAND LIMITED
 - COREcruitment Ltd
 - CORPORATE TRAVEL MANAGEMENT NORTH AMERICA
+- CREATE Fertility
 - CSL Plasma
 - CV SCREEN LTD.
 - CV-BRIDGE LTD
 - CVC Marathon
 - Calastone
+- Camden Recruitment Partners
 - Camino Search
 - Campbell Brown Associates
 - Candidate Source - TEAM
@@ -391,6 +395,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Hays Senior Finance
 - Hays Specialist Recruitment Limited
 - Headstar
+- Healy Hunt
 - Heap & Co
 - Heap & Co - Accountancy & Finance Recruitment Specialists
 - Hedge Impact headhunting
@@ -714,6 +719,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Rutherford Cross
 - S1Jobs
 - SBFM
+- SCG Connected
 - SCIENTIFIC GAMES
 - SD Business Management
 - SENSIBAL RECRUITMENT LTD
@@ -763,6 +769,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Smurfit Westrock
 - Social Care Locums
 - Societe Generale Corporate and Investment Banking - SGCIB
+- South Staffs Water
 - South Tyneside College
 - South West Water
 - Sowena Group
@@ -843,6 +850,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Trident International Associates
 - Trinity Estates
 - Trostan Dene
+- Trusted Growth Partners
 - Twinings
 - UBS
 - UCEA - Family Office Group
@@ -902,6 +910,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Weekday AI
 - Wesco
 - Westminster Commercial Finance
+- White Swan Data
 - Whitetree
 - Wilkinson and Associates
 - Workforce Staffing

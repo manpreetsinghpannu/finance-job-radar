@@ -122,6 +122,11 @@
    "register_name": null,
    "match": "none"
   },
+  "ASCO - Workforce Solutions": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "ASDA": {
    "licensed": false,
    "register_name": null,
@@ -716,6 +721,11 @@
    "licensed": true,
    "register_name": "AstraZeneca UK Limited",
    "match": "alias"
+  },
+  "Atari": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "AtkinsRéalis": {
    "licensed": false,
@@ -1497,6 +1507,11 @@
    "register_name": null,
    "match": "none"
   },
+  "CREATE Fertility": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "CSC": {
    "licensed": true,
    "register_name": "CSC MANAGEMENT SERVICES (UK) LIMITED",
@@ -1536,6 +1551,11 @@
    "licensed": true,
    "register_name": "Cambridgeshire & Peterborough NHS Foundation Trust",
    "match": "exact"
+  },
+  "Camden Recruitment Partners": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Cameron Kennedy": {
    "licensed": true,
@@ -3318,6 +3338,11 @@
    "match": "none"
   },
   "Headstar": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Healy Hunt": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -6337,6 +6362,11 @@
    "register_name": null,
    "match": "none"
   },
+  "SCG Connected": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "SCIENTIFIC GAMES": {
    "licensed": false,
    "register_name": null,
@@ -6786,6 +6816,11 @@
    "licensed": true,
    "register_name": "Sopra Steria Limited",
    "match": "exact"
+  },
+  "South Staffs Water": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "South Tyneside College": {
    "licensed": false,
@@ -7582,6 +7617,11 @@
    "register_name": "TrueLayer Limited",
    "match": "alias"
   },
+  "Trusted Growth Partners": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Turner & Townsend": {
    "licensed": true,
    "register_name": "Turner & Townsend Ltd",
@@ -8102,6 +8142,11 @@
    "register_name": null,
    "match": "none"
   },
+  "White Swan Data": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Whitetree": {
    "licensed": false,
    "register_name": null,
@@ -8251,6 +8296,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Zebra Technologies": {
+   "licensed": true,
+   "register_name": "Zebra Technologies Europe Limited",
+   "match": "exact"
   },
   "Zego": {
    "licensed": false,

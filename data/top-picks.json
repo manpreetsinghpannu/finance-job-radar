@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T15:23:20.122Z",
+ "generated_at": "2026-12-02T16:25:46.053Z",
  "order": [
   "finance",
   "credit",
@@ -24,8 +24,22 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 369,
+   "matching": 373,
    "picks": [
+    {
+     "title": "Financial Analyst II (FP&A & Commercial Finance)",
+     "company": "Zebra Technologies",
+     "location": "Bourne End, England, United Kingdom",
+     "posted": "2026-12-02",
+     "url": "https://www.linkedin.com/jobs/view/financial-analyst-ii-fp-a-commercial-finance-at-zebra-technologies-4495402547",
+     "score": 41,
+     "why": [
+      "FP&A",
+      "Financial Analyst",
+      "Commercial Finance"
+     ],
+     "sponsor": true
+    },
     {
      "title": "Commercial Finance Analyst",
      "company": "Michael Page",
@@ -38,26 +52,13 @@
       "Commercial Finance"
      ],
      "sponsor": true
-    },
-    {
-     "title": "Commercial Finance Analyst",
-     "company": "Autotrader",
-     "location": "Manchester, England, United Kingdom",
-     "posted": "2026-11-25",
-     "url": "https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-autotrader-4494905507",
-     "score": 29,
-     "why": [
-      "Finance Analyst",
-      "Commercial Finance"
-     ],
-     "sponsor": true
     }
    ]
   },
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 88,
+   "matching": 89,
    "picks": [
     {
      "title": "Wholesale Credit Risk - London - 2027 ReEntry Program",
@@ -4819,11 +4820,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 13
   },
-  "https://www.linkedin.com/jobs/view/finance-business-partner-at-workplace-futures-group-4492959952": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
-  },
   "https://www.linkedin.com/jobs/view/corporate-risk-analyst-at-bnp-paribas-personal-finance-4493618452": {
    "id": "credit",
    "cv": "Credit CV",
@@ -8104,11 +8100,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 14
   },
-  "https://www.linkedin.com/jobs/view/research-analyst-with-private-equity-experience-london-based-candidates-at-amakor-capital-4496346167": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 23
-  },
   "https://www.linkedin.com/jobs/view/fig-m-a-associate-at-alvarez-marsal-4496347253": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -9109,11 +9100,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 19
   },
-  "https://www.linkedin.com/jobs/view/investment-banking-associate-fig-at-liberty-bridge-partners-4497033770": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 16
-  },
   "https://scotjobsnet.co.uk/job/snr-finance-analyst-2/": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -9518,6 +9504,96 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
+  },
+  "https://job-boards.greenhouse.io/rothesaygraduates/jobs/8811239002": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 22
+  },
+  "https://www.linkedin.com/jobs/view/financial-analyst-ii-fp-a-commercial-finance-at-zebra-technologies-4495402547": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 41
+  },
+  "https://www.linkedin.com/jobs/view/financial-analyst-rebates-channel-finance-at-zebra-technologies-4495402548": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 21
+  },
+  "https://www.linkedin.com/jobs/view/fp-a-analyst-at-atari-4497670195": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/finance-business-partner-at-ocs-4486434270": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 17
+  },
+  "https://www.linkedin.com/jobs/view/credit-analyst-commercial-banking-2lod-at-healy-hunt-4497660728": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/equity-research-associate-fintech-coverage-global-investment-bank-central-london-at-greenwich-partners-4497678273": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 20
+  },
+  "https://www.linkedin.com/jobs/view/investment-fund-finance-accountant-at-camden-recruitment-partners-4497666374": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/assistant-management-accountant-at-scg-connected-4497662610": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/accountant-uk-fuels-at-asco-workforce-solutions-4495404355": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/group-management-accountant-at-michael-page-4497634369": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 17
+  },
+  "https://www.linkedin.com/jobs/view/group-financial-analyst-at-vni-finance-4497665508": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/assistant-accountant-at-create-fertility-4495407200": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 13
+  },
+  "https://www.linkedin.com/jobs/view/financial-accountant-at-white-swan-data-4480640857": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/finance-business-partner-at-south-staffs-water-4496915921": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/finance-business-partner-at-trusted-growth-partners-4494887046": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.reed.co.uk/jobs/commercial-finance-business-partner/57642283": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 20
+  },
+  "https://www.reed.co.uk/jobs/part-qualified-management-accountant/57642285": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 10
   }
  }
 }

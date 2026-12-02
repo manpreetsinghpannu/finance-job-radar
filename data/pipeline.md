@@ -3248,4 +3248,24 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/prop-trading-firm-hiring-quant-researcher-london-70k/57641520 | eFinancialCareers | Prop Trading Firm Hiring Quant Researcher / London /£70K | London | note: via Reed
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-127828711 | CAMMACH BRYANT LIMITED | Quantity Surveyor | Aberdeen Area, Scotland | posted: 2026-12-02 | note: via S1Jobs
 
+- [ ] https://job-boards.greenhouse.io/rothesaygraduates/jobs/8811239002 | Rothesay (Graduates) | 2027 Graduate Programme - Quantitative Credit Risk Trader | London | posted: 2026-12-02
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-ii-fp-a-commercial-finance-at-zebra-technologies-4495402547 | Zebra Technologies | Financial Analyst II (FP&A & Commercial Finance) | Bourne End, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-rebates-channel-finance-at-zebra-technologies-4495402548 | Zebra Technologies | Financial Analyst (Rebates & Channel Finance) | Bourne End, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-at-atari-4497670195 | Atari | FP&A Analyst | Newcastle Upon Tyne, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-ocs-4486434270 | OCS | Finance Business Partner | Ipswich, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-analyst-commercial-banking-2lod-at-healy-hunt-4497660728 | Healy Hunt | Credit Analyst, Commercial banking (2LOD) | London Area, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/equity-research-associate-fintech-coverage-global-investment-bank-central-london-at-greenwich-partners-4497678273 | Greenwich Partners | Equity Research Associate, FinTech coverage, Global Investment Bank - Central London | Greater London, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-associate-uk-strategic-advisory-us-elite-boutique-at-dartmouth-partners-4497664693 | Dartmouth Partners | Investment Banking Associate - UK Strategic Advisory | US Elite Boutique. | London Area, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-fund-finance-accountant-at-camden-recruitment-partners-4497666374 | Camden Recruitment Partners | Investment Fund Finance Accountant | London Area, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-scg-connected-4497662610 | SCG Connected | Assistant Management Accountant | Dummer, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-uk-fuels-at-asco-workforce-solutions-4495404355 | ASCO - Workforce Solutions | Accountant - UK Fuels | Aberdeen, Scotland, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/group-management-accountant-at-michael-page-4497634369 | Michael Page | Group Management Accountant | Leeds, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/group-financial-analyst-at-vni-finance-4497665508 | VNI Finance | Group Financial Analyst | Glasgow, Scotland, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-accountant-at-create-fertility-4495407200 | CREATE Fertility | Assistant Accountant | London, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-white-swan-data-4480640857 | White Swan Data | Financial Accountant | London, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-south-staffs-water-4496915921 | South Staffs Water | Finance Business Partner | Walsall, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-trusted-growth-partners-4494887046 | Trusted Growth Partners | Finance Business Partner | Sheffield, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/commercial-finance-business-partner/57642283 | Accountable Recruitment | Commercial Finance Business Partner | Manchester, Lancashire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/part-qualified-management-accountant/57642285 | Reed | Part Qualified Management Accountant | Brighton, East Sussex | note: via Reed
+
 ## Processed
