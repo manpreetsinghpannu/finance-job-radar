@@ -1312,6 +1312,11 @@
    "register_name": "Burberry Limited",
    "match": "exact"
   },
+  "Burgess Pet Care": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Burman Recruitment": {
    "licensed": false,
    "register_name": null,

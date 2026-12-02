@@ -3190,5 +3190,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://scotjobsnet.co.uk/job/reporting-accountant/ | via ScotJobsNet | Reporting Accountant | Glasgow, Scotland | posted: 2026-12-02 | note: via ScotJobsNet
 - [ ] https://www.linkedin.com/jobs/view/experienced-analyst-portfolio-valuations-at-lincoln-international-4497291075 | Lincoln International | Experienced Analyst, Portfolio Valuations | London, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
 - [ ] https://scotjobsnet.co.uk/job/business-risk-analyst-operational/ | via ScotJobsNet | Business Risk Analyst (Operational) | Aberdeenshire, Scotland | posted: 2026-12-02 | note: via ScotJobsNet
+- [ ] https://www.linkedin.com/jobs/view/commercial-operations-accountant-at-burgess-pet-care-4497615353 | Burgess Pet Care | Commercial & Operations Accountant | Pollington, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
 
 ## Processed

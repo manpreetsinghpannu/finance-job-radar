@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T08:30:22.849Z",
+ "generated_at": "2026-12-02T09:30:48.366Z",
  "order": [
   "finance",
   "credit",
@@ -123,7 +123,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 89,
+   "matching": 88,
    "picks": [
     {
      "title": "Analyst, Leveraged Finance Capital Markets",
@@ -156,7 +156,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 31,
+   "matching": 30,
    "picks": [
     {
      "title": "Strategy Analyst Graduate",
@@ -2688,11 +2688,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 7
-  },
-  "https://www.linkedin.com/jobs/view/investment-banking-associate-fig-m-a-advisory-at-dartmouth-partners-4490916163": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 25
   },
   "https://www.linkedin.com/jobs/view/finance-graduate-at-murphy-4490689907": {
    "id": "other",
@@ -9293,6 +9288,11 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/commercial-operations-accountant-at-burgess-pet-care-4497615353": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   }
  }
 }
