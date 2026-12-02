@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1699 firms checked, 755 matched, 944 not found.
+Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1700 firms checked, 755 matched, 945 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (944)
+## Not found (945)
 
 - &Dine
 - 01Health
@@ -820,6 +820,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Talk Staff
 - Tandem Search
 - Tate Milton Keynes
+- Tate Recruitment
 - Tempest Vane Partners
 - Tether.io
 - The Automobile Association

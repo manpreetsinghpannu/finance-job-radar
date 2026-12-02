@@ -3306,5 +3306,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/managing-quantity-surveyor-127828913 | CONTRACT SCOTLAND LIMITED | Managing Quantity Surveyor | Glasgow Area, Scotland | posted: 2026-12-02 | note: via S1Jobs
 - [ ] https://www.linkedin.com/jobs/view/cost-accountant-at-michael-page-4497825332 | Michael Page | Cost Accountant | Chester, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-at-modaxo-4496965380 | Modaxo | FP&A Analyst | Chippenham, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-tate-recruitment-4496980299 | Tate Recruitment | Financial Analyst | Northampton, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-executive-leading-mid-market-private-equity-london-uk-at-per-4496975351 | PER | Investment Executive, Leading Mid-Market Private Equity, London, UK | London, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
 
 ## Processed

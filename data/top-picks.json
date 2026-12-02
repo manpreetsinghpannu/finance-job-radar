@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T22:35:21.656Z",
+ "generated_at": "2026-12-02T23:19:53.016Z",
  "order": [
   "finance",
   "credit",
@@ -6276,11 +6276,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 16
   },
-  "https://www.linkedin.com/jobs/view/credit-risk-analyst-at-bruin-4494925791": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 21
-  },
   "https://www.linkedin.com/jobs/view/market-risk-analyst-at-rjc-group-4494663322": {
    "id": "credit",
    "cv": "Credit CV",
@@ -9690,6 +9685,16 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 21
+  },
+  "https://www.linkedin.com/jobs/view/financial-analyst-at-tate-recruitment-4496980299": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/investment-executive-leading-mid-market-private-equity-london-uk-at-per-4496975351": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 19
   }
  }
 }
