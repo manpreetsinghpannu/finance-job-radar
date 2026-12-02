@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Wed 2 Dec, 07:30** (UK time) · **1809 open roles** at 1082 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Wed 2 Dec, 08:30** (UK time) · **1809 open roles** at 1082 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Wed 2 Dec, 07:16** · hourly scan · checked 201 boards · **1 new role**
+**Wed 2 Dec, 08:14** · hourly scan · checked 201 boards · **0 new roles**
 
-### Credit CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-02 | [Business Risk Analyst (Operational)](https://scotjobsnet.co.uk/job/business-risk-analyst-operational/) | via ScotJobsNet | Aberdeenshire, Scotland | ❔ |
+Nothing new this time. The last scan that found something was **Wed 2 Dec, 07:16** (1: Credit 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Wednesday 2 December
+
+<sub>Nothing new at: 08:14</sub>
 
 <details>
 <summary><b>07:16</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
@@ -2748,8 +2746,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 08:14</sub>
-
 ## All open roles by CV
 
 Everything matched so far, newest first within each CV: [Finance (1129)](#finance-fpa-cv-1129) · [Credit (179)](#credit-cv-179) · [Equity (72)](#equity-cv-72) · [Investment (175)](#investment-ib--pe-cv-175) · [Consulting (25)](#consulting-cv-25) · [Real Estate (30)](#real-estate-cv-30) · [Fund (44)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-44) · [Other (155)](#other-fits-no-cv-closely-may-still-be-worth-a-look-155)
@@ -4606,7 +4602,7 @@ Everything matched so far, newest first within each CV: [Finance (1129)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>382 roles taken off the list because the firm closed the posting</summary>
+<summary>379 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -4989,8 +4985,5 @@ Everything matched so far, newest first within each CV: [Finance (1129)](#financ
 | Wed 25 Nov, 11:14 | Finance Business Partner | Cameron Kennedy |
 | Wed 25 Nov, 10:24 | Financial Controller | S1Jobs |
 | Wed 25 Nov, 10:14 | Management Accountant | SF Partners |
-| Wed 25 Nov, 08:19 | Management Accountant | Orla Rose Associates |
-| Wed 25 Nov, 08:19 | Management Accountant | Orla Rose Associates |
-| Wed 25 Nov, 08:17 | Graduate Associate, Debt Advisory | targetjobs UK |
 
 </details>
