@@ -4962,6 +4962,11 @@
    "register_name": "Mizuho Bank, Ltd.",
    "match": "alias"
   },
+  "Modaxo": {
+   "licensed": true,
+   "register_name": "Modaxo Group UK Limited",
+   "match": "exact"
+  },
   "Modulr": {
    "licensed": true,
    "register_name": "Modulr Finance",

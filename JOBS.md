@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Wed 2 Dec, 22:16** (UK time) · **1887 open roles** at 1120 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Wed 2 Dec, 22:35** (UK time) · **1888 open roles** at 1121 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,15 +10,19 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Wed 2 Dec, 22:07** · hourly scan · checked 201 boards · **0 new roles**
+**Wed 2 Dec, 22:27** · hourly scan · checked 201 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Wed 2 Dec, 20:15** (1: Finance 1); open it in the scan log below.
+### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-02 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-modaxo-4496965380) | Modaxo | Chippenham, England, United Kingdom | ✅ |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days at firms with a sponsor licence, ranked on title fit, junior level, how recent, London and sponsor licence. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (383 matching)
+**Finance (FP&A) CV** (384 matching)
 
 1. [Financial Analyst II (FP&A & Commercial Finance)](https://www.linkedin.com/jobs/view/financial-analyst-ii-fp-a-commercial-finance-at-zebra-technologies-4495402547) · Zebra Technologies · Bourne End, England, United Kingdom · posted 2026-12-02 · ✅
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-michael-page-4494635064) · Michael Page · Manchester, England, United Kingdom · posted 2026-11-25 · ✅
@@ -59,7 +63,18 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Wednesday 2 December
 
-<sub>Nothing new at: 22:07, 21:11</sub>
+<details>
+<summary><b>22:27</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-02 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-modaxo-4496965380) | Modaxo | Chippenham, England, United Kingdom | ✅ |
+
+</details>
+
+<sub>Nothing new at: 21:11</sub>
 
 <details>
 <summary><b>20:15</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -2709,25 +2724,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 23:12, 22:42</sub>
 
-<details>
-<summary><b>22:16</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
-
-#### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-11-25 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-greene-king-4495209151) | Greene King | Bury St Edmunds, England, United Kingdom | ✅ |
-| 2026-11-25 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-brewdog-4494950644) | BrewDog | Aberdeenshire, Scotland, United Kingdom | ❔ |
-
-<sub>13 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1190)](#finance-fpa-cv-1190) · [Credit (182)](#credit-cv-182) · [Equity (75)](#equity-cv-75) · [Investment (179)](#investment-ib--pe-cv-179) · [Consulting (25)](#consulting-cv-25) · [Real Estate (29)](#real-estate-cv-29) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (161)](#other-fits-no-cv-closely-may-still-be-worth-a-look-161)
+Everything matched so far, newest first within each CV: [Finance (1191)](#finance-fpa-cv-1191) · [Credit (182)](#credit-cv-182) · [Equity (75)](#equity-cv-75) · [Investment (179)](#investment-ib--pe-cv-179) · [Consulting (25)](#consulting-cv-25) · [Real Estate (29)](#real-estate-cv-29) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (161)](#other-fits-no-cv-closely-may-still-be-worth-a-look-161)
 
-### Finance (FP&A) CV: 1190
+### Finance (FP&A) CV: 1191
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2738,6 +2739,7 @@ Everything matched so far, newest first within each CV: [Finance (1190)](#financ
 | 2026-12-02 | [Junior Finance Analyst](https://www.linkedin.com/jobs/view/junior-finance-analyst-at-bauer-media-group-4495407662) | Bauer Media Group | London, England, United Kingdom | ✅ |
 | 2026-12-02 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-at-lhh-4495189733) | LHH | Stoke-On-Trent, England, United Kingdom | ✅ |
 | 2026-12-02 | [Financial Analyst (Rebates & Channel Finance)](https://www.linkedin.com/jobs/view/financial-analyst-rebates-channel-finance-at-zebra-technologies-4495402548) | Zebra Technologies | Bourne End, England, United Kingdom | ✅ |
+| 2026-12-02 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-modaxo-4496965380) | Modaxo | Chippenham, England, United Kingdom | ✅ |
 | — | [Commercial Finance Business Partner](https://www.reed.co.uk/jobs/commercial-finance-business-partner/57642283) | Accountable Recruitment | Manchester, Lancashire | ❔ |
 | 2026-12-02 | [Workday Adaptive Planning Finance Analyst](https://www.adzuna.co.uk/jobs/details/5985510737) | Data Careers | The City, Central London | ❔ |
 | 2026-12-02 | [Financial Reporting & Treasury Accountant](https://www.linkedin.com/jobs/view/financial-reporting-treasury-accountant-at-aston-martin-lagonda-ltd-4497630632) | Aston Martin Lagonda Ltd | Gaydon, England, United Kingdom | ✅ |
@@ -4657,12 +4659,12 @@ Everything matched so far, newest first within each CV: [Finance (1190)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>394 roles taken off the list because the firm closed the posting</summary>
+<summary>391 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Wed 2 Dec, 22:15 | Junior Quant, Equity Derivatives - CITIC Securities International Company Limited | eFinancialCareers |
-| Wed 2 Dec, 22:11 | Quantitative Solutions Analyst | LCM Partners |
+| Wed 2 Dec, 22:32 | Junior Quant, Equity Derivatives - CITIC Securities International Company Limited | eFinancialCareers |
+| Wed 2 Dec, 22:30 | Quantitative Solutions Analyst | LCM Partners |
 | Wed 2 Dec, 21:16 | Graduate - Asset Management - Operations | targetjobs UK |
 | Wed 2 Dec, 20:18 | Financial Planning Analyst | Finatal |
 | Wed 2 Dec, 20:16 | Finance Business Partner – Global Functions (Technology & Central Functions) | Castrol |
@@ -5052,8 +5054,5 @@ Everything matched so far, newest first within each CV: [Finance (1190)](#financ
 | Wed 25 Nov, 23:15 | Top-Tier Investment Banking Associate | Everet Marsh |
 | Wed 25 Nov, 23:13 | Assistant Accountant | UKPHARM LIMITED |
 | Wed 25 Nov, 22:43 | Assistant Accountant | Global Accounting Network |
-| Wed 25 Nov, 22:18 | Project Finance Credit Analyst | Carr Lyons Search & Selection |
-| Wed 25 Nov, 22:18 | Financial Accountant - Gross Margin Accounting (9-12M FTC) | Sainsbury's |
-| Wed 25 Nov, 22:18 | Debt Capital Markets Analyst | Together |
 
 </details>

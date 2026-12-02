@@ -3305,5 +3305,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/management-accountant/57644677 | Gifford and Partners | Management Accountant | Leeds, West Yorkshire | note: via Reed
 - [ ] https://www.s1jobs.com/job/managing-quantity-surveyor-127828913 | CONTRACT SCOTLAND LIMITED | Managing Quantity Surveyor | Glasgow Area, Scotland | posted: 2026-12-02 | note: via S1Jobs
 - [ ] https://www.linkedin.com/jobs/view/cost-accountant-at-michael-page-4497825332 | Michael Page | Cost Accountant | Chester, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-at-modaxo-4496965380 | Modaxo | FP&A Analyst | Chippenham, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
 
 ## Processed
