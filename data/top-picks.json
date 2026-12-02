@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T03:17:52.878Z",
+ "generated_at": "2026-12-02T04:28:33.672Z",
  "order": [
   "finance",
   "credit",
@@ -3833,16 +3833,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10
-  },
-  "https://www.reed.co.uk/jobs/interim-part-qualified-management-accountant/57581266": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
-  "https://www.reed.co.uk/jobs/interim-part-qualified-financial-accountant/57581236": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
   },
   "https://www.reed.co.uk/jobs/new-role-in-privately-owned-accounting-firm-part-or-qualified-accountant/57582924": {
    "id": "finance",
@@ -9293,6 +9283,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/experienced-analyst-portfolio-valuations-at-lincoln-international-4497291075": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }

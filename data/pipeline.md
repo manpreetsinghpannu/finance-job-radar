@@ -3188,5 +3188,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.adzuna.co.uk/jobs/land/ad/5984959026 | The Independent Football Regulator | Finance Associate | Rusholme, Manchester | posted: 2026-12-01 | note: via Adzuna
 - [ ] https://www.linkedin.com/jobs/view/finance-associate-at-uk-regulators-%E2%80%8B-network-4495125434 | UK Regulators' Network | Finance Associate | Salford, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
 - [ ] https://scotjobsnet.co.uk/job/reporting-accountant/ | via ScotJobsNet | Reporting Accountant | Glasgow, Scotland | posted: 2026-12-02 | note: via ScotJobsNet
+- [ ] https://www.linkedin.com/jobs/view/experienced-analyst-portfolio-valuations-at-lincoln-international-4497291075 | Lincoln International | Experienced Analyst, Portfolio Valuations | London, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
 
 ## Processed
