@@ -6957,6 +6957,11 @@
    "register_name": "Sysco GB Ltd",
    "match": "exact"
   },
+  "Sytner Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "T. Rowe Price": {
    "licensed": true,
    "register_name": "T Rowe Price  International Ltd",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T09:30:48.366Z",
+ "generated_at": "2026-12-02T10:27:21.611Z",
  "order": [
   "finance",
   "credit",
@@ -3633,11 +3633,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/investment-banking-m-a-associate-business-services-at-lincoln-international-4490699759": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 25
   },
   "https://www.linkedin.com/jobs/view/strategy-associate-at-jagex-the-runescape-company-4492173080": {
    "id": "consulting",
@@ -9293,6 +9288,31 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/corporate-finance-oil-gas-at-hays-4495176252": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/corporate-finance-consultant-at-marks-sattin-4476647434": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 15
+  },
+  "https://www.reed.co.uk/jobs/corporate-finance-oil-gas/57639743": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 11
+  },
+  "https://www.reed.co.uk/jobs/bmw-assistant-accountant/57639777": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.s1jobs.com/job/quantity-surveyor-127828629": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }

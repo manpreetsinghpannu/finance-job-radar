@@ -3191,5 +3191,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/experienced-analyst-portfolio-valuations-at-lincoln-international-4497291075 | Lincoln International | Experienced Analyst, Portfolio Valuations | London, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
 - [ ] https://scotjobsnet.co.uk/job/business-risk-analyst-operational/ | via ScotJobsNet | Business Risk Analyst (Operational) | Aberdeenshire, Scotland | posted: 2026-12-02 | note: via ScotJobsNet
 - [ ] https://www.linkedin.com/jobs/view/commercial-operations-accountant-at-burgess-pet-care-4497615353 | Burgess Pet Care | Commercial & Operations Accountant | Pollington, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/corporate-finance-oil-gas-at-hays-4495176252 | Hays | Corporate Finance (Oil & Gas) | City Of London, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/corporate-finance-consultant-at-marks-sattin-4476647434 | Marks Sattin | Corporate Finance Consultant | London Area, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/corporate-finance-oil-gas/57639743 | Hays Specialist Recruitment Limited | Corporate Finance (Oil & Gas) | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/bmw-assistant-accountant/57639777 | Sytner Group | BMW Assistant Accountant | Wolverhampton, West Midlands (County) | note: via Reed
+- [ ] https://www.s1jobs.com/job/quantity-surveyor-127828629 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
 
 ## Processed
