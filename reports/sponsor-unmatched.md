@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1669 firms checked, 748 matched, 921 not found.
+Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1672 firms checked, 749 matched, 923 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (921)
+## Not found (923)
 
 - &Dine
 - 01Health
@@ -39,6 +39,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Adele Carr Recruitment Limited
 - Adhesion
 - Adyen
+- Agilis Search
 - Agility
 - Agility Resourcing
 - Agratas – A Tata Enterprise
@@ -750,6 +751,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Sheridan Maine
 - Sheridan Maine - Accounting, Audit & Tax Recruitment
 - Shetland Space Centre Limited
+- Si Recruitment
 - Sibanye-Stillwater
 - Signet Resources
 - Singular Recruitment

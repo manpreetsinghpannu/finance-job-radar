@@ -3227,4 +3227,17 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/international-financial-accountant/57640934 | The Search Core | International Financial Accountant | Bracknell, Berkshire | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/project-accountant/57640687 | Reed | Project Accountant | Swindon, Wiltshire | note: via Reed
 
+- [ ] https://jobs.smartrecruiters.com/InformaGroupPlc/744000164797829-vat-accountant | Informa | VAT Accountant | Colchester, England, United Kingdom
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-analyst-at-lhh-4495189733 | LHH | Financial Planning Analyst | Stoke-On-Trent, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/capital-accountant-at-harrogate-and-district-nhs-foundation-trust-4497648491 | Harrogate and District NHS Foundation Trust | Capital Accountant | Harrogate, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-asset-management-at-hays-4496923228 | Hays | Financial Accountant - Asset Management | City Of London, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-accountant-cma-at-vertu-motors-plc-4488698240 | Vertu Motors plc | Assistant Accountant CMA | Glasgow, Scotland, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-alexander-lloyd-4495400278 | Alexander Lloyd | Treasury Operations Specialist | London Area, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/ceded-reinsurance-finance-analyst-at-jss-4495193461 | JSS | Ceded Reinsurance Finance Analyst | London Area, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-14-month-contract-music-at-handle-recruitment-4496926075 | Handle Recruitment | Management Accountant - 14 Month Contract - Music | London, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-sellick-partnership-4495191487 | Sellick Partnership | Finance Business Partner | Derbyshire, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/qualified-accountant/57641230 | Si Recruitment | Qualified Accountant | Edinburgh, Midlothian | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/finance-business-partner/57641254 | Agilis Search | Finance Business Partner | Ipswich, Suffolk | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/treasury-assistant/57641334 | Alexander Lloyd | Treasury Assistant | London | note: via Reed
+
 ## Processed

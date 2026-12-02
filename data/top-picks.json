@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T13:21:32.887Z",
+ "generated_at": "2026-12-02T14:21:55.301Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 363,
+   "matching": 368,
    "picks": [
     {
      "title": "Commercial Finance Analyst",
@@ -187,7 +187,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 31,
+   "matching": 32,
    "picks": [
     {
      "title": "Investment Analyst - Real Estate",
@@ -7994,11 +7994,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 9
   },
-  "https://www.linkedin.com/jobs/view/finance-associate-at-sysco-4496313946": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 12
-  },
   "https://www.linkedin.com/jobs/view/management-accountant-at-debenhams-group-4495931319": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -9423,6 +9418,66 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
+  },
+  "https://jobs.smartrecruiters.com/InformaGroupPlc/744000164797829-vat-accountant": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 7
+  },
+  "https://www.linkedin.com/jobs/view/financial-planning-analyst-at-lhh-4495189733": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 21
+  },
+  "https://www.linkedin.com/jobs/view/capital-accountant-at-harrogate-and-district-nhs-foundation-trust-4497648491": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 11
+  },
+  "https://www.linkedin.com/jobs/view/financial-accountant-asset-management-at-hays-4496923228": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/assistant-accountant-cma-at-vertu-motors-plc-4488698240": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-alexander-lloyd-4495400278": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 3
+  },
+  "https://www.linkedin.com/jobs/view/ceded-reinsurance-finance-analyst-at-jss-4495193461": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/management-accountant-14-month-contract-music-at-handle-recruitment-4496926075": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/finance-business-partner-at-sellick-partnership-4495191487": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.reed.co.uk/jobs/qualified-accountant/57641230": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 4
+  },
+  "https://www.reed.co.uk/jobs/finance-business-partner/57641254": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 10
+  },
+  "https://www.reed.co.uk/jobs/treasury-assistant/57641334": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 9
   }
  }
 }
