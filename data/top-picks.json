@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T18:22:53.611Z",
+ "generated_at": "2026-12-02T19:24:13.306Z",
  "order": [
   "finance",
   "credit",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 89,
+   "matching": 88,
    "picks": [
     {
      "title": "Wholesale Credit Risk - London - 2027 ReEntry Program",
@@ -3066,26 +3066,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 8
   },
-  "https://www.s1jobs.com/job/assistant-quantity-surveyor-127773738": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
-  "https://www.s1jobs.com/job/graduate-quantity-surveyor-assistant-quantity-surveyor-127773737": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
-  "https://www.s1jobs.com/job/regional-financial-controller-127773735": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
-  },
-  "https://www.s1jobs.com/job/quantity-surveyor-127773727": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
   "https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/Edinburgh-Scotland/Alternatives-Fund-Accounting--Associate_R267202": {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
@@ -3190,11 +3170,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10
-  },
-  "https://www.s1jobs.com/job/financial-controller-127773943": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
   },
   "https://bpinternational.wd3.myworkdayjobs.com/bpCareers/job/United-Kingdom---Sunbury/M-A-Partner_RQ116396-2": {
    "id": "investment",
@@ -6186,11 +6161,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 13
   },
-  "https://www.linkedin.com/jobs/view/assistant-financial-accountant-at-salix-homes-4494632599": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 13
-  },
   "https://www.linkedin.com/jobs/view/financial-accountant-at-nottinghamshire-police-4494904952": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -8841,11 +8811,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 10
   },
-  "https://www.reed.co.uk/jobs/private-credit-investment-specialist-macquarie-group/57629976": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 6
-  },
   "https://www.linkedin.com/jobs/view/fp-a-advisor-board-at-castrol-4494835543": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -9710,6 +9675,36 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/finance-analyst-12-month-fixed-term-contract-at-screwfix-4496954110": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/investment-analyst-long-short-credit-at-confidential-global-4497694332": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 13
+  },
+  "https://www.linkedin.com/jobs/view/global-equity-research-analyst-at-undisclosed-4486506467": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 29
+  },
+  "https://www.linkedin.com/jobs/view/commercial-analyst-at-sage-4497689896": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 15
+  },
+  "https://www.reed.co.uk/jobs/management-accountant/57644677": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 10
+  },
+  "https://www.s1jobs.com/job/managing-quantity-surveyor-127828913": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }

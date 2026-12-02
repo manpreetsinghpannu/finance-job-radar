@@ -3298,5 +3298,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/treasury-settlements/57642825 | eFinancialCareers | Treasury Settlements | London | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/treasury-financial-controller/57643696 | eFinancialCareers | Treasury Financial Controller | London | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/process-modelling-ba-private-equity-twe46799/57643676 | eFinancialCareers | Process Modelling - BA - Private Equity - TWE46799 | London | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-12-month-fixed-term-contract-at-screwfix-4496954110 | Screwfix | Finance Analyst (12 Month Fixed Term Contract) | Yeovil, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-analyst-long-short-credit-at-confidential-global-4497694332 | Confidential Global | Investment Analyst - Long/Short Credit | London Area, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/global-equity-research-analyst-at-undisclosed-4486506467 | Undisclosed | Global Equity Research Analyst | London Area, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-analyst-at-sage-4497689896 | Sage | Commercial Analyst | Newcastle Upon Tyne, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57644677 | Gifford and Partners | Management Accountant | Leeds, West Yorkshire | note: via Reed
+- [ ] https://www.s1jobs.com/job/managing-quantity-surveyor-127828913 | CONTRACT SCOTLAND LIMITED | Managing Quantity Surveyor | Glasgow Area, Scotland | posted: 2026-12-02 | note: via S1Jobs
 
 ## Processed

@@ -1987,6 +1987,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Confidential Global": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Connect Appointments": {
    "licensed": false,
    "register_name": null,
@@ -2948,6 +2953,11 @@
    "match": "exact"
   },
   "Gibson Recruitment Limited": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Gifford and Partners": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -6527,6 +6537,11 @@
    "register_name": "Safran UK Ltd",
    "match": "exact"
   },
+  "Sage": {
+   "licensed": true,
+   "register_name": "The Sage Group plc",
+   "match": "exact"
+  },
   "Sainsbury's": {
    "licensed": true,
    "register_name": "J Sainsbury Plc",
@@ -6628,6 +6643,11 @@
    "match": "exact"
   },
   "Scout Global": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Screwfix": {
    "licensed": false,
    "register_name": null,
    "match": "none"

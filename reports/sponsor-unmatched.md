@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1694 firms checked, 753 matched, 941 not found.
+Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1698 firms checked, 754 matched, 944 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (941)
+## Not found (944)
 
 - &Dine
 - 01Health
@@ -232,6 +232,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Computershare UK
 - Confidential
 - Confidential Careers
+- Confidential Global
 - Connect Appointments
 - Connect Recruitment Consultants Ltd.
 - Connect2Hackney
@@ -352,6 +353,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Generator
 - Get Recruited
 - Gibson Recruitment Limited
+- Gifford and Partners
 - Gleeson Recruitment Group
 - Global Accounting Network
 - Global Corporate Investment Bank
@@ -749,6 +751,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Saxton Leigh
 - Scottish public sector
 - Scout Global
+- Screwfix
 - Searchability Ltd
 - Seccl
 - Sectora Group
