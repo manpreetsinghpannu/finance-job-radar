@@ -3206,5 +3206,25 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/assistant-accountant-at-hays-4495159867 | Hays | Assistant Accountant | Poole, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/oracle-fusion-treasury-cash-management-functional-consultant-at-ve3-4497628312 | VE3 | Oracle Fusion Treasury & Cash Management Functional Consultant | Maidenhead, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/commercial-finance-analyst/57640345 | Agility | Commercial Finance Analyst | Salford, Lancashire | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-agility-resourcing-4497640311 | Agility Resourcing | Commercial Finance Analyst | Salford, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-joe-the-juice-4497657102 | JOE & THE JUICE | Finance Business Partner | London, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quantitative-analyst-vn3223-at-marex-4480989556 | Marex | Quantitative Analyst (VN3223) | London, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/it-risk-analyst-at-icbc-standard-bank-plc-4494852952 | ICBC Standard Bank Plc | IT Risk Analyst | City Of London, England, United Kingdom | posted: 2026-12-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/analyst-utilities-and-renewbles-equity-research-at-hsbc-4497644334 | HSBC | Analyst, Utilities and Renewbles - Equity Research | London, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/portfolio-accountant-at-equifind-4497642027 | Equifind | Portfolio Accountant | Glasgow, Scotland, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/operations-associate-private-credit-at-93-mgmt-4497624631 | 93 MGMT | Operations Associate | Private Credit | London Area, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-graduate-at-network-plus-4497647160 | Network Plus | Finance Graduate | Worsley, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/service-charge-accountant-at-praxis-group-4497648095 | Praxis Group | Service Charge Accountant | London Area, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-group-energy-people-costs-at-morrisons-4495188573 | Morrisons | Accountant - Group Energy & People Costs | Bradford, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-accountant-at-broster-buchanan-4495185392 | Broster Buchanan | Assistant Accountant | Manchester, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-analyst-at-dine-4497617373 | &Dine | Commercial Analyst | London, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-saffron-housing-trust-limited-4497636574 | Saffron Housing Trust Limited | Finance Business Partner | Norwich, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/regional-finance-business-partner-at-medlock-partners-4497633971 | Medlock Partners | Regional Finance Business Partner | Warrington, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-reporting-treasury-accountant-at-aston-martin-lagonda-ltd-4497630632 | Aston Martin Lagonda Ltd | Financial Reporting & Treasury Accountant | Gaydon, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-associate-german-speaking-at-walker-hamill-4495181621 | Walker Hamill | Investment Associate (German speaking) | London Area, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/financial-analyst/57640888 | Tate Milton Keynes | Financial Analyst | Northampton, Northamptonshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/portfolio-accountant/57640628 | Equifind Group | Portfolio Accountant | Glasgow, Lanarkshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/international-financial-accountant/57640934 | The Search Core | International Financial Accountant | Bracknell, Berkshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/project-accountant/57640687 | Reed | Project Accountant | Swindon, Wiltshire | note: via Reed
 
 ## Processed
