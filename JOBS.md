@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Wed 2 Dec, 00:24** (UK time) · **1799 open roles** at 1075 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Wed 2 Dec, 00:47** (UK time) · **1799 open roles** at 1075 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Wed 2 Dec, 00:15** · hourly scan · checked 201 boards · **1 new role**
+**Wed 2 Dec, 00:37** · hourly scan · checked 201 boards · **1 new role**
 
 ### Investment (IB / PE) CV: 1
 
@@ -64,7 +64,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Wednesday 2 December
 
 <details>
-<summary><b>00:15</b> · hourly scan · <b>1 new</b> → Investment 1</summary>
+<summary><b>00:37</b> · hourly scan · <b>1 new</b> → Investment 1</summary>
 
 #### Investment (IB / PE) CV: 1
 
@@ -4624,26 +4624,26 @@ Everything matched so far, newest first within each CV: [Finance (1116)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>402 roles taken off the list because the firm closed the posting</summary>
+<summary>384 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Wed 2 Dec, 00:24 | Finance Business Partner | SeeAbility Careers |
-| Wed 2 Dec, 00:24 | Finance Business partner | Leisure |
-| Wed 2 Dec, 00:24 | Financial Controller - 15 Month Fixed Term Contract | The Wallich |
-| Wed 2 Dec, 00:24 | Finance Accountant - Travel & Expenses | NEXT |
-| Wed 2 Dec, 00:24 | Investment Analyst | TELUS Health Ltd. |
-| Wed 2 Dec, 00:24 | Finance Analyst | Edelman |
-| Wed 2 Dec, 00:24 | Accountant II - Healthcare | Centene |
-| Wed 2 Dec, 00:24 | Treasury Management Analyst (Mid-Level) | USAA |
-| Wed 2 Dec, 00:24 | Interim Finance Business Partner - Central Services & Supply Chain FTC 12 Months | McBride |
-| Wed 2 Dec, 00:24 | Finance Strategy Analyst | Veolia |
-| Wed 2 Dec, 00:24 | Investment Analyst | Record Currency Management |
-| Wed 2 Dec, 00:24 | Treasury Analyst | Computershare |
-| Wed 2 Dec, 00:24 | Finance Business Partner | Hilti |
-| Wed 2 Dec, 00:24 | Financial Accountant | CORPORATE TRAVEL MANAGEMENT NORTH AMERICA |
-| Wed 2 Dec, 00:18 | Finance Systems Implementation Accountant (ACA) | Police Federation of England and Wales |
-| Wed 2 Dec, 00:16 | Commercial Analyst (Data Centres and Industrials) | Octopus Energy |
+| Wed 2 Dec, 00:47 | Finance Business Partner | SeeAbility Careers |
+| Wed 2 Dec, 00:47 | Finance Business partner | Leisure |
+| Wed 2 Dec, 00:47 | Financial Controller - 15 Month Fixed Term Contract | The Wallich |
+| Wed 2 Dec, 00:47 | Finance Accountant - Travel & Expenses | NEXT |
+| Wed 2 Dec, 00:47 | Investment Analyst | TELUS Health Ltd. |
+| Wed 2 Dec, 00:47 | Finance Analyst | Edelman |
+| Wed 2 Dec, 00:47 | Accountant II - Healthcare | Centene |
+| Wed 2 Dec, 00:47 | Treasury Management Analyst (Mid-Level) | USAA |
+| Wed 2 Dec, 00:47 | Interim Finance Business Partner - Central Services & Supply Chain FTC 12 Months | McBride |
+| Wed 2 Dec, 00:47 | Finance Strategy Analyst | Veolia |
+| Wed 2 Dec, 00:47 | Investment Analyst | Record Currency Management |
+| Wed 2 Dec, 00:47 | Treasury Analyst | Computershare |
+| Wed 2 Dec, 00:47 | Finance Business Partner | Hilti |
+| Wed 2 Dec, 00:47 | Financial Accountant | CORPORATE TRAVEL MANAGEMENT NORTH AMERICA |
+| Wed 2 Dec, 00:40 | Finance Systems Implementation Accountant (ACA) | Police Federation of England and Wales |
+| Wed 2 Dec, 00:39 | Commercial Analyst (Data Centres and Industrials) | Octopus Energy |
 | Tue 1 Dec, 23:26 | Strategic Finance Business Partner | MLC Partners |
 | Tue 1 Dec, 21:18 | Finance Business Partner - Retail | New Avenues |
 | Tue 1 Dec, 21:16 | Assistant Management Accountant | Roberts Bakery 1887 |
@@ -5012,23 +5012,5 @@ Everything matched so far, newest first within each CV: [Finance (1116)](#financ
 | Wed 25 Nov, 01:35 | Fund Accountant - Private Markets | Aria Partners |
 | Wed 25 Nov, 01:33 | Graduate - Analyst, Technology Risk & Assurance (m/f/d) | SEFE Marketing & Trading Ltd |
 | Wed 25 Nov, 01:33 | Trainee Fund Accountant | Aztec Group |
-| Wed 25 Nov, 00:24 | French Financial Planning Associate | Fisher Careers |
-| Wed 25 Nov, 00:24 | Assistant Finance Analyst | Vistry Homes Ltd |
-| Wed 25 Nov, 00:24 | URBN - Financial Accountant | Urban Outfitters, Inc. |
-| Wed 25 Nov, 00:24 | EFW Financial Analyst | SUEZ |
-| Wed 25 Nov, 00:24 | Strategic Finance Business Partner (Education, SEND & DSG) | Hillingdon Council |
-| Wed 25 Nov, 00:24 | Management Accountant | The FA |
-| Wed 25 Nov, 00:24 | Quant Analyst, Insurance Capital Solutions - Macquarie Group | Macquarie Group |
-| Wed 25 Nov, 00:24 | Finance Analyst (12-month FTC) | Vitality Corporate Services Limited |
-| Wed 25 Nov, 00:24 | Commercial Finance Business Partner | Safran |
-| Wed 25 Nov, 00:24 | Management Accountant | Mego Employment Limited |
-| Wed 25 Nov, 00:24 | Investment Operations Associate , Reconciliations & Corporate Actions | JJ Search Ltd |
-| Wed 25 Nov, 00:24 | Investment Associate | Public Sector Resourcing CWS |
-| Wed 25 Nov, 00:24 | Junior Finance Business Partner | FERA |
-| Wed 25 Nov, 00:24 | FP&A Business Partner, Product & Operations | Darktrace |
-| Wed 25 Nov, 00:24 | Investment Analyst or Associate | M&G FA Limited |
-| Wed 25 Nov, 00:24 | Management Accountant | Lucy Group |
-| Wed 25 Nov, 00:24 | MAT Finance Business Partner - Sidney Stringer Multi Academy Trust | Coventry City Council |
-| Wed 25 Nov, 00:24 | Assistant Management Accountant | Allen Associates |
 
 </details>
