@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1672 firms checked, 749 matched, 923 not found.
+Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1675 firms checked, 749 matched, 926 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (923)
+## Not found (926)
 
 - &Dine
 - 01Health
@@ -672,6 +672,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Qh4 Consulting
 - Quanex
 - Quantum Search Group
+- Quilter Cheviot
 - REFYT
 - RG Consultancy Ltd
 - RHR
@@ -693,6 +694,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Referment
 - Refresco
 - Rendall & Rittner
+- Rentokil Initial Careers
 - Resilience Global Capital Partners Ltd.
 - Resourcery Group
 - Retirement Villages Group Ltd
@@ -723,6 +725,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - SOCOTEC UK & Ireland
 - SRG
 - SRM RECRUITMENT LIMITED
+- SRM Recruitment
 - STEP Fusion
 - STONEMONT PARTNERS LIMITED
 - STORMX RECRUITMENT LIMITED

@@ -3239,5 +3239,13 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/qualified-accountant/57641230 | Si Recruitment | Qualified Accountant | Edinburgh, Midlothian | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/finance-business-partner/57641254 | Agilis Search | Finance Business Partner | Ipswich, Suffolk | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/treasury-assistant/57641334 | Alexander Lloyd | Treasury Assistant | London | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/transformation-finance-analyst-at-rentokil-initial-careers-4497655942 | Rentokil Initial Careers | Transformation Finance Analyst | Crawley, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/aim-research-analyst-at-quilter-cheviot-4487011380 | Quilter Cheviot | AIM Research Analyst | London, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-srm-recruitment-4495191736 | SRM Recruitment | Management Accountant | Guildford, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-equifind-4497674055 | Equifind | Finance Business Partner | Glasgow, Scotland, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/finance-analyst/57641856 | We Do Group | Finance Analyst | Woking, Surrey | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/quantitative-researcher--short-horizon-systematic-trading/57641519 | eFinancialCareers | Quantitative Researcher — Short-Horizon Systematic Trading | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/prop-trading-firm-hiring-quant-researcher-london-70k/57641520 | eFinancialCareers | Prop Trading Firm Hiring Quant Researcher / London /£70K | London | note: via Reed
+- [ ] https://www.s1jobs.com/job/quantity-surveyor-127828711 | CAMMACH BRYANT LIMITED | Quantity Surveyor | Aberdeen Area, Scotland | posted: 2026-12-02 | note: via S1Jobs
 
 ## Processed

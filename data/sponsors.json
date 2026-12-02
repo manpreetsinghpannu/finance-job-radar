@@ -5997,6 +5997,11 @@
    "register_name": "Quilter Business Services Ltd",
    "match": "alias"
   },
+  "Quilter Cheviot": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "RBC": {
    "licensed": true,
    "register_name": "RBC Group",
@@ -6133,6 +6138,11 @@
    "match": "exact"
   },
   "Rendall & Rittner": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Rentokil Initial Careers": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -6403,6 +6413,11 @@
    "match": "none"
   },
   "SRM RECRUITMENT LIMITED": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "SRM Recruitment": {
    "licensed": false,
    "register_name": null,
    "match": "none"
