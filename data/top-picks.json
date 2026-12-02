@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T04:28:33.672Z",
+ "generated_at": "2026-12-02T07:30:22.768Z",
  "order": [
   "finance",
   "credit",
@@ -9288,6 +9288,11 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
+  },
+  "https://scotjobsnet.co.uk/job/business-risk-analyst-operational/": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 12
   }
  }
 }
