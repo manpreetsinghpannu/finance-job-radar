@@ -7932,6 +7932,11 @@
    "register_name": "Wellington Management International Limited",
    "match": "alias"
   },
+  "Wells Fargo": {
+   "licensed": true,
+   "register_name": "Wells Fargo Bank N.A.",
+   "match": "prefix"
+  },
   "Welltower™ Inc.": {
    "licensed": true,
    "register_name": "HCN UK Management Services Limited T/a Welltower",
