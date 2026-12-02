@@ -3196,5 +3196,15 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/corporate-finance-oil-gas/57639743 | Hays Specialist Recruitment Limited | Corporate Finance (Oil & Gas) | London | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/bmw-assistant-accountant/57639777 | Sytner Group | BMW Assistant Accountant | Wolverhampton, West Midlands (County) | note: via Reed
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-127828629 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-speedy-hire-4495170727 | Speedy Hire | Management Accountant | St Helens, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-investigo-4497632404 | Investigo | Finance Business Partner | Northamptonshire, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-lhh-4495183213 | LHH | Management Accountant | Royal Sutton Coldfield, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-octapharma-4497639009 | Octapharma | Management Accountant | Manchester, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-associate-real-estate-private-equity-at-belmont-search-ltd-4495184137 | Belmont Search Ltd | Investment Associate - Real Estate Private Equity | Greater London, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-distinct-b-corp-4497614979 | Distinct | B Corp | Assistant Management Accountant | Leeds, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-accountant-at-alldus-4495158894 | Alldus | Assistant Accountant | Glasgow, Scotland, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-accountant-at-hays-4495159867 | Hays | Assistant Accountant | Poole, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/oracle-fusion-treasury-cash-management-functional-consultant-at-ve3-4497628312 | VE3 | Oracle Fusion Treasury & Cash Management Functional Consultant | Maidenhead, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/commercial-finance-analyst/57640345 | Agility | Commercial Finance Analyst | Salford, Lancashire | note: via Reed
 
 ## Processed

@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1655 firms checked, 742 matched, 913 not found.
+Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1660 firms checked, 745 matched, 915 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (913)
+## Not found (915)
 
 - 01Health
 - 7IM
@@ -50,6 +50,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Alf Recruit Limited
 - Alignerr
 - All About Food Ltd
+- Alldus
 - Allen Associates
 - Allianz Commercial
 - Allianz Trade in UK & Ireland
@@ -599,6 +600,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - OAK LIFE SCIENCE LTD
 - OJK Business Management
 - Oakley Recruitment Ltd
+- Octapharma
 - Octavius Finance
 - Octopus Money
 - Office Angels
@@ -920,7 +922,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - via ScotJobsNet
 - Şişecam
 
-## Matched automatically by close name; worth a glance (104)
+## Matched automatically by close name; worth a glance (106)
 
 - 3S Money → 3S Money Club Limited (prefix)
 - AVEVA → AVEVA Solutions Ltd (prefix)
@@ -971,6 +973,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Kainos → Kainos Software Ltd (prefix)
 - Kroll → Kroll Advisory Ltd (prefix)
 - Kroo → Kroo Bank Ltd (prefix)
+- LHH → LHH Investments Ltd (prefix)
 - Ledger → Ledger Technologies UK LTD (prefix)
 - Legal & General → Legal & General Resources Ltd (prefix)
 - Levy → LEVY + PARTNERS LIMITED (prefix)
@@ -1020,6 +1023,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - United Infrastructure Ltd → United Infrastructure Management Limited (prefix)
 - Universal Music Group → Universal Music Operations Ltd (prefix)
 - Universal Music Group UK → Universal Music Operations Ltd (prefix)
+- VE3 → VE3 Global Ltd (prefix)
 - Vanquis → Vanquis Bank Limited (prefix)
 - Venn Group → Venn Partners LLP (prefix)
 - Vitality → VITALITY TRADING LIMITED (prefix)
