@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T15:23:04.079Z",
+ "generated_at": "2026-12-03T16:21:02.335Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 383,
+   "matching": 385,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -122,7 +122,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 93,
+   "matching": 92,
    "picks": [
     {
      "title": "Analyst, Leveraged Finance Capital Markets",
@@ -138,15 +138,14 @@
      "sponsor": true
     },
     {
-     "title": "Investment Banking (M&A) Associate - Business Services",
-     "company": "Dartmouth Partners",
-     "location": "London Area, United Kingdom",
-     "posted": "2026-11-19",
-     "url": "https://www.linkedin.com/jobs/view/investment-banking-m-a-associate-business-services-at-dartmouth-partners-4490699759",
-     "score": 25,
+     "title": "Investment Banking Analyst - London",
+     "company": "GP Bullhound",
+     "location": "London, England, United Kingdom",
+     "posted": "2026-12-03",
+     "url": "https://www.linkedin.com/jobs/view/investment-banking-analyst-london-at-gp-bullhound-4495484885",
+     "score": 22,
      "why": [
-      "Investment Banking",
-      "M&A"
+      "Investment Banking"
      ],
      "sponsor": true
     }
@@ -800,11 +799,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 10
   },
-  "https://www.reed.co.uk/jobs/financial-accountant--accounts-administration-6-month-ftc/57531036": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 5
-  },
   "https://www.reed.co.uk/jobs/financial-accountant/57540747": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -969,11 +963,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://job-boards.greenhouse.io/deliveroo/jobs/8337684": {
-   "id": "real_estate",
-   "cv": "Real Estate CV",
-   "score": 9
   },
   "https://www.linkedin.com/jobs/view/private-bank-endowments-foundations-portfolio-management-team-program-analyst-at-jpmorganchase-4488706602": {
    "id": "other",
@@ -3179,11 +3168,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 11
-  },
-  "https://www.linkedin.com/jobs/view/investment-banking-m-a-associate-business-services-at-dartmouth-partners-4490699759": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 25
   },
   "https://www.reed.co.uk/jobs/commercial-finance-analyst/57591276": {
    "id": "finance",
@@ -9859,6 +9843,46 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/valuations-analyst-boutique-investment-bank-4497313016": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/management-accountant-at-g-s-group-4498182282": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/management-accountant-at-work-life-4498166757": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/management-accountant-at-mckinlay-law-4497307023": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/analyst-valuations-asset-backed-finance-4497196703": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/commercial-management-accountant-at-gleeson-recruitment-group-4497308321": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/finance-business-partner-at-tripledot-studios-4472791812": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.reed.co.uk/jobs/part-qualified-management-accountant/57647794": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 10
   }
  }
 }

@@ -3388,5 +3388,14 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/capital-markets-analyst-xtrackers-etfs-at-deutsche-bank-4498149393 | Deutsche Bank | Capital Markets Analyst - Xtrackers/ ETFs | London, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/fp-a-analyst/57647307 | Cobb & Jones Recruitment Limited | FP&A Analyst | Gillingham, Kent, Kent | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/assistant-accountant/57647311 | KCR Solutions | Assistant Accountant | Durham, County Durham | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/valuations-analyst-boutique-investment-bank-4497313016 | Boutique investment bank | Valuations - Analyst - boutique investment bank | London Area, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quantitative-researcher-systematic-equities-hedge-fund-at-octavius-finance-4497192631 | Octavius Finance | Quantitative Researcher | Systematic Equities | Hedge Fund | London Area, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-g-s-group-4498182282 | G's Group | Management Accountant | Barway, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-work-life-4498166757 | Work.Life | Management Accountant | London Area, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-mckinlay-law-4497307023 | McKinlay Law | Management Accountant | London Area, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/analyst-valuations-asset-backed-finance-4497196703 | Boutique investment bank | Analyst, Valuations - Asset-Backed Finance | London Area, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-management-accountant-at-gleeson-recruitment-group-4497308321 | Gleeson Recruitment Group | Commercial Management Accountant | Birmingham, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-tripledot-studios-4472791812 | Tripledot Studios | Finance Business Partner | London Area, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/part-qualified-management-accountant/57647794 | Michael Page Finance | Part Qualified Management Accountant | Southampton, Hampshire | note: via Reed
 
 ## Processed

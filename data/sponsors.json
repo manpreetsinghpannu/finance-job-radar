@@ -2897,6 +2897,11 @@
    "register_name": null,
    "match": "none"
   },
+  "G's Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "G-Research": {
    "licensed": false,
    "register_name": null,
@@ -4853,6 +4858,11 @@
    "match": "none"
   },
   "McKesson": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "McKinlay Law": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -7847,6 +7857,11 @@
    "register_name": "Triple Point Servco Limited",
    "match": "prefix"
   },
+  "Tripledot Studios": {
+   "licensed": true,
+   "register_name": "Tripledot Studios Limited",
+   "match": "exact"
+  },
   "Trostan Dene": {
    "licensed": false,
    "register_name": null,
@@ -8460,6 +8475,11 @@
   "Wordsmith AI": {
    "licensed": true,
    "register_name": "Wordsmith AI Ltd",
+   "match": "exact"
+  },
+  "Work.Life": {
+   "licensed": true,
+   "register_name": "Work.Life Holdings Limited",
    "match": "exact"
   },
   "Workforce Staffing": {
