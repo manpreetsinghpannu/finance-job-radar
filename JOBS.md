@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Thu 3 Dec, 03:23** (UK time) · **1889 open roles** at 1121 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Thu 3 Dec, 04:26** (UK time) · **1889 open roles** at 1121 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,38 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Thu 3 Dec, 03:13** · hourly scan · checked 201 boards · **16 new roles**
+**Thu 3 Dec, 04:16** · hourly scan · checked 201 boards · **0 new roles**
 
-### Finance (FP&A) CV: 14
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-02 | [Assistant Finance Business Partner](https://www.adzuna.co.uk/jobs/land/ad/5986662429) | Atkinson Moss | Witton, Norwich | ❔ |
-| 2026-12-02 | [Finance Analyst](https://www.adzuna.co.uk/jobs/land/ad/5986660363) | HireIQ | Belfast, Northern Ireland | ❔ |
-| 2026-12-02 | [Finance Business Partner](https://www.adzuna.co.uk/jobs/details/5986662680) | Serco | UK | ✅ |
-| 2026-12-03 | [Finance Business Partner](https://www.adzuna.co.uk/jobs/details/5986972247) | VoiceAbility | UK | ❔ |
-| 2026-12-02 | [Management Accountant](https://www.adzuna.co.uk/jobs/land/ad/5986662420) | Heap & Co Ltd | Pampisford, Cambridge | ❔ |
-| 2026-12-02 | [Management Accountant](https://www.adzuna.co.uk/jobs/land/ad/5986581550) | Matchtech | Branksome, Poole | ❔ |
-| 2026-12-03 | [Tour Accountant - Live Music](https://www.adzuna.co.uk/jobs/details/5987061649) | Handle Recruitment | Soho, West London | ✅ |
-| 2026-12-03 | [Junior Accountant](https://www.adzuna.co.uk/jobs/details/5987047381) | Cameron Clarke Associates | Branksome, Poole | ❔ |
-| 2026-12-02 | [Systems Accountant - Contract / Project](https://www.adzuna.co.uk/jobs/land/ad/5986569622) | Hays | Belfast, Northern Ireland | ✅ |
-| 2026-12-03 | [Company Accountant](https://www.adzuna.co.uk/jobs/details/5987071769) | RG Consultancy | Bradford, West Yorkshire | ❔ |
-| 2026-12-02 | [Financial Controller](https://www.adzuna.co.uk/jobs/details/5986667108) | lloydbarnes | Devon, South West England | ❔ |
-| 2026-12-02 | [Newly Qualified Accountant - Accounts and Advisory](https://www.adzuna.co.uk/jobs/land/ad/5986660456) | Ocho | Belfast, Northern Ireland | ❔ |
-| 2026-12-02 | [Group Accountant](https://www.adzuna.co.uk/jobs/land/ad/5986660383) | Ocho | Belfast, Northern Ireland | ❔ |
-| 2026-12-02 | [Financial Accountant](https://www.adzuna.co.uk/jobs/land/ad/5986581447) | Bennett and Game Recruitment LTD | Chertsey, Surrey | ❔ |
-
-### Credit CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-02 | [Underwriting Analyst](https://www.adzuna.co.uk/jobs/details/5986851984) | IPS Group | London, UK | ✅ |
-
-### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-02 | [Execution Trader - Upward Trend](https://www.adzuna.co.uk/jobs/details/5986573390) | Upward Trend | London, UK | ❔ |
+Nothing new this time. The last scan that found something was **Thu 3 Dec, 03:13** (16: Finance 14 · Credit 1 · Other 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -87,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Thursday 3 December
+
+<sub>Nothing new at: 04:16</sub>
 
 <details>
 <summary><b>03:13</b> · hourly scan · <b>16 new</b> → Finance 14 · Credit 1 · Other 1</summary>
@@ -2778,18 +2751,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 09:11, 08:12, 07:10, 06:12, 05:31, 04:11</sub>
-
-<details>
-<summary><b>03:34</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-11-25 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-go-off-road-powersports-4495213283) | Go Off Road Powersports | Wakefield, England, United Kingdom | ❔ |
-
-</details>
+<sub>Nothing new at: 09:11, 08:12, 07:10, 06:12, 05:31</sub>
 
 ## All open roles by CV
 
