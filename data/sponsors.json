@@ -2097,6 +2097,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Corona Energy": {
+   "licensed": true,
+   "register_name": "Corona Energy Limited",
+   "match": "exact"
+  },
   "Corpay": {
    "licensed": false,
    "register_name": null,
@@ -2111,6 +2116,11 @@
    "licensed": true,
    "register_name": "Costain Limited",
    "match": "exact"
+  },
+  "Counted": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Coventry City Council": {
    "licensed": true,
@@ -2756,6 +2766,11 @@
    "licensed": true,
    "register_name": "Fitch Ratings Limited",
    "match": "exact"
+  },
+  "Fitch Solutions": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Flagstone": {
    "licensed": true,
@@ -7537,6 +7552,11 @@
    "register_name": null,
    "match": "none"
   },
+  "The Cake Crew": {
+   "licensed": true,
+   "register_name": "THE CAKE CREW LTD",
+   "match": "exact"
+  },
   "The Citco Group": {
    "licensed": true,
    "register_name": "Citco London Ltd",
@@ -7596,6 +7616,11 @@
    "licensed": true,
    "register_name": "The Guinness Partnership",
    "match": "exact"
+  },
+  "The Hain Celestial Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "The Honourable Society of the Middle Temple": {
    "licensed": false,

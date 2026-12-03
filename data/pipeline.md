@@ -3397,5 +3397,14 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/commercial-management-accountant-at-gleeson-recruitment-group-4497308321 | Gleeson Recruitment Group | Commercial Management Accountant | Birmingham, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-tripledot-studios-4472791812 | Tripledot Studios | Finance Business Partner | London Area, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/part-qualified-management-accountant/57647794 | Michael Page Finance | Part Qualified Management Accountant | Southampton, Hampshire | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-glasgow-at-fitch-solutions-4489005926 | Fitch Solutions | Financial Analyst - Glasgow | Glasgow, Scotland, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/real-estate-debt-analyst-at-nuveen-a-tiaa-company-4497305629 | Nuveen, a TIAA company | Real Estate Debt Analyst | Greater London, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-private-credit-direct-lending-nordic-speaker-credit-investor-at-flynn-and-chase-4498172440 | Flynn and Chase | Associate - Private Credit / Direct Lending (Nordic Speaker) - Credit Investor | Greater London, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-corona-energy-4498189404 | Corona Energy | Management Accountant | Watford, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-the-cake-crew-4495706411 | The Cake Crew | Management Accountant | Y Bala, Wales, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/operations-accountant-at-the-hain-celestial-group-4489083932 | The Hain Celestial Group | Operations Accountant | Histon, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-counted-4497320123 | Counted | Finance Business Partner | Moreton-In-Marsh, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/quant-analyst/57648001 | Adecco | Quant Analyst | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/client-accountant-retail/57648050 | Finspire Talent Limited | Client Accountant - Retail | London | note: via Reed
 
 ## Processed

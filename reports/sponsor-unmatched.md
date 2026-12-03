@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1741 firms checked, 771 matched, 970 not found.
+Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1746 firms checked, 773 matched, 973 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (970)
+## Not found (973)
 
 - &Dine
 - 01Health
@@ -251,6 +251,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Cornell Search
 - Corpay
 - Corriculo Ltd
+- Counted
 - Cpl Life Sciences
 - CreditFlow
 - Cross Path
@@ -329,6 +330,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Finspire Talent
 - Finspire Talent Limited
 - Fisher Careers
+- Fitch Solutions
 - Fletcher George Recruitment Ltd
 - Flex
 - Fleximize
@@ -849,6 +851,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - The FA
 - The Fidelis Partnership
 - The Global Institute for Health and Human Rights
+- The Hain Celestial Group
 - The Honourable Society of the Middle Temple
 - The Independent Football Regulator
 - The Newt in Somerset
