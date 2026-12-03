@@ -3311,5 +3311,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/management-accountant-lw-at-nhs-ayrshire-arran-4495439308 | NHS Ayrshire & Arran | Management Accountant (LW) | Leven, Scotland, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-banking-analyst-1-consumer-products-services-at-william-blair-4495441317 | William Blair | Investment Banking Analyst 1, Consumer Products & Services | London, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-scrumbles-4497830574 | Scrumbles | Assistant Management Accountant | London, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/debt-advisory-associate-german-speaker-at-venture-search-4495179629 | Venture Search | Debt Advisory Associate (German Speaker) | London Area, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-risk-assurance-analyst-ai-digital-controls-it-digital-warwick-at-targetjobs-uk-4496997413 | targetjobs UK | Graduate Risk & Assurance Analyst (AI & Digital Controls), IT & Digital, Warwick | Warwick, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountancy-graduate-swansea-september-2027-at-targetjobs-uk-4496997422 | targetjobs UK | Accountancy Graduate, Swansea, September 2027 | Swansea, Wales, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
 
 ## Processed

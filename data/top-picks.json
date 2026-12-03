@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T00:23:58.545Z",
+ "generated_at": "2026-12-03T01:17:57.507Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 368,
+   "matching": 367,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -92,7 +92,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 37,
+   "matching": 36,
    "picks": [
     {
      "title": "Equity Research Analyst (Graduate or 1 years' experience buy/sell side)",
@@ -221,7 +221,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 19,
+   "matching": 18,
    "picks": [
     {
      "title": "Investment Operations Analyst",
@@ -3546,11 +3546,6 @@
    "cv": "Real Estate CV",
    "score": 16
   },
-  "https://www.linkedin.com/jobs/view/graduate-international-portfolio-analytics-at-markel-international-at-markel-international-4491605524": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 12
-  },
   "https://www.linkedin.com/jobs/view/model-risk-analyst-divisional-at-pacific-life-re-4492529361": {
    "id": "credit",
    "cv": "Credit CV",
@@ -5161,11 +5156,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 8
   },
-  "https://www.linkedin.com/jobs/view/operational-management-accountant-at-robert-half-4492604790": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 13
-  },
   "https://www.linkedin.com/jobs/view/future-finance-graduate-programme-at-hastings-direct-4493660597": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -5315,11 +5305,6 @@
    "id": "consulting",
    "cv": "Consulting CV",
    "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/group-accountant-newly-qualified-at-equifind-4493914262": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 5
   },
   "https://www.linkedin.com/jobs/view/cost-finance-business-partner-at-premium-credit-ltd-4494096738": {
    "id": "finance",
@@ -9620,6 +9605,21 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/debt-advisory-associate-german-speaker-at-venture-search-4495179629": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 10
+  },
+  "https://www.linkedin.com/jobs/view/graduate-risk-assurance-analyst-ai-digital-controls-it-digital-warwick-at-targetjobs-uk-4496997413": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/accountancy-graduate-swansea-september-2027-at-targetjobs-uk-4496997422": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }
