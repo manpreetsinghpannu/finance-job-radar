@@ -3787,6 +3787,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Inspired Education Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Inspiring Vet Care": {
    "licensed": true,
    "register_name": "Inspiring Vet Care Ltd",
@@ -7272,6 +7277,11 @@
    "register_name": "Sumer Group Holdings Limited",
    "match": "exact"
   },
+  "Sumitomo Electric": {
+   "licensed": true,
+   "register_name": "Sumitomo Electric Finance UK plc",
+   "match": "prefix"
+  },
   "Summit Energy Europe": {
    "licensed": false,
    "register_name": null,
@@ -7592,6 +7602,11 @@
    "register_name": null,
    "match": "none"
   },
+  "The Employment Network": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "The FA": {
    "licensed": false,
    "register_name": null,
@@ -7836,6 +7851,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Transport for London": {
+   "licensed": true,
+   "register_name": "Transport for London",
+   "match": "exact"
   },
   "Trelleborg Sealing Solutions": {
    "licensed": true,

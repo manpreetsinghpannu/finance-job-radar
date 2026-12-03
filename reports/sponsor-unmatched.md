@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1746 firms checked, 773 matched, 973 not found.
+Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1750 firms checked, 775 matched, 975 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (973)
+## Not found (975)
 
 - &Dine
 - 01Health
@@ -446,6 +446,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Insight Recruitment Solutions Limited
 - Insight Select
 - Insite Energy
+- Inspired Education Group
 - Integra Talent Group
 - Integris
 - Interactive Investor (alias not on current register (interactive investor services ltd))
@@ -848,6 +849,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - The Automobile Association
 - The British Psychological Society
 - The Emerald Group Ltd, Search and Selection
+- The Employment Network
 - The FA
 - The Fidelis Partnership
 - The Global Institute for Health and Human Rights
@@ -980,7 +982,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - via ScotJobsNet
 - Şişecam
 
-## Matched automatically by close name; worth a glance (109)
+## Matched automatically by close name; worth a glance (110)
 
 - 3S Money → 3S Money Club Limited (prefix)
 - AVEVA → AVEVA Solutions Ltd (prefix)
@@ -1074,6 +1076,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Silverfin → Silverfin Software Ltd (prefix)
 - Standard Chartered → Standard Chartered Bank (prefix)
 - SumUp → SumUp Payments Limited (prefix)
+- Sumitomo Electric → Sumitomo Electric Finance UK plc (prefix)
 - TALA → Tala Energy Ltd (prefix)
 - Tarmac → Tarmac Trading Limited (prefix)
 - The Dune Group → Dune Advisors Limited (prefix)

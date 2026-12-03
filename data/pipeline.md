@@ -3407,4 +3407,13 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/quant-analyst/57648001 | Adecco | Quant Analyst | London | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/client-accountant-retail/57648050 | Finspire Talent Limited | Client Accountant - Retail | London | note: via Reed
 
+- [ ] https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Canary-Wharf-1-Churchill-Place/Quantitative-Analytics-Liquid-Financing-Analyst_JR-0000140565 | Barclays | Quantitative Analytics Liquid Financing Analyst | Canary Wharf, 1 Churchill Place | posted: 2026-12-03
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-tate-recruitment-4496980299 | Tate Recruitment | Finance Business Partner | Northampton, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-elevation-recruitment-group-4495703953 | Elevation Recruitment Group | Finance Business Partner | Leeds, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-analyst-at-agora-talent-4495708510 | Agora Talent | Investment Analyst | London Area, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/pensions-financial-controller-at-transport-for-london-4497312934 | Transport for London | Pensions Financial Controller | London, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-the-employment-network-ten-4498198818 | The Employment Network (TEN) | Management Accountant | Kidlington, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/group-accountant-at-inspired-education-group-4498199025 | Inspired Education Group | Group Accountant | London, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/group-treasury-assistant-at-sumitomo-electric-4498209569 | Sumitomo Electric | Group Treasury Assistant | Newcastle-Under-Lyme, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+
 ## Processed
