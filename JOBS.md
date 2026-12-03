@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Thu 3 Dec, 07:27** (UK time) · **1883 open roles** at 1118 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Thu 3 Dec, 08:26** (UK time) · **1884 open roles** at 1120 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,19 +10,25 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Thu 3 Dec, 07:14** · hourly scan · checked 201 boards · **1 new role**
+**Thu 3 Dec, 08:16** · hourly scan · checked 201 boards · **2 new roles**
 
 ### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-03 | [Statutory Accountant (part qualified)](https://www.linkedin.com/jobs/view/statutory-accountant-part-qualified-at-thermo-fisher-scientific-4495453603) | Thermo Fisher Scientific | Paisley, Scotland, United Kingdom | ❔ |
+| 2026-12-03 | [Commercial analyst(m/w/d)](https://www.linkedin.com/jobs/view/commercial-analyst-m-w-d-at-bodycote-4498122407) | Bodycote | Macclesfield, England, United Kingdom | ✅ |
+
+### Investment (IB / PE) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-03 | [Corporate Finance Specialist](https://www.linkedin.com/jobs/view/corporate-finance-specialist-at-mj-recruitment-4495451982) | MJ Recruitment | Northamptonshire, England, United Kingdom | ❔ |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days at firms with a sponsor licence, ranked on title fit, junior level, how recent, London and sponsor licence. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (369 matching)
+**Finance (FP&A) CV** (370 matching)
 
 1. [Financial Analyst II (FP&A & Commercial Finance)](https://www.linkedin.com/jobs/view/financial-analyst-ii-fp-a-commercial-finance-at-zebra-technologies-4495402547) · Zebra Technologies · Bourne End, England, United Kingdom · posted 2026-12-02 · ✅
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-michael-page-4494635064) · Michael Page · Manchester, England, United Kingdom · posted 2026-11-25 · ✅
@@ -62,6 +68,23 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Thursday 3 December
+
+<details>
+<summary><b>08:16</b> · hourly scan · <b>2 new</b> → Finance 1 · Investment 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-03 | [Commercial analyst(m/w/d)](https://www.linkedin.com/jobs/view/commercial-analyst-m-w-d-at-bodycote-4498122407) | Bodycote | Macclesfield, England, United Kingdom | ✅ |
+
+#### Investment (IB / PE) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-03 | [Corporate Finance Specialist](https://www.linkedin.com/jobs/view/corporate-finance-specialist-at-mj-recruitment-4495451982) | MJ Recruitment | Northamptonshire, England, United Kingdom | ❔ |
+
+</details>
 
 <details>
 <summary><b>07:14</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -2764,16 +2787,17 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 09:11, 08:12</sub>
+<sub>Nothing new at: 09:11</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1190)](#finance-fpa-cv-1190) · [Credit (180)](#credit-cv-180) · [Equity (73)](#equity-cv-73) · [Investment (179)](#investment-ib--pe-cv-179) · [Consulting (26)](#consulting-cv-26) · [Real Estate (28)](#real-estate-cv-28) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (161)](#other-fits-no-cv-closely-may-still-be-worth-a-look-161)
+Everything matched so far, newest first within each CV: [Finance (1190)](#finance-fpa-cv-1190) · [Credit (180)](#credit-cv-180) · [Equity (73)](#equity-cv-73) · [Investment (180)](#investment-ib--pe-cv-180) · [Consulting (26)](#consulting-cv-26) · [Real Estate (28)](#real-estate-cv-28) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (161)](#other-fits-no-cv-closely-may-still-be-worth-a-look-161)
 
 ### Finance (FP&A) CV: 1190
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| 2026-12-03 | [Commercial analyst(m/w/d)](https://www.linkedin.com/jobs/view/commercial-analyst-m-w-d-at-bodycote-4498122407) | Bodycote | Macclesfield, England, United Kingdom | ✅ |
 | 2026-12-03 | [Finance Business Partner](https://www.adzuna.co.uk/jobs/details/5986972247) | VoiceAbility | UK | ❔ |
 | 2026-12-03 | [Tour Accountant - Live Music](https://www.adzuna.co.uk/jobs/details/5987061649) | Handle Recruitment | Soho, West London | ✅ |
 | 2026-12-03 | [Junior Accountant](https://www.adzuna.co.uk/jobs/details/5987047381) | Cameron Clarke Associates | Branksome, Poole | ❔ |
@@ -3644,7 +3668,6 @@ Everything matched so far, newest first within each CV: [Finance (1190)](#financ
 | 2026-11-18 | [Analyst, Financial Planning and Analysis](https://www.linkedin.com/jobs/view/analyst-financial-planning-and-analysis-at-royal-caribbean-group-4492062197) | Royal Caribbean Group | Weybridge, England, United Kingdom | ❔ |
 | — | [Assistant Management Accountant](https://www.reed.co.uk/jobs/assistant-management-accountant/57589405) | Chalk Hill Group | Southampton, Hampshire | ❔ |
 | — | [Junior Finance Analyst - Immediate Start Entry Level Role](https://www.reed.co.uk/jobs/junior-finance-analyst-immediate-start-entry-level-role/57589951) | Mitchell Adam | Birmingham, West Midlands (County) | ❔ |
-| 2026-11-18 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-acca-careers-4492411897) | ACCA Careers | Leicester, England, United Kingdom | ❔ |
 | 2026-11-18 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-the-curve-group-4492042127) | The Curve Group | Warrington, England, United Kingdom | ✅ |
 | 2026-11-18 | [Management Accountant (4354)](https://www.linkedin.com/jobs/view/management-accountant-4354-at-wade-macdonald-4490873310) | Wade Macdonald | London Area, United Kingdom | ❔ |
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57586637) | FryerMiles | Theale, Reading, Berkshire | ❔ |
@@ -4228,10 +4251,11 @@ Everything matched so far, newest first within each CV: [Finance (1190)](#financ
 | 2026-10-21 | [Quantitative Research Analyst](https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/London-GBR/Quantitative-Research-Analyst_R107074) | PIMCO | London, GBR | ✅ |
 | 2026-10-19 | [Quantitative Investment Analyst - Investment Data Insights](https://troweprice.wd5.myworkdayjobs.com/trowepriceinternational/job/London-Warwick-Court/Quantitative-Investment-Analyst---Investment-Data-Insights_83998-1) | T. Rowe Price | London, Warwick Court | ✅ |
 
-### Investment (IB / PE) CV: 179
+### Investment (IB / PE) CV: 180
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| 2026-12-03 | [Corporate Finance Specialist](https://www.linkedin.com/jobs/view/corporate-finance-specialist-at-mj-recruitment-4495451982) | MJ Recruitment | Northamptonshire, England, United Kingdom | ❔ |
 | 2026-12-02 | [Investment Banking Analyst 1, Consumer Products & Services](https://www.linkedin.com/jobs/view/investment-banking-analyst-1-consumer-products-services-at-william-blair-4495441317) | William Blair | London, England, United Kingdom | ✅ |
 | 2026-12-02 | [Investment Associate - Real Estate Private Equity](https://www.linkedin.com/jobs/view/investment-associate-real-estate-private-equity-at-belmont-search-ltd-4495184137) | Belmont Search Ltd | Greater London, England, United Kingdom | ❔ |
 | 2026-12-02 | [Security GRC Analyst, Mergers & Acquisitions](https://www.linkedin.com/jobs/view/security-grc-analyst-mergers-acquisitions-at-payward-4497618088) | Payward | London, England, United Kingdom | ❔ |
@@ -4696,10 +4720,11 @@ Everything matched so far, newest first within each CV: [Finance (1190)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>397 roles taken off the list because the firm closed the posting</summary>
+<summary>398 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Thu 3 Dec, 08:22 | FP&A Analyst | ACCA Careers |
 | Thu 3 Dec, 07:23 | Management Accountant | via ScotJobsNet |
 | Thu 3 Dec, 07:21 | Assistant Management Accountant Part qualified - Birmingham | Compass Group UK & Ireland Ltd |
 | Thu 3 Dec, 07:20 | Oracle Treasury Professional | Ventula Consulting |

@@ -1227,6 +1227,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Bodycote": {
+   "licensed": true,
+   "register_name": "Bodycote PLC",
+   "match": "exact"
+  },
   "Booker": {
    "licensed": false,
    "register_name": null,
@@ -4523,6 +4528,11 @@
    "match": "alias"
   },
   "MFS Investment Management": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "MJ Recruitment": {
    "licensed": false,
    "register_name": null,
    "match": "none"
