@@ -3337,4 +3337,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/private-credit-fund-accountant-hedge-fund-at-black-swan-group-4477138008 | Black Swan Group | Private Credit Fund Accountant - Hedge Fund | London Area, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/management-accountant-at-dfs-group-4497115902 | DFS Group | Management Accountant | Adwick Le Street, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
 
+- [ ] https://careers.nomura.com/Nomura/job/London-Quantitative-Structurer-Platform-&-AI-Lond-EC4R-3AB/1375202900/ | Nomura | Quantitative Structurer - Platform & AI | London
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-copello-global-4495468626 | Copello Global | Management Accountant | Fareham, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-emea-leveraged-finance-mid-cap-analyst-london-at-jpmorganchase-4473546054 | JPMorganChase | Investment Banking - EMEA Leveraged Finance Mid-Cap - Analyst - London | Greater London, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/efront-expert-private-markets-funds-contract/57645580 | Marks Sattin | eFront Expert- Private Markets Funds (Contract) | London | note: via Reed
+
 ## Processed

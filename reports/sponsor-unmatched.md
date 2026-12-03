@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1716 firms checked, 758 matched, 958 not found.
+Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1717 firms checked, 758 matched, 959 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (958)
+## Not found (959)
 
 - &Dine
 - 01Health
@@ -243,6 +243,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Consula Group LTD
 - Consumer Additions and Consumer Exec
 - Cooper Parry Finance Recruitment
+- Copello Global
 - Copthorne Tara Hotel London Kensington
 - Core3
 - Corecruitment International

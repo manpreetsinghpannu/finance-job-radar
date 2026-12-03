@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T09:24:32.843Z",
+ "generated_at": "2026-12-03T10:26:54.470Z",
  "order": [
   "finance",
   "credit",
@@ -9655,6 +9655,26 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
+  },
+  "https://careers.nomura.com/Nomura/job/London-Quantitative-Structurer-Platform-&-AI-Lond-EC4R-3AB/1375202900/": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/management-accountant-at-copello-global-4495468626": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/investment-banking-emea-leveraged-finance-mid-cap-analyst-london-at-jpmorganchase-4473546054": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 29
+  },
+  "https://www.reed.co.uk/jobs/efront-expert-private-markets-funds-contract/57645580": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": -1
   }
  }
 }
