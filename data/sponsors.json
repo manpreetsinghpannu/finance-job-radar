@@ -4692,6 +4692,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Maple Tree Accountants": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Marble Mayne Recruitment": {
    "licensed": false,
    "register_name": null,
@@ -5372,6 +5377,11 @@
    "register_name": null,
    "match": "none"
   },
+  "North London NHS Foundation Trust": {
+   "licensed": true,
+   "register_name": "North London NHS Foundation Trust (NLFT)",
+   "match": "exact"
+  },
   "Northern Trust": {
    "licensed": true,
    "register_name": "Northern Trust Management Services Limited",
@@ -5727,6 +5737,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Parkside Office Professional": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Partners Group": {
    "licensed": true,
    "register_name": "Partners Group (UK) Ltd.",
@@ -5985,6 +6000,11 @@
   "Premier Foods": {
    "licensed": true,
    "register_name": "Premier Foods",
+   "match": "exact"
+  },
+  "Premier Research": {
+   "licensed": true,
+   "register_name": "Premier Research Group Limited",
    "match": "exact"
   },
   "Premium Credit Ltd": {
@@ -6427,6 +6447,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Rose BioSolutions": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Rothesay": {
    "licensed": true,
    "register_name": "Rothesay Pensions Management Limited",
@@ -6706,6 +6731,11 @@
    "licensed": true,
    "register_name": "Scania (Great Britain) Limited",
    "match": "exact"
+  },
+  "Scanlans Property Management": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Schroders": {
    "licensed": true,
@@ -7791,6 +7821,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Trustly": {
+   "licensed": true,
+   "register_name": "Trustly UK Limited",
+   "match": "exact"
   },
   "Turner & Townsend": {
    "licensed": true,

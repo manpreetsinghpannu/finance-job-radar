@@ -3358,5 +3358,17 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/assistant-accountant-at-azets-4490092660 | Azets | Assistant Accountant | Huntingdon, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/financial-planning-analyst/57646267 | Vitae Financial Recruitment Limited | Financial Planning Analyst | Luton, Bedfordshire | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/assistant-management-accountant/57646241 | Atkinson Moss | Assistant Management Accountant | Norwich, Norfolk | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-allianz-uk-4498156440 | Allianz UK | Financial Analyst | Bournemouth, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-diversejobsmatter-4498161161 | DiverseJobsMatter | Management Accountant | London Area, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-%E2%80%93-band-5-at-north-london-nhs-foundation-trust-4498175024 | North London NHS Foundation Trust | Management Accountant – Band 5 | London, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountancy-graduate-edinburgh-september-2027-at-targetjobs-uk-4497167508 | targetjobs UK | Accountancy Graduate, Edinburgh, September 2027 | Edinburgh, Scotland, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/project-finance-analyst-at-premier-research-4464949372 | Premier Research | Project Finance Analyst | United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-specialist-at-cooper-parry-finance-recruitment-4498142750 | Cooper Parry Finance Recruitment | Treasury Specialist | Aberdeen, Scotland, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-18-month-ftc-at-trustly-4498158609 | Trustly | Financial Accountant (18 Month FTC) | London Area, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/general-ledger-accountant-at-rose-biosolutions-4495428078 | Rose BioSolutions | General Ledger Accountant | Stoke-On-Trent, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/capital-markets-analyst-xtrackers-etfs-at-deutsche-bank-4498149393 | Deutsche Bank | Capital Markets Analyst - Xtrackers/ ETFs | London, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/client-accountant/57646675 | Scanlans Property Management | Client Accountant | Manchester, Lancashire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/qualified-accountant/57646496 | Maple Tree Accountants | Qualified Accountant | Goring, Reading, Berkshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/treasury-process-assistant/57646490 | Parkside Office Professional | Treasury & Process Assistant | London | note: via Reed
 
 ## Processed

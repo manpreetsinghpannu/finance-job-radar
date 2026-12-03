@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1722 firms checked, 761 matched, 961 not found.
+Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1729 firms checked, 764 matched, 965 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (961)
+## Not found (965)
 
 - &Dine
 - 01Health
@@ -542,6 +542,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Macquarie Group
 - ManpowerGroup Talent Solutions
 - Mansfield Black
+- Maple Tree Accountants
 - Marble Mayne Recruitment
 - Marc Daniels
 - Market Harborough Building Society
@@ -651,6 +652,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Panoramic Associates
 - Paragon Alpha - Hedge Fund Talent Business
 - Paragon Banking Group PLC
+- Parkside Office Professional
 - Partou Childcare
 - Pave Bank
 - Pavilion Recruitment Solutions
@@ -729,6 +731,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Robertson Wright
 - Roke
 - Room At The Top Recruitment
+- Rose BioSolutions
 - Rothstein Recruitment
 - Royal Caribbean Group
 - Royal College Of Physicians & Surgeons Of Glasgow
@@ -760,6 +763,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Sanctuary Graduates & Apprentices
 - Satispay
 - Saxton Leigh
+- Scanlans Property Management
 - Scottish public sector
 - Scout Global
 - Screwfix
