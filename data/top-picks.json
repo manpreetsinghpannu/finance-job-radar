@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T08:26:59.647Z",
+ "generated_at": "2026-12-03T09:24:32.843Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 370,
+   "matching": 369,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 87,
+   "matching": 88,
    "picks": [
     {
      "title": "Wholesale Credit Risk - London - 2027 ReEntry Program",
@@ -221,7 +221,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 18,
+   "matching": 19,
    "picks": [
     {
      "title": "Investment Operations Analyst",
@@ -236,11 +236,11 @@
      "sponsor": true
     },
     {
-     "title": "Fund Accountant, Macro Hedge Fund",
-     "company": "OCR Alpha",
+     "title": "Private Credit Fund Accountant - Hedge Fund",
+     "company": "Black Swan Group",
      "location": "London Area, United Kingdom",
-     "posted": "2026-11-30",
-     "url": "https://www.linkedin.com/jobs/view/fund-accountant-macro-hedge-fund-at-ocr-alpha-4496381646",
+     "posted": "2026-12-03",
+     "url": "https://www.linkedin.com/jobs/view/private-credit-fund-accountant-hedge-fund-at-black-swan-group-4477138008",
      "score": 18,
      "why": [
       "Fund Accountant"
@@ -1295,11 +1295,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 24
-  },
-  "https://www.linkedin.com/jobs/view/investment-analyst-quantitative-solutions-at-lcm-partners-4488851537": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 12
   },
   "https://www.linkedin.com/jobs/view/accounting-finance-graduate-warwick-at-national-grid-4487154539": {
    "id": "other",
@@ -3006,11 +3001,6 @@
    "cv": "Consulting CV",
    "score": 19
   },
-  "https://www.linkedin.com/jobs/view/investment-analyst-%E2%80%93-event-driven-special-sits-at-undisclosed-4491580103": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 9
-  },
   "https://www.linkedin.com/jobs/view/management-accountant-at-corecruitment-ltd-4492002854": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -3115,11 +3105,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 12
-  },
-  "https://www.reed.co.uk/jobs/group-financial-accountant-media/57589464": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
   },
   "https://www.reed.co.uk/jobs/assistant-management-accountant/57589405": {
    "id": "finance",
@@ -3340,11 +3325,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10
-  },
-  "https://www.reed.co.uk/jobs/finance-analyst/57592774": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 17
   },
   "https://www.linkedin.com/jobs/view/financial-planning-analysis-specialist-global-revenue-team-at-sapiens-4492446853": {
    "id": "finance",
@@ -7816,11 +7796,6 @@
    "cv": "Credit CV",
    "score": 22
   },
-  "https://www.linkedin.com/jobs/view/assistant-financial-controller-at-tailored-search-recruitment-4494514944": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 12
-  },
   "https://www.linkedin.com/jobs/view/assistant-management-accountant-at-keepmoat-4495919968": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -9670,6 +9645,16 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/private-credit-fund-accountant-hedge-fund-at-black-swan-group-4477138008": {
+   "id": "fund",
+   "cv": "Fund CV (written for India; tweak the header for UK roles)",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/management-accountant-at-dfs-group-4497115902": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
   }
  }
 }

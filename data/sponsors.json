@@ -2167,6 +2167,11 @@
    "register_name": null,
    "match": "none"
   },
+  "DFS Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "DHL": {
    "licensed": true,
    "register_name": "DHL International (UK) Ltd",
