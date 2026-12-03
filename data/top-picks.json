@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T01:17:57.507Z",
+ "generated_at": "2026-12-03T02:23:57.570Z",
  "order": [
   "finance",
   "credit",
@@ -157,7 +157,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 32,
+   "matching": 33,
    "picks": [
     {
      "title": "Strategy Analyst Graduate",
@@ -2535,11 +2535,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-12-month-ftc-at-hays-4490290182": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 13
   },
   "https://www.linkedin.com/jobs/view/mergers-and-acquisitions-analyst-at-mdm-resourcing-4488505883": {
    "id": "investment",
@@ -9620,6 +9615,11 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/business-consultant-treasury-operations-treasury-systems-at-jac-recruitment-4476697540": {
+   "id": "consulting",
+   "cv": "Consulting CV",
+   "score": 16
   }
  }
 }

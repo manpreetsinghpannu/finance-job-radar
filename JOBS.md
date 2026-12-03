@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Thu 3 Dec, 01:17** (UK time) · **1874 open roles** at 1110 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Thu 3 Dec, 02:23** (UK time) · **1874 open roles** at 1110 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,20 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Thu 3 Dec, 01:09** · hourly scan · checked 201 boards · **3 new roles**
+**Thu 3 Dec, 02:14** · hourly scan · checked 201 boards · **1 new role**
 
-### Credit CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-02 | [Debt Advisory Associate (German Speaker)](https://www.linkedin.com/jobs/view/debt-advisory-associate-german-speaker-at-venture-search-4495179629) | Venture Search | London Area, United Kingdom | ❔ |
-
-### Other (fits no CV closely, may still be worth a look): 2
+### Consulting CV: 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-03 | [Graduate Risk & Assurance Analyst (AI & Digital Controls), IT & Digital, Warwick](https://www.linkedin.com/jobs/view/graduate-risk-assurance-analyst-ai-digital-controls-it-digital-warwick-at-targetjobs-uk-4496997413) | targetjobs UK | Warwick, England, United Kingdom | ❔ |
-| 2026-12-03 | [Accountancy Graduate, Swansea, September 2027](https://www.linkedin.com/jobs/view/accountancy-graduate-swansea-september-2027-at-targetjobs-uk-4496997422) | targetjobs UK | Swansea, Wales, United Kingdom | ❔ |
+| 2026-12-03 | [Business Consultant (Treasury Operations & Treasury Systems)](https://www.linkedin.com/jobs/view/business-consultant-treasury-operations-treasury-systems-at-jac-recruitment-4476697540) | JAC Recruitment | London Area, United Kingdom | ✅ |
 
 ## Top picks for each CV
 
@@ -49,7 +42,7 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 1. [Analyst, Leveraged Finance Capital Markets](https://www.linkedin.com/jobs/view/analyst-leveraged-finance-capital-markets-at-wells-fargo-4497234594) · Wells Fargo · City Of London, England, United Kingdom · posted 2026-12-01 · ✅
 2. [Investment Banking (M&A) Associate - Business Services](https://www.linkedin.com/jobs/view/investment-banking-m-a-associate-business-services-at-dartmouth-partners-4490699759) · Dartmouth Partners · London Area, United Kingdom · posted 2026-11-19 · ✅
 
-**Consulting CV** (32 matching)
+**Consulting CV** (33 matching)
 
 1. [Strategy Analyst Graduate](https://capitalone.wd12.myworkdayjobs.com/capital_one/job/Nottingham--Eng/Strategy-Analyst-Graduate_R999265) · Capital One UK · Nottingham, Eng · London, Eng · posted 2026-11-30 · ✅
 2. [Credit Strategy Analyst](https://www.linkedin.com/jobs/view/credit-strategy-analyst-at-iwoca-4494618453) · iwoca · London, England, United Kingdom · posted 2026-11-25 · ✅
@@ -69,6 +62,17 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Thursday 3 December
+
+<details>
+<summary><b>02:14</b> · hourly scan · <b>1 new</b> → Consulting 1</summary>
+
+#### Consulting CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-03 | [Business Consultant (Treasury Operations & Treasury Systems)](https://www.linkedin.com/jobs/view/business-consultant-treasury-operations-treasury-systems-at-jac-recruitment-4476697540) | JAC Recruitment | London Area, United Kingdom | ✅ |
+
+</details>
 
 <details>
 <summary><b>01:09</b> · hourly scan · <b>3 new</b> → Credit 1 · Other 2</summary>
@@ -2726,13 +2730,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 02:13</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1180)](#finance-fpa-cv-1180) · [Credit (180)](#credit-cv-180) · [Equity (73)](#equity-cv-73) · [Investment (180)](#investment-ib--pe-cv-180) · [Consulting (25)](#consulting-cv-25) · [Real Estate (29)](#real-estate-cv-29) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (161)](#other-fits-no-cv-closely-may-still-be-worth-a-look-161)
+Everything matched so far, newest first within each CV: [Finance (1179)](#finance-fpa-cv-1179) · [Credit (180)](#credit-cv-180) · [Equity (73)](#equity-cv-73) · [Investment (180)](#investment-ib--pe-cv-180) · [Consulting (26)](#consulting-cv-26) · [Real Estate (29)](#real-estate-cv-29) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (161)](#other-fits-no-cv-closely-may-still-be-worth-a-look-161)
 
-### Finance (FP&A) CV: 1180
+### Finance (FP&A) CV: 1179
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3636,7 +3638,6 @@ Everything matched so far, newest first within each CV: [Finance (1180)](#financ
 | — | [Assistant Management Accountant](https://www.reed.co.uk/jobs/assistant-management-accountant/57576092) | Michael Page Finance | Bradford, West Yorkshire | ❔ |
 | 2026-11-16 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-culina-4489783593) | Culina | Warrington, England, United Kingdom | ❔ |
 | — | [FP&A Analyst](https://www.reed.co.uk/jobs/fp-a-analyst/57579760) | No1 Legal and Professional | Birmingham, West Midlands (County) | ❔ |
-| 2026-11-16 | [Management Accountant (12-Month FTC)](https://www.linkedin.com/jobs/view/management-accountant-12-month-ftc-at-hays-4490290182) | Hays | Milton Keynes, England, United Kingdom | ✅ |
 | 2026-11-16 | [Interim Management Accountant](https://www.reed.co.uk/jobs/interim-management-accountant/57576001) | Robert Walters | Manchester, Lancashire | ✅ |
 | 2026-11-16 | [Pricing Analyst, Container Shipping, Asia Europe Trade](https://www.reed.co.uk/jobs/pricing-analyst-container-shipping-asia-europe-trade/57579945) | Ocean Network Express (Europe) Ltd | London | ✅ |
 | 2026-11-16 | [Assistant Accountant](https://www.linkedin.com/jobs/view/assistant-accountant-at-investigo-4490294395) | Investigo | Hertfordshire, England, United Kingdom | ✅ |
@@ -4365,10 +4366,11 @@ Everything matched so far, newest first within each CV: [Finance (1180)](#financ
 | 2026-10-21 | [Associate - Corporate Finance (Business Services M&A)](https://hl.wd1.myworkdayjobs.com/lateral/job/London-UK/Associate---Corporate-Finance--Business-Services-M-A-_R3635) | Houlihan Lokey | London, UK | ✅ |
 | 2026-10-20 | [Investment Banking – France & Benelux Corp DCM - Analyst - London](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210801986) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 
-### Consulting CV: 25
+### Consulting CV: 26
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| 2026-12-03 | [Business Consultant (Treasury Operations & Treasury Systems)](https://www.linkedin.com/jobs/view/business-consultant-treasury-operations-treasury-systems-at-jac-recruitment-4476697540) | JAC Recruitment | London Area, United Kingdom | ✅ |
 | 2026-11-30 | [Strategy Analyst Graduate](https://capitalone.wd12.myworkdayjobs.com/capital_one/job/Nottingham--Eng/Strategy-Analyst-Graduate_R999265) | Capital One UK | Nottingham, Eng · London, Eng | ✅ |
 | — | [Strategy Analyst](https://www.s1jobs.com/job/strategy-analyst-127799434) | S1Jobs | Scotland | ❔ |
 | — | [Strategy Consultant, Workstream Ownership, Qualitative Research, AI Prototyping](https://www.reed.co.uk/jobs/strategy-consultant-workstream-ownership-qualitative-research-ai-prototyping/57623700) | Corriculo Ltd | London | ❔ |
@@ -4653,6 +4655,7 @@ Everything matched so far, newest first within each CV: [Finance (1180)](#financ
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Thu 3 Dec, 02:16 | Management Accountant (12-Month FTC) | Hays |
 | Thu 3 Dec, 01:12 | Graduate International Portfolio Analytics at Markel International | Markel International |
 | Thu 3 Dec, 01:10 | Group Accountant (Newly Qualified) | Equifind |
 | Thu 3 Dec, 01:10 | Operational Management Accountant | Robert Half |
@@ -5046,6 +5049,5 @@ Everything matched so far, newest first within each CV: [Finance (1180)](#financ
 | Thu 26 Nov, 05:35 | Finance Business Partner | Michael Page |
 | Thu 26 Nov, 05:35 | Leveraged Finance Specialist | Kennedy Pearce Consulting |
 | Thu 26 Nov, 05:31 | Credit Risk Analyst | Ayvens |
-| Thu 26 Nov, 02:17 | Financial Analyst | Culina |
 
 </details>

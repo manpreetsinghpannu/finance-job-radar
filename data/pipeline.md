@@ -3314,5 +3314,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/debt-advisory-associate-german-speaker-at-venture-search-4495179629 | Venture Search | Debt Advisory Associate (German Speaker) | London Area, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/graduate-risk-assurance-analyst-ai-digital-controls-it-digital-warwick-at-targetjobs-uk-4496997413 | targetjobs UK | Graduate Risk & Assurance Analyst (AI & Digital Controls), IT & Digital, Warwick | Warwick, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/accountancy-graduate-swansea-september-2027-at-targetjobs-uk-4496997422 | targetjobs UK | Accountancy Graduate, Swansea, September 2027 | Swansea, Wales, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/business-consultant-treasury-operations-treasury-systems-at-jac-recruitment-4476697540 | JAC Recruitment | Business Consultant (Treasury Operations & Treasury Systems) | London Area, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
 
 ## Processed
