@@ -3379,5 +3379,14 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/treasury-specialist-at-cooper-parry-finance-recruitment-4498142750 | Cooper Parry Finance Recruitment | Treasury Specialist | Aberdeen, Scotland, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-banking-analyst-london-at-gp-bullhound-4495484885 | GP Bullhound | Investment Banking Analyst - London | London, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/assistant-practice-accountant/57647127 | Journey recruitment | Assistant Practice Accountant | Wokingham, Berkshire | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/investment-executive-private-equity-at-sharp-consultancy-4498168629 | Sharp Consultancy | Investment Executive - Private Equity | Leeds, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/cass-reconciliations-treasury-operations-officer-cass-6-7-banking-at-rothstein-recruitment-4497187629 | Rothstein Recruitment | CASS Reconciliations & Treasury Operations Officer - CASS 6 & 7 - Banking | London Area, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-assistant-at-parkside-recruitment-4498158851 | Parkside Recruitment | Treasury Assistant | London, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-assistant-at-oxfam-4497193422 | Oxfam | Treasury Assistant | Oxford, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-specialist-12-month-ftc-at-beazley-4471918258 | Beazley | Treasury Specialist - 12 Month FTC | London, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-18-month-ftc-at-trustly-4498158609 | Trustly | Financial Accountant (18 Month FTC) | London Area, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/capital-markets-analyst-xtrackers-etfs-at-deutsche-bank-4498149393 | Deutsche Bank | Capital Markets Analyst - Xtrackers/ ETFs | London, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/fp-a-analyst/57647307 | Cobb & Jones Recruitment Limited | FP&A Analyst | Gillingham, Kent, Kent | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/assistant-accountant/57647311 | KCR Solutions | Assistant Accountant | Durham, County Durham | note: via Reed
 
 ## Processed

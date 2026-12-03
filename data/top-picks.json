@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T14:29:24.303Z",
+ "generated_at": "2026-12-03T15:23:04.079Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 380,
+   "matching": 383,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -954,11 +954,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 18
-  },
-  "https://www.s1jobs.com/job/quantity-surveyor-127697544": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
   },
   "https://jobs.ashbyhq.com/flagstone/448c1cb5-e1b4-4a20-a967-e6ef8ffff780": {
    "id": "finance",
@@ -7665,11 +7660,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 5
   },
-  "https://www.reed.co.uk/jobs/client-accountant/57618387": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
-  },
   "https://www.linkedin.com/jobs/view/financial-controller-at-glenholme-specialist-healthcare-4495652355": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -9821,6 +9811,51 @@
    "score": 22
   },
   "https://www.reed.co.uk/jobs/assistant-practice-accountant/57647127": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/investment-executive-private-equity-at-sharp-consultancy-4498168629": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/cass-reconciliations-treasury-operations-officer-cass-6-7-banking-at-rothstein-recruitment-4497187629": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/treasury-assistant-at-parkside-recruitment-4498158851": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 13
+  },
+  "https://www.linkedin.com/jobs/view/treasury-assistant-at-oxfam-4497193422": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/treasury-specialist-12-month-ftc-at-beazley-4471918258": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 6
+  },
+  "https://www.linkedin.com/jobs/view/financial-accountant-18-month-ftc-at-trustly-4498158609": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/capital-markets-analyst-xtrackers-etfs-at-deutsche-bank-4498149393": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 13
+  },
+  "https://www.reed.co.uk/jobs/fp-a-analyst/57647307": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.reed.co.uk/jobs/assistant-accountant/57647311": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8

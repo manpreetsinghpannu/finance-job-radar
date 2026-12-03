@@ -1107,6 +1107,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Beazley": {
+   "licensed": true,
+   "register_name": "BEAZLEY MANAGEMENT LIMITED",
+   "match": "prefix"
+  },
   "Beckett's Foods Ltd": {
    "licensed": true,
    "register_name": "Beckett's Foods Limited",
@@ -3992,6 +3997,11 @@
    "register_name": null,
    "match": "none"
   },
+  "KCR Solutions": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "KDR Talent Solutions": {
    "licensed": false,
    "register_name": null,
@@ -5632,6 +5642,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Oxfam": {
+   "licensed": true,
+   "register_name": "Oxfam GB",
+   "match": "exact"
+  },
   "P and I Generators": {
    "licensed": false,
    "register_name": null,
@@ -5748,6 +5763,11 @@
    "match": "none"
   },
   "Parkside Office Professional": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Parkside Recruitment": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -7841,6 +7861,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Trustly": {
+   "licensed": true,
+   "register_name": "Trustly UK Limited",
+   "match": "exact"
   },
   "Turner & Townsend": {
    "licensed": true,
