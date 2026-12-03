@@ -3331,5 +3331,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.adzuna.co.uk/jobs/land/ad/5986581447 | Bennett and Game Recruitment LTD | Financial Accountant | Chertsey, Surrey | posted: 2026-12-02 | note: via Adzuna
 - [ ] https://www.adzuna.co.uk/jobs/details/5986573390 | Upward Trend | Execution Trader - Upward Trend | London, UK | posted: 2026-12-02 | note: via Adzuna
 - [ ] https://www.adzuna.co.uk/jobs/land/ad/5986569622 | Hays | Systems Accountant - Contract / Project | Belfast, Northern Ireland | posted: 2026-12-02 | note: via Adzuna
+- [ ] https://www.linkedin.com/jobs/view/statutory-accountant-part-qualified-at-thermo-fisher-scientific-4495453603 | Thermo Fisher Scientific | Statutory Accountant (part qualified) | Paisley, Scotland, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
 
 ## Processed

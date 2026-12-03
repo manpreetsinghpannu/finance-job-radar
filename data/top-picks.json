@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T05:25:38.027Z",
+ "generated_at": "2026-12-03T07:27:04.410Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 370,
+   "matching": 369,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -905,11 +905,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
-  },
-  "https://scotjobsnet.co.uk/job/management-accountant-9/": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
   },
   "https://scotjobsnet.co.uk/job/financial-accountant/": {
    "id": "finance",
@@ -6546,11 +6541,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 6
   },
-  "https://www.linkedin.com/jobs/view/graduate-business-finance-advisor-at-westminster-commercial-finance-4495276713": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
   "https://www.linkedin.com/jobs/view/assistant-accountant-at-lalu-4495274607": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -7161,11 +7151,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 16
   },
-  "https://www.linkedin.com/jobs/view/oracle-treasury-professional-at-ventula-consulting-4495306441": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 7
-  },
   "https://www.linkedin.com/jobs/view/financial-analyst-at-the-one-group-ltd-4494200587": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -7270,11 +7255,6 @@
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 11
-  },
-  "https://www.reed.co.uk/jobs/assistant-management-accountant-part-qualified-birmingham/57612805": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 17
   },
   "https://www.linkedin.com/jobs/view/finance-analyst-operations-at-wasabi-sushi-bento-4481125698": {
    "id": "finance",
@@ -9680,6 +9660,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 11
+  },
+  "https://www.linkedin.com/jobs/view/statutory-accountant-part-qualified-at-thermo-fisher-scientific-4495453603": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   }
  }
 }
