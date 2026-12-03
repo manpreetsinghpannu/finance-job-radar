@@ -3792,6 +3792,11 @@
    "register_name": "Investigo Limited",
    "match": "exact"
   },
+  "Ipsum": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Iris London": {
    "licensed": true,
    "register_name": "IRIS Group Limited",

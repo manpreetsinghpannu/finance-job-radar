@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T10:26:54.470Z",
+ "generated_at": "2026-12-03T11:28:31.147Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 369,
+   "matching": 371,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -5251,11 +5251,6 @@
    "cv": "Real Estate CV",
    "score": 14
   },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-north-air-4493657488": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
   "https://rbs.wd3.myworkdayjobs.com/rbs/job/London/Strategy-Associate_R-00286987-1": {
    "id": "consulting",
    "cv": "Consulting CV",
@@ -5400,11 +5395,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10
-  },
-  "https://www.linkedin.com/jobs/view/strategic-financial-analyst-at-aej-consulting-ltd-4494117688": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 15
   },
   "https://www.linkedin.com/jobs/view/finance-graduate-at-tarmac-4486829067": {
    "id": "other",
@@ -9675,6 +9665,26 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": -1
+  },
+  "https://www.linkedin.com/jobs/view/financial-analyst-at-rothschild-co-4498134560": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 22
+  },
+  "https://www.linkedin.com/jobs/view/assistant-management-accountant-at-venture-recruitment-partners-4498137292": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/commercial-analyst-at-ipsum-4495478512": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/treasury-accountant-%E2%80%93-12-month-ftc-at-centrica-4497143291": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 15
   }
  }
 }

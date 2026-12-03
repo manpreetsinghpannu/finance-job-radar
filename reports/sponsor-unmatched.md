@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1717 firms checked, 758 matched, 959 not found.
+Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1718 firms checked, 758 matched, 960 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (959)
+## Not found (960)
 
 - &Dine
 - 01Health
@@ -446,6 +446,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Integris
 - Interactive Investor (alias not on current register (interactive investor services ltd))
 - Inventum Group
+- Ipsum
 - Ivy Rock Partners
 - J. Murphy & Sons Ltd
 - JJ SEARCH LIMITED

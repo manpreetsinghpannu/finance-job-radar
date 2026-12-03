@@ -3341,5 +3341,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/management-accountant-at-copello-global-4495468626 | Copello Global | Management Accountant | Fareham, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-banking-emea-leveraged-finance-mid-cap-analyst-london-at-jpmorganchase-4473546054 | JPMorganChase | Investment Banking - EMEA Leveraged Finance Mid-Cap - Analyst - London | Greater London, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/efront-expert-private-markets-funds-contract/57645580 | Marks Sattin | eFront Expert- Private Markets Funds (Contract) | London | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-rothschild-co-4498134560 | Rothschild & Co | Financial Analyst | London Area, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-venture-recruitment-partners-4498137292 | Venture Recruitment Partners | Assistant Management Accountant | Winchester, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-analyst-at-ipsum-4495478512 | Ipsum | Commercial Analyst | Chorley, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-accountant-%E2%80%93-12-month-ftc-at-centrica-4497143291 | Centrica | Treasury Accountant – 12-month FTC | Reading, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
 
 ## Processed
