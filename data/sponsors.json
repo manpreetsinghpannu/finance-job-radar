@@ -3142,6 +3142,11 @@
    "register_name": "Greystar Europe Holdings Ltd",
    "match": "exact"
   },
+  "Greywell Ventures": {
+   "licensed": true,
+   "register_name": "GREYWELL VENTURES LTD",
+   "match": "exact"
+  },
   "Griffin": {
    "licensed": true,
    "register_name": "Griffin Bank Ltd",
@@ -7521,6 +7526,11 @@
    "licensed": true,
    "register_name": "Dune Advisors Limited",
    "match": "prefix"
+  },
+  "The Emerald Group Ltd, Search and Selection": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "The FA": {
    "licensed": false,

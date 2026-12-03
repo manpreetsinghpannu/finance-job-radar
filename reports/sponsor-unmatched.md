@@ -841,6 +841,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Tether.io
 - The Automobile Association
 - The British Psychological Society
+- The Emerald Group Ltd, Search and Selection
 - The FA
 - The Fidelis Partnership
 - The Global Institute for Health and Human Rights
