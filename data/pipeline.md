@@ -3308,5 +3308,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-at-modaxo-4496965380 | Modaxo | FP&A Analyst | Chippenham, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-tate-recruitment-4496980299 | Tate Recruitment | Financial Analyst | Northampton, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-executive-leading-mid-market-private-equity-london-uk-at-per-4496975351 | PER | Investment Executive, Leading Mid-Market Private Equity, London, UK | London, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-lw-at-nhs-ayrshire-arran-4495439308 | NHS Ayrshire & Arran | Management Accountant (LW) | Leven, Scotland, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-analyst-1-consumer-products-services-at-william-blair-4495441317 | William Blair | Investment Banking Analyst 1, Consumer Products & Services | London, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-scrumbles-4497830574 | Scrumbles | Assistant Management Accountant | London, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
 
 ## Processed

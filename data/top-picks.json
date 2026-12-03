@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T23:19:53.016Z",
+ "generated_at": "2026-12-03T00:23:58.545Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 384,
+   "matching": 368,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 88,
+   "matching": 86,
    "picks": [
     {
      "title": "Wholesale Credit Risk - London - 2027 ReEntry Program",
@@ -124,7 +124,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 92,
+   "matching": 91,
    "picks": [
     {
      "title": "Analyst, Leveraged Finance Capital Markets",
@@ -157,7 +157,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 33,
+   "matching": 32,
    "picks": [
     {
      "title": "Strategy Analyst Graduate",
@@ -3396,11 +3396,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 14
   },
-  "https://www.reed.co.uk/jobs/portfolio-analyst-part-time-21-hours-per-week/57593055": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 8
-  },
   "https://www.reed.co.uk/jobs/group-development-and-fixed-asset-accountant/57593231": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -3790,11 +3785,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 13
-  },
-  "https://www.reed.co.uk/jobs/commercial-analyst/57587733": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 9
   },
   "https://www.linkedin.com/jobs/view/fp-a-partner-at-lsl-property-services-plc-4492523973": {
    "id": "finance",
@@ -7796,76 +7786,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 4
   },
-  "https://www.adzuna.co.uk/jobs/details/5982741891": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 12
-  },
-  "https://www.adzuna.co.uk/jobs/details/5982701213": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 16
-  },
-  "https://www.adzuna.co.uk/jobs/details/5982630722": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
-  "https://www.adzuna.co.uk/jobs/details/5982630289": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 16
-  },
-  "https://www.adzuna.co.uk/jobs/details/5982532615": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 9
-  },
-  "https://www.adzuna.co.uk/jobs/details/5982530545": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 14
-  },
-  "https://www.adzuna.co.uk/jobs/details/5982529824": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 9
-  },
-  "https://www.adzuna.co.uk/jobs/details/5982529055": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 19
-  },
-  "https://www.adzuna.co.uk/jobs/details/5982521648": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 15
-  },
-  "https://www.adzuna.co.uk/jobs/details/5982516938": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
-  "https://www.adzuna.co.uk/jobs/details/5982350604": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 6
-  },
-  "https://www.adzuna.co.uk/jobs/details/5982290700": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 8
-  },
-  "https://www.adzuna.co.uk/jobs/details/5982242478": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 13
-  },
-  "https://www.adzuna.co.uk/jobs/details/5982241391": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 13
-  },
   "https://www.linkedin.com/jobs/view/financial-controller-at-glenholme-specialist-healthcare-4495652355": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -9401,16 +9321,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 17
   },
-  "https://www.reed.co.uk/jobs/quantitative-researcher--short-horizon-systematic-trading/57641519": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
-  "https://www.reed.co.uk/jobs/prop-trading-firm-hiring-quant-researcher-london-70k/57641520": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
   "https://www.s1jobs.com/job/quantity-surveyor-127828711": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -9694,6 +9604,21 @@
   "https://www.linkedin.com/jobs/view/investment-executive-leading-mid-market-private-equity-london-uk-at-per-4496975351": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
+   "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/management-accountant-lw-at-nhs-ayrshire-arran-4495439308": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 17
+  },
+  "https://www.linkedin.com/jobs/view/investment-banking-analyst-1-consumer-products-services-at-william-blair-4495441317": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 22
+  },
+  "https://www.linkedin.com/jobs/view/assistant-management-accountant-at-scrumbles-4497830574": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
    "score": 19
   }
  }

@@ -5147,6 +5147,11 @@
    "register_name": null,
    "match": "none"
   },
+  "NHS Ayrshire & Arran": {
+   "licensed": true,
+   "register_name": "NHS Ayrshire and Arran",
+   "match": "exact"
+  },
   "NWG": {
    "licensed": true,
    "register_name": "NWG GROUP LTD",
@@ -6653,6 +6658,11 @@
    "match": "none"
   },
   "Screwfix": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Scrumbles": {
    "licensed": false,
    "register_name": null,
    "match": "none"
