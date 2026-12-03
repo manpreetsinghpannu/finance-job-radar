@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T13:54:01.322Z",
+ "generated_at": "2026-12-03T14:29:24.303Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 379,
+   "matching": 380,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 88,
+   "matching": 89,
    "picks": [
     {
      "title": "Wholesale Credit Risk - London - 2027 ReEntry Program",
@@ -122,7 +122,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 92,
+   "matching": 93,
    "picks": [
     {
      "title": "Analyst, Leveraged Finance Capital Markets",
@@ -1804,11 +1804,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 9
-  },
-  "https://www.reed.co.uk/jobs/financial-accountant/57545500": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
   },
   "https://scotjobsnet.co.uk/job/interim-finance-business-partner-not-for-profit/": {
    "id": "finance",
@@ -9799,6 +9794,36 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 9
+  },
+  "https://careers.moodys.com/en/job/london/credit-est-operations-specialist-ii/49841/104123918144": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 2
+  },
+  "https://www.linkedin.com/jobs/view/treasury-analyst-at-soho-house-co-4490048830": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/treasury-analyst-at-stella-mccartney-4488245024": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 16
+  },
+  "https://www.linkedin.com/jobs/view/treasury-specialist-at-cooper-parry-finance-recruitment-4498142750": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 2
+  },
+  "https://www.linkedin.com/jobs/view/investment-banking-analyst-london-at-gp-bullhound-4495484885": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 22
+  },
+  "https://www.reed.co.uk/jobs/assistant-practice-accountant/57647127": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   }
  }
 }

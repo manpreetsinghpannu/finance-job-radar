@@ -3373,4 +3373,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/qualified-accountant/57646496 | Maple Tree Accountants | Qualified Accountant | Goring, Reading, Berkshire | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/treasury-process-assistant/57646490 | Parkside Office Professional | Treasury & Process Assistant | London | note: via Reed
 
+- [ ] https://careers.moodys.com/en/job/london/credit-est-operations-specialist-ii/49841/104123918144 | Moody's | Credit Est Operations Specialist II | London, England
+- [ ] https://www.linkedin.com/jobs/view/treasury-analyst-at-soho-house-co-4490048830 | Soho House & Co | Treasury Analyst | Milton Keynes, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-analyst-at-stella-mccartney-4488245024 | Stella McCartney | Treasury Analyst | London, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-specialist-at-cooper-parry-finance-recruitment-4498142750 | Cooper Parry Finance Recruitment | Treasury Specialist | Aberdeen, Scotland, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-analyst-london-at-gp-bullhound-4495484885 | GP Bullhound | Investment Banking Analyst - London | London, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/assistant-practice-accountant/57647127 | Journey recruitment | Assistant Practice Accountant | Wokingham, Berkshire | note: via Reed
+
 ## Processed

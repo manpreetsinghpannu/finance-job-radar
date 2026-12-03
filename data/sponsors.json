@@ -2917,6 +2917,11 @@
    "register_name": "GKN Aerospace Services",
    "match": "exact"
   },
+  "GP Bullhound": {
+   "licensed": true,
+   "register_name": "GP Bullhound Corporate Finance Ltd",
+   "match": "prefix"
+  },
   "GP Fund Solutions": {
    "licensed": false,
    "register_name": null,
@@ -6452,11 +6457,6 @@
    "register_name": null,
    "match": "none"
   },
-  "Rose BioSolutions": {
-   "licensed": false,
-   "register_name": null,
-   "match": "none"
-  },
   "Rothesay": {
    "licensed": true,
    "register_name": "Rothesay Pensions Management Limited",
@@ -6987,6 +6987,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Soho House & Co": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Sonoco": {
    "licensed": true,
    "register_name": "Sonoco Limited",
@@ -7146,6 +7151,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Stella McCartney": {
+   "licensed": true,
+   "register_name": "Stella McCartney Limited",
+   "match": "exact"
   },
   "Stellantis &You": {
    "licensed": true,
@@ -7831,11 +7841,6 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
-  },
-  "Trustly": {
-   "licensed": true,
-   "register_name": "Trustly UK Limited",
-   "match": "exact"
   },
   "Turner & Townsend": {
    "licensed": true,

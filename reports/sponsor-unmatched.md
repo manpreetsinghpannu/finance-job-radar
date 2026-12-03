@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1729 firms checked, 764 matched, 965 not found.
+Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1732 firms checked, 766 matched, 966 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (965)
+## Not found (966)
 
 - &Dine
 - 01Health
@@ -731,7 +731,6 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Robertson Wright
 - Roke
 - Room At The Top Recruitment
-- Rose BioSolutions
 - Rothstein Recruitment
 - Royal Caribbean Group
 - Royal College Of Physicians & Surgeons Of Glasgow
@@ -793,6 +792,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Smurfit Westrock
 - Social Care Locums
 - Societe Generale Corporate and Investment Banking - SGCIB
+- Soho House & Co
 - South Staffs Water
 - South Tyneside College
 - South West Water
@@ -973,7 +973,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - via ScotJobsNet
 - Şişecam
 
-## Matched automatically by close name; worth a glance (107)
+## Matched automatically by close name; worth a glance (108)
 
 - 3S Money → 3S Money Club Limited (prefix)
 - AVEVA → AVEVA Solutions Ltd (prefix)
@@ -1007,6 +1007,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Equiteq → Equiteq Advisors Ltd (prefix)
 - Finalto → Finalto Financial Services Ltd (prefix)
 - Form3 → Form3 Technology Limited (prefix)
+- GP Bullhound → GP Bullhound Corporate Finance Ltd (prefix)
 - Global Payment Holding Company → Global Payments UK Ltd (similar (0.96))
 - Great British Energy → Great British Energy - Nuclear (prefix)
 - Griffin → Griffin Bank Ltd (prefix)
