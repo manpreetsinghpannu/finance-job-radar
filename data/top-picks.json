@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T22:15:30.665Z",
+ "generated_at": "2026-12-03T22:44:46.026Z",
  "order": [
   "finance",
   "credit",
@@ -122,7 +122,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 92,
+   "matching": 93,
    "picks": [
     {
      "title": "Analyst, Leveraged Finance Capital Markets",
@@ -9939,15 +9939,20 @@
    "cv": "Investment (IB / PE) CV",
    "score": 16
   },
-  "https://www.linkedin.com/jobs/view/assistant-finance-business-partner-at-west-of-england-mayoral-combined-authority-4498205225": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 18
-  },
   "https://www.linkedin.com/jobs/view/assistant-management-accountant-at-frasers-group-4497330677": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 21
+  },
+  "https://www.reed.co.uk/jobs/valuations-analyst-corporate-finance-global-bank-goodman-masson/57648736": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 18
+  },
+  "https://www.reed.co.uk/jobs/analyst-valuations-asset-backed-finance-goodman-masson/57648740": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }

@@ -3419,7 +3419,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/assistant-property-accountant-at-jll-4498211944 | JLL | Assistant Property Accountant | Norfolk, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/treasury-analyst-warrington-at-altrad-uk-ireland-nordics-4498237267 | Altrad UK, Ireland & Nordics | Treasury Analyst - Warrington | Warrington, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-banking-associate-elite-boutique-at-robertson-wright-4498237679 | Robertson Wright | Investment Banking Associate - Elite Boutique | London Area, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
-- [ ] https://www.linkedin.com/jobs/view/assistant-finance-business-partner-at-west-of-england-mayoral-combined-authority-4498205225 | West of England Mayoral Combined Authority | Assistant Finance Business Partner | Bristol, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-frasers-group-4497330677 | Frasers Group | Assistant Management Accountant | Shirebrook, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/valuations-analyst-corporate-finance-global-bank-goodman-masson/57648736 | eFinancialCareers | Valuations Analyst - Corporate Finance, global bank - Goodman Masson | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/analyst-valuations-asset-backed-finance-goodman-masson/57648740 | eFinancialCareers | Analyst, Valuations - Asset-Backed Finance - Goodman Masson | London | note: via Reed
 
 ## Processed
