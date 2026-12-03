@@ -3315,5 +3315,21 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/graduate-risk-assurance-analyst-ai-digital-controls-it-digital-warwick-at-targetjobs-uk-4496997413 | targetjobs UK | Graduate Risk & Assurance Analyst (AI & Digital Controls), IT & Digital, Warwick | Warwick, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/accountancy-graduate-swansea-september-2027-at-targetjobs-uk-4496997422 | targetjobs UK | Accountancy Graduate, Swansea, September 2027 | Swansea, Wales, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/business-consultant-treasury-operations-treasury-systems-at-jac-recruitment-4476697540 | JAC Recruitment | Business Consultant (Treasury Operations & Treasury Systems) | London Area, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.adzuna.co.uk/jobs/details/5987071769 | RG Consultancy | Company Accountant | Bradford, West Yorkshire | posted: 2026-12-03 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5987061649 | Handle Recruitment | Tour Accountant - Live Music | Soho, West London | posted: 2026-12-03 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5987047381 | Cameron Clarke Associates | Junior Accountant | Branksome, Poole | posted: 2026-12-03 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5986972247 | VoiceAbility | Finance Business Partner | UK | posted: 2026-12-03 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5986851984 | IPS Group | Underwriting Analyst | London, UK | posted: 2026-12-02 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5986667108 | lloydbarnes | Financial Controller | Devon, South West England | posted: 2026-12-02 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5986662680 | Serco | Finance Business Partner | UK | posted: 2026-12-02 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5986662429 | Atkinson Moss | Assistant Finance Business Partner | Witton, Norwich | posted: 2026-12-02 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5986662420 | Heap & Co Ltd | Management Accountant | Pampisford, Cambridge | posted: 2026-12-02 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5986660456 | Ocho | Newly Qualified Accountant - Accounts and Advisory | Belfast, Northern Ireland | posted: 2026-12-02 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5986660383 | Ocho | Group Accountant | Belfast, Northern Ireland | posted: 2026-12-02 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5986660363 | HireIQ | Finance Analyst | Belfast, Northern Ireland | posted: 2026-12-02 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5986581550 | Matchtech | Management Accountant | Branksome, Poole | posted: 2026-12-02 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5986581447 | Bennett and Game Recruitment LTD | Financial Accountant | Chertsey, Surrey | posted: 2026-12-02 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5986573390 | Upward Trend | Execution Trader - Upward Trend | London, UK | posted: 2026-12-02 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5986569622 | Hays | Systems Accountant - Contract / Project | Belfast, Northern Ireland | posted: 2026-12-02 | note: via Adzuna
 
 ## Processed

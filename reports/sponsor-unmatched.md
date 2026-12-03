@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1702 firms checked, 756 matched, 946 not found.
+Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1712 firms checked, 757 matched, 955 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (946)
+## Not found (955)
 
 - &Dine
 - 01Health
@@ -131,6 +131,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Beaumont Select Ltd
 - Believ
 - Belmont Search Ltd
+- Bennett and Game Recruitment LTD
 - Berkeley Croft
 - Bess Broadway
 - Better Placed
@@ -188,6 +189,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - CVC Marathon
 - Calastone
 - Camden Recruitment Partners
+- Cameron Clarke Associates
 - Camino Search
 - Campbell Brown Associates
 - Candidate Source - TEAM
@@ -402,6 +404,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Healy Hunt
 - Heap & Co
 - Heap & Co - Accountancy & Finance Recruitment Specialists
+- Heap & Co Ltd
 - Hedge Impact headhunting
 - HelloFresh
 - High Finance (UK) Limited T/A HFG
@@ -547,6 +550,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Martis Search
 - Mason Blake
 - Matched Group
+- Matchtech
 - Mayfair & Mayfair
 - McBride
 - McGinnis Loy Associates Ltd
@@ -613,6 +617,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - OAK LIFE SCIENCE LTD
 - OJK Business Management
 - Oakley Recruitment Ltd
+- Ocho
 - Octapharma
 - Octavius Finance
 - Octopus Money
@@ -685,6 +690,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Quantum Search Group
 - Quilter Cheviot
 - REFYT
+- RG Consultancy
 - RG Consultancy Ltd
 - RHR
 - RJC Group
@@ -871,6 +877,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Undisclosed
 - Univar Solutions
 - University Hospitals Tees
+- Upward Trend
 - Urban Outfitters, Inc.
 - VANRATH
 - VIA MATCH LIMITED
@@ -902,6 +909,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Vitae Financial Recruitment Limited
 - Vivid Resourcing Ltd
 - VodafoneThree
+- VoiceAbility
 - Vonage
 - W Talent
 - WH Finance Ltd
@@ -947,6 +955,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - hireful.
 - iMultiply
 - ivee
+- lloydbarnes
 - s1jobs
 - targetjobs UK
 - twentyAI

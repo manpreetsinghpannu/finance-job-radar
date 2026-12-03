@@ -1117,6 +1117,11 @@
    "register_name": "Benchmark Group Limited",
    "match": "exact"
   },
+  "Bennett and Game Recruitment LTD": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Berenberg": {
    "licensed": true,
    "register_name": "Joh. Berenberg, Gossler & Co. KG, London Branch",
@@ -1568,6 +1573,11 @@
    "match": "exact"
   },
   "Camden Recruitment Partners": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Cameron Clarke Associates": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -3387,6 +3397,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Heap & Co Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Hedge Impact headhunting": {
    "licensed": false,
    "register_name": null,
@@ -4742,6 +4757,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Matchtech": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Matillion": {
    "licensed": true,
    "register_name": "Matillion Limited",
@@ -5422,6 +5442,11 @@
    "register_name": "Ocean Network Express (Europe) Limited",
    "match": "exact"
   },
+  "Ocho": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Octapharma": {
    "licensed": false,
    "register_name": null,
@@ -6092,6 +6117,11 @@
    "register_name": null,
    "match": "none"
   },
+  "RG Consultancy": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "RG Consultancy Ltd": {
    "licensed": false,
    "register_name": null,
@@ -6701,6 +6731,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Serco": {
+   "licensed": true,
+   "register_name": "Serco Ltd t/a Serco Group",
+   "match": "trading name"
   },
   "Service Care Solutions": {
    "licensed": false,
@@ -7832,6 +7867,11 @@
    "register_name": "University of York",
    "match": "exact"
   },
+  "Upward Trend": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Urban Outfitters, Inc.": {
    "licensed": false,
    "register_name": null,
@@ -8073,6 +8113,11 @@
    "match": "exact"
   },
   "VodafoneThree": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "VoiceAbility": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -8481,6 +8526,11 @@
    "licensed": true,
    "register_name": "iwoca Limited",
    "match": "exact"
+  },
+  "lloydbarnes": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "px Group": {
    "licensed": true,
