@@ -97,6 +97,11 @@
    "register_name": "AJ Bell Plc",
    "match": "exact"
   },
+  "AJ FOX COMPLIANCE": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "ALF Recruit": {
    "licensed": false,
    "register_name": null,
@@ -866,6 +871,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Azets": {
+   "licensed": true,
+   "register_name": "Azets Holdings Limited",
+   "match": "exact"
   },
   "Aztec Group": {
    "licensed": true,
@@ -3567,6 +3577,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Hymans Robertson": {
+   "licensed": true,
+   "register_name": "Hymans Robertson LLP",
+   "match": "exact"
+  },
   "IAG Transform": {
    "licensed": false,
    "register_name": null,
@@ -5335,6 +5350,11 @@
   "Nomura": {
    "licensed": true,
    "register_name": "Nomura International Plc",
+   "match": "exact"
+  },
+  "Norfolk County Council": {
+   "licensed": true,
+   "register_name": "Norfolk County Council",
    "match": "exact"
   },
   "Norfolk and Norwich University Hospital": {

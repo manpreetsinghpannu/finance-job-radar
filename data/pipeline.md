@@ -3345,5 +3345,18 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-venture-recruitment-partners-4498137292 | Venture Recruitment Partners | Assistant Management Accountant | Winchester, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/commercial-analyst-at-ipsum-4495478512 | Ipsum | Commercial Analyst | Chorley, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/treasury-accountant-%E2%80%93-12-month-ftc-at-centrica-4497143291 | Centrica | Treasury Accountant – 12-month FTC | Reading, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-at-ivee-4495474924 | ivee | FP&A Analyst | Greater London, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-scg-connected-4498135781 | SCG Connected | Financial Analyst | Dummer, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/risk-analyst-at-aj-fox-compliance-4498138545 | AJ FOX COMPLIANCE | Risk Analyst | Leeds, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fund-accounting-specialist-at-deutsche-asset-management-4498156085 | Deutsche Asset Management | Fund Accounting Specialist | London, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/pension-plan-accountant-at-hymans-robertson-4498135801 | Hymans Robertson | Pension Plan Accountant | Glasgow, Scotland, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/corporate-finance-assistant-at-norfolk-county-council-4495478810 | Norfolk County Council | Corporate Finance Assistant | Norfolk, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-uk-at-worldwide-clinical-trials-4496964051 | Worldwide Clinical Trials | Financial Accountant (UK) | England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/cost-accountant-at-acca-careers-4498151499 | ACCA Careers | Cost Accountant | Cheshire East, England, United Kingdom | posted: 2026-12-02 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-morson-edge-4498156087 | Morson Edge | Finance Business Partner | Belfast, Northern Ireland, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-responsible-investment-programme-london-2027-at-legal-general-4498151432 | Legal & General | Graduate - Responsible Investment Programme - London - 2027 | London, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-accountant-at-azets-4490092660 | Azets | Assistant Accountant | Huntingdon, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/financial-planning-analyst/57646267 | Vitae Financial Recruitment Limited | Financial Planning Analyst | Luton, Bedfordshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/assistant-management-accountant/57646241 | Atkinson Moss | Assistant Management Accountant | Norwich, Norfolk | note: via Reed
 
 ## Processed
