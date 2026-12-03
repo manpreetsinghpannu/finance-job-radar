@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T04:26:28.338Z",
+ "generated_at": "2026-12-03T05:25:38.027Z",
  "order": [
   "finance",
   "credit",
@@ -1575,11 +1575,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 18
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-the-dune-group-4487487771": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
   },
   "https://www.reed.co.uk/jobs/finance-business-partner/57554315": {
    "id": "finance",
@@ -5311,11 +5306,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 17
   },
-  "https://www.linkedin.com/jobs/view/investment-analyst-associate-real-estate-debt-at-belmont-search-ltd-4494320535": {
-   "id": "real_estate",
-   "cv": "Real Estate CV",
-   "score": 19
-  },
   "https://www.reed.co.uk/jobs/assistant-accountant/57605153": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -7100,11 +7090,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 12
-  },
-  "https://www.linkedin.com/jobs/view/investment-professional-credit-opportunities-london-at-confidential-careers-4495816705": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 7
   },
   "https://www.linkedin.com/jobs/view/credit-assistant-at-punch-pubs-co-4489942334": {
    "id": "credit",
