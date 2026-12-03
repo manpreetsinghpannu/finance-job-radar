@@ -3415,5 +3415,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/management-accountant-at-the-employment-network-ten-4498198818 | The Employment Network (TEN) | Management Accountant | Kidlington, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/group-accountant-at-inspired-education-group-4498199025 | Inspired Education Group | Group Accountant | London, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/group-treasury-assistant-at-sumitomo-electric-4498209569 | Sumitomo Electric | Group Treasury Assistant | Newcastle-Under-Lyme, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/m-a-associate-tmt-at-robertson-wright-4498234734 | Robertson Wright | M&A Associate - TMT | London Area, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-property-accountant-at-jll-4498211944 | JLL | Assistant Property Accountant | Norfolk, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-analyst-warrington-at-altrad-uk-ireland-nordics-4498237267 | Altrad UK, Ireland & Nordics | Treasury Analyst - Warrington | Warrington, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-associate-elite-boutique-at-robertson-wright-4498237679 | Robertson Wright | Investment Banking Associate - Elite Boutique | London Area, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
 
 ## Processed

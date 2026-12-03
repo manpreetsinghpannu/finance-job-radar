@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T19:28:45.032Z",
+ "generated_at": "2026-12-03T21:29:23.827Z",
  "order": [
   "finance",
   "credit",
@@ -6234,11 +6234,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 18
   },
-  "https://www.linkedin.com/jobs/view/financial-accountant-at-chemanager-international-4494939520": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
-  },
   "https://www.linkedin.com/jobs/view/r2r-accountant-at-tarmac-4494684124": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -9933,6 +9928,26 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/m-a-associate-tmt-at-robertson-wright-4498234734": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 16
+  },
+  "https://www.linkedin.com/jobs/view/assistant-property-accountant-at-jll-4498211944": {
+   "id": "real_estate",
+   "cv": "Real Estate CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/treasury-analyst-warrington-at-altrad-uk-ireland-nordics-4498237267": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/investment-banking-associate-elite-boutique-at-robertson-wright-4498237679": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 16
   }
  }
 }

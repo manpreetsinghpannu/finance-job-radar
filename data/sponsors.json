@@ -442,6 +442,11 @@
    "register_name": "Almac Group Limited",
    "match": "exact"
   },
+  "Altrad UK, Ireland & Nordics": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Altum Consulting": {
    "licensed": false,
    "register_name": null,
@@ -3893,6 +3898,11 @@
    "match": "none"
   },
   "JJ Search Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "JLL": {
    "licensed": false,
    "register_name": null,
    "match": "none"
