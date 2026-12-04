@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1758 firms checked, 777 matched, 981 not found.
+Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1765 firms checked, 779 matched, 986 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (981)
+## Not found (986)
 
 - &Dine
 - 01Health
@@ -184,6 +184,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - CONTRACT SCOTLAND LIMITED
 - COREcruitment Ltd
 - CORPORATE TRAVEL MANAGEMENT NORTH AMERICA
+- CPS Group Limited
 - CREATE Fertility
 - CSL Plasma
 - CV SCREEN LTD.
@@ -340,6 +341,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Fordham Talent Partnership
 - Forge Talent
 - Fortis Search
+- Four Recruitment
 - Four Squared
 - Four Squared Recruitment Ltd
 - Fram Search
@@ -517,6 +519,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Lomond
 - Lomond Group
 - London Irish Centre
+- London United Busways Limited T/as First Bus London
 - Lookers Motor Group Limited
 - Lord Accounting & Finance
 - Lord Search & Selection
@@ -750,6 +753,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Rutherford Briant
 - Rutherford Cross
 - S1Jobs
+- SAMWORTH BROTHERS LIMITED T/A Bradgate Bakery
 - SBFM
 - SCG Connected
 - SCIENTIFIC GAMES
@@ -853,6 +857,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Tether.io
 - The Automobile Association
 - The British Psychological Society
+- The Business Connection Group
 - The Emerald Group Ltd, Search and Selection
 - The Employment Network
 - The FA

@@ -1552,6 +1552,11 @@
    "register_name": null,
    "match": "none"
   },
+  "CPS Group Limited": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "CREATE Fertility": {
    "licensed": false,
    "register_name": null,
@@ -2833,6 +2838,11 @@
    "match": "prefix"
   },
   "Fortis Search": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Four Recruitment": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -4476,6 +4486,11 @@
    "licensed": true,
    "register_name": "London LGPS CIV",
    "match": "exact"
+  },
+  "London United Busways Limited T/as First Bus London": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "London and Quadrant Housing Trust": {
    "licensed": true,
@@ -6537,6 +6552,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Ross-shire Engineering Limited": {
+   "licensed": true,
+   "register_name": "Ross-shire Engineering Ltd",
+   "match": "exact"
+  },
   "Rothesay": {
    "licensed": true,
    "register_name": "Rothesay Pensions Management Limited",
@@ -6572,6 +6592,11 @@
    "register_name": "Royal United Hospital Bath NHS Trust",
    "match": "exact"
   },
+  "Rullion": {
+   "licensed": true,
+   "register_name": "Rullion Ltd",
+   "match": "exact"
+  },
   "Rushlift GSE": {
    "licensed": false,
    "register_name": null,
@@ -6598,6 +6623,11 @@
    "match": "alias"
   },
   "S1Jobs": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "SAMWORTH BROTHERS LIMITED T/A Bradgate Bakery": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -7588,6 +7618,11 @@
    "match": "none"
   },
   "The British Psychological Society": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "The Business Connection Group": {
    "licensed": false,
    "register_name": null,
    "match": "none"

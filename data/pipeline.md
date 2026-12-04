@@ -3434,5 +3434,17 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/project-accountant/57645778 | We Do Group | Project Accountant | West Byfleet, Surrey | posted: 2026-12-03 | note: via Reed
 - [ ] https://www.linkedin.com/jobs/view/treasury-operations-fx-at-zuba-4498272376 | Zuba | Treasury Operations & FX | Greater London, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/manufacturing-fp-a-analyst-at-lifescan-4498231558 | LifeScan | Manufacturing FP&A Analyst | Inverness, Scotland, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.adzuna.co.uk/jobs/details/5988877665 | Rullion | Commercial Analyst | UK | posted: 2026-12-04 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5988656001 | Parkside Recruitment | Treasury & Process Assistant | London, UK | posted: 2026-12-03 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5988481124 | Robert Half | Accountant | Swindon, Wiltshire | posted: 2026-12-03 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5988470450 | Goodman Masson | Analyst, Valuations - Asset-Backed Finance - Goodman Masson | London, UK | posted: 2026-12-03 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5988470242 | Goodman Masson | Valuations Analyst - Corporate Finance, global bank - Goodman Masson | London, UK | posted: 2026-12-03 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5988470167 | CPS Group Limited | Finance Operations Accountant | Rusholme, Manchester | posted: 2026-12-03 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5988470179 | The Business Connection Group | Assistant Accountant | Higher Ferry, Chester | posted: 2026-12-03 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5988449582 | SAMWORTH BROTHERS LIMITED T/A Bradgate Bakery | Assistant Management Accountant | UK | posted: 2026-12-03 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5988443246 | Four Recruitment | Finance Business Partner | UK | posted: 2026-12-03 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5988427186 | London United Busways Limited T/as First Bus London | Commercial Finance Analyst | UK | posted: 2026-12-03 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5988356495 | Ross-shire Engineering Limited | Management Accountant | Nottingham, Nottinghamshire | posted: 2026-12-03 | note: via Adzuna
+- [ ] https://www.linkedin.com/jobs/view/graduate-trainee-accountant-at-targetjobs-uk-4495782017 | targetjobs UK | Graduate Trainee Accountant | Norwich, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
 
 ## Processed
