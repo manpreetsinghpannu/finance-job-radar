@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Fri 4 Dec, 09:04** (UK time) · **1932 open roles** at 1146 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Fri 4 Dec, 09:29** (UK time) · **1933 open roles** at 1148 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Fri 4 Dec, 08:51** · hourly scan · checked 201 boards · **1 new role**
+**Fri 4 Dec, 09:19** · hourly scan · checked 201 boards · **1 new role**
 
 ### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-03 | [Finance Business Partner](https://rbs.wd3.myworkdayjobs.com/rbs/job/London/Finance-Business-Partner_R-00288538-1) | NatWest Group | London | ✅ |
+| 2026-12-04 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-white-horse-employment-4495781847) | White Horse Employment | Chippenham, England, United Kingdom | ❔ |
 
 ## Top picks for each CV
 
@@ -64,13 +64,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Friday 4 December
 
 <details>
-<summary><b>08:51</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+<summary><b>09:19</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
 
 #### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-03 | [Finance Business Partner](https://rbs.wd3.myworkdayjobs.com/rbs/job/London/Finance-Business-Partner_R-00288538-1) | NatWest Group | London | ✅ |
+| 2026-12-04 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-white-horse-employment-4495781847) | White Horse Employment | Chippenham, England, United Kingdom | ❔ |
 
 </details>
 
@@ -2761,20 +2761,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>09:14</b> · hourly scan · <b>1 new</b> → Investment 1</summary>
-
-#### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| — | [M&A Analyst – Investment Banking](https://www.reed.co.uk/jobs/m-a-analyst--investment-banking/57618389) | Sharp Consultancy | Manchester, Lancashire | ❔ |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1237)](#finance-fpa-cv-1237) · [Credit (178)](#credit-cv-178) · [Equity (69)](#equity-cv-69) · [Investment (186)](#investment-ib--pe-cv-186) · [Consulting (26)](#consulting-cv-26) · [Real Estate (28)](#real-estate-cv-28) · [Fund (45)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-45) · [Other (163)](#other-fits-no-cv-closely-may-still-be-worth-a-look-163)
+Everything matched so far, newest first within each CV: [Finance (1237)](#finance-fpa-cv-1237) · [Credit (179)](#credit-cv-179) · [Equity (69)](#equity-cv-69) · [Investment (186)](#investment-ib--pe-cv-186) · [Consulting (26)](#consulting-cv-26) · [Real Estate (28)](#real-estate-cv-28) · [Fund (45)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-45) · [Other (163)](#other-fits-no-cv-closely-may-still-be-worth-a-look-163)
 
 ### Finance (FP&A) CV: 1237
 
@@ -2782,6 +2771,7 @@ Everything matched so far, newest first within each CV: [Finance (1237)](#financ
 |---|---|---|---|---|
 | 2026-12-04 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-boeing-4495765989) | Boeing | Bristol, England, United Kingdom | ❔ |
 | 2026-12-04 | [Commercial Analyst](https://www.adzuna.co.uk/jobs/details/5988877665) | Rullion | UK | ✅ |
+| 2026-12-04 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-white-horse-employment-4495781847) | White Horse Employment | Chippenham, England, United Kingdom | ❔ |
 | 2026-12-04 | [Treasury Operations & FX](https://www.linkedin.com/jobs/view/treasury-operations-fx-at-zuba-4498272376) | Zuba | Greater London, England, United Kingdom | ✅ |
 | 2026-12-04 | [Graduate Trainee Accountant](https://www.linkedin.com/jobs/view/graduate-trainee-accountant-at-targetjobs-uk-4495782017) | targetjobs UK | Norwich, England, United Kingdom | ❔ |
 | 2026-12-03 | [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-orso-search-4498260461) | Orso Search | Greater London, England, United Kingdom | ❔ |
@@ -4751,12 +4741,11 @@ Everything matched so far, newest first within each CV: [Finance (1237)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>402 roles taken off the list because the firm closed the posting</summary>
+<summary>401 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Fri 4 Dec, 08:57 | Equity Research Associate, FinTech coverage, Global Investment Bank - Central London | Greenwich Partners |
-| Fri 4 Dec, 08:53 | Analyst - Corporate Credit | Man Group |
+| Fri 4 Dec, 09:24 | Equity Research Associate, FinTech coverage, Global Investment Bank - Central London | Greenwich Partners |
 | Fri 4 Dec, 08:20 | M&A Special Situations | CMC Consulting Ltd |
 | Fri 4 Dec, 08:19 | Fund Controller - Private Credit (Hybrid Working) | Marks Sattin |
 | Fri 4 Dec, 08:18 | Fund Accounting Specialist | Deutsche Bank |

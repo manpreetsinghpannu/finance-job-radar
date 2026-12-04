@@ -3447,6 +3447,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.adzuna.co.uk/jobs/land/ad/5988356495 | Ross-shire Engineering Limited | Management Accountant | Nottingham, Nottinghamshire | posted: 2026-12-03 | note: via Adzuna
 - [ ] https://www.linkedin.com/jobs/view/graduate-trainee-accountant-at-targetjobs-uk-4495782017 | targetjobs UK | Graduate Trainee Accountant | Norwich, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-boeing-4495765989 | Boeing | Finance Analyst | Bristol, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-white-horse-employment-4495781847 | White Horse Employment | Finance Business Partner | Chippenham, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
 
 - [ ] https://rbs.wd3.myworkdayjobs.com/rbs/job/London/Finance-Business-Partner_R-00288538-1 | NatWest Group | Finance Business Partner | London | posted: 2026-12-03
 
