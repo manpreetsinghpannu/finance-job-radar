@@ -3592,6 +3592,11 @@
    "register_name": "HISCOX UNDERWRITING GROUP SERVICES LIMITED",
    "match": "alias"
   },
+  "Hitachi Rail": {
+   "licensed": true,
+   "register_name": "Hitachi Rail Limited",
+   "match": "exact"
+  },
   "Hogan Lovells Cadwalader": {
    "licensed": true,
    "register_name": "Hogan Lovells Cadwalader International LLP",
@@ -4066,6 +4071,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Just Group plc": {
+   "licensed": true,
+   "register_name": "Just Global UK Ltd",
+   "match": "prefix"
   },
   "KBRA": {
    "licensed": false,
@@ -6162,6 +6172,11 @@
    "register_name": "Pret a Manger (Europe) Limited",
    "match": "exact"
   },
+  "Prevail Partners Limited": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Preventx": {
    "licensed": false,
    "register_name": null,
@@ -6896,6 +6911,11 @@
    "licensed": true,
    "register_name": "Schroder Investment Management Limited",
    "match": "alias"
+  },
+  "Scot Lewis Associates": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Scottish Football Association": {
    "licensed": true,
@@ -7836,6 +7856,11 @@
    "licensed": true,
    "register_name": "The University of Manchester",
    "match": "exact"
+  },
+  "The Vella Group Repair Centres": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "The Wallich": {
    "licensed": false,

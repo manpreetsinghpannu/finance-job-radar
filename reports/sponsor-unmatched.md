@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1778 firms checked, 784 matched, 994 not found.
+Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1783 firms checked, 786 matched, 997 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (994)
+## Not found (997)
 
 - &Dine
 - 01Health
@@ -700,6 +700,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Pratap Partnership
 - Praxis Group
 - Premier Estates Limited
+- Prevail Partners Limited
 - Preventx
 - Prime Personnel UK
 - Prospect Us
@@ -784,6 +785,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Satispay
 - Saxton Leigh
 - Scanlans Property Management
+- Scot Lewis Associates
 - Scottish public sector
 - Scout Global
 - Screwfix
@@ -879,6 +881,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - The Scottish National Investment Bank
 - The Search Core
 - The Sterling Choice
+- The Vella Group Repair Centres
 - The Wallich
 - The Wow Company
 - Thermo Fisher Scientific
@@ -1001,7 +1004,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - via ScotJobsNet
 - Şişecam
 
-## Matched automatically by close name; worth a glance (111)
+## Matched automatically by close name; worth a glance (112)
 
 - 3S Money → 3S Money Club Limited (prefix)
 - AVEVA → AVEVA Solutions Ltd (prefix)
@@ -1052,6 +1055,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Inchcape plc → Inchcape Management (Services) Limited (prefix)
 - Investec → Investec Bank PLC (prefix)
 - Janus Henderson → JANUS HENDERSON ADMINISTRATION UK LIMITED (prefix)
+- Just Group plc → Just Global UK Ltd (prefix)
 - Kainos → Kainos Software Ltd (prefix)
 - Kroll → Kroll Advisory Ltd (prefix)
 - Kroo → Kroo Bank Ltd (prefix)
