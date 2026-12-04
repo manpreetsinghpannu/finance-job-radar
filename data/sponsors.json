@@ -727,6 +727,11 @@
    "register_name": "Ashurst Perkins Coie (International) LLP",
    "match": "exact"
   },
+  "AskRose Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Aster Group": {
    "licensed": false,
    "register_name": null,
@@ -1268,6 +1273,11 @@
    "match": "exact"
   },
   "Boeing": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Bolton Associates": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -6917,6 +6927,11 @@
    "register_name": null,
    "match": "none"
   },
+  "ScotRail": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Scottish Football Association": {
    "licensed": true,
    "register_name": "Scottish Football Association Ltd. (The)",
@@ -7823,6 +7838,11 @@
    "match": "none"
   },
   "The RP Research": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "The Safety Department": {
    "licensed": false,
    "register_name": null,
    "match": "none"

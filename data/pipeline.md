@@ -3481,5 +3481,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-reporting-analyst-at-qs-recruitment-4498548171 | QS Recruitment | Financial Reporting Analyst | Burton Upon Trent, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-tiptopjob-4498535518 | TipTopJob | Finance Business Partner | Lincolnshire, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/branch-finance-business-partner-at-the-vella-group-repair-centres-4498536525 | The Vella Group Repair Centres | Branch Finance Business Partner | Bristol, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/risk-analyst-at-bolton-associates-4496105223 | Bolton Associates | Risk Analyst | London Area, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/corporate-finance-analyst-aca-graduate-scheme-september-2027-start-at-targetjobs-uk-4497522713 | targetjobs UK | Corporate Finance Analyst ACA (Graduate Scheme)- September 2027 Start | London Area, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-accountant-at-askrose-ltd-4498547397 | AskRose Ltd | Assistant Accountant | Greater Manchester, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-financial-services-accountant-at-scotrail-4497532302 | ScotRail | Assistant Financial Services Accountant | Glasgow City, Scotland, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-accountant-at-the-safety-department-4498539736 | The Safety Department | Assistant Accountant | Swindon, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-services-accountant-at-scotrail-4497537018 | ScotRail | Financial Services Accountant | Glasgow City, Scotland, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
 
 ## Processed

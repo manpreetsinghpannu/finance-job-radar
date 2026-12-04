@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1783 firms checked, 786 matched, 997 not found.
+Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1787 firms checked, 786 matched, 1001 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (997)
+## Not found (1001)
 
 - &Dine
 - 01Health
@@ -97,6 +97,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Ashdown Group
 - Ashe Consulting
 - Ashley Kate HR & Finance
+- AskRose Ltd
 - Aster Group
 - Aster Group UK
 - Atari
@@ -149,6 +150,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Blue Arrow Ltd. Edinburgh
 - BoF Careers
 - Boeing
+- Bolton Associates
 - Booker
 - Booker Group
 - Boutique investment bank
@@ -786,6 +788,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Saxton Leigh
 - Scanlans Property Management
 - Scot Lewis Associates
+- ScotRail
 - Scottish public sector
 - Scout Global
 - Screwfix
@@ -878,6 +881,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - The Niche Partnership
 - The Portfolio Group
 - The RP Research
+- The Safety Department
 - The Scottish National Investment Bank
 - The Search Core
 - The Sterling Choice
