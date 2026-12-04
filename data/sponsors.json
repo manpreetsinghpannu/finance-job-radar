@@ -8682,6 +8682,11 @@
    "register_name": "Zopa Bank Limited",
    "match": "alias"
   },
+  "Zuba": {
+   "licensed": true,
+   "register_name": "Zuba Technologies",
+   "match": "prefix"
+  },
   "abrdn": {
    "licensed": false,
    "register_name": null,

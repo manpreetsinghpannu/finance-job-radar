@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T00:24:55.492Z",
+ "generated_at": "2026-12-04T01:26:25.260Z",
  "order": [
   "finance",
   "credit",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 80,
+   "matching": 79,
    "picks": [
     {
      "title": "Wholesale Credit Risk - London - 2027 ReEntry Program",
@@ -186,7 +186,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 33,
+   "matching": 32,
    "picks": [
     {
      "title": "Investment Analyst - Social Impact - Real Estate",
@@ -2049,11 +2049,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 10
   },
-  "https://www.reed.co.uk/jobs/interim-fp-a-analyst/57565056": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
   "https://www.reed.co.uk/jobs/finance-analyst/57565536": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -2768,11 +2763,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 18
-  },
-  "https://www.linkedin.com/jobs/view/fund-accountant-at-deverellsmith-4490462516": {
-   "id": "fund",
-   "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 11
   },
   "https://www.linkedin.com/jobs/view/management-accountant-at-eaton-syalon-ltd-4491565629": {
    "id": "finance",
@@ -3489,11 +3479,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 9
   },
-  "https://www.linkedin.com/jobs/view/assistant-accountant-property-at-frasers-group-4492507218": {
-   "id": "real_estate",
-   "cv": "Real Estate CV",
-   "score": 17
-  },
   "https://www.linkedin.com/jobs/view/assistant-accountant-fixed-contract-at-quanex-4492245554": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -3510,11 +3495,6 @@
    "score": 7
   },
   "https://www.linkedin.com/jobs/view/financial-accountant-at-automata-4486522963": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/commercial-analyst-at-livgreen-retrofit-specialists-4492447373": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
@@ -6939,11 +6919,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 17
   },
-  "https://www.linkedin.com/jobs/view/debt-capital-transactions-analyst-london-at-atrium-emea-4495804851": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 14
-  },
   "https://www.linkedin.com/jobs/view/cash-management-analyst-capital-markets-at-albany-beck-4495804724": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -7955,11 +7930,6 @@
    "score": 4
   },
   "https://www.s1jobs.com/job/management-accountant-127786047": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
-  "https://www.s1jobs.com/job/management-accountant-cla04494-127783234": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10
@@ -9913,6 +9883,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 11
+  },
+  "https://www.linkedin.com/jobs/view/treasury-operations-fx-at-zuba-4498272376": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
   }
  }
 }

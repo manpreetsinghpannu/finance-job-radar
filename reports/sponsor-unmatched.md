@@ -1,6 +1,6 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1756 firms checked, 775 matched, 981 not found.
+Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1757 firms checked, 776 matched, 981 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
@@ -988,7 +988,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - via ScotJobsNet
 - Şişecam
 
-## Matched automatically by close name; worth a glance (110)
+## Matched automatically by close name; worth a glance (111)
 
 - 3S Money → 3S Money Club Limited (prefix)
 - AVEVA → AVEVA Solutions Ltd (prefix)
@@ -1099,4 +1099,5 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Vitality → VITALITY TRADING LIMITED (prefix)
 - We Do Group → WE DO CARE (LONDON) LTD (prefix)
 - Wells Fargo → Wells Fargo Bank N.A. (prefix)
+- Zuba → Zuba Technologies (prefix)
 - emh → EMH Global Ltd (prefix)
