@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T02:27:09.328Z",
+ "generated_at": "2026-12-04T03:25:14.316Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 376,
+   "matching": 375,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -3543,11 +3543,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": -1
-  },
-  "https://www.linkedin.com/jobs/view/financial-analyst-at-reed-4492197075": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/capital-accountant-at-leicester-city-council-4492507433": {
    "id": "finance",
@@ -7464,11 +7459,6 @@
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
   },
-  "https://www.linkedin.com/jobs/view/quantity-surveyor-at-fortis-search-4494278726": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
   "https://www.linkedin.com/jobs/view/quantity-surveyor-at-galliford-try-4434371232": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -8433,11 +8423,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-lgh-hotels-management-ltd-4496756672": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 17
   },
   "https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-klipboard-4481454173": {
    "id": "finance",
