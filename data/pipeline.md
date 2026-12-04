@@ -3535,4 +3535,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/associate-energy-power-and-utilities-investment-banking-at-td-securities-4498573431 | TD Securities | Associate - Energy, Power and Utilities Investment Banking | London, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-127844470 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
 
+- [ ] https://umusic.wd5.myworkdayjobs.com/umguk/job/Kings-Cross-London/Financial-Controller_UMG-28169 | Universal Music UK | Financial Controller | Kings Cross, London | posted: 2026-12-04
+
 ## Processed
