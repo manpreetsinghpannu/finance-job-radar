@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T06:30:04.122Z",
+ "generated_at": "2026-12-04T08:30:20.213Z",
  "order": [
   "finance",
   "credit",
@@ -3969,11 +3969,6 @@
    "cv": "Credit CV",
    "score": 9
   },
-  "https://www.linkedin.com/jobs/view/fund-controller-private-credit-hybrid-working-at-marks-sattin-4492812502": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 9
-  },
   "https://www.linkedin.com/jobs/view/management-accountant-at-vertu-motors-plc-4492819352": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5218,11 +5213,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/m-a-special-situations-at-cmc-consulting-ltd-4492695368": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 11
   },
   "https://www.linkedin.com/jobs/view/management-accountant-at-t2m-resourcing-4494104752": {
    "id": "finance",
@@ -7108,11 +7098,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 20
-  },
-  "https://www.linkedin.com/jobs/view/fund-accounting-specialist-at-deutsche-bank-4488083656": {
-   "id": "fund",
-   "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 7
   },
   "https://www.linkedin.com/jobs/view/quantitative-performance-analyst-at-russell-investments-4486976473": {
    "id": "fund",
