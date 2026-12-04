@@ -3426,5 +3426,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/commercial-management-accountant-at-infinite-talent-4497308321 | Infinite Talent | Commercial Management Accountant | Birmingham, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/assistant-finance-business-partner-at-west-of-england-mayoral-combined-authority-4498205225 | West of England Mayoral Combined Authority | Assistant Finance Business Partner | Bristol, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
 - [ ] https://scotjobsnet.co.uk/job/commercial-analyst/ | via ScotJobsNet | Commercial Analyst | Caithness, Scotland | posted: 2026-12-03 | note: via ScotJobsNet
+- [ ] https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-orso-search-4498260461 | Orso Search | Commercial Finance Analyst | Greater London, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57647515 | Page Group | Management Accountant | Oxford, Oxfordshire | posted: 2026-12-03 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57645949 | Four Squared | Management Accountant | Birmingham, West Midlands (County) | posted: 2026-12-03 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/assistant-management-accountant/57640003 | Hays Specialist Recruitment Limited | Assistant Management Accountant | Plymouth, Devon | posted: 2026-12-03 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/management-accountant-opex-retail/57646683 | Hays Specialist Recruitment Limited | Management Accountant (OPEX) - Retail | South West London, London | posted: 2026-12-03 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/project-accountant/57645778 | We Do Group | Project Accountant | West Byfleet, Surrey | posted: 2026-12-03 | note: via Reed
 
 ## Processed
