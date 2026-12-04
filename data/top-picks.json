@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T05:29:12.219Z",
+ "generated_at": "2026-12-04T06:30:04.122Z",
  "order": [
   "finance",
   "credit",
@@ -9923,6 +9923,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/finance-analyst-at-boeing-4495765989": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
   }
  }
 }
