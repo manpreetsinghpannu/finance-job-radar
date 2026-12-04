@@ -3466,5 +3466,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/pricing-analyst-127836269 | S1Jobs | Pricing Analyst | Scotland | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/statutory-accountant-part-qualified-127836115 | S1Jobs | Statutory Accountant Part Qualified | Scotland | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/housing-debt-advisor-for-prevention-support-127835765 | S1Jobs | Housing Debt Advisor For Prevention Support | Scotland | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/accountant-at-acca-careers-4498515863 | ACCA Careers | Accountant | West Sussex, England, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/trainee-graduate-finance-assistant/57650096 | Hays Specialist Recruitment Limited | Trainee Graduate Finance Assistant | Hull, North Humberside | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/finance-business-partner/57650114 | Farrer Barnes Limited | Finance Business Partner | Sittingbourne, Kent | note: via Reed
 
 ## Processed
