@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T01:26:25.260Z",
+ "generated_at": "2026-12-04T02:27:09.328Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 375,
+   "matching": 376,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -9888,6 +9888,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/manufacturing-fp-a-analyst-at-lifescan-4498231558": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 21
   }
  }
 }

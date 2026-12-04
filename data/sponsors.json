@@ -4352,6 +4352,11 @@
    "register_name": null,
    "match": "none"
   },
+  "LifeScan": {
+   "licensed": true,
+   "register_name": "Lifescan U.K. Limited",
+   "match": "exact"
+  },
   "Lightfoot": {
    "licensed": true,
    "register_name": "Lightfoot Advisors",

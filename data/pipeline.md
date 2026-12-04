@@ -3433,5 +3433,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/management-accountant-opex-retail/57646683 | Hays Specialist Recruitment Limited | Management Accountant (OPEX) - Retail | South West London, London | posted: 2026-12-03 | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/project-accountant/57645778 | We Do Group | Project Accountant | West Byfleet, Surrey | posted: 2026-12-03 | note: via Reed
 - [ ] https://www.linkedin.com/jobs/view/treasury-operations-fx-at-zuba-4498272376 | Zuba | Treasury Operations & FX | Greater London, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/manufacturing-fp-a-analyst-at-lifescan-4498231558 | LifeScan | Manufacturing FP&A Analyst | Inverness, Scotland, United Kingdom | posted: 2026-12-03 | note: via LinkedIn
 
 ## Processed
