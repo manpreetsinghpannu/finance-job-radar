@@ -3523,5 +3523,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/financial-controller-127842219 | GLOBAL HIGHLAND LIMITED | Financial Controller | Highland, Scotland | posted: 2026-12-04 | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/asset-management-surveyor-ern06695-127842420 | S1Jobs | Asset Management Surveyor Ern06695 | Scotland | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-127841681 | WHEATLEY GROUP | Quantity Surveyor | City of Edinburgh, Scotland | posted: 2026-12-04 | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/commercial-finance-analyst-global-travel-retail-at-william-grant-sons-4497544637 | William Grant & Sons | Commercial Finance Analyst - Global Travel Retail | Richmond Upon Thames, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-credit-analyst-octane-capital-at-aldermore-bank-4496126902 | Aldermore Bank | Graduate Credit Analyst - Octane Capital | London Area, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/ds-coe-finance-analyst/57652080 | Appcast Enterprise | DS CoE Finance Analyst | Surrey | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/assistant-accountant-luxury-real-estate/57652056 | Hays Specialist Recruitment Limited | Assistant Accountant *LUXURY REAL ESTATE* | South West London, London | note: via Reed
 
 ## Processed

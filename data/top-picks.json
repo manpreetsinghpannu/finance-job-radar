@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T18:26:18.846Z",
+ "generated_at": "2026-12-04T19:28:25.750Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 398,
+   "matching": 399,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -41,12 +41,12 @@
      "sponsor": true
     },
     {
-     "title": "Entry Level Commercial Finance Analyst",
-     "company": "Medpace",
-     "location": "London, England, United Kingdom",
-     "posted": "2026-11-23",
-     "url": "https://www.linkedin.com/jobs/view/entry-level-commercial-finance-analyst-at-medpace-4432129089",
-     "score": 28,
+     "title": "Commercial Finance Analyst - Global Travel Retail",
+     "company": "William Grant & Sons",
+     "location": "Richmond Upon Thames, England, United Kingdom",
+     "posted": "2026-12-04",
+     "url": "https://www.linkedin.com/jobs/view/commercial-finance-analyst-global-travel-retail-at-william-grant-sons-4497544637",
+     "score": 31,
      "why": [
       "Finance Analyst",
       "Commercial Finance"
@@ -3918,11 +3918,6 @@
    "cv": "Credit CV",
    "score": 9
   },
-  "https://www.linkedin.com/jobs/view/investment-analyst-m-a-skillset-wanted-for-real-estate-pe-fund-at-caravel-4491945947": {
-   "id": "real_estate",
-   "cv": "Real Estate CV",
-   "score": 19
-  },
   "https://www.linkedin.com/jobs/view/investment-banking-associate-secondary-advisory-at-william-blair-4448047250": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -6577,11 +6572,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 20
-  },
-  "https://www.linkedin.com/jobs/view/financial-accountant-at-venture-recruitment-partners-4495537311": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
   },
   "https://www.linkedin.com/jobs/view/commercial-analyst-at-universal-music-group-4487782274": {
    "id": "finance",
@@ -10077,6 +10067,26 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/commercial-finance-analyst-global-travel-retail-at-william-grant-sons-4497544637": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 31
+  },
+  "https://www.linkedin.com/jobs/view/graduate-credit-analyst-octane-capital-at-aldermore-bank-4496126902": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 19
+  },
+  "https://www.reed.co.uk/jobs/ds-coe-finance-analyst/57652080": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.reed.co.uk/jobs/assistant-accountant-luxury-real-estate/57652056": {
+   "id": "real_estate",
+   "cv": "Real Estate CV",
+   "score": 15
   }
  }
 }
