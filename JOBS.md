@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Fri 4 Dec, 20:18** (UK time) · **1976 open roles** at 1187 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Fri 4 Dec, 20:47** (UK time) · **1975 open roles** at 1188 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,14 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Fri 4 Dec, 20:06** · hourly scan · checked 201 boards · **8 new roles**
+**Fri 4 Dec, 20:35** · hourly scan · checked 201 boards · **7 new roles**
+
+### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-04 | [Undergraduate Business Controlling: Financial Planning, Reporting & Analysis](https://www.linkedin.com/jobs/view/undergraduate-business-controlling-financial-planning-reporting-analysis-at-uniper-4498574481) | Uniper | Birmingham, England, United Kingdom | ✅ |
+| 2026-12-04 | [Markets Treasury & Fixed Income Finance Quant](https://www.linkedin.com/jobs/view/markets-treasury-fixed-income-finance-quant-at-citi-4497554242) | Citi | London, England, United Kingdom | ✅ |
 
 ### Credit CV: 1
 
@@ -24,27 +31,24 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 |---|---|---|---|---|
 | 2026-12-04 | [Associate - Energy, Power and Utilities Investment Banking](https://www.linkedin.com/jobs/view/associate-energy-power-and-utilities-investment-banking-at-td-securities-4498573431) | TD Securities | London, England, United Kingdom | ❔ |
 
-### Consulting CV: 2
+### Consulting CV: 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-04 | [Risk Consulting Graduate Programme - Northern Ireland - September 2027 intake](https://www.linkedin.com/jobs/view/risk-consulting-graduate-programme%E2%80%AF-northern-ireland-september-2027-intake-at-ey-4474308458) | EY | Belfast, Northern Ireland, United Kingdom | ✅ |
 | 2026-12-04 | [Strategy Consultant - Industrials](https://www.linkedin.com/jobs/view/strategy-consultant-industrials-at-freshminds-4485516466) | Freshminds | London Area, United Kingdom | ❔ |
 
-### Other (fits no CV closely, may still be worth a look): 4
+### Other (fits no CV closely, may still be worth a look): 2
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-12-04 | [Quantitative Analyst](https://www.linkedin.com/jobs/view/quantitative-analyst-at-euronext-4497569243) | Euronext | London Area, United Kingdom | ✅ |
-| 2026-12-04 | [Technology Risk Graduate, Glasgow or Edinburgh, September 2027](https://www.linkedin.com/jobs/view/technology-risk-graduate-glasgow-or-edinburgh-september-2027-at-targetjobs-uk-4497529372) | targetjobs UK | Glasgow, Scotland, United Kingdom | ❔ |
-| 2026-12-04 | [Graduate Asset Investment Management, Asset Operations, Warwick](https://www.linkedin.com/jobs/view/graduate-asset-investment-management-asset-operations-warwick-at-national-grid-4495761279) | National Grid | Warwick, England, United Kingdom | ✅ |
 | — | [Quantity Surveyor](https://www.s1jobs.com/job/quantity-surveyor-127844470) | S1Jobs | Scotland | ❔ |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days at firms with a sponsor licence, ranked on title fit, junior level, how recent, London and sponsor licence. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (399 matching)
+**Finance (FP&A) CV** (401 matching)
 
 1. [Financial Analyst II (FP&A & Commercial Finance)](https://www.linkedin.com/jobs/view/financial-analyst-ii-fp-a-commercial-finance-at-zebra-technologies-4495402547) · Zebra Technologies · Bourne End, England, United Kingdom · posted 2026-12-02 · ✅
 2. [Commercial Finance Analyst - Global Travel Retail](https://www.linkedin.com/jobs/view/commercial-finance-analyst-global-travel-retail-at-william-grant-sons-4497544637) · William Grant & Sons · Richmond Upon Thames, England, United Ki · posted 2026-12-04 · ✅
@@ -86,7 +90,14 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Friday 4 December
 
 <details>
-<summary><b>20:06</b> · hourly scan · <b>8 new</b> → Credit 1 · Investment 1 · Consulting 2 · Other 4</summary>
+<summary><b>20:35</b> · hourly scan · <b>7 new</b> → Finance 2 · Credit 1 · Investment 1 · Consulting 1 · Other 2</summary>
+
+#### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-04 | [Undergraduate Business Controlling: Financial Planning, Reporting & Analysis](https://www.linkedin.com/jobs/view/undergraduate-business-controlling-financial-planning-reporting-analysis-at-uniper-4498574481) | Uniper | Birmingham, England, United Kingdom | ✅ |
+| 2026-12-04 | [Markets Treasury & Fixed Income Finance Quant](https://www.linkedin.com/jobs/view/markets-treasury-fixed-income-finance-quant-at-citi-4497554242) | Citi | London, England, United Kingdom | ✅ |
 
 #### Credit CV: 1
 
@@ -100,20 +111,17 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 |---|---|---|---|---|
 | 2026-12-04 | [Associate - Energy, Power and Utilities Investment Banking](https://www.linkedin.com/jobs/view/associate-energy-power-and-utilities-investment-banking-at-td-securities-4498573431) | TD Securities | London, England, United Kingdom | ❔ |
 
-#### Consulting CV: 2
+#### Consulting CV: 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-04 | [Risk Consulting Graduate Programme - Northern Ireland - September 2027 intake](https://www.linkedin.com/jobs/view/risk-consulting-graduate-programme%E2%80%AF-northern-ireland-september-2027-intake-at-ey-4474308458) | EY | Belfast, Northern Ireland, United Kingdom | ✅ |
 | 2026-12-04 | [Strategy Consultant - Industrials](https://www.linkedin.com/jobs/view/strategy-consultant-industrials-at-freshminds-4485516466) | Freshminds | London Area, United Kingdom | ❔ |
 
-#### Other (fits no CV closely, may still be worth a look): 4
+#### Other (fits no CV closely, may still be worth a look): 2
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-12-04 | [Quantitative Analyst](https://www.linkedin.com/jobs/view/quantitative-analyst-at-euronext-4497569243) | Euronext | London Area, United Kingdom | ✅ |
-| 2026-12-04 | [Technology Risk Graduate, Glasgow or Edinburgh, September 2027](https://www.linkedin.com/jobs/view/technology-risk-graduate-glasgow-or-edinburgh-september-2027-at-targetjobs-uk-4497529372) | targetjobs UK | Glasgow, Scotland, United Kingdom | ❔ |
-| 2026-12-04 | [Graduate Asset Investment Management, Asset Operations, Warwick](https://www.linkedin.com/jobs/view/graduate-asset-investment-management-asset-operations-warwick-at-national-grid-4495761279) | National Grid | Warwick, England, United Kingdom | ✅ |
 | — | [Quantity Surveyor](https://www.s1jobs.com/job/quantity-surveyor-127844470) | S1Jobs | Scotland | ❔ |
 
 </details>
@@ -2738,9 +2746,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1261)](#finance-fpa-cv-1261) · [Credit (182)](#credit-cv-182) · [Equity (70)](#equity-cv-70) · [Investment (187)](#investment-ib--pe-cv-187) · [Consulting (28)](#consulting-cv-28) · [Real Estate (28)](#real-estate-cv-28) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (174)](#other-fits-no-cv-closely-may-still-be-worth-a-look-174)
+Everything matched so far, newest first within each CV: [Finance (1263)](#finance-fpa-cv-1263) · [Credit (182)](#credit-cv-182) · [Equity (70)](#equity-cv-70) · [Investment (187)](#investment-ib--pe-cv-187) · [Consulting (27)](#consulting-cv-27) · [Real Estate (28)](#real-estate-cv-28) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (172)](#other-fits-no-cv-closely-may-still-be-worth-a-look-172)
 
-### Finance (FP&A) CV: 1261
+### Finance (FP&A) CV: 1263
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2762,6 +2770,7 @@ Everything matched so far, newest first within each CV: [Finance (1261)](#financ
 | 2026-12-04 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-markerstudy-group-4496105618) | Markerstudy Group | Manchester, England, United Kingdom | ✅ |
 | 2026-12-04 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-haven-4496142002) | Haven | Hemel Hempstead, England, United Kingdom | ✅ |
 | — | [Supply Chain Finance Analyst](https://www.reed.co.uk/jobs/supply-chain-finance-analyst/57651855) | Robert Half | Milton Keynes, Buckinghamshire | ✅ |
+| 2026-12-04 | [Undergraduate Business Controlling: Financial Planning, Reporting & Analysis](https://www.linkedin.com/jobs/view/undergraduate-business-controlling-financial-planning-reporting-analysis-at-uniper-4498574481) | Uniper | Birmingham, England, United Kingdom | ✅ |
 | 2026-12-04 | [Treasury Analyst](https://visa.wd5.myworkdayjobs.com/visa/job/GB---London-United-Kingdom/Treasury-Analyst_REF090945W) | Visa | GB - London, United Kingdom | ✅ |
 | 2026-12-04 | [Commercial Analyst](https://www.adzuna.co.uk/jobs/details/5988877665) | Rullion | UK | ✅ |
 | 2026-12-04 | [Assistant Accountant](https://www.linkedin.com/jobs/view/assistant-accountant-at-taxassist-accountants-4498516360) | TaxAssist Accountants | Peterborough, England, United Kingdom | ✅ |
@@ -2787,6 +2796,7 @@ Everything matched so far, newest first within each CV: [Finance (1261)](#financ
 | 2026-12-04 | [Assistant Accountant](https://www.linkedin.com/jobs/view/assistant-accountant-at-askrose-ltd-4498547397) | AskRose Ltd | Greater Manchester, England, United Kingdom | ❔ |
 | 2026-12-04 | [Assistant Financial Services Accountant](https://www.linkedin.com/jobs/view/assistant-financial-services-accountant-at-scotrail-4497532302) | ScotRail | Glasgow City, Scotland, United Kingdom | ❔ |
 | 2026-12-04 | [Assistant Accountant](https://www.linkedin.com/jobs/view/assistant-accountant-at-the-safety-department-4498539736) | The Safety Department | Swindon, England, United Kingdom | ❔ |
+| 2026-12-04 | [Markets Treasury & Fixed Income Finance Quant](https://www.linkedin.com/jobs/view/markets-treasury-fixed-income-finance-quant-at-citi-4497554242) | Citi | London, England, United Kingdom | ✅ |
 | 2026-12-04 | [Financial Planning Specialist](https://rbs.wd3.myworkdayjobs.com/rbs/job/Brighton-3-Neptune-Square/Financial-Planning-Specialist_R-00288988-2) | NatWest Group | Brighton, 3 Neptune Square | ✅ |
 | 2026-12-04 | [Commercial Accountant](https://www.linkedin.com/jobs/view/commercial-accountant-at-michael-page-4498550324) | Michael Page | Derbyshire, England, United Kingdom | ✅ |
 | — | [Finance Business Partner](https://www.reed.co.uk/jobs/finance-business-partner/57650114) | Farrer Barnes Limited | Sittingbourne, Kent | ❔ |
@@ -4460,12 +4470,11 @@ Everything matched so far, newest first within each CV: [Finance (1261)](#financ
 | 2026-10-21 | [Associate - Corporate Finance (Business Services M&A)](https://hl.wd1.myworkdayjobs.com/lateral/job/London-UK/Associate---Corporate-Finance--Business-Services-M-A-_R3635) | Houlihan Lokey | London, UK | ✅ |
 | 2026-10-20 | [Investment Banking – France & Benelux Corp DCM - Analyst - London](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210801986) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 
-### Consulting CV: 28
+### Consulting CV: 27
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-12-04 | [Interim Corporate Strategy Associate (12 month FTC)](https://www.linkedin.com/jobs/view/interim-corporate-strategy-associate-12-month-ftc-at-jupiter-asset-management-4490393031) | Jupiter Asset Management | London Area, United Kingdom | ✅ |
-| 2026-12-04 | [Risk Consulting Graduate Programme - Northern Ireland - September 2027 intake](https://www.linkedin.com/jobs/view/risk-consulting-graduate-programme%E2%80%AF-northern-ireland-september-2027-intake-at-ey-4474308458) | EY | Belfast, Northern Ireland, United Kingdom | ✅ |
 | 2026-12-04 | [Strategy Consultant - Industrials](https://www.linkedin.com/jobs/view/strategy-consultant-industrials-at-freshminds-4485516466) | Freshminds | London Area, United Kingdom | ❔ |
 | 2026-12-03 | [Business Consultant (Treasury Operations & Treasury Systems)](https://www.linkedin.com/jobs/view/business-consultant-treasury-operations-treasury-systems-at-jac-recruitment-4476697540) | JAC Recruitment | London Area, United Kingdom | ✅ |
 | 2026-11-30 | [Strategy Analyst Graduate](https://capitalone.wd12.myworkdayjobs.com/capital_one/job/Nottingham--Eng/Strategy-Analyst-Graduate_R999265) | Capital One UK | Nottingham, Eng · London, Eng | ✅ |
@@ -4577,7 +4586,7 @@ Everything matched so far, newest first within each CV: [Finance (1261)](#financ
 | 2026-11-03 | [UK Product Team – NAV & Valuation Oversight - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210804341) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 | 2026-10-27 | [Fund and Portfolio Monitoring Accountant](https://aztecgroup.wd103.myworkdayjobs.com/external/job/Southampton/Fund-and-Portfolio-Monitoring-Accountant_R1041) | Aztec Group | Southampton | ✅ |
 
-### Other (fits no CV closely, may still be worth a look): 174
+### Other (fits no CV closely, may still be worth a look): 172
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -4590,8 +4599,6 @@ Everything matched so far, newest first within each CV: [Finance (1261)](#financ
 | — | [Gaelic Evaluation Information Officer Stornoway 11352 Fixed](https://www.s1jobs.com/job/gaelic-evaluation-information-officer-stornoway-11352-fixed-127841104) | S1Jobs | Scotland | ❔ |
 | 2026-12-04 | [Quantity Surveyor](https://www.s1jobs.com/job/quantity-surveyor-127841681) | WHEATLEY GROUP | City of Edinburgh, Scotland | ✅ |
 | 2026-12-04 | [Quantitative Analyst](https://www.linkedin.com/jobs/view/quantitative-analyst-at-euronext-4497569243) | Euronext | London Area, United Kingdom | ✅ |
-| 2026-12-04 | [Technology Risk Graduate, Glasgow or Edinburgh, September 2027](https://www.linkedin.com/jobs/view/technology-risk-graduate-glasgow-or-edinburgh-september-2027-at-targetjobs-uk-4497529372) | targetjobs UK | Glasgow, Scotland, United Kingdom | ❔ |
-| 2026-12-04 | [Graduate Asset Investment Management, Asset Operations, Warwick](https://www.linkedin.com/jobs/view/graduate-asset-investment-management-asset-operations-warwick-at-national-grid-4495761279) | National Grid | Warwick, England, United Kingdom | ✅ |
 | — | [Quantity Surveyor](https://www.s1jobs.com/job/quantity-surveyor-127844470) | S1Jobs | Scotland | ❔ |
 | 2026-12-03 | [Graduate Risk & Assurance Analyst (AI & Digital Controls), IT & Digital, Warwick](https://www.linkedin.com/jobs/view/graduate-risk-assurance-analyst-ai-digital-controls-it-digital-warwick-at-targetjobs-uk-4496997413) | targetjobs UK | Warwick, England, United Kingdom | ❔ |
 | 2026-12-03 | [Accountancy Graduate, Swansea, September 2027](https://www.linkedin.com/jobs/view/accountancy-graduate-swansea-september-2027-at-targetjobs-uk-4496997422) | targetjobs UK | Swansea, Wales, United Kingdom | ❔ |
