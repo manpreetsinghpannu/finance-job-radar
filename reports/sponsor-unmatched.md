@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1796 firms checked, 790 matched, 1006 not found.
+Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1804 firms checked, 792 matched, 1012 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1006)
+## Not found (1012)
 
 - &Dine
 - 01Health
@@ -64,6 +64,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Allianz Commercial
 - Allianz Trade in UK & Ireland
 - Allotment Productions Ltd
+- Alterna Search
 - Altrad UK, Ireland & Nordics
 - Altum Consulting
 - Amakor Capital
@@ -107,6 +108,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Atom Bank
 - Atomic Practice Recruitment
 - Atomic Recruitment
+- Attribution Search
 - Augean
 - Auricoe
 - Autumnal Partners
@@ -129,6 +131,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - BTG Eddisons
 - BTG Recruitment
 - Baker Charles
+- Ballymore
 - Barbara Houghton Associates Limited
 - Barker Ross Group
 - Barratt Redrow
@@ -360,11 +363,13 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Frontier Agriculture
 - FryerMiles
 - Futures
+- G&M EUROTEX Ltd
 - G's Group
 - G-Research
 - GC Partners
 - GH Resourcing limited
 - GIC
+- GLOBAL HIGHLAND LIMITED
 - GP Fund Solutions
 - GREENE KING BREWING & RETAILING
 - GSR Markets
@@ -708,6 +713,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Prevail Partners Limited
 - Preventx
 - Prime Personnel UK
+- Principality Building Society
 - Prospect Us
 - Public Sector Resourcing
 - Public Sector Resourcing CWS
@@ -1013,7 +1019,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - via ScotJobsNet
 - Şişecam
 
-## Matched automatically by close name; worth a glance (112)
+## Matched automatically by close name; worth a glance (113)
 
 - 3S Money → 3S Money Club Limited (prefix)
 - AVEVA → AVEVA Solutions Ltd (prefix)
@@ -1123,6 +1129,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Vanquis → Vanquis Bank Limited (prefix)
 - Venn Group → Venn Partners LLP (prefix)
 - Vitality → VITALITY TRADING LIMITED (prefix)
+- WHEATLEY GROUP → Wheatley Software Solutions Limited (prefix)
 - We Do Group → WE DO CARE (LONDON) LTD (prefix)
 - Wells Fargo → Wells Fargo Bank N.A. (prefix)
 - Zuba → Zuba Technologies (prefix)

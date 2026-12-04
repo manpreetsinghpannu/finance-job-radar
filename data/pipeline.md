@@ -3506,4 +3506,22 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/assistant-accountant-hybrid-working/57651373 | Kenneth Brian Associates Limited | Assistant Accountant - Hybrid Working | Leatherhead, Surrey | note: via Reed
 - [ ] https://www.s1jobs.com/job/gaelic-evaluation-information-officer-stornoway-11352-fixed-127841104 | S1Jobs | Gaelic Evaluation Information Officer Stornoway 11352 Fixed | Scotland | note: via S1Jobs
 
+- [ ] https://jobs.ashbyhq.com/clearbank/3f56399d-d086-4c7a-9a33-ecae95432ba7 | ClearBank | Financial Control, Associate Accountant - 12 Month FTC | London Office - Hybrid · London - Hybrid · United Kingdom | posted: 2026-12-04
+- [ ] https://visa.wd5.myworkdayjobs.com/visa/job/GB---London-United-Kingdom/Treasury-Analyst_REF090945W | Visa | Treasury Analyst | GB - London, United Kingdom | posted: 2026-12-04
+- [ ] https://www.linkedin.com/jobs/view/credit-risk-partner-at-principality-building-society-4497524921 | Principality Building Society | Credit Risk Partner | Cardiff, Wales, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/junior-management-accountant-at-g-m-eurotex-ltd-4498549522 | G&M EUROTEX Ltd | Junior Management Accountant | Ipswich, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-financial-accountant-at-ballymore-4498564908 | Ballymore | Assistant Financial Accountant | London, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-accountant-at-shoosmiths-4498565895 | Shoosmiths | Assistant Accountant | Manchester, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-haven-4496142002 | Haven | Management Accountant | Hemel Hempstead, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-finance-business-partner-at-hologic-inc-4489286322 | Hologic, Inc. | Commercial Finance Business Partner | Manchester, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-dealer-at-jss-4496132600 | JSS | Treasury Dealer | London Area, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/middle-office-valuations-hedge-fund-at-attribution-search-4498570196 | Attribution Search | Middle Office/Valuations - Hedge Fund | London Area, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-investment-management-at-alterna-search-4496115631 | Alterna Search | Accountant - Investment Management | London Area, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/financial-reporting-analyst/57651956 | Mitchell Adam | Financial Reporting Analyst | Solihull, West Midlands (County) | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/finance-analyst/57651817 | Page Group | Finance Analyst | Reading, Berkshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/supply-chain-finance-analyst/57651855 | Robert Half | Supply Chain Finance Analyst | Milton Keynes, Buckinghamshire | note: via Reed
+- [ ] https://www.s1jobs.com/job/financial-controller-127842219 | GLOBAL HIGHLAND LIMITED | Financial Controller | Highland, Scotland | posted: 2026-12-04 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/asset-management-surveyor-ern06695-127842420 | S1Jobs | Asset Management Surveyor Ern06695 | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/quantity-surveyor-127841681 | WHEATLEY GROUP | Quantity Surveyor | City of Edinburgh, Scotland | posted: 2026-12-04 | note: via S1Jobs
+
 ## Processed
