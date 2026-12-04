@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T19:28:25.750Z",
+ "generated_at": "2026-12-04T20:18:36.854Z",
  "order": [
   "finance",
   "credit",
@@ -154,7 +154,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 29,
+   "matching": 30,
    "picks": [
     {
      "title": "Strategy Analyst Graduate",
@@ -10087,6 +10087,46 @@
    "id": "real_estate",
    "cv": "Real Estate CV",
    "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/aladdin-risk-analyst-at-zygo-people-4498800129": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 13
+  },
+  "https://www.linkedin.com/jobs/view/quantitative-analyst-at-euronext-4497569243": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/risk-consulting-graduate-programme%E2%80%AF-northern-ireland-september-2027-intake-at-ey-4474308458": {
+   "id": "consulting",
+   "cv": "Consulting CV",
+   "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/technology-risk-graduate-glasgow-or-edinburgh-september-2027-at-targetjobs-uk-4497529372": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/graduate-asset-investment-management-asset-operations-warwick-at-national-grid-4495761279": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/strategy-consultant-industrials-at-freshminds-4485516466": {
+   "id": "consulting",
+   "cv": "Consulting CV",
+   "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/associate-energy-power-and-utilities-investment-banking-at-td-securities-4498573431": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 16
+  },
+  "https://www.s1jobs.com/job/quantity-surveyor-127844470": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }

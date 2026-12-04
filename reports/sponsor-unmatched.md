@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1804 firms checked, 792 matched, 1012 not found.
+Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1807 firms checked, 793 matched, 1014 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1012)
+## Not found (1014)
 
 - &Dine
 - 01Health
@@ -358,6 +358,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Four Squared Recruitment Ltd
 - Fram Search
 - Free-Work UK
+- Freshminds
 - Front Row Recruitment
 - Front Row Recruitment Ltd
 - Frontier Agriculture
@@ -1004,6 +1005,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Zaz Ventures
 - Zego
 - Zenobē
+- Zygo People
 - abrdn
 - atomos wealth
 - deverellsmith

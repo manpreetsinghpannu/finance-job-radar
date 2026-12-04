@@ -2677,6 +2677,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Euronext": {
+   "licensed": true,
+   "register_name": "Euronext London Limited",
+   "match": "exact"
+  },
   "Evelyn Partners": {
    "licensed": true,
    "register_name": "Evelyn Partners Group Limited",
@@ -2956,6 +2961,11 @@
    "licensed": true,
    "register_name": "Freetrade Limited",
    "match": "alias"
+  },
+  "Freshminds": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Front Row Recruitment": {
    "licensed": false,
@@ -8921,6 +8931,11 @@
    "licensed": true,
    "register_name": "Zuba Technologies",
    "match": "prefix"
+  },
+  "Zygo People": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "abrdn": {
    "licensed": false,

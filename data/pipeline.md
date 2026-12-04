@@ -3527,5 +3527,13 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/graduate-credit-analyst-octane-capital-at-aldermore-bank-4496126902 | Aldermore Bank | Graduate Credit Analyst - Octane Capital | London Area, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/ds-coe-finance-analyst/57652080 | Appcast Enterprise | DS CoE Finance Analyst | Surrey | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/assistant-accountant-luxury-real-estate/57652056 | Hays Specialist Recruitment Limited | Assistant Accountant *LUXURY REAL ESTATE* | South West London, London | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/aladdin-risk-analyst-at-zygo-people-4498800129 | Zygo People | Aladdin Risk Analyst | London Area, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quantitative-analyst-at-euronext-4497569243 | Euronext | Quantitative Analyst | London Area, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/risk-consulting-graduate-programme%E2%80%AF-northern-ireland-september-2027-intake-at-ey-4474308458 | EY | Risk Consulting Graduate Programme - Northern Ireland - September 2027 intake | Belfast, Northern Ireland, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/technology-risk-graduate-glasgow-or-edinburgh-september-2027-at-targetjobs-uk-4497529372 | targetjobs UK | Technology Risk Graduate, Glasgow or Edinburgh, September 2027 | Glasgow, Scotland, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-asset-investment-management-asset-operations-warwick-at-national-grid-4495761279 | National Grid | Graduate Asset Investment Management, Asset Operations, Warwick | Warwick, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/strategy-consultant-industrials-at-freshminds-4485516466 | Freshminds | Strategy Consultant - Industrials | London Area, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-energy-power-and-utilities-investment-banking-at-td-securities-4498573431 | TD Securities | Associate - Energy, Power and Utilities Investment Banking | London, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.s1jobs.com/job/quantity-surveyor-127844470 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
 
 ## Processed
