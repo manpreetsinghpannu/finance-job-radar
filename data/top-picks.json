@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T21:27:29.050Z",
+ "generated_at": "2026-12-04T23:27:45.438Z",
  "order": [
   "finance",
   "credit",
@@ -154,7 +154,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 29,
+   "matching": 30,
    "picks": [
     {
      "title": "Strategy Analyst Graduate",
@@ -4747,11 +4747,6 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 13
-  },
-  "https://www.linkedin.com/jobs/view/quantitative-investment-strategist-at-7im-4493799444": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 5
   },
   "https://www.linkedin.com/jobs/view/client-accountant-at-savills-4477504899": {
    "id": "finance",
@@ -10122,6 +10117,26 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/risk-consulting-graduate-programme%E2%80%AF-northern-ireland-september-2027-intake-at-ey-4474308458": {
+   "id": "consulting",
+   "cv": "Consulting CV",
+   "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/technology-risk-graduate-glasgow-or-edinburgh-september-2027-at-targetjobs-uk-4497529372": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/treasury-analyst-%E2%80%93-reporting-accounting-at-novuna-4497576458": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.reed.co.uk/jobs/commercial-finance-business-partner/57650960": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 20
   }
  }
 }

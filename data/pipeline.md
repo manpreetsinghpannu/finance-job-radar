@@ -3536,5 +3536,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-127844470 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
 
 - [ ] https://umusic.wd5.myworkdayjobs.com/umguk/job/Kings-Cross-London/Financial-Controller_UMG-28169 | Universal Music UK | Financial Controller | Kings Cross, London | posted: 2026-12-04
+- [ ] https://www.linkedin.com/jobs/view/risk-consulting-graduate-programme%E2%80%AF-northern-ireland-september-2027-intake-at-ey-4474308458 | EY | Risk Consulting Graduate Programme - Northern Ireland - September 2027 intake | Belfast, Northern Ireland, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/technology-risk-graduate-glasgow-or-edinburgh-september-2027-at-targetjobs-uk-4497529372 | targetjobs UK | Technology Risk Graduate, Glasgow or Edinburgh, September 2027 | Glasgow, Scotland, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/interim-m-a-specialist-vc-backed-fintech-at-harmonic-finance%E2%84%A2-certified-b-corp-4497512701 | Harmonic Finance™ | Certified B Corp | Interim M&A Specialist | VC Backed Fintech | London Area, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-analyst-%E2%80%93-reporting-accounting-at-novuna-4497576458 | Novuna | Treasury Analyst – Reporting & Accounting | Staines-Upon-Thames, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/commercial-finance-business-partner/57650960 | Otto James Consulting | Commercial Finance Business Partner | Manchester, Lancashire | note: via Reed
 
 ## Processed
