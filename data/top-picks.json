@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T14:28:58.276Z",
+ "generated_at": "2026-12-04T16:29:36.746Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 387,
+   "matching": 392,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 79,
+   "matching": 78,
    "picks": [
     {
      "title": "Wholesale Credit Risk - London - 2027 ReEntry Program",
@@ -169,15 +169,14 @@
      "sponsor": true
     },
     {
-     "title": "Strategy Associate Consultant, Generalist (M, F, D) – (Hybrid Arrangement)",
-     "company": "L.E.K. Consulting",
+     "title": "Interim Corporate Strategy Associate (12 month FTC)",
+     "company": "Jupiter Asset Management",
      "location": "London Area, United Kingdom",
-     "posted": "2026-11-17",
-     "url": "https://www.linkedin.com/jobs/view/strategy-associate-consultant-generalist-m-f-d-%E2%80%93-hybrid-arrangement-at-l-e-k-consulting-4478950065",
+     "posted": "2026-12-04",
+     "url": "https://www.linkedin.com/jobs/view/interim-corporate-strategy-associate-12-month-ftc-at-jupiter-asset-management-4490393031",
      "score": 19,
      "why": [
-      "Strategy Associate",
-      "Consultant"
+      "Strategy Associate"
      ],
      "sponsor": true
     }
@@ -879,27 +878,7 @@
    "cv": "Finance (FP&A) CV",
    "score": 10
   },
-  "https://scotjobsnet.co.uk/job/chartered-accountant/": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
-  },
   "https://scotjobsnet.co.uk/job/financial-accountant/": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
-  },
-  "https://scotjobsnet.co.uk/job/commercial-management-accountant/": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
-  "https://scotjobsnet.co.uk/job/interim-financial-accountant/": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
-  },
-  "https://scotjobsnet.co.uk/job/interim-accountant-local-government/": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
@@ -970,11 +949,6 @@
    "score": 14
   },
   "https://www.reed.co.uk/jobs/finance-business-partner/57531561": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
-  "https://scotjobsnet.co.uk/job/finance-analyst-2/": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
@@ -1394,11 +1368,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 13
   },
-  "https://scotjobsnet.co.uk/job/company-accountant/": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
-  },
   "https://www.linkedin.com/jobs/view/investment-strategy-analyst-at-alignerr-4489405468": {
    "id": "consulting",
    "cv": "Consulting CV",
@@ -1749,11 +1718,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 9
   },
-  "https://scotjobsnet.co.uk/job/interim-finance-business-partner-not-for-profit/": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
   "https://www.linkedin.com/jobs/view/analyst-portfolio-management-at-heitman-4474547522": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -2013,11 +1977,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 16
-  },
-  "https://scotjobsnet.co.uk/job/temporary-assistant-accountant-2/": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
   },
   "https://www.linkedin.com/jobs/view/payments-risk-analyst-at-lightspeed-commerce-4480043713": {
    "id": "credit",
@@ -2319,11 +2278,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 17
   },
-  "https://scotjobsnet.co.uk/job/part-qualified-management-accountant-3/": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
   "https://www.linkedin.com/jobs/view/local-financial-controller-junior-at-dfds-4482872824": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -2589,21 +2543,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 18
   },
-  "https://scotjobsnet.co.uk/job/non-financial-risk-analyst-11-month-ftc/": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 8
-  },
-  "https://scotjobsnet.co.uk/job/management-accountant-finance-b6/": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
-  "https://scotjobsnet.co.uk/job/assistant-accountant-3/": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
-  },
   "https://www.linkedin.com/jobs/view/allianz-uk-graduate-finance-scheme-2027-at-allianz-uk-4487533028": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -2618,11 +2557,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
-  },
-  "https://scotjobsnet.co.uk/job/associate-accountant-healthcare-edinburgh-uk-2/": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 5
   },
   "https://www.reed.co.uk/jobs/group-management-accountant/57579996": {
    "id": "finance",
@@ -2879,11 +2813,6 @@
    "cv": "Consulting CV",
    "score": 14
   },
-  "https://scotjobsnet.co.uk/job/european-accountant-6-month-ftc/": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
-  },
   "https://job-boards.greenhouse.io/drweng/jobs/8392316": {
    "id": "equity",
    "cv": "Equity CV",
@@ -3068,11 +2997,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
-  },
-  "https://scotjobsnet.co.uk/job/interim-finance-business-partner/": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
   },
   "https://www.linkedin.com/jobs/view/management-accountant-at-quanex-4492257080": {
    "id": "finance",
@@ -3313,21 +3237,6 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 12
-  },
-  "https://scotjobsnet.co.uk/job/uk-statutory-reporting-accountant-5/": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
-  },
-  "https://scotjobsnet.co.uk/job/part-qualified-accountant-2/": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
-  },
-  "https://scotjobsnet.co.uk/job/group-accountant-2/": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
   },
   "https://scotjobsnet.co.uk/job/accountant-part-qualified/": {
    "id": "finance",
@@ -5944,11 +5853,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 17
   },
-  "https://www.linkedin.com/jobs/view/financial-accountant-at-certas-energy-4494623760": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 7
-  },
   "https://aztecgroup.wd103.myworkdayjobs.com/external/job/Southampton/Fund-Accountant---Private-Equity_R1165": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -7364,11 +7268,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 16
   },
-  "https://scotjobsnet.co.uk/job/r2r-accountant/": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 6
-  },
   "https://scotjobsnet.co.uk/job/logistics-management-accountant/": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -7593,11 +7492,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
-  },
-  "https://scotjobsnet.co.uk/job/finance-systems-accountant/": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 6
   },
   "https://scotjobsnet.co.uk/job/transaction-risk-analyst/": {
    "id": "credit",
@@ -7893,11 +7787,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 17
-  },
-  "https://www.linkedin.com/jobs/view/credit-market-liquidity-risk-analyst-consulting-at-robert-walters-4495985633": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 22
   },
   "https://www.linkedin.com/jobs/view/management-accountant-at-zigup-4494551486": {
    "id": "finance",
@@ -10058,6 +9947,91 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
+  },
+  "https://rbs.wd3.myworkdayjobs.com/rbs/job/Brighton-3-Neptune-Square/Financial-Planning-Specialist_R-00288988-2": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 11
+  },
+  "https://www.linkedin.com/jobs/view/fp-a-business-partner-at-faculty-4479444717": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/investment-associate-%E2%80%93-private-equity-secondaries-at-carnegie-consulting-4496125175": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 20
+  },
+  "https://www.linkedin.com/jobs/view/portfolio-finance-associate-at-inventum-group-4496120300": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 10
+  },
+  "https://www.linkedin.com/jobs/view/interim-corporate-strategy-associate-12-month-ftc-at-jupiter-asset-management-4490393031": {
+   "id": "consulting",
+   "cv": "Consulting CV",
+   "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/management-accountant-at-lusona-consultancy-4496109186": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/management-accountant-at-marshalls-plc-4496122108": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 17
+  },
+  "https://www.linkedin.com/jobs/view/assistant-financial-accountant-at-greene-king-4498551516": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/commercial-accountant-at-michael-page-4498550324": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 11
+  },
+  "https://www.linkedin.com/jobs/view/finance-business-partner-at-markerstudy-group-4496105618": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 17
+  },
+  "https://www.reed.co.uk/jobs/broker-credit-and-political-risk/57651303": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 5
+  },
+  "https://www.reed.co.uk/jobs/fx-options-quantitative-analyst-python/57651635": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.reed.co.uk/jobs/financial-controller/57650936": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 5
+  },
+  "https://www.reed.co.uk/jobs/management-accountant/57651032": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 10
+  },
+  "https://www.reed.co.uk/jobs/graduate-trainee-financial-planner/57650855": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.reed.co.uk/jobs/assistant-accountant-hybrid-working/57651373": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.s1jobs.com/job/gaelic-evaluation-information-officer-stornoway-11352-fixed-127841104": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }

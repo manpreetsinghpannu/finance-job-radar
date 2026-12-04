@@ -3488,4 +3488,22 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/assistant-accountant-at-the-safety-department-4498539736 | The Safety Department | Assistant Accountant | Swindon, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-services-accountant-at-scotrail-4497537018 | ScotRail | Financial Services Accountant | Glasgow City, Scotland, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
 
+- [ ] https://rbs.wd3.myworkdayjobs.com/rbs/job/Brighton-3-Neptune-Square/Financial-Planning-Specialist_R-00288988-2 | NatWest Group | Financial Planning Specialist | Brighton, 3 Neptune Square | posted: 2026-12-04
+- [ ] https://www.linkedin.com/jobs/view/fp-a-business-partner-at-faculty-4479444717 | Faculty | FP&A Business Partner | London Area, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-associate-%E2%80%93-private-equity-secondaries-at-carnegie-consulting-4496125175 | Carnegie Consulting | Investment Associate – Private Equity Secondaries | London Area, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/portfolio-finance-associate-at-inventum-group-4496120300 | Inventum Group | Portfolio Finance Associate | London Area, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/interim-corporate-strategy-associate-12-month-ftc-at-jupiter-asset-management-4490393031 | Jupiter Asset Management | Interim Corporate Strategy Associate (12 month FTC) | London Area, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-lusona-consultancy-4496109186 | Lusona Consultancy | Management Accountant | Glasgow, Scotland, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-marshalls-plc-4496122108 | Marshalls plc | Management Accountant | Elland, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-financial-accountant-at-greene-king-4498551516 | Greene King | Assistant Financial Accountant | Bury St Edmunds, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-accountant-at-michael-page-4498550324 | Michael Page | Commercial Accountant | Derbyshire, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-markerstudy-group-4496105618 | Markerstudy Group | Finance Business Partner | Manchester, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/broker-credit-and-political-risk/57651303 | WTW | Broker Credit and Political Risk | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/fx-options-quantitative-analyst-python/57651635 | Hays Specialist Recruitment Limited | FX Options Quantitative Analyst - Python | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/financial-controller/57650936 | Michael Page Finance | Financial Controller | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57651032 | TIME Appointments Ltd | Management Accountant | Ipswich, Suffolk | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/graduate-trainee-financial-planner/57650855 | CB3 Associates Ltd | Graduate Trainee Financial Planner | Leeds, West Yorkshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/assistant-accountant-hybrid-working/57651373 | Kenneth Brian Associates Limited | Assistant Accountant - Hybrid Working | Leatherhead, Surrey | note: via Reed
+- [ ] https://www.s1jobs.com/job/gaelic-evaluation-information-officer-stornoway-11352-fixed-127841104 | S1Jobs | Gaelic Evaluation Information Officer Stornoway 11352 Fixed | Scotland | note: via S1Jobs
+
 ## Processed

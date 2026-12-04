@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1787 firms checked, 786 matched, 1001 not found.
+Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1796 firms checked, 790 matched, 1006 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1001)
+## Not found (1006)
 
 - &Dine
 - 01Health
@@ -174,6 +174,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Butler Rose
 - Byron Recruitment
 - CAMMACH BRYANT LIMITED
+- CB3 Associates Ltd
 - CCL Facades
 - CER Financial
 - CFP Energy - France
@@ -210,6 +211,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Care Visions Group
 - Career Legal
 - Carlsberg Britvic
+- Carnegie Consulting
 - Carousel Consultancy Ltd
 - Carr Lyons Search & Selection
 - CassonX
@@ -535,6 +537,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Lucy Developments
 - Lucy Group
 - Lucy Group Ltd
+- Lusona Consultancy
 - Lutyens Advisory
 - Lyons Recruitment
 - Lyreco
@@ -851,6 +854,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - TCS
 - TD Securities
 - THG Ingenuity
+- TIME Appointments Ltd
 - TMR Group Ltd
 - TMRG
 - TRP Recruitment ltd
@@ -964,6 +968,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - WMJobs
 - WPR
 - WPS
+- WTW
 - Wade Macdonald
 - Walker Dendle Financial Recruitment
 - Warner Recruitment Limited

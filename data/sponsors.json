@@ -1457,6 +1457,11 @@
    "register_name": null,
    "match": "none"
   },
+  "CB3 Associates Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "CBRE": {
    "licensed": true,
    "register_name": "CBRE Limited",
@@ -1733,6 +1738,11 @@
    "match": "exact"
   },
   "Carlsberg Britvic": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Carnegie Consulting": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -2706,6 +2716,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Faculty": {
+   "licensed": true,
+   "register_name": "Faculty Services Limited",
+   "match": "exact"
   },
   "Fairbanks Environmental": {
    "licensed": true,
@@ -4082,6 +4097,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Jupiter Asset Management": {
+   "licensed": true,
+   "register_name": "Jupiter Asset Management Limited",
+   "match": "exact"
+  },
   "Just Group plc": {
    "licensed": true,
    "register_name": "Just Global UK Ltd",
@@ -4592,6 +4612,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Lusona Consultancy": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Lutyens Advisory": {
    "licensed": false,
    "register_name": null,
@@ -4852,6 +4877,11 @@
    "register_name": "Markel International Services Limited",
    "match": "exact"
   },
+  "Markerstudy Group": {
+   "licensed": true,
+   "register_name": "Markerstudy Group Services Limited",
+   "match": "exact"
+  },
   "Market Harborough Building Society": {
    "licensed": false,
    "register_name": null,
@@ -4906,6 +4936,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Marshalls plc": {
+   "licensed": true,
+   "register_name": "Marshalls Plc",
+   "match": "exact"
   },
   "Marshmallow": {
    "licensed": true,
@@ -7552,6 +7587,11 @@
    "register_name": null,
    "match": "none"
   },
+  "TIME Appointments Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "TMR Group Ltd": {
    "licensed": false,
    "register_name": null,
@@ -8528,6 +8568,11 @@
    "match": "none"
   },
   "WPS": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "WTW": {
    "licensed": false,
    "register_name": null,
    "match": "none"
