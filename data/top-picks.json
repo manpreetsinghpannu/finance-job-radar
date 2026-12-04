@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T11:30:33.625Z",
+ "generated_at": "2026-12-04T11:54:56.088Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 380,
+   "matching": 383,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -154,7 +154,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 28,
+   "matching": 29,
    "picks": [
     {
      "title": "Strategy Analyst Graduate",
@@ -4678,11 +4678,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 28
-  },
-  "https://www.linkedin.com/jobs/view/accountant-at-l-q-4493620750": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 5
   },
   "https://www.linkedin.com/jobs/view/interim-financial-accountant-at-allen-lane-4493619697": {
    "id": "finance",
@@ -9914,10 +9909,30 @@
    "cv": "Finance (FP&A) CV",
    "score": 18
   },
+  "https://www.linkedin.com/jobs/view/fp-a-analyst-at-flint-bishop-4498524333": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 21
+  },
+  "https://www.linkedin.com/jobs/view/financial-analyst-emea-a-f-co-at-abercrombie-fitch-co-4495787961": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 19
+  },
   "https://www.linkedin.com/jobs/view/quantitative-researcher-equities-at-imc-trading-4320373474": {
    "id": "equity",
    "cv": "Equity CV",
    "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/fp-a-analyst-at-found-u-4498520575": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/ds-coe-finance-analyst-at-pfizer-4498525398": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 21
   },
   "https://www.linkedin.com/jobs/view/associate-fund-accountant-at-accountancy-action-a-factotum-company-4498514332": {
    "id": "fund",
@@ -9929,6 +9944,16 @@
    "cv": "Finance (FP&A) CV",
    "score": 23
   },
+  "https://www.linkedin.com/jobs/view/finance-graduate-at-uk-staffing-group-4496330514": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/financial-planning-consultant-at-st-james-s-place-4496109055": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 17
+  },
   "https://www.linkedin.com/jobs/view/assistant-accountant-at-taxassist-accountants-4498516360": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -9939,10 +9964,15 @@
    "cv": "Finance (FP&A) CV",
    "score": 19
   },
-  "https://www.linkedin.com/jobs/view/fp-a-analyst-at-flint-bishop-4498524333": {
+  "https://www.linkedin.com/jobs/view/assistant-accountant-at-nottinghamshire-county-council-4498530066": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 21
+   "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/associate-investment-banking-at-blacklock-group-4496105140": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 16
   },
   "https://www.s1jobs.com/job/pricing-analyst-127836269": {
    "id": "finance",

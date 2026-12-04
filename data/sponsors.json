@@ -177,6 +177,11 @@
    "register_name": "Abbvie Limited",
    "match": "exact"
   },
+  "Abercrombie & Fitch Co.": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Aberdeen": {
    "licensed": true,
    "register_name": "Aberdeen Group Plc",
@@ -1206,6 +1211,11 @@
    "licensed": true,
    "register_name": "Blackrock Construction Group Ltd",
    "match": "alias"
+  },
+  "Blacklock Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Blackstone": {
    "licensed": true,
@@ -2853,6 +2863,11 @@
    "match": "prefix"
   },
   "Fortis Search": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Found-U": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -5512,6 +5527,11 @@
    "register_name": "Nottingham Trent University - Human Resources",
    "match": "prefix"
   },
+  "Nottinghamshire County Council": {
+   "licensed": true,
+   "register_name": "Nottinghamshire County Council",
+   "match": "exact"
+  },
   "Nottinghamshire Police": {
    "licensed": false,
    "register_name": null,
@@ -6011,6 +6031,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Pfizer": {
+   "licensed": true,
+   "register_name": "Pfizer Limited",
+   "match": "exact"
   },
   "Pharmacy2U": {
    "licensed": true,
@@ -7237,6 +7262,11 @@
    "register_name": null,
    "match": "none"
   },
+  "St. James's Place": {
+   "licensed": true,
+   "register_name": "St. James's Place plc",
+   "match": "exact"
+  },
   "Stafty.com": {
    "licensed": false,
    "register_name": null,
@@ -8048,6 +8078,11 @@
    "match": "none"
   },
   "UK Regulators' Network": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "UK Staffing Group": {
    "licensed": false,
    "register_name": null,
    "match": "none"

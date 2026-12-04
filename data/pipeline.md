@@ -3450,12 +3450,19 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-white-horse-employment-4495781847 | White Horse Employment | Finance Business Partner | Chippenham, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
 
 - [ ] https://rbs.wd3.myworkdayjobs.com/rbs/job/London/Finance-Business-Partner_R-00288538-1 | NatWest Group | Finance Business Partner | London | posted: 2026-12-03
+- [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-at-flint-bishop-4498524333 | Flint Bishop | FP&A Analyst | Derby, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-emea-a-f-co-at-abercrombie-fitch-co-4495787961 | Abercrombie & Fitch Co. | Financial Analyst EMEA - A&F Co. | London, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/quantitative-researcher-equities-at-imc-trading-4320373474 | IMC Trading | Quantitative Researcher - Equities | London, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-at-found-u-4498520575 | Found-U | FP&A Analyst | London Area, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/ds-coe-finance-analyst-at-pfizer-4498525398 | Pfizer | DS CoE Finance Analyst | Tadworth, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/associate-fund-accountant-at-accountancy-action-a-factotum-company-4498514332 | Accountancy Action - A Factotum Company | Associate Fund Accountant | London Area, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/real-estate-fund-accountant-financial-analyst-or-associate-at-aviary-consulting-4498508767 | Aviary Consulting | Real Estate Fund Accountant / Financial Analyst or Associate | London Area, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-graduate-at-uk-staffing-group-4496330514 | UK Staffing Group | Finance Graduate | Cheadle, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-consultant-at-st-james-s-place-4496109055 | St. James's Place | Financial Planning Consultant | Solihull, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/assistant-accountant-at-taxassist-accountants-4498516360 | TaxAssist Accountants | Assistant Accountant | Peterborough, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-sportpursuit-4498509664 | SportPursuit | Assistant Management Accountant | London Area, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
-- [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-at-flint-bishop-4498524333 | Flint Bishop | FP&A Analyst | Derby, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-accountant-at-nottinghamshire-county-council-4498530066 | Nottinghamshire County Council | Assistant Accountant | Nottinghamshire, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-investment-banking-at-blacklock-group-4496105140 | Blacklock Group | Associate Investment Banking | London Area, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
 - [ ] https://www.s1jobs.com/job/pricing-analyst-127836269 | S1Jobs | Pricing Analyst | Scotland | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/statutory-accountant-part-qualified-127836115 | S1Jobs | Statutory Accountant Part Qualified | Scotland | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/housing-debt-advisor-for-prevention-support-127835765 | S1Jobs | Housing Debt Advisor For Prevention Support | Scotland | note: via S1Jobs
