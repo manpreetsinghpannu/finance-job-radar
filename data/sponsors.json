@@ -212,6 +212,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Accountancy Action - A Factotum Company": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Accu": {
    "licensed": true,
    "register_name": "Accu Limited",
@@ -2806,6 +2811,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Flint Bishop": {
+   "licensed": true,
+   "register_name": "Flint Bishop Limited",
+   "match": "exact"
   },
   "Flock": {
    "licensed": true,
@@ -7207,6 +7217,11 @@
    "register_name": "Splendid Hospitality Group LLP",
    "match": "exact"
   },
+  "SportPursuit": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Squarepoint Capital": {
    "licensed": true,
    "register_name": "Squarepoint Capital LLP",
@@ -7571,6 +7586,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "TaxAssist Accountants": {
+   "licensed": true,
+   "register_name": "TaxAssist Accountants",
+   "match": "exact"
   },
   "Techtronic Industries EMEA": {
    "licensed": true,
