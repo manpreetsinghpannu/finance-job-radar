@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv. 1808 firms checked, 794 matched, 1014 not found.
+Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1811 firms checked, 796 matched, 1015 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1014)
+## Not found (1015)
 
 - &Dine
 - 01Health
@@ -183,7 +183,6 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - CFP Energy - France
 - CHEManager International
 - CIBC
-- CITIC Securities International Company Limited
 - CLARC Recruitment
 - CM Law Recruitment
 - CMA Recruitment Group
@@ -430,6 +429,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Heap & Co
 - Heap & Co - Accountancy & Finance Recruitment Specialists
 - Heap & Co Ltd
+- Heathrow
 - Hedge Impact headhunting
 - HelloFresh
 - High Finance (UK) Limited T/A HFG
@@ -892,6 +892,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - The Niche Partnership
 - The Portfolio Group
 - The RP Research
+- The Roof Gardens
 - The Safety Department
 - The Scottish National Investment Bank
 - The Search Core

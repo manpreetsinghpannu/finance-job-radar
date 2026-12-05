@@ -1,5 +1,5 @@
 {
- "source": "UK Home Office register of licensed sponsors (Skilled Worker), downloaded 2026-11-28 from https://assets.publishing.service.gov.uk/media/6b095b82c29db7468056c17e/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-27.csv",
+ "source": "UK Home Office register of licensed sponsors (Skilled Worker), downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv",
  "note": "A licence does not mean a given role will sponsor; check the advert.",
  "firms": {
   "&Dine": {
@@ -1538,9 +1538,9 @@
    "match": "exact"
   },
   "CITIC Securities International Company Limited": {
-   "licensed": false,
-   "register_name": null,
-   "match": "none"
+   "licensed": true,
+   "register_name": "CITIC Securities (UK)",
+   "match": "exact"
   },
   "CLARC Recruitment": {
    "licensed": false,
@@ -3568,6 +3568,11 @@
    "match": "none"
   },
   "Heap & Co Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Heathrow": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -7277,6 +7282,11 @@
    "register_name": "Sopra Steria Limited",
    "match": "exact"
   },
+  "Sotheby's": {
+   "licensed": true,
+   "register_name": "Sotheby's",
+   "match": "exact"
+  },
   "South Staffs Water": {
    "licensed": false,
    "register_name": null,
@@ -7923,6 +7933,11 @@
    "match": "none"
   },
   "The RP Research": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "The Roof Gardens": {
    "licensed": false,
    "register_name": null,
    "match": "none"

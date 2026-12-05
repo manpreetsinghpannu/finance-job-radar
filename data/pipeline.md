@@ -3541,5 +3541,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/interim-m-a-specialist-vc-backed-fintech-at-harmonic-finance%E2%84%A2-certified-b-corp-4497512701 | Harmonic Finance™ | Certified B Corp | Interim M&A Specialist | VC Backed Fintech | London Area, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/treasury-analyst-%E2%80%93-reporting-accounting-at-novuna-4497576458 | Novuna | Treasury Analyst – Reporting & Accounting | Staines-Upon-Thames, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/commercial-finance-business-partner/57650960 | Otto James Consulting | Commercial Finance Business Partner | Manchester, Lancashire | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/client-citi-institutional-credit-management-full-time-analyst-london-uk-2027-at-citi-4497584567 | Citi | Client - Citi Institutional Credit Management, Full Time Analyst, London, UK 2027 | London, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-portfolio-governance-at-heathrow-4496119911 | Heathrow | Finance Analyst, Portfolio Governance | London, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-the-roof-gardens-4497597060 | The Roof Gardens | Management Accountant | London, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-sotheby-s-4498838277 | Sotheby's | Finance Analyst | London Area, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/group-accountant/57649516 | Kennedy Pearce Consulting | Group Accountant | London | posted: 2026-12-04 | note: via Reed
 
 ## Processed
