@@ -997,6 +997,11 @@
    "register_name": null,
    "match": "none"
   },
+  "BMW Group": {
+   "licensed": true,
+   "register_name": "BMW (UK) Holdings Limited",
+   "match": "exact"
+  },
   "BNP Paribas": {
    "licensed": true,
    "register_name": "BNP Paribas London Branch",

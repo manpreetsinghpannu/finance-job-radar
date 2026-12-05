@@ -3595,5 +3595,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/client-citi-institutional-credit-management-full-time-analyst-london-uk-2027-citi/57653215 | eFinancialCareers | Client - Citi Institutional Credit Management, Full Time Analyst, London, UK 2027 - Citi | London | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/markets-treasury-fixed-income-finance-quant-citi/57653219 | eFinancialCareers | Markets Treasury & Fixed Income Finance Quant - Citi | London | note: via Reed
 - [ ] https://www.linkedin.com/jobs/view/financial-planning-specialist-at-coutts-4498826193 | Coutts | Financial Planning Specialist | Brighton, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-bmw-group-4498853624 | BMW Group | Financial Accountant | Oxford, England, United Kingdom | posted: 2026-12-05 | note: via LinkedIn
 
 ## Processed
