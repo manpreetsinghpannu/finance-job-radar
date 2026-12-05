@@ -7587,6 +7587,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Surrey County Council": {
+   "licensed": true,
+   "register_name": "Surrey County Council",
+   "match": "exact"
+  },
   "Susquehanna": {
    "licensed": true,
    "register_name": "Susquehanna UK Limited",
