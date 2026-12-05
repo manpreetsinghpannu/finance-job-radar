@@ -3567,5 +3567,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/financial-analyst/57652895 | Surrey County Council | Financial Analyst | Woking, Surrey | note: via Reed
 - [ ] https://www.s1jobs.com/job/finance-analyst-uk-i-127851620 | S1Jobs | Finance Analyst Uk I | Scotland | note: via S1Jobs
 - [ ] https://www.linkedin.com/jobs/view/analyst-utilities-and-renewbles-equity-research-at-archer-4498892089 | Archer | Analyst, Utilities and Renewbles - Equity Research | London, England, United Kingdom | posted: 2026-12-05 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-operations-analyst-emea-at-dlocal-4498884257 | dLocal | Treasury Operations Analyst - EMEA | London, England, United Kingdom | posted: 2026-12-05 | note: via LinkedIn
 
 ## Processed

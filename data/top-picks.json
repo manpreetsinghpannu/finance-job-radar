@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T08:28:55.910Z",
+ "generated_at": "2026-12-05T09:27:26.501Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 383,
+   "matching": 382,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -1427,11 +1427,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 12
-  },
-  "https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-the-consultancy-group-london-4487470462": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 28
   },
   "https://www.linkedin.com/jobs/view/management-accountant-at-sheridan-maine-accounting-audit-tax-recruitment-4487487470": {
    "id": "finance",
@@ -5618,11 +5613,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 11
   },
-  "https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-michael-page-4494635064": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 27
-  },
   "https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-autotrader-4494905507": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -7112,11 +7102,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
-  },
-  "https://www.reed.co.uk/jobs/accountant/57621605": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 6
   },
   "https://www.reed.co.uk/jobs/group-accountant/57618416": {
    "id": "finance",
@@ -10042,6 +10027,11 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 22
+  },
+  "https://www.linkedin.com/jobs/view/treasury-operations-analyst-emea-at-dlocal-4498884257": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 13
   }
  }
 }
