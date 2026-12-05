@@ -3727,6 +3727,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Hult International Business School": {
+   "licensed": true,
+   "register_name": "Hult International Business School",
+   "match": "exact"
+  },
   "Hunter Bond": {
    "licensed": true,
    "register_name": "HUNTER BOND LIMITED",

@@ -3569,5 +3569,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/analyst-utilities-and-renewbles-equity-research-at-archer-4498892089 | Archer | Analyst, Utilities and Renewbles - Equity Research | London, England, United Kingdom | posted: 2026-12-05 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/operations-finance-business-partner-at-elevation-recruitment-group-4496134214 | Elevation Recruitment Group | Operations Finance Business Partner | Leeds, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/treasury-operations-analyst-emea-at-dlocal-4498884257 | dLocal | Treasury Operations Analyst - EMEA | London, England, United Kingdom | posted: 2026-12-05 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-hult-international-business-school-4481660523 | Hult International Business School | Financial Analyst | London, England, United Kingdom | posted: 2026-12-05 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-global-liquidity-management-at-bank-of-america-4482783154 | Bank of America | Financial Analyst - Global Liquidity Management | Chester, England, United Kingdom | posted: 2026-12-05 | note: via LinkedIn
 
 ## Processed
