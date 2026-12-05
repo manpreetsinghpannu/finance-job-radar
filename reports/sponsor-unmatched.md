@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1825 firms checked, 804 matched, 1021 not found.
+Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1828 firms checked, 806 matched, 1022 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1021)
+## Not found (1022)
 
 - &Dine
 - 01Health
@@ -478,6 +478,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - JLL
 - JPMorganChase
 - JSS
+- Jacob Grey
 - Jagex: The RuneScape Company
 - James D Bilsland Ltd
 - Janus Henderson Investors

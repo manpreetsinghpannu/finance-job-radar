@@ -4077,6 +4077,11 @@
    "register_name": "Jack Morton Worldwide",
    "match": "exact"
   },
+  "Jacob Grey": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Jagex: The RuneScape Company": {
    "licensed": false,
    "register_name": null,
@@ -4360,6 +4365,11 @@
   "LSL Property Services plc": {
    "licensed": true,
    "register_name": "LSL Property Services PLC",
+   "match": "exact"
+  },
+  "LUSH": {
+   "licensed": true,
+   "register_name": "Lush Ltd",
    "match": "exact"
   },
   "Lacoste": {
@@ -7201,6 +7211,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Side": {
+   "licensed": true,
+   "register_name": "Side International UK Limited",
+   "match": "exact"
   },
   "Siemens": {
    "licensed": true,

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T10:27:41.215Z",
+ "generated_at": "2026-12-05T11:26:07.692Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 385,
+   "matching": 387,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -4538,11 +4538,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 15
   },
-  "https://www.linkedin.com/jobs/view/global-equity-research-analyst-tmt-sector-at-annonymous-4486767960": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 25
-  },
   "https://www.linkedin.com/jobs/view/assistant-management-accountant-at-marks-sattin-4485069418": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5672,11 +5667,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 12
-  },
-  "https://www.linkedin.com/jobs/view/associate-deep-tech-financing-and-m-a-at-zaz-ventures-4494623771": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 11
   },
   "https://www.linkedin.com/jobs/view/financial-accountant-at-nottinghamshire-police-4494904952": {
    "id": "finance",
@@ -7032,11 +7022,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 9
-  },
-  "https://scotjobsnet.co.uk/job/management-consultant-finance-transformation/": {
-   "id": "consulting",
-   "cv": "Consulting CV",
-   "score": 16
   },
   "https://scotjobsnet.co.uk/job/financial-analyst-inpost-uk-offices-finance-edinburgh-office/": {
    "id": "finance",
@@ -10027,6 +10012,26 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 21
+  },
+  "https://www.linkedin.com/jobs/view/financial-reporting-accountant-uk-france-at-side-4497593268": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 20
+  },
+  "https://www.linkedin.com/jobs/view/global-commercial-analyst-at-lush-4497707192": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/corporate-actions-analyst-investment-operations-wealth-management-at-jj-search-limited-4497535146": {
+   "id": "fund",
+   "cv": "Fund CV (written for India; tweak the header for UK roles)",
+   "score": 18
+  },
+  "https://www.reed.co.uk/jobs/management-accountant/57653036": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 10
   }
  }
 }
