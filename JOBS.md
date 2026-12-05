@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sat 5 Dec, 18:26** (UK time) · **1972 open roles** at 1189 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sat 5 Dec, 18:55** (UK time) · **1970 open roles** at 1188 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,16 +10,14 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sat 5 Dec, 18:13** · hourly scan · checked 201 boards · **6 new roles**
+**Sat 5 Dec, 18:43** · hourly scan · checked 201 boards · **4 new roles**
 
-### Finance (FP&A) CV: 5
+### Finance (FP&A) CV: 3
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-12-05 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-north-4498916463) | North | Camberley, England, United Kingdom | ❔ |
-| 2026-12-04 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-universal-music-group-4498805448) | Universal Music Group | London, England, United Kingdom | ✅ |
 | 2026-12-05 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-solutions-driven-4497725954) | Solutions Driven | High Wycombe, England, United Kingdom | ✅ |
-| 2026-12-04 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-hartmann-group-4497564078) | HARTMANN GROUP | Heywood, England, United Kingdom | ❔ |
 | — | [Markets Treasury & Fixed Income Finance Quant - Citi](https://www.reed.co.uk/jobs/markets-treasury-fixed-income-finance-quant-citi/57653219) | eFinancialCareers | London | ✅ |
 
 ### Credit CV: 1
@@ -32,7 +30,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 Best two open roles for each CV from the last 21 days at firms with a sponsor licence, ranked on title fit, junior level, how recent, London and sponsor licence. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (391 matching)
+**Finance (FP&A) CV** (390 matching)
 
 1. [Financial Analyst II (FP&A & Commercial Finance)](https://www.linkedin.com/jobs/view/financial-analyst-ii-fp-a-commercial-finance-at-zebra-technologies-4495402547) · Zebra Technologies · Bourne End, England, United Kingdom · posted 2026-12-02 · ✅
 2. [Commercial Finance Analyst](https://www.adzuna.co.uk/jobs/details/5989765110) · VP PLC · London, UK · posted 2026-12-04 · ✅
@@ -74,16 +72,14 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Saturday 5 December
 
 <details>
-<summary><b>18:13</b> · hourly scan · <b>6 new</b> → Finance 5 · Credit 1</summary>
+<summary><b>18:43</b> · hourly scan · <b>4 new</b> → Finance 3 · Credit 1</summary>
 
-#### Finance (FP&A) CV: 5
+#### Finance (FP&A) CV: 3
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-12-05 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-north-4498916463) | North | Camberley, England, United Kingdom | ❔ |
-| 2026-12-04 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-universal-music-group-4498805448) | Universal Music Group | London, England, United Kingdom | ✅ |
 | 2026-12-05 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-solutions-driven-4497725954) | Solutions Driven | High Wycombe, England, United Kingdom | ✅ |
-| 2026-12-04 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-hartmann-group-4497564078) | HARTMANN GROUP | Heywood, England, United Kingdom | ❔ |
 | — | [Markets Treasury & Fixed Income Finance Quant - Citi](https://www.reed.co.uk/jobs/markets-treasury-fixed-income-finance-quant-citi/57653219) | eFinancialCareers | London | ✅ |
 
 #### Credit CV: 1
@@ -2763,9 +2759,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1263)](#finance-fpa-cv-1263) · [Credit (179)](#credit-cv-179) · [Equity (66)](#equity-cv-66) · [Investment (183)](#investment-ib--pe-cv-183) · [Consulting (28)](#consulting-cv-28) · [Real Estate (29)](#real-estate-cv-29) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (177)](#other-fits-no-cv-closely-may-still-be-worth-a-look-177)
+Everything matched so far, newest first within each CV: [Finance (1261)](#finance-fpa-cv-1261) · [Credit (179)](#credit-cv-179) · [Equity (66)](#equity-cv-66) · [Investment (183)](#investment-ib--pe-cv-183) · [Consulting (28)](#consulting-cv-28) · [Real Estate (29)](#real-estate-cv-29) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (177)](#other-fits-no-cv-closely-may-still-be-worth-a-look-177)
 
-### Finance (FP&A) CV: 1263
+### Finance (FP&A) CV: 1261
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
