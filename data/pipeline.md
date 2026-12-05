@@ -3576,5 +3576,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/property-valuation-consultant-at-fm-4465098898 | FM | Property Valuation Consultant | London, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/corporate-actions-analyst-investment-operations-wealth-management-at-jj-search-limited-4497535146 | JJ SEARCH LIMITED | Corporate Actions Analyst , Investment Operations , Wealth Management | Blackpool, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/management-accountant/57653036 | Jacob Grey | Management Accountant | Weybridge, Surrey | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-acca-careers-4497737590 | ACCA Careers | Commercial Finance Analyst | London, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quant-macro-trend-at-man-group-4498559826 | Man Group | Quant - Macro Trend | London, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-controller-at-acca-careers-4497731943 | ACCA Careers | Financial Controller | London, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-reporting-accountant-uk-france-at-side-4497593268 | Side | Financial Reporting Accountant - UK & France | London, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-accountant-at-acca-careers-4497749192 | ACCA Careers | Commercial Accountant | Sandiacre, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-accountant-at-acca-careers-4497754093 | ACCA Careers | Assistant Accountant | London, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
 
 ## Processed
