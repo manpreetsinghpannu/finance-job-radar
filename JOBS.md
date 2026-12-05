@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sat 5 Dec, 03:04** (UK time) · **1954 open roles** at 1180 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sat 5 Dec, 03:30** (UK time) · **1952 open roles** at 1180 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sat 5 Dec, 02:53** · hourly scan · checked 201 boards · **0 new roles**
+**Sat 5 Dec, 03:20** · hourly scan · checked 201 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sat 5 Dec, 02:14** (2: Finance 1 · Other 1); open it in the scan log below.
 
@@ -18,7 +18,7 @@ Nothing new this time. The last scan that found something was **Sat 5 Dec, 02:14
 
 Best two open roles for each CV from the last 21 days at firms with a sponsor licence, ranked on title fit, junior level, how recent, London and sponsor licence. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (382 matching)
+**Finance (FP&A) CV** (381 matching)
 
 1. [Financial Analyst II (FP&A & Commercial Finance)](https://www.linkedin.com/jobs/view/financial-analyst-ii-fp-a-commercial-finance-at-zebra-technologies-4495402547) · Zebra Technologies · Bourne End, England, United Kingdom · posted 2026-12-02 · ✅
 2. [Commercial Finance Analyst - Global Travel Retail](https://www.linkedin.com/jobs/view/commercial-finance-analyst-global-travel-retail-at-william-grant-sons-4497544637) · William Grant & Sons · Richmond Upon Thames, England, United Ki · posted 2026-12-04 · ✅
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Saturday 5 December
 
-<sub>Nothing new at: 02:53</sub>
+<sub>Nothing new at: 03:20</sub>
 
 <details>
 <summary><b>02:14</b> · hourly scan · <b>2 new</b> → Finance 1 · Other 1</summary>
@@ -2680,22 +2680,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>04:14</b> · hourly scan · <b>1 new</b> → Investment 1</summary>
-
-#### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-11-28 | [Graduate - Strategy, Commercial, Business Development and M&A](https://www.linkedin.com/jobs/view/graduate-strategy-commercial-business-development-and-m-a-at-targetjobs-uk-4495352486) | targetjobs UK | London Area, United Kingdom | ❔ |
-
-</details>
-
-<sub>Nothing new at: 03:15</sub>
+<sub>Nothing new at: 04:14</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1248)](#finance-fpa-cv-1248) · [Credit (181)](#credit-cv-181) · [Equity (66)](#equity-cv-66) · [Investment (185)](#investment-ib--pe-cv-185) · [Consulting (28)](#consulting-cv-28) · [Real Estate (26)](#real-estate-cv-26) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (174)](#other-fits-no-cv-closely-may-still-be-worth-a-look-174)
+Everything matched so far, newest first within each CV: [Finance (1248)](#finance-fpa-cv-1248) · [Credit (181)](#credit-cv-181) · [Equity (66)](#equity-cv-66) · [Investment (183)](#investment-ib--pe-cv-183) · [Consulting (28)](#consulting-cv-28) · [Real Estate (26)](#real-estate-cv-26) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (174)](#other-fits-no-cv-closely-may-still-be-worth-a-look-174)
 
 ### Finance (FP&A) CV: 1248
 
@@ -3525,7 +3514,6 @@ Everything matched so far, newest first within each CV: [Finance (1248)](#financ
 | 2026-11-20 | [Wholesale Finance Business Partner](https://www.linkedin.com/jobs/view/wholesale-finance-business-partner-at-morrisons-4491964316) | Morrisons | Bradford, England, United Kingdom | ✅ |
 | 2026-11-20 | [Finance Business Partner - Wellness & Projects](https://www.linkedin.com/jobs/view/finance-business-partner-wellness-projects-at-holland-barrett-4492949313) | Holland & Barrett | Nuneaton, England, United Kingdom | ✅ |
 | 2026-11-20 | [Product Control Analyst](https://www.linkedin.com/jobs/view/product-control-analyst-at-smartestenergy-4492915975) | SmartestEnergy | London, England, United Kingdom | ✅ |
-| 2026-11-20 | [Group Finance and Transfer Pricing Analyst](https://www.linkedin.com/jobs/view/group-finance-and-transfer-pricing-analyst-at-robert-walters-4492593945) | Robert Walters | City Of London, England, United Kingdom | ✅ |
 | — | [Assistant Accountant](https://www.reed.co.uk/jobs/assistant-accountant/57595279) | Robert Half | Addlestone, Surrey | ✅ |
 | 2026-11-20 | [Assistant Business Unit Accountant](https://www.linkedin.com/jobs/view/assistant-business-unit-accountant-at-university-hospitals-of-derby-and-burton-nhs-foundation-trust-4492929365) | University Hospitals of Derby and Burton NHS Foundation Trust | Derby, England, United Kingdom | ✅ |
 | 2026-11-20 | [Assistant Accountant](https://www.linkedin.com/jobs/view/assistant-accountant-at-citizens-advice-4491926497) | Citizens Advice | England, United Kingdom | ✅ |
@@ -3791,7 +3779,6 @@ Everything matched so far, newest first within each CV: [Finance (1248)](#financ
 | — | [FP&A Analyst](https://www.reed.co.uk/jobs/fp-a-analyst/57558673) | SF Partners | Birmingham, West Midlands (County) | ❔ |
 | 2026-11-11 | [Associate, Financial Planning & Analysis - Private Markets](https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/Edinburgh-Scotland/Associate--Financial-Planning---Analysis---Private-Markets_R267090) | BlackRock | Edinburgh, Scotland | ✅ |
 | 2026-11-11 | [Performance & Reporting Finance Analyst (Commerical)](https://www.linkedin.com/jobs/view/performance-reporting-finance-analyst-commerical-at-valeo-foods-uk-4480768684) | Valeo Foods UK | Leeds, England, United Kingdom | ❔ |
-| 2026-11-11 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-px-group-4488238248) | px Group | Stockton-On-Tees, England, United Kingdom | ✅ |
 | 2026-11-11 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-kier-group-4462967894) | Kier Group | Glasgow, Scotland, United Kingdom | ✅ |
 | 2026-11-11 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-laing-o-rourke-4463299560) | Laing O'Rourke | Dartford, England, United Kingdom | ✅ |
 | 2026-11-11 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-jasperrose-4487524025) | JasperRose | London Area, United Kingdom | ❔ |
@@ -4207,7 +4194,7 @@ Everything matched so far, newest first within each CV: [Finance (1248)](#financ
 | 2026-10-21 | [Quantitative Research Analyst](https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/London-GBR/Quantitative-Research-Analyst_R107074) | PIMCO | London, GBR | ✅ |
 | 2026-10-19 | [Quantitative Investment Analyst - Investment Data Insights](https://troweprice.wd5.myworkdayjobs.com/trowepriceinternational/job/London-Warwick-Court/Quantitative-Investment-Analyst---Investment-Data-Insights_83998-1) | T. Rowe Price | London, Warwick Court | ✅ |
 
-### Investment (IB / PE) CV: 185
+### Investment (IB / PE) CV: 183
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -4255,7 +4242,6 @@ Everything matched so far, newest first within each CV: [Finance (1248)](#financ
 | — | [Abogado/a Corporate M&A (Valencia)](https://careers.ey.com/ey/job/Valencia-Abogadoa-Corporate-M&A-%28Valencia%29-46023/1402220733/) | EY |  | ✅ |
 | 2026-11-30 | [Corporate Finance Specialist](https://www.linkedin.com/jobs/view/corporate-finance-specialist-at-abacus-careers-4496368170) | Abacus Careers | Belfast, Northern Ireland, United Kingdom | ❔ |
 | 2026-11-29 | [Corporate Graduate - ETF Capital Markets & Product](https://www.linkedin.com/jobs/view/corporate-graduate-etf-capital-markets-product-at-targetjobs-uk-4495395573) | targetjobs UK | London Area, United Kingdom | ❔ |
-| 2026-11-28 | [Graduate - Strategy, Commercial, Business Development and M&A](https://www.linkedin.com/jobs/view/graduate-strategy-commercial-business-development-and-m-a-at-targetjobs-uk-4495352486) | targetjobs UK | London Area, United Kingdom | ❔ |
 | 2026-11-28 | [Investment Banking - Benelux Financial Institutions Group (FIG) / FinTech - Associate - London](https://www.linkedin.com/jobs/view/investment-banking-benelux-financial-institutions-group-fig-fintech-associate-london-at-jpmorganchase-4488137665) | JPMorganChase | Greater London, England, United Kingdom | ❔ |
 | — | [M&A Analyst – Investment Banking](https://www.reed.co.uk/jobs/m-a-analyst--investment-banking/57618389) | Sharp Consultancy | Manchester, Lancashire | ❔ |
 | 2026-11-27 | [Investment Banking Associate, Private Capital Markets](https://www.linkedin.com/jobs/view/investment-banking-associate-private-capital-markets-at-william-blair-4476689275) | William Blair | London, England, United Kingdom | ✅ |
@@ -4344,7 +4330,6 @@ Everything matched so far, newest first within each CV: [Finance (1248)](#financ
 | 2026-11-16 | [Analyst, Healthcare M&A](https://www.linkedin.com/jobs/view/analyst-healthcare-m-a-at-lincoln-international-4456606508) | Lincoln International | London, England, United Kingdom | ✅ |
 | 2026-11-16 | [Mergers and Acquisitions Analyst](https://www.linkedin.com/jobs/view/mergers-and-acquisitions-analyst-at-mdm-resourcing-4488505883) | MDM Resourcing | Manchester Area, United Kingdom | ❔ |
 | 2026-11-16 | [Valuation Finance Operations Co-ordinator (12 months FTC)](https://www.linkedin.com/jobs/view/valuation-finance-operations-co-ordinator-12-months-ftc-at-cbre-uk-4491510415) | CBRE UK | London, England, United Kingdom | ✅ |
-| 2026-11-16 | [M&A Analyst (Financial Modelling)](https://www.linkedin.com/jobs/view/m-a-analyst-financial-modelling-at-mdm-resourcing-4489755233) | MDM Resourcing | Manchester Area, United Kingdom | ❔ |
 | 2026-11-16 | [Fund Accountant - Private Equity](https://aztecgroup.wd103.myworkdayjobs.com/external/job/Southampton/Fund-Accountant---Private-Equity_R1066) | Aztec Group | Southampton | ✅ |
 | 2026-11-15 | [Investment Banking Division - FIG Benelux - Associate -](https://www.linkedin.com/jobs/view/investment-banking-division-fig-benelux-associate-at-morgan-stanley-4437562989) | Morgan Stanley | London, England, United Kingdom | ✅ |
 | 2026-11-14 | [Corporate Finance Executive](https://www.linkedin.com/jobs/view/corporate-finance-executive-at-xeinadin-4463967912) | Xeinadin | London, England, United Kingdom | ✅ |
@@ -4694,15 +4679,17 @@ Everything matched so far, newest first within each CV: [Finance (1248)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>435 roles taken off the list because the firm closed the posting</summary>
+<summary>436 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Sat 5 Dec, 03:02 | Interim Finance Analyst | Greencore |
-| Sat 5 Dec, 03:02 | Assistant Management Accountant | B. Braun Medical Limited |
-| Sat 5 Dec, 03:00 | Financial Controller | REFYT |
-| Sat 5 Dec, 02:59 | Finance Business Partner | Wade Macdonald |
-| Sat 5 Dec, 02:55 | Group Accountant | Bath & North East Somerset Council |
+| Sat 5 Dec, 03:28 | Interim Finance Analyst | Greencore |
+| Sat 5 Dec, 03:28 | Assistant Management Accountant | B. Braun Medical Limited |
+| Sat 5 Dec, 03:25 | Financial Controller | REFYT |
+| Sat 5 Dec, 03:23 | M&A Analyst (Financial Modelling) | MDM Resourcing |
+| Sat 5 Dec, 03:22 | Group Finance and Transfer Pricing Analyst | Robert Walters |
+| Sat 5 Dec, 03:22 | Graduate - Strategy, Commercial, Business Development and M&A | targetjobs UK |
+| Sat 5 Dec, 03:21 | Management Accountant | px Group |
 | Sat 5 Dec, 02:23 | Property Client Accountant | Hays Specialist Recruitment Limited |
 | Sat 5 Dec, 02:16 | Assistant Accountant | Headstar |
 | Sat 5 Dec, 01:52 | Finance Analyst | Manpower UK |
@@ -5132,6 +5119,5 @@ Everything matched so far, newest first within each CV: [Finance (1248)](#financ
 | Sat 28 Nov, 07:15 | Finance Associate | 3S Money |
 | Sat 28 Nov, 05:35 | Allianz UK Graduate Finance Scheme 2027 | targetjobs UK |
 | Sat 28 Nov, 05:33 | 2027 Risk Management Group Graduate Programme | targetjobs UK |
-| Sat 28 Nov, 03:18 | Management Accountant | Priory |
 
 </details>
