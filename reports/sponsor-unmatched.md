@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1814 firms checked, 799 matched, 1015 not found.
+Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1822 firms checked, 802 matched, 1020 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1015)
+## Not found (1020)
 
 - &Dine
 - 01Health
@@ -556,6 +556,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - MDM Resourcing
 - MECC ALTE (UK) LIMITED
 - MFS Investment Management
+- MHDV
 - MJ Recruitment
 - MK CONSULT LTD
 - MM recruitment
@@ -641,12 +642,14 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Nick Buick Associates
 - Nigel Wright Recruitment
 - No1 Legal and Professional
+- Noble Legal Limited
 - North Air
 - NoteMachine UK Ltd
 - Nottinghamshire Police
 - Novuna
 - Nucleus Commercial Finance
 - Numa
+- Nuveen Investments
 - Nuveen, a TIAA company
 - OAK LIFE SCIENCE LTD
 - OJK Business Management
@@ -663,6 +666,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Onmo
 - Optimum Recruitment Group Limited
 - Orla Rose Associates
+- Ornua Co-operative Limited
 - Orso Search
 - Otto James Consulting
 - Otto James Consulting Limited
@@ -860,6 +864,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - TCR
 - TCS
 - TD Securities
+- TEMPLEWOOD RECRUITMENT LTD
 - THG Ingenuity
 - TIME Appointments Ltd
 - TMR Group Ltd

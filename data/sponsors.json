@@ -1332,6 +1332,11 @@
    "register_name": "Breedon Group Services Ltd",
    "match": "exact"
   },
+  "Breedon Holdings LTD": {
+   "licensed": true,
+   "register_name": "Breedon Group Services Ltd",
+   "match": "exact"
+  },
   "Brevan Howard": {
    "licensed": true,
    "register_name": "BREVAN HOWARD ASSET MANAGEMENT SERVICES LIMITED",
@@ -2676,6 +2681,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Essex County Council": {
+   "licensed": true,
+   "register_name": "Essex County Council",
+   "match": "exact"
   },
   "Euro Car Parts Ltd.": {
    "licensed": false,
@@ -4767,6 +4777,11 @@
    "register_name": null,
    "match": "none"
   },
+  "MHDV": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "MJ Recruitment": {
    "licensed": false,
    "register_name": null,
@@ -5562,6 +5577,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Noble Legal Limited": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Nomad Foods": {
    "licensed": true,
    "register_name": "Nomad Foods Europe Limited",
@@ -5663,6 +5683,11 @@
    "match": "prefix"
   },
   "Numa": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Nuveen Investments": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -5828,6 +5853,11 @@
    "match": "exact"
   },
   "Orla Rose Associates": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Ornua Co-operative Limited": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -7647,6 +7677,11 @@
    "register_name": "TELUS HEALTH (UK) LTD",
    "match": "exact"
   },
+  "TEMPLEWOOD RECRUITMENT LTD": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "THG": {
    "licensed": true,
    "register_name": "THG PLC",
@@ -8376,6 +8411,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "VP PLC": {
+   "licensed": true,
+   "register_name": "Vp plc",
+   "match": "exact"
   },
   "VWA Ltd": {
    "licensed": false,

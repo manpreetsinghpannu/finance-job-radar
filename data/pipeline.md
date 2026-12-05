@@ -3549,5 +3549,19 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/analyst-global-quantitative-research-at-ice-4428850068 | ICE | Analyst, Global Quantitative Research | London, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/capital-accountant-at-stonewater-4496120425 | Stonewater | Capital Accountant | England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-breedon-group-plc-4498550385 | Breedon Group plc | Finance Business Partner | Derby, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.adzuna.co.uk/jobs/details/5990439172 | Nuveen Investments | Real Estate Debt Analyst | London, UK | posted: 2026-12-05 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5990353657 | Noble Legal Limited | Restructuring c.2pqe - NY heavyweight | The City, Central London | posted: 2026-12-05 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5990056583 | Huntress | Corporate Debt Assistant | Chatham, Kent | posted: 2026-12-04 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5989956464 | VANRATH | Financial Accountant (Belfast City Centre) | Belfast, Northern Ireland | posted: 2026-12-04 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5989955318 | MHDV | Assistant Management Accountant (6-month Fixed Term Contract) | South Kensington, South West London | posted: 2026-12-04 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5989939297 | Hays Accounts and Finance | Assistant Accountant *LUXURY REAL ESTATE | Covent Garden, Central London | posted: 2026-12-04 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5989937494 | Essex County Council | Accredited Financial Investigator - Doorstep Crime | Chelmsford, Essex | posted: 2026-12-04 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5989877495 | Hays Senior Finance | Fund Accountant | Farringdon, Central London | posted: 2026-12-04 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5989867443 | Breedon Holdings LTD | Management Accountant - Mallusk | UK | posted: 2026-12-04 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5989866625 | TEMPLEWOOD RECRUITMENT LTD | Accountant | UK | posted: 2026-12-04 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5989864969 | Vermelo RPO | Change Finance Business Partner | Salford, Greater Manchester | posted: 2026-12-04 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5989822966 | Ornua Co-operative Limited | Commercial Accountant | UK | posted: 2026-12-04 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5989765110 | VP PLC | Commercial Finance Analyst | London, UK | posted: 2026-12-04 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5989761334 | NatWest Group | Finance Business Partner - NatWest Group | London, UK | posted: 2026-12-04 | note: via Adzuna
 
 ## Processed
