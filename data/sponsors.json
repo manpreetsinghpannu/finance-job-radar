@@ -1327,6 +1327,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Breedon Group plc": {
+   "licensed": true,
+   "register_name": "Breedon Group Services Ltd",
+   "match": "exact"
+  },
   "Brevan Howard": {
    "licensed": true,
    "register_name": "BREVAN HOWARD ASSET MANAGEMENT SERVICES LIMITED",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T03:30:01.056Z",
+ "generated_at": "2026-12-05T04:24:12.429Z",
  "order": [
   "finance",
   "credit",
@@ -90,7 +90,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 33,
+   "matching": 32,
    "picks": [
     {
      "title": "Equity Research Analyst (Graduate or 1 years' experience buy/sell side)",
@@ -982,6 +982,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10
+  },
+  "https://www.linkedin.com/jobs/view/group-accountant-at-bath-north-east-somerset-council-4488441876": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 7
   },
   "https://www.linkedin.com/jobs/view/financial-accountant-at-assa-abloy-group-4477708680": {
    "id": "finance",
@@ -5568,11 +5573,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 11
   },
-  "https://www.linkedin.com/jobs/view/finance-business-partner-mfc-at-millwall-football-club-4483570498": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
-  },
   "https://www.linkedin.com/jobs/view/treasury-administration-officer-at-sibanye-stillwater-4494900299": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -6117,6 +6117,11 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/finance-business-partner-at-wade-macdonald-4493817560": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 10
   },
   "https://www.linkedin.com/jobs/view/management-accountant-at-baker-charles-4495283455": {
    "id": "finance",
@@ -6813,11 +6818,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 10
   },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-optimum-recruitment-group-limited-4495810820": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 12
-  },
   "https://www.linkedin.com/jobs/view/financial-accountant-part-qualified-at-dv8fashion-4495316296": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -7332,11 +7332,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 12
-  },
-  "https://www.linkedin.com/jobs/view/financial-planning-analyst-at-vwa-ltd-4474760888": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 17
   },
   "https://www.linkedin.com/jobs/view/netsuite-systems-accountant-at-catch-group-4494503998": {
    "id": "finance",
@@ -8127,11 +8122,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 9
-  },
-  "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210812813": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
   },
   "https://jobs.royallondon.com/job/Cost-Accountant/15136-en_GB": {
    "id": "finance",
@@ -9997,6 +9987,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 11
+  },
+  "https://www.linkedin.com/jobs/view/finance-business-partner-at-breedon-group-plc-4498550385": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 17
   }
  }
 }
