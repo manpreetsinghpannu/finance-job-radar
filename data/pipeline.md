@@ -3583,5 +3583,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/commercial-accountant-at-acca-careers-4497749192 | ACCA Careers | Commercial Accountant | Sandiacre, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/assistant-accountant-at-acca-careers-4497754093 | ACCA Careers | Assistant Accountant | London, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/global-commercial-analyst-at-lush-4497707192 | LUSH | Global Commercial Analyst | Poole, England, United Kingdom | posted: 2026-12-05 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-icaew-4498546728 | ICAEW | Finance Business Partner | Milton Keynes, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/finance-analyst/57652898 | Surrey County Council | Finance Analyst | Reigate, Surrey | note: via Reed
 
 ## Processed

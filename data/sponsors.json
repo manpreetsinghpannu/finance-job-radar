@@ -3767,6 +3767,11 @@
    "register_name": null,
    "match": "none"
   },
+  "ICAEW": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "ICBC Standard Bank Plc": {
    "licensed": true,
    "register_name": "ICBC Standard Bank PLC",
