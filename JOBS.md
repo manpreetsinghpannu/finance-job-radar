@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sat 5 Dec, 14:25** (UK time) · **1964 open roles** at 1185 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sat 5 Dec, 15:26** (UK time) · **1964 open roles** at 1184 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,14 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sat 5 Dec, 14:15** · hourly scan · checked 201 boards · **2 new roles**
+**Sat 5 Dec, 15:16** · hourly scan · checked 201 boards · **1 new role**
 
-### Finance (FP&A) CV: 2
+### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| — | [Finance Analyst](https://www.reed.co.uk/jobs/finance-analyst/57652898) | Surrey County Council | Reigate, Surrey | ✅ |
-| 2026-12-04 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-icaew-4498546728) | ICAEW | Milton Keynes, England, United Kingdom | ❔ |
+| 2026-12-05 | [Cost Accountant](https://scotjobsnet.co.uk/job/cost-accountant/) | via ScotJobsNet | Rutland, Scotland | ❔ |
 
 ## Top picks for each CV
 
@@ -63,6 +62,17 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Saturday 5 December
+
+<details>
+<summary><b>15:16</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-05 | [Cost Accountant](https://scotjobsnet.co.uk/job/cost-accountant/) | via ScotJobsNet | Rutland, Scotland | ❔ |
+
+</details>
 
 <details>
 <summary><b>14:15</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
@@ -2723,41 +2733,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>15:20</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-11-28 | [Risk Officer – Wealth Management Structured Credit](https://www.linkedin.com/jobs/view/risk-officer-%E2%80%93-wealth-management-structured-credit-at-deutsche-bank-4480529518) | Deutsche Bank | London, England, United Kingdom | ❔ |
-
-</details>
-
-<details>
-<summary><b>14:46</b> · hourly scan · <b>7 new</b> → Finance 6 · Other 1</summary>
-
-#### Finance (FP&A) CV: 6
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-11-28 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-hays-4495365830) | Hays | Crawley, England, United Kingdom | ✅ |
-| 2026-11-28 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-eaton-4494247400) | Eaton | Dorset, England, United Kingdom | ✅ |
-| 2026-11-27 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-network-plus-4495817709) | Network Plus | Worsley, England, United Kingdom | ✅ |
-| 2026-11-27 | [Finance Business Partner - 6 month FTC](https://www.linkedin.com/jobs/view/finance-business-partner-6-month-ftc-at-beckett-s-foods-ltd-4495825905) | Beckett's Foods Ltd | Coventry, England, United Kingdom | ✅ |
-| 2026-11-28 | [Management Accountant, Integrations – Global Business Services - Fixed Term Contract](https://www.linkedin.com/jobs/view/management-accountant-integrations-%E2%80%93-global-business-services-fixed-term-contract-at-ivc-evidensia-4460981986) | IVC Evidensia | Bristol, England, United Kingdom | ❔ |
-| 2026-11-27 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-south-tyneside-college-4495824467) | South Tyneside College | South Shields, England, United Kingdom | ❔ |
-
-#### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-11-28 | [Quantitative DeFi Specialist](https://www.linkedin.com/jobs/view/quantitative-defi-specialist-at-ripple-4486994484) | Ripple | London, England, United Kingdom | ✅ |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
 Everything matched so far, newest first within each CV: [Finance (1257)](#finance-fpa-cv-1257) · [Credit (179)](#credit-cv-179) · [Equity (66)](#equity-cv-66) · [Investment (183)](#investment-ib--pe-cv-183) · [Consulting (27)](#consulting-cv-27) · [Real Estate (29)](#real-estate-cv-29) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (176)](#other-fits-no-cv-closely-may-still-be-worth-a-look-176)
@@ -2775,6 +2750,7 @@ Everything matched so far, newest first within each CV: [Finance (1257)](#financ
 | — | [Finance Analyst Uk I](https://www.s1jobs.com/job/finance-analyst-uk-i-127851620) | S1Jobs | Scotland | ❔ |
 | 2026-12-05 | [Treasury Operations Analyst - EMEA](https://www.linkedin.com/jobs/view/treasury-operations-analyst-emea-at-dlocal-4498884257) | dLocal | London, England, United Kingdom | ❔ |
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57653036) | Jacob Grey | Weybridge, Surrey | ❔ |
+| 2026-12-05 | [Cost Accountant](https://scotjobsnet.co.uk/job/cost-accountant/) | via ScotJobsNet | Rutland, Scotland | ❔ |
 | 2026-12-04 | [Commercial Finance Analyst](https://www.adzuna.co.uk/jobs/details/5989765110) | VP PLC | London, UK | ✅ |
 | 2026-12-04 | [Commercial Finance Analyst - Global Travel Retail](https://www.linkedin.com/jobs/view/commercial-finance-analyst-global-travel-retail-at-william-grant-sons-4497544637) | William Grant & Sons | Richmond Upon Thames, England, United Kingdom | ✅ |
 | 2026-12-04 | [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-acca-careers-4497737590) | ACCA Careers | London, England, United Kingdom | ❔ |
@@ -3862,7 +3838,6 @@ Everything matched so far, newest first within each CV: [Finance (1257)](#financ
 | 2026-11-11 | [Commercial Finance Graduate](https://www.linkedin.com/jobs/view/commercial-finance-graduate-at-colgate-palmolive-4488699009) | Colgate-Palmolive | Surrey, England, United Kingdom | ✅ |
 | 2026-11-11 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-safran-4488699806) | Safran | West Midlands, England, United Kingdom | ✅ |
 | 2026-11-11 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-fitch-ratings-4489005926) | Fitch Ratings | Glasgow, Scotland, United Kingdom | ✅ |
-| 2026-11-11 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-tcr-4468916513) | TCR | London Area, United Kingdom | ❔ |
 | 2026-11-11 | [Finance Analyst - Reporting](https://www.linkedin.com/jobs/view/finance-analyst-reporting-at-tui-4489935324) | TUI | Luton, England, United Kingdom | ❔ |
 | 2026-11-11 | [EMEA Finance Analyst](https://www.linkedin.com/jobs/view/emea-finance-analyst-at-watson-marlow-fluid-technology-solutions-4488699091) | Watson-Marlow Fluid Technology Solutions | Cheltenham, England, United Kingdom | ❔ |
 | — | [FP&A Analyst](https://www.reed.co.uk/jobs/fp-a-analyst/57558673) | SF Partners | Birmingham, West Midlands (County) | ❔ |
@@ -4769,10 +4744,11 @@ Everything matched so far, newest first within each CV: [Finance (1257)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>451 roles taken off the list because the firm closed the posting</summary>
+<summary>450 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sat 5 Dec, 15:19 | FP&A Analyst | TCR |
 | Sat 5 Dec, 12:19 | Management Accountant | MECC ALTE (UK) LIMITED |
 | Sat 5 Dec, 11:55 | Management Consultant – Finance Transformation | via ScotJobsNet |
 | Sat 5 Dec, 11:48 | Financial Accountant | Trexon Packaging |
@@ -5222,7 +5198,5 @@ Everything matched so far, newest first within each CV: [Finance (1257)](#financ
 | Sun 29 Nov, 00:28 | Commercial Credit Analyst, Dealer Commercial Services | M&T Bank |
 | Sat 28 Nov, 19:54 | Junior Finance Transformation Analyst – Cigna Healthcare | via ScotJobsNet |
 | Sat 28 Nov, 19:44 | Recently Qualified Accountant | Vitae Financial Recruitment |
-| Sat 28 Nov, 14:55 | Group & International FP&A Analyst | MAGMAS |
-| Sat 28 Nov, 14:48 | Analyst – Treasury Operations | Women in Data® |
 
 </details>

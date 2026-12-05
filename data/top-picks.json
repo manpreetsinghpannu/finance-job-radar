@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T14:25:58.701Z",
+ "generated_at": "2026-12-05T15:26:20.113Z",
  "order": [
   "finance",
   "credit",
@@ -1598,11 +1598,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/fp-a-analyst-at-tcr-4468916513": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 15
   },
   "https://www.linkedin.com/jobs/view/associate-%E2%80%93-m-a-and-financing-advisory-at-ikarus-capital-4489945919": {
    "id": "investment",
@@ -10068,6 +10063,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 17
+  },
+  "https://scotjobsnet.co.uk/job/cost-accountant/": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   }
  }
 }
