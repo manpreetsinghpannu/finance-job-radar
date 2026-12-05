@@ -3747,6 +3747,11 @@
    "register_name": "ICBC Standard Bank PLC",
    "match": "exact"
   },
+  "ICE": {
+   "licensed": true,
+   "register_name": "ICE Data Services Europe Limited",
+   "match": "prefix"
+  },
   "ICF": {
    "licensed": true,
    "register_name": "ICF Consulting Services Limited",
@@ -7476,6 +7481,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Stonewater": {
+   "licensed": true,
+   "register_name": "Stonewater Limited",
+   "match": "exact"
   },
   "Storio group": {
    "licensed": false,

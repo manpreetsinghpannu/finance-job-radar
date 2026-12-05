@@ -1,6 +1,6 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1811 firms checked, 796 matched, 1015 not found.
+Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1813 firms checked, 798 matched, 1015 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
@@ -1022,7 +1022,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - via ScotJobsNet
 - Şişecam
 
-## Matched automatically by close name; worth a glance (113)
+## Matched automatically by close name; worth a glance (114)
 
 - 3S Money → 3S Money Club Limited (prefix)
 - AVEVA → AVEVA Solutions Ltd (prefix)
@@ -1068,6 +1068,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Heitman → Heitman Financial UK LLC (prefix)
 - Hill Dickinson LLP → Hill Dickinson Business Services Limited (prefix)
 - Holland & Barrett → Holland & Barrett Retail Limited (prefix)
+- ICE → ICE Data Services Europe Limited (prefix)
 - ICF → ICF Consulting Services Limited (prefix)
 - Ikarus Capital → Ikarus Capital Advisory (prefix)
 - Inchcape plc → Inchcape Management (Services) Limited (prefix)

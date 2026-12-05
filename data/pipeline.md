@@ -3546,5 +3546,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/finance-analyst-portfolio-governance-at-heathrow-4496119911 | Heathrow | Finance Analyst, Portfolio Governance | London, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/management-accountant-at-the-roof-gardens-4497597060 | The Roof Gardens | Management Accountant | London, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/group-accountant/57649516 | Kennedy Pearce Consulting | Group Accountant | London | posted: 2026-12-04 | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/analyst-global-quantitative-research-at-ice-4428850068 | ICE | Analyst, Global Quantitative Research | London, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/capital-accountant-at-stonewater-4496120425 | Stonewater | Capital Accountant | England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
 
 ## Processed
