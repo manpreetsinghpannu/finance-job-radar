@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T01:23:01.441Z",
+ "generated_at": "2026-12-05T01:52:28.087Z",
  "order": [
   "finance",
   "credit",
@@ -10018,6 +10018,11 @@
    "cv": "Finance (FP&A) CV",
    "score": 20
   },
+  "https://www.linkedin.com/jobs/view/finance-analyst-at-sotheby-s-4498838277": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 22
+  },
   "https://www.linkedin.com/jobs/view/client-citi-institutional-credit-management-full-time-analyst-london-uk-2027-at-citi-4497584567": {
    "id": "credit",
    "cv": "Credit CV",
@@ -10032,11 +10037,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/finance-analyst-at-sotheby-s-4498838277": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 22
   },
   "https://www.reed.co.uk/jobs/group-accountant/57649516": {
    "id": "finance",

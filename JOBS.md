@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sat 5 Dec, 01:23** (UK time) · **1959 open roles** at 1181 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sat 5 Dec, 01:52** (UK time) · **1959 open roles** at 1181 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sat 5 Dec, 01:11** · hourly scan · checked 201 boards · **5 new roles**
+**Sat 5 Dec, 01:38** · hourly scan · checked 201 boards · **5 new roles**
 
 ### Finance (FP&A) CV: 4
 
@@ -73,7 +73,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Saturday 5 December
 
 <details>
-<summary><b>01:11</b> · hourly scan · <b>5 new</b> → Finance 4 · Credit 1</summary>
+<summary><b>01:38</b> · hourly scan · <b>5 new</b> → Finance 4 · Credit 1</summary>
 
 #### Finance (FP&A) CV: 4
 
@@ -4698,30 +4698,30 @@ Everything matched so far, newest first within each CV: [Finance (1253)](#financ
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Sat 5 Dec, 01:23 | Finance Analyst | Manpower UK |
-| Sat 5 Dec, 01:23 | Associate, Index Exotic Trader, Equity Derivatives Trading, Equity Derivatives - CITIC Securities International Company Limited | CITIC Securities International Company Limited |
-| Sat 5 Dec, 01:23 | Portfolio Analyst | Leverton Search |
-| Sat 5 Dec, 01:23 | Junior Trader, Equity Derivatives - CITIC Securities International Company Limited | CITIC Securities International Company Limited |
-| Sat 5 Dec, 01:23 | RFP Writer, Asset Management - Northern Trust | Northern Trust |
-| Sat 5 Dec, 01:23 | Business Services M&A (Analyst 3 to Associate 2) - global boutique investment bank - Goodman Masson | Goodman Masson |
-| Sat 5 Dec, 01:23 | Financial Accountant - Fixed term contract | Morgan McKinley |
-| Sat 5 Dec, 01:23 | Associate 3 to VP2 - Consumer (inc Consumer Health) & Retail investment banking - Goodman Masson | Goodman Masson |
-| Sat 5 Dec, 01:23 | Corporate Banking Associate - Power, Energy and Commodity Traders (UK Natural Resources) - Citi | Citi |
-| Sat 5 Dec, 01:23 | Finance Analyst | Harper May |
-| Sat 5 Dec, 01:23 | Newly Qual Accountant / IATI Qual | Hays |
-| Sat 5 Dec, 01:23 | Junior Accountant - 12 Month Contract | HireIQ |
-| Sat 5 Dec, 01:23 | Part Qualified Accountant (Finalist) | VANRATH |
-| Sat 5 Dec, 01:23 | Forensic Accountant | Hays |
-| Sat 5 Dec, 01:23 | Assistant Accountant | HireIQ |
-| Sat 5 Dec, 01:23 | Assistant Financial Controller | Copthorne Tara Hotel London Kensington |
-| Sat 5 Dec, 01:23 | Qualified Management Accountant - Top 50 Firm | Atomic Recruitment |
-| Sat 5 Dec, 01:23 | Management Accountant- Independent Firm | Atomic Recruitment |
-| Sat 5 Dec, 01:23 | Financial Accountant | Altum Consulting |
-| Sat 5 Dec, 01:23 | Reporting Accountant | Anderson Knight |
-| Sat 5 Dec, 01:23 | Financial Controller | Four Squared Recruitment Ltd |
-| Sat 5 Dec, 01:23 | Deputy Dealership Accountant | Stellantis &You |
-| Sat 5 Dec, 01:23 | Finance Associate | The Independent Football Regulator |
-| Sat 5 Dec, 01:13 | Financial Controller - Private Credit | Aria Partners |
+| Sat 5 Dec, 01:52 | Finance Analyst | Manpower UK |
+| Sat 5 Dec, 01:52 | Associate, Index Exotic Trader, Equity Derivatives Trading, Equity Derivatives - CITIC Securities International Company Limited | CITIC Securities International Company Limited |
+| Sat 5 Dec, 01:52 | Portfolio Analyst | Leverton Search |
+| Sat 5 Dec, 01:52 | Junior Trader, Equity Derivatives - CITIC Securities International Company Limited | CITIC Securities International Company Limited |
+| Sat 5 Dec, 01:52 | RFP Writer, Asset Management - Northern Trust | Northern Trust |
+| Sat 5 Dec, 01:52 | Business Services M&A (Analyst 3 to Associate 2) - global boutique investment bank - Goodman Masson | Goodman Masson |
+| Sat 5 Dec, 01:52 | Financial Accountant - Fixed term contract | Morgan McKinley |
+| Sat 5 Dec, 01:52 | Associate 3 to VP2 - Consumer (inc Consumer Health) & Retail investment banking - Goodman Masson | Goodman Masson |
+| Sat 5 Dec, 01:52 | Corporate Banking Associate - Power, Energy and Commodity Traders (UK Natural Resources) - Citi | Citi |
+| Sat 5 Dec, 01:52 | Finance Analyst | Harper May |
+| Sat 5 Dec, 01:52 | Newly Qual Accountant / IATI Qual | Hays |
+| Sat 5 Dec, 01:52 | Junior Accountant - 12 Month Contract | HireIQ |
+| Sat 5 Dec, 01:52 | Part Qualified Accountant (Finalist) | VANRATH |
+| Sat 5 Dec, 01:52 | Forensic Accountant | Hays |
+| Sat 5 Dec, 01:52 | Assistant Accountant | HireIQ |
+| Sat 5 Dec, 01:52 | Assistant Financial Controller | Copthorne Tara Hotel London Kensington |
+| Sat 5 Dec, 01:52 | Qualified Management Accountant - Top 50 Firm | Atomic Recruitment |
+| Sat 5 Dec, 01:52 | Management Accountant- Independent Firm | Atomic Recruitment |
+| Sat 5 Dec, 01:52 | Financial Accountant | Altum Consulting |
+| Sat 5 Dec, 01:52 | Reporting Accountant | Anderson Knight |
+| Sat 5 Dec, 01:52 | Financial Controller | Four Squared Recruitment Ltd |
+| Sat 5 Dec, 01:52 | Deputy Dealership Accountant | Stellantis &You |
+| Sat 5 Dec, 01:52 | Finance Associate | The Independent Football Regulator |
+| Sat 5 Dec, 01:41 | Financial Controller - Private Credit | Aria Partners |
 | Fri 4 Dec, 23:19 | Quantitative Investment Strategist | 7IM |
 | Fri 4 Dec, 21:26 | Management Accountant | Gleeson Recruitment Group |
 | Fri 4 Dec, 19:19 | Financial Accountant | Venture Recruitment Partners |
