@@ -3582,5 +3582,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-reporting-accountant-uk-france-at-side-4497593268 | Side | Financial Reporting Accountant - UK & France | London, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/commercial-accountant-at-acca-careers-4497749192 | ACCA Careers | Commercial Accountant | Sandiacre, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/assistant-accountant-at-acca-careers-4497754093 | ACCA Careers | Assistant Accountant | London, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/global-commercial-analyst-at-lush-4497707192 | LUSH | Global Commercial Analyst | Poole, England, United Kingdom | posted: 2026-12-05 | note: via LinkedIn
 
 ## Processed

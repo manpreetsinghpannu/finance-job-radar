@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sat 5 Dec, 12:24** (UK time) · **1961 open roles** at 1183 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sat 5 Dec, 13:26** (UK time) · **1962 open roles** at 1184 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,29 +10,19 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sat 5 Dec, 12:16** · hourly scan · checked 201 boards · **6 new roles**
+**Sat 5 Dec, 13:14** · hourly scan · checked 201 boards · **1 new role**
 
-### Finance (FP&A) CV: 5
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-04 | [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-acca-careers-4497737590) | ACCA Careers | London, England, United Kingdom | ❔ |
-| 2026-12-04 | [Financial Reporting Accountant - UK & France](https://www.linkedin.com/jobs/view/financial-reporting-accountant-uk-france-at-side-4497593268) | Side | London, England, United Kingdom | ✅ |
-| 2026-12-04 | [Assistant Accountant](https://www.linkedin.com/jobs/view/assistant-accountant-at-acca-careers-4497754093) | ACCA Careers | London, England, United Kingdom | ❔ |
-| 2026-12-04 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-acca-careers-4497731943) | ACCA Careers | London, England, United Kingdom | ❔ |
-| 2026-12-04 | [Commercial Accountant](https://www.linkedin.com/jobs/view/commercial-accountant-at-acca-careers-4497749192) | ACCA Careers | Sandiacre, England, United Kingdom | ❔ |
-
-### Other (fits no CV closely, may still be worth a look): 1
+### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-04 | [Quant - Macro Trend](https://www.linkedin.com/jobs/view/quant-macro-trend-at-man-group-4498559826) | Man Group | London, England, United Kingdom | ✅ |
+| 2026-12-05 | [Global Commercial Analyst](https://www.linkedin.com/jobs/view/global-commercial-analyst-at-lush-4497707192) | LUSH | Poole, England, United Kingdom | ✅ |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days at firms with a sponsor licence, ranked on title fit, junior level, how recent, London and sponsor licence. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (386 matching)
+**Finance (FP&A) CV** (387 matching)
 
 1. [Financial Analyst II (FP&A & Commercial Finance)](https://www.linkedin.com/jobs/view/financial-analyst-ii-fp-a-commercial-finance-at-zebra-technologies-4495402547) · Zebra Technologies · Bourne End, England, United Kingdom · posted 2026-12-02 · ✅
 2. [Commercial Finance Analyst](https://www.adzuna.co.uk/jobs/details/5989765110) · VP PLC · London, UK · posted 2026-12-04 · ✅
@@ -72,6 +62,17 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Saturday 5 December
+
+<details>
+<summary><b>13:14</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-05 | [Global Commercial Analyst](https://www.linkedin.com/jobs/view/global-commercial-analyst-at-lush-4497707192) | LUSH | Poole, England, United Kingdom | ✅ |
+
+</details>
 
 <details>
 <summary><b>12:16</b> · hourly scan · <b>6 new</b> → Finance 5 · Other 1</summary>
@@ -2757,9 +2758,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1254)](#finance-fpa-cv-1254) · [Credit (179)](#credit-cv-179) · [Equity (66)](#equity-cv-66) · [Investment (183)](#investment-ib--pe-cv-183) · [Consulting (27)](#consulting-cv-27) · [Real Estate (29)](#real-estate-cv-29) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (176)](#other-fits-no-cv-closely-may-still-be-worth-a-look-176)
+Everything matched so far, newest first within each CV: [Finance (1255)](#finance-fpa-cv-1255) · [Credit (179)](#credit-cv-179) · [Equity (66)](#equity-cv-66) · [Investment (183)](#investment-ib--pe-cv-183) · [Consulting (27)](#consulting-cv-27) · [Real Estate (29)](#real-estate-cv-29) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (176)](#other-fits-no-cv-closely-may-still-be-worth-a-look-176)
 
-### Finance (FP&A) CV: 1254
+### Finance (FP&A) CV: 1255
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2767,6 +2768,7 @@ Everything matched so far, newest first within each CV: [Finance (1254)](#financ
 | 2026-12-05 | [Financial Analyst - Global Liquidity Management](https://www.linkedin.com/jobs/view/financial-analyst-global-liquidity-management-at-bank-of-america-4482783154) | Bank of America | Chester, England, United Kingdom | ✅ |
 | 2026-12-05 | [Finance Analyst Airline Pricing](https://www.linkedin.com/jobs/view/finance-analyst-airline-pricing-at-tui-4497742357) | TUI | Luton, England, United Kingdom | ❔ |
 | — | [Financial Analyst](https://www.reed.co.uk/jobs/financial-analyst/57652895) | Surrey County Council | Woking, Surrey | ✅ |
+| 2026-12-05 | [Global Commercial Analyst](https://www.linkedin.com/jobs/view/global-commercial-analyst-at-lush-4497707192) | LUSH | Poole, England, United Kingdom | ✅ |
 | — | [Finance Analyst Uk I](https://www.s1jobs.com/job/finance-analyst-uk-i-127851620) | S1Jobs | Scotland | ❔ |
 | 2026-12-05 | [Treasury Operations Analyst - EMEA](https://www.linkedin.com/jobs/view/treasury-operations-analyst-emea-at-dlocal-4498884257) | dLocal | London, England, United Kingdom | ❔ |
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57653036) | Jacob Grey | Weybridge, Surrey | ❔ |

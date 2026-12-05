@@ -4372,6 +4372,11 @@
    "register_name": "LSL Property Services PLC",
    "match": "exact"
   },
+  "LUSH": {
+   "licensed": true,
+   "register_name": "Lush Ltd",
+   "match": "exact"
+  },
   "Lacoste": {
    "licensed": true,
    "register_name": "Lacoste UK Limited",
