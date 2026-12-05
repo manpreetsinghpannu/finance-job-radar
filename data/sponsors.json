@@ -3357,6 +3357,11 @@
    "register_name": "Harman Retail Limited",
    "match": "prefix"
   },
+  "HARTMANN GROUP": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "HAYS": {
    "licensed": true,
    "register_name": "Hays PLC",
@@ -5652,6 +5657,11 @@
    "register_name": "Norfolk and Norwich University Hospitals NHS Foundation Trust",
    "match": "exact"
   },
+  "North": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "North Air": {
    "licensed": false,
    "register_name": null,
@@ -7346,6 +7356,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Solutions Driven": {
+   "licensed": true,
+   "register_name": "Solutions Driven Ltd",
+   "match": "exact"
   },
   "Sonoco": {
    "licensed": true,

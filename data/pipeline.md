@@ -3590,5 +3590,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/ai-tech-consultant-private-equity-m-a-london-bcg-platinion-at-bcg-platinion-4473812071 | BCG Platinion | AI Tech Consultant - Private Equity / M&A - London | BCG Platinion | London, England, United Kingdom | posted: 2026-12-05 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/strategy-consultant-m-f-d-at-altman-solon-4471350417 | Altman Solon | Strategy Consultant (m/f/d) | London, England, United Kingdom | posted: 2026-12-05 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/2027-finance-graduate-programme-at-targetjobs-uk-4498905690 | targetjobs UK | 2027 Finance Graduate Programme | London Area, United Kingdom | posted: 2026-12-05 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-north-4498916463 | North | Finance Business Partner | Camberley, England, United Kingdom | posted: 2026-12-05 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-controller-at-hartmann-group-4497564078 | HARTMANN GROUP | Financial Controller | Heywood, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-controller-at-universal-music-group-4498805448 | Universal Music Group | Financial Controller | London, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-solutions-driven-4497725954 | Solutions Driven | Financial Accountant | High Wycombe, England, United Kingdom | posted: 2026-12-05 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/client-citi-institutional-credit-management-full-time-analyst-london-uk-2027-citi/57653215 | eFinancialCareers | Client - Citi Institutional Credit Management, Full Time Analyst, London, UK 2027 - Citi | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/markets-treasury-fixed-income-finance-quant-citi/57653219 | eFinancialCareers | Markets Treasury & Fixed Income Finance Quant - Citi | London | note: via Reed
 
 ## Processed
