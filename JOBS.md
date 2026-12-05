@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sat 5 Dec, 15:26** (UK time) · **1964 open roles** at 1184 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sat 5 Dec, 16:30** (UK time) · **1964 open roles** at 1185 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sat 5 Dec, 15:16** · hourly scan · checked 201 boards · **1 new role**
+**Sat 5 Dec, 16:18** · hourly scan · checked 201 boards · **1 new role**
 
 ### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-05 | [Cost Accountant](https://scotjobsnet.co.uk/job/cost-accountant/) | via ScotJobsNet | Rutland, Scotland | ❔ |
+| 2026-12-05 | [Bookkeeper/Trainee Accountant](https://www.linkedin.com/jobs/view/bookkeeper-trainee-accountant-4498918276) | Chris Syrimis & Co | London, England, United Kingdom | ❔ |
 
 ## Top picks for each CV
 
@@ -62,6 +62,19 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Saturday 5 December
+
+<details>
+<summary><b>16:18</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-05 | [Bookkeeper/Trainee Accountant](https://www.linkedin.com/jobs/view/bookkeeper-trainee-accountant-4498918276) | Chris Syrimis & Co | London, England, United Kingdom | ❔ |
+
+<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
+
+</details>
 
 <details>
 <summary><b>15:16</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -2713,31 +2726,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>16:17</b> · hourly scan · <b>3 new</b> → Finance 2 · Credit 1</summary>
-
-#### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-11-28 | [SGA and FP&A Expert](https://www.linkedin.com/jobs/view/sga-and-fp-a-expert-at-sony-europe-4488171943) | Sony Europe | Weybridge, England, United Kingdom | ✅ |
-| 2026-11-28 | [Associate Accountant – Healthcare – Edinburgh, UK](https://www.linkedin.com/jobs/view/associate-accountant-%E2%80%93-healthcare-%E2%80%93-edinburgh-uk-at-dexcom-4488183506) | Dexcom | Edinburgh, Scotland, United Kingdom | ❔ |
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-11-28 | [Operational Risk Associate](https://www.linkedin.com/jobs/view/operational-risk-associate-at-barclay-simpson-4494264093) | Barclay Simpson | London Area, United Kingdom | ✅ |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1257)](#finance-fpa-cv-1257) · [Credit (179)](#credit-cv-179) · [Equity (66)](#equity-cv-66) · [Investment (183)](#investment-ib--pe-cv-183) · [Consulting (27)](#consulting-cv-27) · [Real Estate (29)](#real-estate-cv-29) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (176)](#other-fits-no-cv-closely-may-still-be-worth-a-look-176)
+Everything matched so far, newest first within each CV: [Finance (1258)](#finance-fpa-cv-1258) · [Credit (178)](#credit-cv-178) · [Equity (66)](#equity-cv-66) · [Investment (183)](#investment-ib--pe-cv-183) · [Consulting (27)](#consulting-cv-27) · [Real Estate (29)](#real-estate-cv-29) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (176)](#other-fits-no-cv-closely-may-still-be-worth-a-look-176)
 
-### Finance (FP&A) CV: 1257
+### Finance (FP&A) CV: 1258
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2749,6 +2742,7 @@ Everything matched so far, newest first within each CV: [Finance (1257)](#financ
 | 2026-12-05 | [Global Commercial Analyst](https://www.linkedin.com/jobs/view/global-commercial-analyst-at-lush-4497707192) | LUSH | Poole, England, United Kingdom | ✅ |
 | — | [Finance Analyst Uk I](https://www.s1jobs.com/job/finance-analyst-uk-i-127851620) | S1Jobs | Scotland | ❔ |
 | 2026-12-05 | [Treasury Operations Analyst - EMEA](https://www.linkedin.com/jobs/view/treasury-operations-analyst-emea-at-dlocal-4498884257) | dLocal | London, England, United Kingdom | ❔ |
+| 2026-12-05 | [Bookkeeper/Trainee Accountant](https://www.linkedin.com/jobs/view/bookkeeper-trainee-accountant-4498918276) | Chris Syrimis & Co | London, England, United Kingdom | ❔ |
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57653036) | Jacob Grey | Weybridge, Surrey | ❔ |
 | 2026-12-05 | [Cost Accountant](https://scotjobsnet.co.uk/job/cost-accountant/) | via ScotJobsNet | Rutland, Scotland | ❔ |
 | 2026-12-04 | [Commercial Finance Analyst](https://www.adzuna.co.uk/jobs/details/5989765110) | VP PLC | London, UK | ✅ |
@@ -3999,7 +3993,7 @@ Everything matched so far, newest first within each CV: [Finance (1257)](#financ
 | 2026-10-20 | [Financial Planning & Analytics (FP&A) Analyst](https://capitalone.wd12.myworkdayjobs.com/capital_one/job/Nottingham--Eng/Financial-Planning---Analytics--FP-A--Analyst_R1004022) | Capital One UK | Nottingham, Eng | ✅ |
 | 2026-10-15 | [Management Accountant](https://jobs.lever.co/octoenergy/bb539cb7-8925-4292-b0c9-6da250488429) | Octopus Energy | Sheffield (GB) | ✅ |
 
-### Credit CV: 179
+### Credit CV: 178
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -4108,7 +4102,6 @@ Everything matched so far, newest first within each CV: [Finance (1257)](#financ
 | 2026-11-20 | [Risk Associate](https://santander.wd3.myworkdayjobs.com/santandercareers/job/London/Risk-Associate_Req1635232) | Santander | London | ✅ |
 | 2026-11-20 | [Commercial Debt SRM](https://www.linkedin.com/jobs/view/commercial-debt-srm-at-ecotricity-4492580819) | Ecotricity | Stroud, England, United Kingdom | ✅ |
 | 2026-11-20 | [Credit Underwriter](https://www.linkedin.com/jobs/view/credit-underwriter-at-portman-finance-group-4492806026) | Portman Finance Group | Northampton, England, United Kingdom | ❔ |
-| 2026-11-19 | [Graduate Credit Risk Analyst](https://www.linkedin.com/jobs/view/graduate-credit-risk-analyst-at-targetjobs-uk-4492156691) | targetjobs UK | Crewe, England, United Kingdom | ❔ |
 | 2026-11-19 | [Credit Research Analyst](https://www.linkedin.com/jobs/view/credit-research-analyst-at-efg-private-banking-4492747249) | EFG Private Banking | London, England, United Kingdom | ❔ |
 | 2026-11-19 | [Investment Executive, Financial Services, Debt](https://www.linkedin.com/jobs/view/investment-executive-financial-services-debt-at-british-international-investment-4491393462) | British International Investment | London Area, United Kingdom | ✅ |
 | 2026-11-19 | [Systematic Credit Trader](https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/Systematic-Credit-Trader_26998633) | Citi | London United Kingdom | ✅ |
@@ -4744,10 +4737,11 @@ Everything matched so far, newest first within each CV: [Finance (1257)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>450 roles taken off the list because the firm closed the posting</summary>
+<summary>451 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sat 5 Dec, 16:21 | Graduate Credit Risk Analyst | targetjobs UK |
 | Sat 5 Dec, 15:19 | FP&A Analyst | TCR |
 | Sat 5 Dec, 12:19 | Management Accountant | MECC ALTE (UK) LIMITED |
 | Sat 5 Dec, 11:55 | Management Consultant – Finance Transformation | via ScotJobsNet |

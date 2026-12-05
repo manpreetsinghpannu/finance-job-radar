@@ -947,6 +947,11 @@
    "register_name": "Banco Bilbao Vizcaya Argentaria S.A.",
    "match": "alias"
   },
+  "BCG Platinion": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "BDO UK": {
    "licensed": true,
    "register_name": "BDO LLP",
@@ -1896,6 +1901,11 @@
    "licensed": true,
    "register_name": "Chip Financial Ltd",
    "match": "alias"
+  },
+  "Chris Syrimis & Co": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Chubb": {
    "licensed": true,

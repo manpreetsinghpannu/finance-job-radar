@@ -3586,5 +3586,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-icaew-4498546728 | ICAEW | Finance Business Partner | Milton Keynes, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/finance-analyst/57652898 | Surrey County Council | Finance Analyst | Reigate, Surrey | note: via Reed
 - [ ] https://scotjobsnet.co.uk/job/cost-accountant/ | via ScotJobsNet | Cost Accountant | Rutland, Scotland | posted: 2026-12-05 | note: via ScotJobsNet
+- [ ] https://www.linkedin.com/jobs/view/bookkeeper-trainee-accountant-4498918276 | Chris Syrimis & Co | Bookkeeper/Trainee Accountant | London, England, United Kingdom | posted: 2026-12-05 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/ai-tech-consultant-private-equity-m-a-london-bcg-platinion-at-bcg-platinion-4473812071 | BCG Platinion | AI Tech Consultant - Private Equity / M&A - London | BCG Platinion | London, England, United Kingdom | posted: 2026-12-05 | note: via LinkedIn
 
 ## Processed

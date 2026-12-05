@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T15:26:20.113Z",
+ "generated_at": "2026-12-05T16:30:04.649Z",
  "order": [
   "finance",
   "credit",
@@ -3073,11 +3073,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/graduate-credit-risk-analyst-at-targetjobs-uk-4492156691": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 18
   },
   "https://www.linkedin.com/jobs/view/investment-associate-at-aries-global-4486385283": {
    "id": "investment",
@@ -10068,6 +10063,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/bookkeeper-trainee-accountant-4498918276": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 13
   }
  }
 }
