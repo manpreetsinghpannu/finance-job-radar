@@ -3571,8 +3571,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/treasury-operations-analyst-emea-at-dlocal-4498884257 | dLocal | Treasury Operations Analyst - EMEA | London, England, United Kingdom | posted: 2026-12-05 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-hult-international-business-school-4481660523 | Hult International Business School | Financial Analyst | London, England, United Kingdom | posted: 2026-12-05 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-global-liquidity-management-at-bank-of-america-4482783154 | Bank of America | Financial Analyst - Global Liquidity Management | Chester, England, United Kingdom | posted: 2026-12-05 | note: via LinkedIn
-- [ ] https://www.linkedin.com/jobs/view/financial-reporting-accountant-uk-france-at-side-4497593268 | Side | Financial Reporting Accountant - UK & France | London, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
-- [ ] https://www.linkedin.com/jobs/view/global-commercial-analyst-at-lush-4497707192 | LUSH | Global Commercial Analyst | Poole, England, United Kingdom | posted: 2026-12-05 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-airline-pricing-at-tui-4497742357 | TUI | Finance Analyst Airline Pricing | Luton, England, United Kingdom | posted: 2026-12-05 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/intercompany-accountant-at-matchtech-4496131290 | Matchtech | Intercompany Accountant | Keynsham, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/property-valuation-consultant-at-fm-4465098898 | FM | Property Valuation Consultant | London, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/corporate-actions-analyst-investment-operations-wealth-management-at-jj-search-limited-4497535146 | JJ SEARCH LIMITED | Corporate Actions Analyst , Investment Operations , Wealth Management | Blackpool, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/management-accountant/57653036 | Jacob Grey | Management Accountant | Weybridge, Surrey | note: via Reed
 

@@ -2737,6 +2737,11 @@
    "register_name": null,
    "match": "none"
   },
+  "FM": {
+   "licensed": true,
+   "register_name": "FM London LTD",
+   "match": "exact"
+  },
   "FNZ": {
    "licensed": true,
    "register_name": "FNZ (UK) Limited",
