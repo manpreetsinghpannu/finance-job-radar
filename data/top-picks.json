@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T22:28:03.273Z",
+ "generated_at": "2026-12-05T23:28:15.531Z",
  "order": [
   "finance",
   "credit",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 73,
+   "matching": 74,
    "picks": [
     {
      "title": "Wholesale Credit Risk - London - 2027 ReEntry Program",
@@ -10069,6 +10069,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 11
+  },
+  "https://centrica.wd3.myworkdayjobs.com/centrica/job/Dublin/Associate-Credit---Collections-Analyst--maternity-cover-_R0091093": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 15
   }
  }
 }

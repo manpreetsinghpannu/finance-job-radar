@@ -3597,4 +3597,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-planning-specialist-at-coutts-4498826193 | Coutts | Financial Planning Specialist | Brighton, England, United Kingdom | posted: 2026-12-04 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-bmw-group-4498853624 | BMW Group | Financial Accountant | Oxford, England, United Kingdom | posted: 2026-12-05 | note: via LinkedIn
 
+- [ ] https://centrica.wd3.myworkdayjobs.com/centrica/job/Dublin/Associate-Credit---Collections-Analyst--maternity-cover-_R0091093 | Centrica | Associate Credit & Collections Analyst (maternity cover) | Dublin · IE - Dublin - Warrington Plc | posted: 2026-12-03
+
 ## Processed
