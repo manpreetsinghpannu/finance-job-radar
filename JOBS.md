@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sat 5 Dec, 18:55** (UK time) · **1970 open roles** at 1188 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sat 5 Dec, 19:28** (UK time) · **1971 open roles** at 1189 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,21 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sat 5 Dec, 18:43** · hourly scan · checked 201 boards · **4 new roles**
+**Sat 5 Dec, 19:17** · hourly scan · checked 201 boards · **1 new role**
 
-### Finance (FP&A) CV: 3
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-05 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-north-4498916463) | North | Camberley, England, United Kingdom | ❔ |
-| 2026-12-05 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-solutions-driven-4497725954) | Solutions Driven | High Wycombe, England, United Kingdom | ✅ |
-| — | [Markets Treasury & Fixed Income Finance Quant - Citi](https://www.reed.co.uk/jobs/markets-treasury-fixed-income-finance-quant-citi/57653219) | eFinancialCareers | London | ✅ |
-
-### Credit CV: 1
+### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| — | [Client - Citi Institutional Credit Management, Full Time Analyst, London, UK 2027 - Citi](https://www.reed.co.uk/jobs/client-citi-institutional-credit-management-full-time-analyst-london-uk-2027-citi/57653215) | eFinancialCareers | London | ✅ |
+| 2026-12-04 | [Financial Planning Specialist](https://www.linkedin.com/jobs/view/financial-planning-specialist-at-coutts-4498826193) | Coutts | Brighton, England, United Kingdom | ❔ |
 
 ## Top picks for each CV
 
@@ -70,6 +62,17 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Saturday 5 December
+
+<details>
+<summary><b>19:17</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-04 | [Financial Planning Specialist](https://www.linkedin.com/jobs/view/financial-planning-specialist-at-coutts-4498826193) | Coutts | Brighton, England, United Kingdom | ❔ |
+
+</details>
 
 <details>
 <summary><b>18:43</b> · hourly scan · <b>4 new</b> → Finance 3 · Credit 1</summary>
@@ -2759,9 +2762,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1261)](#finance-fpa-cv-1261) · [Credit (179)](#credit-cv-179) · [Equity (66)](#equity-cv-66) · [Investment (183)](#investment-ib--pe-cv-183) · [Consulting (28)](#consulting-cv-28) · [Real Estate (29)](#real-estate-cv-29) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (177)](#other-fits-no-cv-closely-may-still-be-worth-a-look-177)
+Everything matched so far, newest first within each CV: [Finance (1262)](#finance-fpa-cv-1262) · [Credit (179)](#credit-cv-179) · [Equity (66)](#equity-cv-66) · [Investment (183)](#investment-ib--pe-cv-183) · [Consulting (28)](#consulting-cv-28) · [Real Estate (29)](#real-estate-cv-29) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (177)](#other-fits-no-cv-closely-may-still-be-worth-a-look-177)
 
-### Finance (FP&A) CV: 1261
+### Finance (FP&A) CV: 1262
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2841,7 +2844,6 @@ Everything matched so far, newest first within each CV: [Finance (1261)](#financ
 | 2026-12-04 | [Markets Treasury & Fixed Income Finance Quant](https://www.linkedin.com/jobs/view/markets-treasury-fixed-income-finance-quant-at-citi-4497554242) | Citi | London, England, United Kingdom | ✅ |
 | 2026-12-04 | [Financial Controller](https://umusic.wd5.myworkdayjobs.com/umguk/job/Kings-Cross-London/Financial-Controller_UMG-28169) | Universal Music UK | Kings Cross, London | ✅ |
 | 2026-12-04 | [Treasury Analyst – Reporting & Accounting](https://www.linkedin.com/jobs/view/treasury-analyst-%E2%80%93-reporting-accounting-at-novuna-4497576458) | Novuna | Staines-Upon-Thames, England, United Kingdom | ❔ |
-| 2026-12-04 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-universal-music-group-4498805448) | Universal Music Group | London, England, United Kingdom | ✅ |
 | 2026-12-04 | [Financial Planning Specialist](https://rbs.wd3.myworkdayjobs.com/rbs/job/Brighton-3-Neptune-Square/Financial-Planning-Specialist_R-00288988-2) | NatWest Group | Brighton, 3 Neptune Square | ✅ |
 | 2026-12-04 | [Commercial Accountant](https://www.linkedin.com/jobs/view/commercial-accountant-at-michael-page-4498550324) | Michael Page | Derbyshire, England, United Kingdom | ✅ |
 | 2026-12-04 | [Capital Accountant](https://www.linkedin.com/jobs/view/capital-accountant-at-stonewater-4496120425) | Stonewater | England, United Kingdom | ✅ |
@@ -2862,7 +2864,7 @@ Everything matched so far, newest first within each CV: [Finance (1261)](#financ
 | 2026-12-04 | [Commercial Accountant](https://www.adzuna.co.uk/jobs/details/5989822966) | Ornua Co-operative Limited | UK | ❔ |
 | 2026-12-04 | [Intercompany Accountant](https://www.linkedin.com/jobs/view/intercompany-accountant-at-matchtech-4496131290) | Matchtech | Keynsham, England, United Kingdom | ❔ |
 | 2026-12-04 | [Commercial Accountant](https://www.linkedin.com/jobs/view/commercial-accountant-at-acca-careers-4497749192) | ACCA Careers | Sandiacre, England, United Kingdom | ❔ |
-| 2026-12-04 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-hartmann-group-4497564078) | HARTMANN GROUP | Heywood, England, United Kingdom | ❔ |
+| 2026-12-04 | [Financial Planning Specialist](https://www.linkedin.com/jobs/view/financial-planning-specialist-at-coutts-4498826193) | Coutts | Brighton, England, United Kingdom | ❔ |
 | — | [Financial Controller](https://www.reed.co.uk/jobs/financial-controller/57650936) | Michael Page Finance | London | ❔ |
 | — | [Statutory Accountant Part Qualified](https://www.s1jobs.com/job/statutory-accountant-part-qualified-127836115) | S1Jobs | Scotland | ❔ |
 | 2026-12-03 | [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-orso-search-4498260461) | Orso Search | Greater London, England, United Kingdom | ❔ |

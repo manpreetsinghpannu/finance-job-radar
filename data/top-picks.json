@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T18:55:42.752Z",
+ "generated_at": "2026-12-05T19:28:36.970Z",
  "order": [
   "finance",
   "credit",
@@ -10095,6 +10095,11 @@
    "score": 12
   },
   "https://www.reed.co.uk/jobs/markets-treasury-fixed-income-finance-quant-citi/57653219": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/financial-planning-specialist-at-coutts-4498826193": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8

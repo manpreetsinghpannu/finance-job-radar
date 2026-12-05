@@ -2212,6 +2212,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Coutts": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Coventry City Council": {
    "licensed": true,
    "register_name": "Coventry City Council",
@@ -3356,11 +3361,6 @@
    "licensed": true,
    "register_name": "Harman Retail Limited",
    "match": "prefix"
-  },
-  "HARTMANN GROUP": {
-   "licensed": false,
-   "register_name": null,
-   "match": "none"
   },
   "HAYS": {
    "licensed": true,
