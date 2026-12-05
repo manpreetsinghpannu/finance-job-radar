@@ -457,6 +457,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Altman Solon": {
+   "licensed": true,
+   "register_name": "Altman Solon LLP",
+   "match": "exact"
+  },
   "Altrad UK, Ireland & Nordics": {
    "licensed": false,
    "register_name": null,

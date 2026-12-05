@@ -3588,5 +3588,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://scotjobsnet.co.uk/job/cost-accountant/ | via ScotJobsNet | Cost Accountant | Rutland, Scotland | posted: 2026-12-05 | note: via ScotJobsNet
 - [ ] https://www.linkedin.com/jobs/view/bookkeeper-trainee-accountant-4498918276 | Chris Syrimis & Co | Bookkeeper/Trainee Accountant | London, England, United Kingdom | posted: 2026-12-05 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/ai-tech-consultant-private-equity-m-a-london-bcg-platinion-at-bcg-platinion-4473812071 | BCG Platinion | AI Tech Consultant - Private Equity / M&A - London | BCG Platinion | London, England, United Kingdom | posted: 2026-12-05 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/strategy-consultant-m-f-d-at-altman-solon-4471350417 | Altman Solon | Strategy Consultant (m/f/d) | London, England, United Kingdom | posted: 2026-12-05 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/2027-finance-graduate-programme-at-targetjobs-uk-4498905690 | targetjobs UK | 2027 Finance Graduate Programme | London Area, United Kingdom | posted: 2026-12-05 | note: via LinkedIn
 
 ## Processed

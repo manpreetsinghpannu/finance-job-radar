@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T16:30:04.649Z",
+ "generated_at": "2026-12-05T17:30:28.919Z",
  "order": [
   "finance",
   "credit",
@@ -155,7 +155,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 30,
+   "matching": 31,
    "picks": [
     {
      "title": "Strategy Analyst Graduate",
@@ -10068,6 +10068,16 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 13
+  },
+  "https://www.linkedin.com/jobs/view/strategy-consultant-m-f-d-at-altman-solon-4471350417": {
+   "id": "consulting",
+   "cv": "Consulting CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/2027-finance-graduate-programme-at-targetjobs-uk-4498905690": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }
