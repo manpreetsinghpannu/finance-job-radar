@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T07:56:42.035Z",
+ "generated_at": "2026-12-06T08:29:34.551Z",
  "order": [
   "finance",
   "credit",
@@ -10089,6 +10089,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
+  },
+  "https://citi.wd5.myworkdayjobs.com/2/job/Paris--France/Prime-Finance-Trader_261014557": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }

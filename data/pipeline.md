@@ -3632,4 +3632,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/systems-accountant-127857745 | S1Jobs | Systems Accountant | Scotland | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/marine-commercial-analyst-127857488 | S1Jobs | Marine Commercial Analyst | Scotland | note: via S1Jobs
 
+- [ ] https://citi.wd5.myworkdayjobs.com/2/job/Paris--France/Prime-Finance-Trader_261014557 | Citi | Prime Finance Trader | Paris France · London United Kingdom | posted: 2026-12-04
+
 ## Processed
