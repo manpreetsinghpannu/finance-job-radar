@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sun 6 Dec, 08:29** (UK time) · **1969 open roles** at 1187 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sun 6 Dec, 09:29** (UK time) · **1968 open roles** at 1187 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sun 6 Dec, 08:15** · hourly scan · checked 201 boards · **1 new role**
+**Sun 6 Dec, 09:16** · hourly scan · checked 201 boards · **0 new roles**
 
-### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-04 | [Prime Finance Trader](https://citi.wd5.myworkdayjobs.com/2/job/Paris--France/Prime-Finance-Trader_261014557) | Citi | Paris France · London United Kingdom | ✅ |
+Nothing new this time. The last scan that found something was **Sun 6 Dec, 08:15** (1: Other 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Sunday 6 December
+
+<sub>Nothing new at: 09:16</sub>
 
 <details>
 <summary><b>08:15</b> · hourly scan · <b>1 new</b> → Other 1</summary>
@@ -2726,22 +2724,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 10:15</sub>
 
-<details>
-<summary><b>09:25</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-11-29 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-goodman-masson-4495611210) | Goodman Masson | Greater London, England, United Kingdom | ✅ |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1258)](#finance-fpa-cv-1258) · [Credit (183)](#credit-cv-183) · [Equity (65)](#equity-cv-65) · [Investment (184)](#investment-ib--pe-cv-184) · [Consulting (26)](#consulting-cv-26) · [Real Estate (29)](#real-estate-cv-29) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (177)](#other-fits-no-cv-closely-may-still-be-worth-a-look-177)
+Everything matched so far, newest first within each CV: [Finance (1257)](#finance-fpa-cv-1257) · [Credit (183)](#credit-cv-183) · [Equity (65)](#equity-cv-65) · [Investment (184)](#investment-ib--pe-cv-184) · [Consulting (26)](#consulting-cv-26) · [Real Estate (29)](#real-estate-cv-29) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (177)](#other-fits-no-cv-closely-may-still-be-worth-a-look-177)
 
-### Finance (FP&A) CV: 1258
+### Finance (FP&A) CV: 1257
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3640,7 +3627,6 @@ Everything matched so far, newest first within each CV: [Finance (1258)](#financ
 | — | [Commercial Finance Analyst](https://www.reed.co.uk/jobs/commercial-finance-analyst/57591276) | Robert Walters | London | ✅ |
 | 2026-11-19 | [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-goodman-masson-4492138390) | Goodman Masson | London Area, United Kingdom | ✅ |
 | — | [Commercial Finance Analyst](https://www.reed.co.uk/jobs/commercial-finance-analyst/57591514) | CMC Consulting Limited | London | ❔ |
-| 2026-11-19 | [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-futures-4492153927) | Futures | Manchester Area, United Kingdom | ❔ |
 | — | [Commercial Finance Analyst](https://www.reed.co.uk/jobs/commercial-finance-analyst/57593086) | Accountable Recruitment | Liverpool, Merseyside | ❔ |
 | 2026-11-19 | [Commercial Finance Business Partner](https://www.reed.co.uk/jobs/commercial-finance-business-partner/57590053) | Marks Sattin | Bradford, West Yorkshire | ❔ |
 | 2026-11-19 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-boots-uk-4492411933) | Boots UK | Nottingham, England, United Kingdom | ✅ |
@@ -4757,6 +4743,7 @@ Everything matched so far, newest first within each CV: [Finance (1258)](#financ
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sun 6 Dec, 09:20 | Commercial Finance Analyst | Futures |
 | Sun 6 Dec, 07:54 | Management Accountant | The American School in London |
 | Sun 6 Dec, 07:53 | Management Accountant (Fixed Term Contract) | Lightfoot |
 | Sun 6 Dec, 07:47 | Investment Associate - Sustainable Agriculture | Resilience Global Capital Partners Ltd. |
@@ -5228,6 +5215,5 @@ Everything matched so far, newest first within each CV: [Finance (1258)](#financ
 | Sun 29 Nov, 13:15 | 0215 Trading Assistant - Shift | Sainsbury's |
 | Sun 29 Nov, 11:16 | Risk Analyst | Hiscox |
 | Sun 29 Nov, 09:36 | Associate Accountant Healthcare | S1Jobs |
-| Sun 29 Nov, 09:25 | UK Corporate Banking Graduate Programme 2027 Leeds | Barclays |
 
 </details>
