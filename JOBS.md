@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sun 6 Dec, 23:29** (UK time) · **1981 open roles** at 1194 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sun 6 Dec, 23:58** (UK time) · **1981 open roles** at 1195 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,9 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sun 6 Dec, 23:15** · hourly scan · checked 201 boards · **0 new roles**
+**Sun 6 Dec, 23:43** · hourly scan · checked 201 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Sun 6 Dec, 22:16** (1: Finance 1); open it in the scan log below.
+### Credit CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-06 | [Associate, Credit](https://www.linkedin.com/jobs/view/associate-credit-at-healy-hunt-4496407908) | Healy Hunt | London Area, United Kingdom | ❔ |
 
 ## Top picks for each CV
 
@@ -60,6 +64,17 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Sunday 6 December
 
 <sub>Nothing new at: 23:15</sub>
+
+<details>
+<summary><b>23:43</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
+
+#### Credit CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-06 | [Associate, Credit](https://www.linkedin.com/jobs/view/associate-credit-at-healy-hunt-4496407908) | Healy Hunt | London Area, United Kingdom | ❔ |
+
+</details>
 
 <details>
 <summary><b>22:16</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -2763,9 +2778,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1266)](#finance-fpa-cv-1266) · [Credit (186)](#credit-cv-186) · [Equity (63)](#equity-cv-63) · [Investment (185)](#investment-ib--pe-cv-185) · [Consulting (26)](#consulting-cv-26) · [Real Estate (29)](#real-estate-cv-29) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (179)](#other-fits-no-cv-closely-may-still-be-worth-a-look-179)
+Everything matched so far, newest first within each CV: [Finance (1265)](#finance-fpa-cv-1265) · [Credit (187)](#credit-cv-187) · [Equity (63)](#equity-cv-63) · [Investment (185)](#investment-ib--pe-cv-185) · [Consulting (26)](#consulting-cv-26) · [Real Estate (29)](#real-estate-cv-29) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (179)](#other-fits-no-cv-closely-may-still-be-worth-a-look-179)
 
-### Finance (FP&A) CV: 1266
+### Finance (FP&A) CV: 1265
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3956,7 +3971,6 @@ Everything matched so far, newest first within each CV: [Finance (1266)](#financ
 | 2026-11-09 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-gresham-hunt-4487161041) | Gresham Hunt | Greater London, England, United Kingdom | ❔ |
 | 2026-11-09 | [Accountant](https://www.myjobscotland.gov.uk/apply?jobId=PXOFK026203F3VBQB798M8MZY-660620) | Scottish public sector | Scotland | ❔ |
 | 2026-11-08 | [Finance Analyst - Private Equity](https://www.linkedin.com/jobs/view/finance-analyst-private-equity-at-goodman-masson-4487640427) | Goodman Masson | London Area, United Kingdom | ✅ |
-| — | [FP&A Analyst](https://www.reed.co.uk/jobs/fp-a-analyst/57542536) | Cedar | London | ✅ |
 | — | [Commercial Management Accountant](https://www.reed.co.uk/jobs/commercial-management-accountant/57534250) | Robert Half | Glasgow, Lanarkshire | ✅ |
 | 2026-11-08 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-brown-brown-4427951209) | Brown & Brown | Basildon, England, United Kingdom | ✅ |
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57534282) | Fletcher George Recruitment Ltd | Leatherhead, Surrey | ❔ |
@@ -4036,7 +4050,7 @@ Everything matched so far, newest first within each CV: [Finance (1266)](#financ
 | 2026-10-20 | [Financial Planning & Analytics (FP&A) Analyst](https://capitalone.wd12.myworkdayjobs.com/capital_one/job/Nottingham--Eng/Financial-Planning---Analytics--FP-A--Analyst_R1004022) | Capital One UK | Nottingham, Eng | ✅ |
 | 2026-10-15 | [Management Accountant](https://jobs.lever.co/octoenergy/bb539cb7-8925-4292-b0c9-6da250488429) | Octopus Energy | Sheffield (GB) | ✅ |
 
-### Credit CV: 186
+### Credit CV: 187
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -4044,6 +4058,7 @@ Everything matched so far, newest first within each CV: [Finance (1266)](#financ
 | 2026-12-06 | [Operations Associate - Private Credit](https://www.linkedin.com/jobs/view/operations-associate-private-credit-at-hayfin-capital-management-llp-4498987018) | Hayfin Capital Management LLP | London, England, United Kingdom | ✅ |
 | 2026-12-06 | [Client - Citi Institutional Credit Management, Full Time Analyst, London, UK 2027](https://www.adzuna.co.uk/jobs/details/5991922577) | Citigroup | London, UK | ❔ |
 | 2026-12-06 | [Opportunistic Credit Investment Analyst to Associate](https://www.linkedin.com/jobs/view/opportunistic-credit-investment-analyst-to-associate-at-metis-search-4492602337) | Metis Search | London Area, United Kingdom | ❔ |
+| 2026-12-06 | [Associate, Credit](https://www.linkedin.com/jobs/view/associate-credit-at-healy-hunt-4496407908) | Healy Hunt | London Area, United Kingdom | ❔ |
 | 2026-12-05 | [Credit Analyst](https://www.adzuna.co.uk/jobs/details/5991246154) | First Western | UK | ❔ |
 | 2026-12-05 | [Client - Citi Institutional Credit Management, Full Time Analyst, London, UK 2027 - Citi](https://www.adzuna.co.uk/jobs/details/5991294999) | Citi | London, UK | ✅ |
 | 2026-12-05 | [Financial Risk Analyst](https://www.adzuna.co.uk/jobs/details/5991359832) | Lloyds Bank plc | UK | ✅ |
@@ -4789,13 +4804,14 @@ Everything matched so far, newest first within each CV: [Finance (1266)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>477 roles taken off the list because the firm closed the posting</summary>
+<summary>478 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Sun 6 Dec, 23:17 | L/S Investment Analyst | Alexander Chapman |
-| Sun 6 Dec, 23:16 | Graduate Finance Programme - Data, Digital & AI | targetjobs UK |
-| Sun 6 Dec, 23:15 | Graduate - Relationship Banking | HSBC Innovation Banking |
+| Sun 6 Dec, 23:55 | FP&A Analyst | Cedar |
+| Sun 6 Dec, 23:46 | L/S Investment Analyst | Alexander Chapman |
+| Sun 6 Dec, 23:44 | Graduate Finance Programme - Data, Digital & AI | targetjobs UK |
+| Sun 6 Dec, 23:44 | Graduate - Relationship Banking | HSBC Innovation Banking |
 | Sun 6 Dec, 21:18 | Finance Analyst | STEP Fusion |
 | Sun 6 Dec, 15:21 | Research Analyst (ACA/ACCA Qualified or Metals & Mining experience required) | CHEManager International |
 | Sun 6 Dec, 15:19 | Group Accountant | Bath & North East Somerset Council |

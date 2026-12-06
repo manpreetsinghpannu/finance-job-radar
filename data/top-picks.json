@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T23:29:41.201Z",
+ "generated_at": "2026-12-06T23:58:04.173Z",
  "order": [
   "finance",
   "credit",
@@ -989,11 +989,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 22
-  },
-  "https://www.reed.co.uk/jobs/fp-a-analyst/57542536": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 18
   },
   "https://www.linkedin.com/jobs/view/buy-side-investment-analyst-at-oak-life-science-ltd-4488788086": {
    "id": "equity",
@@ -10154,6 +10149,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/associate-credit-at-healy-hunt-4496407908": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 10
   }
  }
 }
