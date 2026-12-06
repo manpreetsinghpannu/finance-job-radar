@@ -3598,5 +3598,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-bmw-group-4498853624 | BMW Group | Financial Accountant | Oxford, England, United Kingdom | posted: 2026-12-05 | note: via LinkedIn
 
 - [ ] https://centrica.wd3.myworkdayjobs.com/centrica/job/Dublin/Associate-Credit---Collections-Analyst--maternity-cover-_R0091093 | Centrica | Associate Credit & Collections Analyst (maternity cover) | Dublin · IE - Dublin - Warrington Plc | posted: 2026-12-03
+- [ ] https://www.reed.co.uk/jobs/efront-expert-private-markets-funds-contract-marks-sattin-fs/57646889 | eFinancialCareers | eFront Expert- Private Markets Funds Contract - Marks Sattin FS | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/temporary-management-accountant/57645582 | Recruitment Solutions (North West) Ltd | Temporary Management Accountant | Manchester, Lancashire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/interim-management-accountant/57647428 | Marks Sattin | Interim Management Accountant | Chester, Cheshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/part-time-assistant-practice-accountant/57647143 | Journey recruitment | Part Time Assistant Practice Accountant | Wokingham, Berkshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/part-time-company-accountant/57647079 | Platinum Recruitment Group | Part-Time Company Accountant | Manchester, Lancashire | note: via Reed
 
 ## Processed

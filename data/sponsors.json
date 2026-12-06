@@ -6637,6 +6637,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Recruitment Solutions (North West) Ltd": {
+   "licensed": true,
+   "register_name": "INTERNATIONAL RECRUITMENT SOLUTIONS LIMITED",
+   "match": "exact"
+  },
   "Redress Scotland": {
    "licensed": false,
    "register_name": null,
