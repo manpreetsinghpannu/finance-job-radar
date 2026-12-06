@@ -3608,5 +3608,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/part-time-assistant-practice-accountant/57647143 | Journey recruitment | Part Time Assistant Practice Accountant | Wokingham, Berkshire | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/part-time-company-accountant/57647079 | Platinum Recruitment Group | Part-Time Company Accountant | Manchester, Lancashire | note: via Reed
 - [ ] https://www.linkedin.com/jobs/view/market-risk-quantitative-analyst-at-bonhill-partners-4498897682 | Bonhill Partners | Market Risk Quantitative Analyst | London Area, United Kingdom | posted: 2026-12-05 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/junior-accountant-at-jas-lettings-management-ltd-4498934777 | JAS LETTINGS & MANAGEMENT LTD | Junior Accountant | Leicester, England, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
+- [ ] https://www.s1jobs.com/job/quantity-surveyor-127855836 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
 
 ## Processed

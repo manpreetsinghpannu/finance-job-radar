@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T03:28:47.674Z",
+ "generated_at": "2026-12-06T04:30:03.616Z",
  "order": [
   "finance",
   "credit",
@@ -8800,11 +8800,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 14
   },
-  "https://www.linkedin.com/jobs/view/graduate-responsible-investment-programme-london-2027-at-legal-general-4498151432": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
   "https://www.linkedin.com/jobs/view/assistant-accountant-at-azets-4490092660": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -10014,6 +10009,16 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 13
+  },
+  "https://www.linkedin.com/jobs/view/junior-accountant-at-jas-lettings-management-ltd-4498934777": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.s1jobs.com/job/quantity-surveyor-127855836": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }

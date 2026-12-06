@@ -4062,6 +4062,11 @@
    "register_name": "JAC Recruitment (UK) Limited",
    "match": "exact"
   },
+  "JAS LETTINGS & MANAGEMENT LTD": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "JD Sports Fashion": {
    "licensed": true,
    "register_name": "J D Sports Fashion PLC",
