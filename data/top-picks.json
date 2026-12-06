@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T21:27:42.000Z",
+ "generated_at": "2026-12-06T22:29:11.507Z",
  "order": [
   "finance",
   "credit",
@@ -10161,6 +10161,11 @@
    "score": 31
   },
   "https://www.linkedin.com/jobs/view/interim-financial-accountant-ai-automation-experience-at-talentedge-4496406802": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/interim-financial-accountant-at-talentedge-4496427004": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 9

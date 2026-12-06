@@ -3654,5 +3654,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-at-mcl-finance-4498999028 | mcl finance | FP&A Analyst | London, England, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/commercial-finance-analyst-revenue-at-goodman-masson-4497795819 | Goodman Masson | Commercial Finance Analyst - Revenue | Leigh, England, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/interim-financial-accountant-ai-automation-experience-at-talentedge-4496406802 | Talentedge | Interim Financial Accountant - AI Automation Experience | London Area, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/interim-financial-accountant-at-talentedge-4496427004 | Talentedge | Interim Financial Accountant | London Area, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
 
 ## Processed
