@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T09:57:58.185Z",
+ "generated_at": "2026-12-06T11:28:44.446Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 383,
+   "matching": 384,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -1049,11 +1049,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10
-  },
-  "https://www.linkedin.com/jobs/view/treasury-analyst-at-vodafone-4487122100": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 12
   },
   "https://www.reed.co.uk/jobs/management-accountant/57539782": {
    "id": "finance",
@@ -3049,6 +3044,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-futures-4492153927": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 24
   },
   "https://www.linkedin.com/jobs/view/graduate-finance-trainee-at-sanctuary-graduates-apprentices-4492168599": {
    "id": "other",
@@ -10089,6 +10089,16 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/assistant-accountant-18-months-fixed-term-contract-at-bio-techne-4465689090": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 15
+  },
+  "https://scotjobsnet.co.uk/job/manufacturing-fpa-analyst/": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
   }
  }
 }

@@ -1227,6 +1227,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Bio-Techne": {
+   "licensed": true,
+   "register_name": "Bio-Techne Ltd",
+   "match": "exact"
+  },
   "BioticNRG": {
    "licensed": false,
    "register_name": null,
