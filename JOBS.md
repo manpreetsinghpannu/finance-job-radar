@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sun 6 Dec, 17:56** (UK time) · **1979 open roles** at 1193 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sun 6 Dec, 18:27** (UK time) · **1979 open roles** at 1193 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,26 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sun 6 Dec, 17:43** · hourly scan · checked 201 boards · **4 new roles**
+**Sun 6 Dec, 18:15** · hourly scan · checked 201 boards · **0 new roles**
 
-### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-06 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-vero-recruitment-4497787925) | Vero Recruitment | Aberdeen, Scotland, United Kingdom | ❔ |
-| 2026-12-06 | [Group Financial Controller](https://www.linkedin.com/jobs/view/group-financial-controller-at-kennedy-pearce-consulting-4496410588) | Kennedy Pearce Consulting | London, England, United Kingdom | ❔ |
-
-### Credit CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-06 | [Opportunistic Credit Investment Analyst to Associate](https://www.linkedin.com/jobs/view/opportunistic-credit-investment-analyst-to-associate-at-metis-search-4492602337) | Metis Search | London Area, United Kingdom | ❔ |
-
-### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-06 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-farrans-construction-4473353655) | Farrans Construction | Antrim, Northern Ireland, United Kingdom | ❔ |
+Nothing new this time. The last scan that found something was **Sun 6 Dec, 17:43** (4: Finance 2 · Credit 1 · Other 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -75,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Sunday 6 December
+
+<sub>Nothing new at: 18:15</sub>
 
 <details>
 <summary><b>17:43</b> · hourly scan · <b>4 new</b> → Finance 2 · Credit 1 · Other 1</summary>
@@ -2758,8 +2743,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | 2026-11-29 | [Finance Business Partner - Service Charges](https://www.linkedin.com/jobs/view/finance-business-partner-service-charges-at-notting-hill-genesis-4494291424) | Notting Hill Genesis | London Area, United Kingdom | ✅ |
 
 </details>
-
-<sub>Nothing new at: 18:25</sub>
 
 ## All open roles by CV
 
