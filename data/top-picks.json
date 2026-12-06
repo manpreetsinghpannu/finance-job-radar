@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T04:30:03.616Z",
+ "generated_at": "2026-12-06T05:26:53.116Z",
  "order": [
   "finance",
   "credit",
@@ -276,11 +276,6 @@
    "score": 5
   },
   "https://mfs.wd1.myworkdayjobs.com/mfs-careers/job/London/EMEA-Rates-Trader_MFS-231851": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
-  "https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Canary-Wharf-1-Churchill-Place/XMLNAME-2027-Quantitative-Analytics-Associate-Graduate-Programme-London_JR-0000129352": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
@@ -9254,11 +9249,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 21
-  },
-  "https://www.linkedin.com/jobs/view/financial-analyst-emea-a-f-co-at-abercrombie-fitch-co-4495787961": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 19
   },
   "https://www.linkedin.com/jobs/view/quantitative-researcher-equities-at-imc-trading-4320373474": {
    "id": "equity",
