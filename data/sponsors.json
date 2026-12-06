@@ -2992,6 +2992,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Fortiva": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Found-U": {
    "licensed": false,
    "register_name": null,
@@ -3606,6 +3611,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Hayfin Capital Management LLP": {
+   "licensed": true,
+   "register_name": "Hayfin Capital Management LLP",
+   "match": "exact"
   },
   "Hays": {
    "licensed": true,

@@ -3642,5 +3642,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-reporting-executive-at-ferrero-4490768722 | Ferrero | Financial Reporting Executive | Greenford, England, United Kingdom | posted: 2026-12-05 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-associate-clean-energy-at-capital-dynamics-4498978152 | Capital Dynamics | Investment Associate, Clean Energy | London Area, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/assistant-project-accountant-at-recruitme-4498966900 | RecruitME | Assistant Project Accountant | Stamford, England, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/operations-associate-private-credit-at-hayfin-capital-management-llp-4498987018 | Hayfin Capital Management LLP | Operations Associate - Private Credit | London, England, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-shell-graduate-programme-2027-at-targetjobs-uk-4498007153 | targetjobs UK | Finance - Shell Graduate Programme 2027 | London Area, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-at-fortiva-4497785957 | Fortiva | Quantity Surveyor | Sutton In Ashfield, England, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
 
 ## Processed
