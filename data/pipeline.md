@@ -3629,5 +3629,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.adzuna.co.uk/jobs/details/5990951045 | Ogilvy | Junior Commercial Analyst | London, UK | posted: 2026-12-05 | note: via Adzuna
 - [ ] https://www.adzuna.co.uk/jobs/details/5990941398 | Sumitomo Electric Wiring Systems | Group Treasury Assistant | Newcastle-under-Lyme, Staffordshire | posted: 2026-12-05 | note: via Adzuna
 - [ ] https://www.adzuna.co.uk/jobs/details/5990940699 | TransUnion | Finance Business Partner | Leeds, West Yorkshire | posted: 2026-12-05 | note: via Adzuna
+- [ ] https://www.s1jobs.com/job/systems-accountant-127857745 | S1Jobs | Systems Accountant | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/marine-commercial-analyst-127857488 | S1Jobs | Marine Commercial Analyst | Scotland | note: via S1Jobs
 
 ## Processed
