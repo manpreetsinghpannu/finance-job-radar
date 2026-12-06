@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sun 6 Dec, 00:58** (UK time) · **1958 open roles** at 1177 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sun 6 Dec, 01:27** (UK time) · **1957 open roles** at 1176 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,37 +10,15 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sun 6 Dec, 00:45** · hourly scan · checked 201 boards · **9 new roles**
+**Sun 6 Dec, 01:15** · hourly scan · checked 201 boards · **0 new roles**
 
-### Finance (FP&A) CV: 6
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-06 | [Finance Business Partner - Reinsurance](https://www.linkedin.com/jobs/view/finance-business-partner-reinsurance-at-aon-4498942297) | Aon | London, England, United Kingdom | ✅ |
-| — | [Temporary Management Accountant](https://www.reed.co.uk/jobs/temporary-management-accountant/57645582) | Recruitment Solutions (North West) Ltd | Manchester, Lancashire | ✅ |
-| — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57653295) | Oakhill Recruitment Ltd | Ipswich, Suffolk | ❔ |
-| — | [Interim Management Accountant](https://www.reed.co.uk/jobs/interim-management-accountant/57647428) | Marks Sattin | Chester, Cheshire | ❔ |
-| — | [Part Time Assistant Practice Accountant](https://www.reed.co.uk/jobs/part-time-assistant-practice-accountant/57647143) | Journey recruitment | Wokingham, Berkshire | ❔ |
-| — | [Part-Time Company Accountant](https://www.reed.co.uk/jobs/part-time-company-accountant/57647079) | Platinum Recruitment Group | Manchester, Lancashire | ❔ |
-
-### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| — | [eFront Expert- Private Markets Funds Contract - Marks Sattin FS](https://www.reed.co.uk/jobs/efront-expert-private-markets-funds-contract-marks-sattin-fs/57646889) | eFinancialCareers | London | ✅ |
-
-### Other (fits no CV closely, may still be worth a look): 2
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-05 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-taylor-wimpey-plc-4487754375) | Taylor Wimpey plc | Dunfermline, Scotland, United Kingdom | ❔ |
-| 2026-12-05 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-kier-group-4481391615) | Kier Group | Ipswich, England, United Kingdom | ✅ |
+Nothing new this time. The last scan that found something was **Sun 6 Dec, 00:45** (9: Finance 6 · Investment 1 · Other 2); open it in the scan log below.
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days at firms with a sponsor licence, ranked on title fit, junior level, how recent, London and sponsor licence. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (380 matching)
+**Finance (FP&A) CV** (379 matching)
 
 1. [Financial Analyst II (FP&A & Commercial Finance)](https://www.linkedin.com/jobs/view/financial-analyst-ii-fp-a-commercial-finance-at-zebra-technologies-4495402547) · Zebra Technologies · Bourne End, England, United Kingdom · posted 2026-12-02 · ✅
 2. [Commercial Finance Analyst](https://www.adzuna.co.uk/jobs/details/5989765110) · VP PLC · London, UK · posted 2026-12-04 · ✅
@@ -80,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Sunday 6 December
+
+<sub>Nothing new at: 01:15</sub>
 
 <details>
 <summary><b>00:45</b> · hourly scan · <b>9 new</b> → Finance 6 · Investment 1 · Other 2</summary>
@@ -2344,9 +2324,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <details>
-<summary><b>12:16</b> · hourly scan · <b>13 new</b> → Finance 9 · Equity 2 · Investment 1 · Other 1</summary>
+<summary><b>12:16</b> · hourly scan · <b>12 new</b> → Finance 8 · Equity 2 · Investment 1 · Other 1</summary>
 
-#### Finance (FP&A) CV: 9
+#### Finance (FP&A) CV: 8
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2355,7 +2335,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | — | [FP&A Analyst](https://www.reed.co.uk/jobs/fp-a-analyst/57624080) | STONEMONT PARTNERS LIMITED | London | ❔ |
 | 2026-11-30 | [Management Accountant (Productions)](https://www.linkedin.com/jobs/view/management-accountant-productions-at-ivy-rock-partners-4496336474) | Ivy Rock Partners | Surrey, England, United Kingdom | ❔ |
 | — | [Assistant Financial Accountant](https://www.reed.co.uk/jobs/assistant-financial-accountant/57624038) | MERJE Ltd | West London, London | ✅ |
-| 2026-11-30 | [Project Accountant](https://www.linkedin.com/jobs/view/project-accountant-at-zinc-network-4496335482) | Zinc Network | London, England, United Kingdom | ✅ |
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57624097) | Farrer Barnes Limited | Tunbridge Wells, Kent | ❔ |
 | — | [Group Management Accountant](https://www.reed.co.uk/jobs/group-management-accountant/57623977) | Broster Buchanan | Leeds, West Yorkshire | ❔ |
 | 2026-11-30 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-refresco-4496332758) | Refresco | Kegworth, England, United Kingdom | ❔ |
@@ -2379,7 +2358,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 |---|---|---|---|---|
 | 2026-11-30 | [Quantitative Researcher, Chinese Futures](https://job-boards.eu.greenhouse.io/winton/jobs/4990113101) | Winton | Hong Kong; London, United Kingdom; Shanghai, China | ✅ |
 
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
+<sub>2 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -2696,13 +2675,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 01:14</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1250)](#finance-fpa-cv-1250) · [Credit (179)](#credit-cv-179) · [Equity (65)](#equity-cv-65) · [Investment (184)](#investment-ib--pe-cv-184) · [Consulting (26)](#consulting-cv-26) · [Real Estate (29)](#real-estate-cv-29) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (178)](#other-fits-no-cv-closely-may-still-be-worth-a-look-178)
+Everything matched so far, newest first within each CV: [Finance (1249)](#finance-fpa-cv-1249) · [Credit (179)](#credit-cv-179) · [Equity (65)](#equity-cv-65) · [Investment (184)](#investment-ib--pe-cv-184) · [Consulting (26)](#consulting-cv-26) · [Real Estate (29)](#real-estate-cv-29) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (178)](#other-fits-no-cv-closely-may-still-be-worth-a-look-178)
 
-### Finance (FP&A) CV: 1250
+### Finance (FP&A) CV: 1249
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3087,7 +3064,6 @@ Everything matched so far, newest first within each CV: [Finance (1250)](#financ
 | — | [Finance Business Partner](https://www.reed.co.uk/jobs/finance-business-partner/57620157) | Axon Moore Group Ltd | Liverpool, Merseyside | ❔ |
 | — | [Group Management Accountant](https://www.reed.co.uk/jobs/group-management-accountant/57620695) | Otto James Consulting | Manchester, Lancashire | ❔ |
 | 2026-11-30 | [NetSuite Systems Accountant](https://www.linkedin.com/jobs/view/netsuite-systems-accountant-at-catch-group-4494503998) | Catch Group | London Area, United Kingdom | ✅ |
-| 2026-11-30 | [Project Accountant](https://www.linkedin.com/jobs/view/project-accountant-at-zinc-network-4496335482) | Zinc Network | London, England, United Kingdom | ✅ |
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57624097) | Farrer Barnes Limited | Tunbridge Wells, Kent | ❔ |
 | — | [Group Management Accountant](https://www.reed.co.uk/jobs/group-management-accountant/57623977) | Broster Buchanan | Leeds, West Yorkshire | ❔ |
 | 2026-11-30 | [Interim FP&A Specialist](https://www.linkedin.com/jobs/view/interim-fp-a-specialist-at-dartmouth-partners-4495950587) | Dartmouth Partners | London Area, United Kingdom | ✅ |
@@ -4707,6 +4683,7 @@ Everything matched so far, newest first within each CV: [Finance (1250)](#financ
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sun 6 Dec, 01:16 | Project Accountant | Zinc Network |
 | Sun 6 Dec, 00:58 | Financial Accountant | Downey Osborne Limited |
 | Sun 6 Dec, 00:58 | Workday Adaptive Planning Finance Analyst | Data Careers |
 | Sun 6 Dec, 00:58 | Underwriting Analyst | IPS Group |
@@ -5166,6 +5143,5 @@ Everything matched so far, newest first within each CV: [Finance (1250)](#financ
 | Sun 29 Nov, 09:36 | Associate Accountant Healthcare | S1Jobs |
 | Sun 29 Nov, 09:25 | UK Corporate Banking Graduate Programme 2027 Leeds | Barclays |
 | Sun 29 Nov, 08:17 | Assistant Accountant - Multi Franchise | Stoneacre Motor Group |
-| Sun 29 Nov, 01:16 | Industry Accountant - Fixed Term Maternity Cover | Peak Venues |
 
 </details>

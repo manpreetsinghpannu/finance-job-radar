@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T00:58:25.796Z",
+ "generated_at": "2026-12-06T01:27:34.594Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 380,
+   "matching": 379,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -7299,11 +7299,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 17
-  },
-  "https://www.linkedin.com/jobs/view/project-accountant-at-zinc-network-4496335482": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
   },
   "https://www.linkedin.com/jobs/view/financial-accountant-at-refresco-4496332758": {
    "id": "finance",
