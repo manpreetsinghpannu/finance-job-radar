@@ -5787,6 +5787,11 @@
    "register_name": "OakNorth Bank Plc",
    "match": "alias"
   },
+  "Oakhill Recruitment Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Oakley Recruitment Ltd": {
    "licensed": false,
    "register_name": null,
@@ -7876,6 +7881,11 @@
    "licensed": true,
    "register_name": "TaxAssist Accountants",
    "match": "exact"
+  },
+  "Taylor Wimpey plc": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Techtronic Industries EMEA": {
    "licensed": true,

@@ -3598,7 +3598,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-bmw-group-4498853624 | BMW Group | Financial Accountant | Oxford, England, United Kingdom | posted: 2026-12-05 | note: via LinkedIn
 
 - [ ] https://centrica.wd3.myworkdayjobs.com/centrica/job/Dublin/Associate-Credit---Collections-Analyst--maternity-cover-_R0091093 | Centrica | Associate Credit & Collections Analyst (maternity cover) | Dublin · IE - Dublin - Warrington Plc | posted: 2026-12-03
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-reinsurance-at-aon-4498942297 | Aon | Finance Business Partner - Reinsurance | London, England, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-at-taylor-wimpey-plc-4487754375 | Taylor Wimpey plc | Quantity Surveyor | Dunfermline, Scotland, United Kingdom | posted: 2026-12-05 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-at-kier-group-4481391615 | Kier Group | Quantity Surveyor | Ipswich, England, United Kingdom | posted: 2026-12-05 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/efront-expert-private-markets-funds-contract-marks-sattin-fs/57646889 | eFinancialCareers | eFront Expert- Private Markets Funds Contract - Marks Sattin FS | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57653295 | Oakhill Recruitment Ltd | Management Accountant | Ipswich, Suffolk | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/temporary-management-accountant/57645582 | Recruitment Solutions (North West) Ltd | Temporary Management Accountant | Manchester, Lancashire | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/interim-management-accountant/57647428 | Marks Sattin | Interim Management Accountant | Chester, Cheshire | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/part-time-assistant-practice-accountant/57647143 | Journey recruitment | Part Time Assistant Practice Accountant | Wokingham, Berkshire | note: via Reed

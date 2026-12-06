@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sun 6 Dec, 00:28** (UK time) · **1954 open roles** at 1174 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sun 6 Dec, 00:58** (UK time) · **1958 open roles** at 1177 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,15 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sun 6 Dec, 00:17** · hourly scan · checked 201 boards · **5 new roles**
+**Sun 6 Dec, 00:45** · hourly scan · checked 201 boards · **9 new roles**
 
-### Finance (FP&A) CV: 4
+### Finance (FP&A) CV: 6
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| 2026-12-06 | [Finance Business Partner - Reinsurance](https://www.linkedin.com/jobs/view/finance-business-partner-reinsurance-at-aon-4498942297) | Aon | London, England, United Kingdom | ✅ |
 | — | [Temporary Management Accountant](https://www.reed.co.uk/jobs/temporary-management-accountant/57645582) | Recruitment Solutions (North West) Ltd | Manchester, Lancashire | ✅ |
+| — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57653295) | Oakhill Recruitment Ltd | Ipswich, Suffolk | ❔ |
 | — | [Interim Management Accountant](https://www.reed.co.uk/jobs/interim-management-accountant/57647428) | Marks Sattin | Chester, Cheshire | ❔ |
 | — | [Part Time Assistant Practice Accountant](https://www.reed.co.uk/jobs/part-time-assistant-practice-accountant/57647143) | Journey recruitment | Wokingham, Berkshire | ❔ |
 | — | [Part-Time Company Accountant](https://www.reed.co.uk/jobs/part-time-company-accountant/57647079) | Platinum Recruitment Group | Manchester, Lancashire | ❔ |
@@ -27,11 +29,18 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 |---|---|---|---|---|
 | — | [eFront Expert- Private Markets Funds Contract - Marks Sattin FS](https://www.reed.co.uk/jobs/efront-expert-private-markets-funds-contract-marks-sattin-fs/57646889) | eFinancialCareers | London | ✅ |
 
+### Other (fits no CV closely, may still be worth a look): 2
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-05 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-taylor-wimpey-plc-4487754375) | Taylor Wimpey plc | Dunfermline, Scotland, United Kingdom | ❔ |
+| 2026-12-05 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-kier-group-4481391615) | Kier Group | Ipswich, England, United Kingdom | ✅ |
+
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days at firms with a sponsor licence, ranked on title fit, junior level, how recent, London and sponsor licence. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (379 matching)
+**Finance (FP&A) CV** (380 matching)
 
 1. [Financial Analyst II (FP&A & Commercial Finance)](https://www.linkedin.com/jobs/view/financial-analyst-ii-fp-a-commercial-finance-at-zebra-technologies-4495402547) · Zebra Technologies · Bourne End, England, United Kingdom · posted 2026-12-02 · ✅
 2. [Commercial Finance Analyst](https://www.adzuna.co.uk/jobs/details/5989765110) · VP PLC · London, UK · posted 2026-12-04 · ✅
@@ -73,13 +82,15 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Sunday 6 December
 
 <details>
-<summary><b>00:17</b> · hourly scan · <b>5 new</b> → Finance 4 · Investment 1</summary>
+<summary><b>00:45</b> · hourly scan · <b>9 new</b> → Finance 6 · Investment 1 · Other 2</summary>
 
-#### Finance (FP&A) CV: 4
+#### Finance (FP&A) CV: 6
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| 2026-12-06 | [Finance Business Partner - Reinsurance](https://www.linkedin.com/jobs/view/finance-business-partner-reinsurance-at-aon-4498942297) | Aon | London, England, United Kingdom | ✅ |
 | — | [Temporary Management Accountant](https://www.reed.co.uk/jobs/temporary-management-accountant/57645582) | Recruitment Solutions (North West) Ltd | Manchester, Lancashire | ✅ |
+| — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57653295) | Oakhill Recruitment Ltd | Ipswich, Suffolk | ❔ |
 | — | [Interim Management Accountant](https://www.reed.co.uk/jobs/interim-management-accountant/57647428) | Marks Sattin | Chester, Cheshire | ❔ |
 | — | [Part Time Assistant Practice Accountant](https://www.reed.co.uk/jobs/part-time-assistant-practice-accountant/57647143) | Journey recruitment | Wokingham, Berkshire | ❔ |
 | — | [Part-Time Company Accountant](https://www.reed.co.uk/jobs/part-time-company-accountant/57647079) | Platinum Recruitment Group | Manchester, Lancashire | ❔ |
@@ -89,6 +100,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | — | [eFront Expert- Private Markets Funds Contract - Marks Sattin FS](https://www.reed.co.uk/jobs/efront-expert-private-markets-funds-contract-marks-sattin-fs/57646889) | eFinancialCareers | London | ✅ |
+
+#### Other (fits no CV closely, may still be worth a look): 2
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-05 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-taylor-wimpey-plc-4487754375) | Taylor Wimpey plc | Dunfermline, Scotland, United Kingdom | ❔ |
+| 2026-12-05 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-kier-group-4481391615) | Kier Group | Ipswich, England, United Kingdom | ✅ |
 
 </details>
 
@@ -2682,13 +2700,15 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1248)](#finance-fpa-cv-1248) · [Credit (179)](#credit-cv-179) · [Equity (65)](#equity-cv-65) · [Investment (184)](#investment-ib--pe-cv-184) · [Consulting (26)](#consulting-cv-26) · [Real Estate (29)](#real-estate-cv-29) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (176)](#other-fits-no-cv-closely-may-still-be-worth-a-look-176)
+Everything matched so far, newest first within each CV: [Finance (1250)](#finance-fpa-cv-1250) · [Credit (179)](#credit-cv-179) · [Equity (65)](#equity-cv-65) · [Investment (184)](#investment-ib--pe-cv-184) · [Consulting (26)](#consulting-cv-26) · [Real Estate (29)](#real-estate-cv-29) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (178)](#other-fits-no-cv-closely-may-still-be-worth-a-look-178)
 
-### Finance (FP&A) CV: 1248
+### Finance (FP&A) CV: 1250
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| 2026-12-06 | [Finance Business Partner - Reinsurance](https://www.linkedin.com/jobs/view/finance-business-partner-reinsurance-at-aon-4498942297) | Aon | London, England, United Kingdom | ✅ |
 | — | [Temporary Management Accountant](https://www.reed.co.uk/jobs/temporary-management-accountant/57645582) | Recruitment Solutions (North West) Ltd | Manchester, Lancashire | ✅ |
+| — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57653295) | Oakhill Recruitment Ltd | Ipswich, Suffolk | ❔ |
 | — | [Interim Management Accountant](https://www.reed.co.uk/jobs/interim-management-accountant/57647428) | Marks Sattin | Chester, Cheshire | ❔ |
 | — | [Part Time Assistant Practice Accountant](https://www.reed.co.uk/jobs/part-time-assistant-practice-accountant/57647143) | Journey recruitment | Wokingham, Berkshire | ❔ |
 | — | [Part-Time Company Accountant](https://www.reed.co.uk/jobs/part-time-company-accountant/57647079) | Platinum Recruitment Group | Manchester, Lancashire | ❔ |
@@ -4497,12 +4517,14 @@ Everything matched so far, newest first within each CV: [Finance (1248)](#financ
 | 2026-11-08 | [Investment Operations Analyst](https://www.linkedin.com/jobs/view/investment-operations-analyst-at-lgps-central-4488771441) | LGPS Central | Wolverhampton, England, United Kingdom | ✅ |
 | 2026-11-03 | [UK Product Team – NAV & Valuation Oversight - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210804341) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 
-### Other (fits no CV closely, may still be worth a look): 176
+### Other (fits no CV closely, may still be worth a look): 178
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-12-05 | [Quantitative Analytics Associate Graduate Programme 2027 London](https://www.linkedin.com/jobs/view/quantitative-analytics-associate-graduate-programme-2027-london-at-archer-4498874454) | Archer | London, England, United Kingdom | ✅ |
 | 2026-12-05 | [2027 Finance Graduate Programme](https://www.linkedin.com/jobs/view/2027-finance-graduate-programme-at-targetjobs-uk-4498905690) | targetjobs UK | London Area, United Kingdom | ❔ |
+| 2026-12-05 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-taylor-wimpey-plc-4487754375) | Taylor Wimpey plc | Dunfermline, Scotland, United Kingdom | ❔ |
+| 2026-12-05 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-kier-group-4481391615) | Kier Group | Ipswich, England, United Kingdom | ✅ |
 | 2026-12-04 | [Finance Graduate](https://www.linkedin.com/jobs/view/finance-graduate-at-uk-staffing-group-4496330514) | UK Staffing Group | Cheadle, England, United Kingdom | ❔ |
 | — | [Trainee Graduate Finance Assistant](https://www.reed.co.uk/jobs/trainee-graduate-finance-assistant/57650096) | Hays Specialist Recruitment Limited | Hull, North Humberside | ❔ |
 | 2026-12-04 | [Valuations Analyst (Graduate Scheme) ACA - Thames Valley - September 2027](https://www.linkedin.com/jobs/view/valuations-analyst-graduate-scheme-aca-thames-valley-september-2027-at-targetjobs-uk-4497516679) | targetjobs UK | Maidenhead, England, United Kingdom | ❔ |
@@ -4685,22 +4707,22 @@ Everything matched so far, newest first within each CV: [Finance (1248)](#financ
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Sun 6 Dec, 00:28 | Financial Accountant | Downey Osborne Limited |
-| Sun 6 Dec, 00:28 | Workday Adaptive Planning Finance Analyst | Data Careers |
-| Sun 6 Dec, 00:28 | Underwriting Analyst | IPS Group |
-| Sun 6 Dec, 00:28 | Financial Controller | lloydbarnes |
-| Sun 6 Dec, 00:28 | Finance Business Partner | Serco |
-| Sun 6 Dec, 00:28 | Assistant Finance Business Partner | Atkinson Moss |
-| Sun 6 Dec, 00:28 | Management Accountant | Heap & Co Ltd |
-| Sun 6 Dec, 00:28 | Newly Qualified Accountant - Accounts and Advisory | Ocho |
-| Sun 6 Dec, 00:28 | Group Accountant | Ocho |
-| Sun 6 Dec, 00:28 | Finance Analyst | HireIQ |
-| Sun 6 Dec, 00:28 | Management Accountant | Matchtech |
-| Sun 6 Dec, 00:28 | Financial Accountant | Bennett and Game Recruitment LTD |
-| Sun 6 Dec, 00:28 | Execution Trader - Upward Trend | Upward Trend |
-| Sun 6 Dec, 00:28 | Systems Accountant - Contract / Project | Hays |
-| Sun 6 Dec, 00:22 | Assistant Accountant | Verlume |
-| Sun 6 Dec, 00:21 | Project Finance Analyst (PMO) | CGI |
+| Sun 6 Dec, 00:58 | Financial Accountant | Downey Osborne Limited |
+| Sun 6 Dec, 00:58 | Workday Adaptive Planning Finance Analyst | Data Careers |
+| Sun 6 Dec, 00:58 | Underwriting Analyst | IPS Group |
+| Sun 6 Dec, 00:58 | Financial Controller | lloydbarnes |
+| Sun 6 Dec, 00:58 | Finance Business Partner | Serco |
+| Sun 6 Dec, 00:58 | Assistant Finance Business Partner | Atkinson Moss |
+| Sun 6 Dec, 00:58 | Management Accountant | Heap & Co Ltd |
+| Sun 6 Dec, 00:58 | Newly Qualified Accountant - Accounts and Advisory | Ocho |
+| Sun 6 Dec, 00:58 | Group Accountant | Ocho |
+| Sun 6 Dec, 00:58 | Finance Analyst | HireIQ |
+| Sun 6 Dec, 00:58 | Management Accountant | Matchtech |
+| Sun 6 Dec, 00:58 | Financial Accountant | Bennett and Game Recruitment LTD |
+| Sun 6 Dec, 00:58 | Execution Trader - Upward Trend | Upward Trend |
+| Sun 6 Dec, 00:58 | Systems Accountant - Contract / Project | Hays |
+| Sun 6 Dec, 00:49 | Assistant Accountant | Verlume |
+| Sun 6 Dec, 00:48 | Project Finance Analyst (PMO) | CGI |
 | Sat 5 Dec, 22:17 | Finance Business Partner | Wade Macdonald |
 | Sat 5 Dec, 22:16 | Strategy Analyst Graduate | Capital One UK |
 | Sat 5 Dec, 20:20 | Financial Accountant | Vital Healthcare |
