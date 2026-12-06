@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sun 6 Dec, 19:30** (UK time) · **1981 open roles** at 1194 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sun 6 Dec, 21:27** (UK time) · **1983 open roles** at 1195 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,25 +10,21 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sun 6 Dec, 19:16** · hourly scan · checked 201 boards · **2 new roles**
+**Sun 6 Dec, 21:14** · hourly scan · checked 201 boards · **3 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-06 | [Portfolio Accountant](https://scotjobsnet.co.uk/job/portfolio-accountant/) | via ScotJobsNet | Lanarkshire, Scotland | ❔ |
-
-### Other (fits no CV closely, may still be worth a look): 1
+### Finance (FP&A) CV: 3
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-06 | [Quantity Surveyor - 12 Month Fixed Term Contract](https://www.linkedin.com/jobs/view/quantity-surveyor-12-month-fixed-term-contract-at-royal-mail-4461163817) | Royal Mail | Manchester, England, United Kingdom | ✅ |
+| 2026-12-06 | [Commercial Finance Analyst - Revenue](https://www.linkedin.com/jobs/view/commercial-finance-analyst-revenue-at-goodman-masson-4497795819) | Goodman Masson | Leigh, England, United Kingdom | ✅ |
+| 2026-12-06 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-mcl-finance-4498999028) | mcl finance | London, England, United Kingdom | ❔ |
+| 2026-12-06 | [Interim Financial Accountant - AI Automation Experience](https://www.linkedin.com/jobs/view/interim-financial-accountant-ai-automation-experience-at-talentedge-4496406802) | Talentedge | London Area, United Kingdom | ❔ |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days at firms with a sponsor licence, ranked on title fit, junior level, how recent, London and sponsor licence. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (386 matching)
+**Finance (FP&A) CV** (387 matching)
 
 1. [Financial Analyst II (FP&A & Commercial Finance)](https://www.linkedin.com/jobs/view/financial-analyst-ii-fp-a-commercial-finance-at-zebra-technologies-4495402547) · Zebra Technologies · Bourne End, England, United Kingdom · posted 2026-12-02 · ✅
 2. [Commercial Finance Analyst](https://www.adzuna.co.uk/jobs/details/5989765110) · VP PLC · London, UK · posted 2026-12-04 · ✅
@@ -68,6 +64,19 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Sunday 6 December
+
+<details>
+<summary><b>21:14</b> · hourly scan · <b>3 new</b> → Finance 3</summary>
+
+#### Finance (FP&A) CV: 3
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-06 | [Commercial Finance Analyst - Revenue](https://www.linkedin.com/jobs/view/commercial-finance-analyst-revenue-at-goodman-masson-4497795819) | Goodman Masson | Leigh, England, United Kingdom | ✅ |
+| 2026-12-06 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-mcl-finance-4498999028) | mcl finance | London, England, United Kingdom | ❔ |
+| 2026-12-06 | [Interim Financial Accountant - AI Automation Experience](https://www.linkedin.com/jobs/view/interim-financial-accountant-ai-automation-experience-at-talentedge-4496406802) | Talentedge | London Area, United Kingdom | ❔ |
+
+</details>
 
 <details>
 <summary><b>19:16</b> · hourly scan · <b>2 new</b> → Finance 1 · Other 1</summary>
@@ -2758,17 +2767,19 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 21:28, 20:15</sub>
+<sub>Nothing new at: 21:28</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1263)](#finance-fpa-cv-1263) · [Credit (186)](#credit-cv-186) · [Equity (64)](#equity-cv-64) · [Investment (185)](#investment-ib--pe-cv-185) · [Consulting (26)](#consulting-cv-26) · [Real Estate (29)](#real-estate-cv-29) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (181)](#other-fits-no-cv-closely-may-still-be-worth-a-look-181)
+Everything matched so far, newest first within each CV: [Finance (1265)](#finance-fpa-cv-1265) · [Credit (186)](#credit-cv-186) · [Equity (64)](#equity-cv-64) · [Investment (185)](#investment-ib--pe-cv-185) · [Consulting (26)](#consulting-cv-26) · [Real Estate (29)](#real-estate-cv-29) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (181)](#other-fits-no-cv-closely-may-still-be-worth-a-look-181)
 
-### Finance (FP&A) CV: 1263
+### Finance (FP&A) CV: 1265
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| 2026-12-06 | [Commercial Finance Analyst - Revenue](https://www.linkedin.com/jobs/view/commercial-finance-analyst-revenue-at-goodman-masson-4497795819) | Goodman Masson | Leigh, England, United Kingdom | ✅ |
 | 2026-12-06 | [Finance Analyst](https://www.adzuna.co.uk/jobs/land/ad/5991801514) | Pilgrims Europe | UK | ✅ |
+| 2026-12-06 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-mcl-finance-4498999028) | mcl finance | London, England, United Kingdom | ❔ |
 | 2026-12-06 | [Finance Business Partner - Reinsurance](https://www.linkedin.com/jobs/view/finance-business-partner-reinsurance-at-aon-4498942297) | Aon | London, England, United Kingdom | ✅ |
 | 2026-12-06 | [Manufacturing FP&A Analyst](https://scotjobsnet.co.uk/job/manufacturing-fpa-analyst/) | via ScotJobsNet | Highland, Scotland | ❔ |
 | 2026-12-06 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-the-list-the-services-business-network-4498967610) | The List - The Services Business Network | Central Bedfordshire, England, United Kingdom | ❔ |
@@ -2784,6 +2795,7 @@ Everything matched so far, newest first within each CV: [Finance (1263)](#financ
 | — | [Interim Management Accountant](https://www.reed.co.uk/jobs/interim-management-accountant/57647428) | Marks Sattin | Chester, Cheshire | ❔ |
 | 2026-12-06 | [Markets Treasury & Fixed Income Finance Quant](https://www.adzuna.co.uk/jobs/details/5991922584) | Citigroup | London, UK | ❔ |
 | 2026-12-06 | [Group Financial Controller](https://www.linkedin.com/jobs/view/group-financial-controller-at-kennedy-pearce-consulting-4496410588) | Kennedy Pearce Consulting | London, England, United Kingdom | ❔ |
+| 2026-12-06 | [Interim Financial Accountant - AI Automation Experience](https://www.linkedin.com/jobs/view/interim-financial-accountant-ai-automation-experience-at-talentedge-4496406802) | Talentedge | London Area, United Kingdom | ❔ |
 | — | [Part Time Assistant Practice Accountant](https://www.reed.co.uk/jobs/part-time-assistant-practice-accountant/57647143) | Journey recruitment | Wokingham, Berkshire | ❔ |
 | — | [Marine Commercial Analyst](https://www.s1jobs.com/job/marine-commercial-analyst-127857488) | S1Jobs | Scotland | ❔ |
 | 2026-12-06 | [Portfolio Accountant](https://scotjobsnet.co.uk/job/portfolio-accountant/) | via ScotJobsNet | Lanarkshire, Scotland | ❔ |
@@ -3986,7 +3998,6 @@ Everything matched so far, newest first within each CV: [Finance (1263)](#financ
 | 2026-11-06 | [Financial Analyst - Performance & Value Assurance](https://www.linkedin.com/jobs/view/financial-analyst-performance-value-assurance-at-iag-transform-4486991581) | IAG Transform | London Area, United Kingdom | ❔ |
 | 2026-11-06 | [Finance Analyst](https://www.reed.co.uk/jobs/finance-analyst/57536084) | Harper May Ltd | City of London, London | ❔ |
 | 2026-11-06 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-transunion-4479373904) | TransUnion | Leeds, England, United Kingdom | ❔ |
-| 2026-11-06 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-step-fusion-4488147412) | STEP Fusion | Bole, England, United Kingdom | ❔ |
 | 2026-11-06 | [V.I.E. - 12 months - Financial Planning &amp; Analysis F/M - London](https://www.linkedin.com/jobs/view/v-i-e-12-months-financial-planning-amp-analysis-f-m-london-at-natixis-investment-managers-4401611824) | Natixis Investment Managers | London, England, United Kingdom | ✅ |
 | 2026-11-06 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-spectrum-brands-uk-limited-4486986777) | Spectrum Brands (UK) Limited | Greater Manchester, England, United Kingdom | ✅ |
 | 2026-11-06 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-mears-group-plc-4434030589) | Mears Group PLC | Gloucestershire, England, United Kingdom | ✅ |
@@ -4788,10 +4799,11 @@ Everything matched so far, newest first within each CV: [Finance (1263)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>473 roles taken off the list because the firm closed the posting</summary>
+<summary>474 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sun 6 Dec, 21:18 | Finance Analyst | STEP Fusion |
 | Sun 6 Dec, 15:21 | Research Analyst (ACA/ACCA Qualified or Metals & Mining experience required) | CHEManager International |
 | Sun 6 Dec, 15:19 | Group Accountant | Bath & North East Somerset Council |
 | Sun 6 Dec, 15:17 | Management Accountant | Randstad UK |

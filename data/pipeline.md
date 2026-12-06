@@ -3651,5 +3651,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-at-farrans-construction-4473353655 | Farrans Construction | Quantity Surveyor | Antrim, Northern Ireland, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-12-month-fixed-term-contract-at-royal-mail-4461163817 | Royal Mail | Quantity Surveyor - 12 Month Fixed Term Contract | Manchester, England, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
 - [ ] https://scotjobsnet.co.uk/job/portfolio-accountant/ | via ScotJobsNet | Portfolio Accountant | Lanarkshire, Scotland | posted: 2026-12-06 | note: via ScotJobsNet
+- [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-at-mcl-finance-4498999028 | mcl finance | FP&A Analyst | London, England, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-finance-analyst-revenue-at-goodman-masson-4497795819 | Goodman Masson | Commercial Finance Analyst - Revenue | Leigh, England, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/interim-financial-accountant-ai-automation-experience-at-talentedge-4496406802 | Talentedge | Interim Financial Accountant - AI Automation Experience | London Area, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
 
 ## Processed
