@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T16:29:01.351Z",
+ "generated_at": "2026-12-06T17:28:42.871Z",
  "order": [
   "finance",
   "credit",
@@ -10121,6 +10121,26 @@
    "score": 0
   },
   "https://www.linkedin.com/jobs/view/quantity-surveyor-at-fortiva-4497785957": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/finance-business-partner-at-vero-recruitment-4497787925": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/opportunistic-credit-investment-analyst-to-associate-at-metis-search-4492602337": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 13
+  },
+  "https://www.linkedin.com/jobs/view/group-financial-controller-at-kennedy-pearce-consulting-4496410588": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/quantity-surveyor-at-farrans-construction-4473353655": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0

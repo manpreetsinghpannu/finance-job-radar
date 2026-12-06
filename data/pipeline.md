@@ -3645,5 +3645,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/operations-associate-private-credit-at-hayfin-capital-management-llp-4498987018 | Hayfin Capital Management LLP | Operations Associate - Private Credit | London, England, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-shell-graduate-programme-2027-at-targetjobs-uk-4498007153 | targetjobs UK | Finance - Shell Graduate Programme 2027 | London Area, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-at-fortiva-4497785957 | Fortiva | Quantity Surveyor | Sutton In Ashfield, England, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-vero-recruitment-4497787925 | Vero Recruitment | Finance Business Partner | Aberdeen, Scotland, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/opportunistic-credit-investment-analyst-to-associate-at-metis-search-4492602337 | Metis Search | Opportunistic Credit Investment Analyst to Associate | London Area, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/group-financial-controller-at-kennedy-pearce-consulting-4496410588 | Kennedy Pearce Consulting | Group Financial Controller | London, England, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-at-farrans-construction-4473353655 | Farrans Construction | Quantity Surveyor | Antrim, Northern Ireland, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
 
 ## Processed
