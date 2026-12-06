@@ -2837,6 +2837,11 @@
    "register_name": "Fera Science Ltd",
    "match": "exact"
   },
+  "Ferrero": {
+   "licensed": true,
+   "register_name": "Ferrero UK Limited",
+   "match": "exact"
+  },
   "Fidelity International": {
    "licensed": true,
    "register_name": "FIL Investment Management Limited",

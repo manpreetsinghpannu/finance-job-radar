@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T12:27:35.761Z",
+ "generated_at": "2026-12-06T13:30:07.415Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 385,
+   "matching": 387,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 74,
+   "matching": 75,
    "picks": [
     {
      "title": "Wholesale Credit Risk - London - 2027 ReEntry Program",
@@ -187,7 +187,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 30,
+   "matching": 31,
    "picks": [
     {
      "title": "Investment Analyst - Social Impact - Real Estate",
@@ -10104,6 +10104,21 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 16
+  },
+  "https://www.linkedin.com/jobs/view/real-estate-credit-risk-officer-at-investec-4496405504": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/accountant-at-e-l-f-beauty-4483131736": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/financial-reporting-executive-at-ferrero-4490768722": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 15
   }
  }
 }

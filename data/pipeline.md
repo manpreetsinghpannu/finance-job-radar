@@ -3637,5 +3637,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://scotjobsnet.co.uk/job/manufacturing-fpa-analyst/ | via ScotJobsNet | Manufacturing FP&A Analyst | Highland, Scotland | posted: 2026-12-06 | note: via ScotJobsNet
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-the-list-the-services-business-network-4498967610 | The List - The Services Business Network | Financial Analyst | Central Bedfordshire, England, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/commercial-analyst-at-the-gym-group-4497775905 | The Gym Group | Commercial Analyst | London, England, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/real-estate-credit-risk-officer-at-investec-4496405504 | Investec | Real Estate Credit Risk Officer | London Area, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-at-e-l-f-beauty-4483131736 | E.L.F. BEAUTY | Accountant | London, England, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-reporting-executive-at-ferrero-4490768722 | Ferrero | Financial Reporting Executive | Greenford, England, United Kingdom | posted: 2026-12-05 | note: via LinkedIn
 
 ## Processed
