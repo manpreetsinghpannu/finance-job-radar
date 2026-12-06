@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T01:27:34.594Z",
+ "generated_at": "2026-12-06T01:51:13.108Z",
  "order": [
   "finance",
   "credit",
@@ -10034,6 +10034,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
+  },
+  "https://www.linkedin.com/jobs/view/market-risk-quantitative-analyst-at-bonhill-partners-4498897682": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 13
   }
  }
 }
