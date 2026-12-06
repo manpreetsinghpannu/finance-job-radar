@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sun 6 Dec, 09:29** (UK time) · **1968 open roles** at 1187 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sun 6 Dec, 09:57** (UK time) · **1969 open roles** at 1187 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sun 6 Dec, 09:16** · hourly scan · checked 201 boards · **0 new roles**
+**Sun 6 Dec, 09:45** · hourly scan · checked 201 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sun 6 Dec, 08:15** (1: Other 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Sunday 6 December
 
-<sub>Nothing new at: 09:16</sub>
+<sub>Nothing new at: 09:45</sub>
 
 <details>
 <summary><b>08:15</b> · hourly scan · <b>1 new</b> → Other 1</summary>
@@ -4739,7 +4739,7 @@ Everything matched so far, newest first within each CV: [Finance (1257)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>472 roles taken off the list because the firm closed the posting</summary>
+<summary>470 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -5214,6 +5214,5 @@ Everything matched so far, newest first within each CV: [Finance (1257)](#financ
 | Sun 29 Nov, 19:20 | Finance Graduate | targetjobs UK |
 | Sun 29 Nov, 13:15 | 0215 Trading Assistant - Shift | Sainsbury's |
 | Sun 29 Nov, 11:16 | Risk Analyst | Hiscox |
-| Sun 29 Nov, 09:36 | Associate Accountant Healthcare | S1Jobs |
 
 </details>
