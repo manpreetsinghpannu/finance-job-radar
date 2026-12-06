@@ -2537,6 +2537,11 @@
    "register_name": null,
    "match": "none"
   },
+  "EVOLVE IN RECRUITMENT LTD": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "EY": {
    "licensed": true,
    "register_name": "Ernst & Young",
@@ -2807,6 +2812,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Farrer Barnes": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Farrer Barnes Limited": {
    "licensed": false,
    "register_name": null,
@@ -2876,6 +2886,11 @@
    "licensed": true,
    "register_name": "FIRST RECRUITMENT LIMITED",
    "match": "exact"
+  },
+  "First Western": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Fiserv": {
    "licensed": true,
@@ -3626,6 +3641,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Heathrow Airport": {
+   "licensed": true,
+   "register_name": "Heathrow Airport Holdings Ltd",
+   "match": "exact"
   },
   "Hedge Impact headhunting": {
    "licensed": false,
@@ -4623,6 +4643,11 @@
    "match": "alias"
   },
   "Lloyds Bank": {
+   "licensed": true,
+   "register_name": "Lloyds Bank plc",
+   "match": "exact"
+  },
+  "Lloyds Bank plc": {
    "licensed": true,
    "register_name": "Lloyds Bank plc",
    "match": "exact"
@@ -5797,6 +5822,11 @@
    "register_name": "OakNorth Bank Plc",
    "match": "alias"
   },
+  "Oakhill Recruitment": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Oakhill Recruitment Ltd": {
    "licensed": false,
    "register_name": null,
@@ -5863,6 +5893,16 @@
    "match": "none"
   },
   "Office Angels Limited": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Ogilvy": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Ogilvy UK": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -6253,6 +6293,11 @@
    "match": "alias"
   },
   "Pilgrim's Europe": {
+   "licensed": true,
+   "register_name": "Pilgrims Group Ltd",
+   "match": "exact"
+  },
+  "Pilgrims Europe": {
    "licensed": true,
    "register_name": "Pilgrims Group Ltd",
    "match": "exact"
@@ -6765,6 +6810,11 @@
   "Riverlane": {
    "licensed": true,
    "register_name": "Riverlane Ltd",
+   "match": "exact"
+  },
+  "Riverside": {
+   "licensed": true,
+   "register_name": "RIVERSIDE (BOURNEMOUTH) LTD",
    "match": "exact"
   },
   "Riverside Group": {
@@ -7507,6 +7557,11 @@
    "register_name": "ST AUSTELL BREWERY COMPANY LIMITED",
    "match": "exact"
   },
+  "St Peter s Hospice": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "St. Helens and Knowsley Teaching Hospitals NHS Trust": {
    "licensed": false,
    "register_name": null,
@@ -7647,6 +7702,11 @@
    "register_name": "Sumitomo Electric Finance UK plc",
    "match": "prefix"
   },
+  "Sumitomo Electric Wiring Systems": {
+   "licensed": true,
+   "register_name": "Sumitomo Electric Wiring Systems (Europe) Ltd",
+   "match": "exact"
+  },
   "Summit Energy Europe": {
    "licensed": false,
    "register_name": null,
@@ -7753,6 +7813,11 @@
    "match": "none"
   },
   "TCS": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "TD Bank": {
    "licensed": false,
    "register_name": null,
    "match": "none"

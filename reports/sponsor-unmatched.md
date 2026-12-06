@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1842 firms checked, 811 matched, 1031 not found.
+Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1855 firms checked, 816 matched, 1039 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1031)
+## Not found (1039)
 
 - &Dine
 - 01Health
@@ -305,6 +305,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - EFG Private Banking
 - EMJ
 - EQUALS ONE LIMITED
+- EVOLVE IN RECRUITMENT LTD
 - Eaglecliff Recruitment
 - EarnIn
 - Eaton Recruitment
@@ -337,6 +338,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - FT Recruitment Group
 - Faith Recruitment
 - Fane Valley Cooperative Society Ltd
+- Farrer Barnes
 - Farrer Barnes Limited
 - Fin Search
 - Financial Control
@@ -345,6 +347,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Finatal
 - Finspire Talent
 - Finspire Talent Limited
+- First Western
 - Fisher Careers
 - Fitch Solutions
 - Fletcher George Recruitment Ltd
@@ -661,6 +664,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Nuveen, a TIAA company
 - OAK LIFE SCIENCE LTD
 - OJK Business Management
+- Oakhill Recruitment
 - Oakhill Recruitment Ltd
 - Oakley Recruitment Ltd
 - Ocho
@@ -669,6 +673,8 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Octopus Money
 - Office Angels
 - Office Angels Limited
+- Ogilvy
+- Ogilvy UK
 - Oliver Smith Recruitment
 - OnSite Central Limited
 - One Ten Associates
@@ -851,6 +857,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Spencer Clarke Group
 - Spinwell Global
 - SportPursuit
+- St Peter s Hospice
 - St. Helens and Knowsley Teaching Hospitals NHS Trust
 - Stafty.com
 - Standard Life plc
@@ -872,6 +879,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - TAMESIDE COLLEGE
 - TCR
 - TCS
+- TD Bank
 - TD Securities
 - TEMPLEWOOD RECRUITMENT LTD
 - THG Ingenuity

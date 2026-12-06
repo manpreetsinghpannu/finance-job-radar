@@ -3610,5 +3610,24 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/market-risk-quantitative-analyst-at-bonhill-partners-4498897682 | Bonhill Partners | Market Risk Quantitative Analyst | London Area, United Kingdom | posted: 2026-12-05 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/junior-accountant-at-jas-lettings-management-ltd-4498934777 | JAS LETTINGS & MANAGEMENT LTD | Junior Accountant | Leicester, England, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-127855836 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
+- [ ] https://www.adzuna.co.uk/jobs/details/5991924364 | TD Bank | Associate - Energy, Power and Utilities Investment Banking | London, UK | posted: 2026-12-06 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5991922577 | Citigroup | Client - Citi Institutional Credit Management, Full Time Analyst, London, UK 2027 | London, UK | posted: 2026-12-06 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5991922584 | Citigroup | Markets Treasury & Fixed Income Finance Quant | London, UK | posted: 2026-12-06 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5991920628 | Oakhill Recruitment | Management Accountant | Ipswich, Suffolk | posted: 2026-12-06 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5991801514 | Pilgrims Europe | Finance Analyst | UK | posted: 2026-12-06 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5991451859 | EVOLVE IN RECRUITMENT LTD | Treasury Assistant | UK | posted: 2026-12-05 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5991360085 | St Peter s Hospice | Financial Controller - Brentry, Bristol | UK | posted: 2026-12-05 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5991359832 | Lloyds Bank plc | Financial Risk Analyst | UK | posted: 2026-12-05 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5991359121 | Riverside | Assistant Financial Accountant | UK | posted: 2026-12-05 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5991294999 | Citi | Client - Citi Institutional Credit Management, Full Time Analyst, London, UK 2027 - Citi | London, UK | posted: 2026-12-05 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5991294496 | Citi | Markets Treasury & Fixed Income Finance Quant - Citi | London, UK | posted: 2026-12-05 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5991284329 | Farrer Barnes | Finance Business Partner | Sittingbourne, Kent | posted: 2026-12-05 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5991246373 | Ogilvy UK | Junior Commercial Analyst | London, UK | posted: 2026-12-05 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5991246154 | First Western | Credit Analyst | UK | posted: 2026-12-05 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5990952541 | Mersey and West Lancashire Teaching Hospitals NHS Trust | Deputy Financial Accountant | Stockbridge Village, Liverpool | posted: 2026-12-05 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5990951735 | Heathrow Airport | Finance Analyst, Portfolio Governance | London, UK | posted: 2026-12-05 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5990951045 | Ogilvy | Junior Commercial Analyst | London, UK | posted: 2026-12-05 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5990941398 | Sumitomo Electric Wiring Systems | Group Treasury Assistant | Newcastle-under-Lyme, Staffordshire | posted: 2026-12-05 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5990940699 | TransUnion | Finance Business Partner | Leeds, West Yorkshire | posted: 2026-12-05 | note: via Adzuna
 
 ## Processed
