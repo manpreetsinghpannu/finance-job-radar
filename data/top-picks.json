@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T22:29:11.507Z",
+ "generated_at": "2026-12-06T23:29:41.201Z",
  "order": [
   "finance",
   "credit",
@@ -645,11 +645,6 @@
    "cv": "Consulting CV",
    "score": 18
   },
-  "https://www.linkedin.com/jobs/view/l-s-investment-analyst-at-alexander-chapman-4488161713": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 9
-  },
   "https://www.linkedin.com/jobs/view/investment-associate-%E2%80%93-venture-capital-at-cornell-search-4478669808": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -679,11 +674,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 13
-  },
-  "https://www.linkedin.com/jobs/view/graduate-relationship-banking-at-hsbc-innovation-banking-4488414352": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
   },
   "https://www.linkedin.com/jobs/view/graduate-relationship-banking-at-archer-4487386781": {
    "id": "other",
@@ -6954,11 +6944,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
-  },
-  "https://www.linkedin.com/jobs/view/graduate-finance-programme-data-digital-ai-at-targetjobs-uk-4495387830": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
   },
   "https://www.linkedin.com/jobs/view/corporate-graduate-etf-capital-markets-product-at-targetjobs-uk-4495395573": {
    "id": "investment",
