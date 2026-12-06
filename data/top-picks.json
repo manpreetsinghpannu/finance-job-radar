@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T14:27:19.892Z",
+ "generated_at": "2026-12-06T15:30:21.835Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 387,
+   "matching": 386,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -949,11 +949,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10
-  },
-  "https://www.linkedin.com/jobs/view/group-accountant-at-bath-north-east-somerset-council-4488441876": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 7
   },
   "https://www.linkedin.com/jobs/view/financial-accountant-at-assa-abloy-group-4477708680": {
    "id": "finance",
@@ -6895,11 +6890,6 @@
    "cv": "Credit CV",
    "score": 6
   },
-  "https://www.linkedin.com/jobs/view/research-analyst-aca-acca-qualified-or-metals-mining-experience-required-at-chemanager-international-4495379718": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 15
-  },
   "https://www.linkedin.com/jobs/view/credit-specialist-%E2%80%93-financial-support-team-start-date-monday-1st-february-2027-at-american-express-4487316873": {
    "id": "credit",
    "cv": "Credit CV",
@@ -7830,11 +7820,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 8
   },
-  "https://www.linkedin.com/jobs/view/fp-a-advisor-board-at-castrol-4494835543": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 12
-  },
   "https://www.linkedin.com/jobs/view/finsight-%C2%A0european-creditflow-market-analyst-at-creditflow-4479370348": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -7849,11 +7834,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 26
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-randstad-uk-4494848903": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 15
   },
   "https://www.reed.co.uk/jobs/graduate-finance-broker/57630418": {
    "id": "other",
@@ -10124,6 +10104,11 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 13
+  },
+  "https://www.linkedin.com/jobs/view/assistant-project-accountant-at-recruitme-4498966900": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
   }
  }
 }

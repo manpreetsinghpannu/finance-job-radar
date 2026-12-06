@@ -3641,5 +3641,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/accountant-at-e-l-f-beauty-4483131736 | E.L.F. BEAUTY | Accountant | London, England, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-reporting-executive-at-ferrero-4490768722 | Ferrero | Financial Reporting Executive | Greenford, England, United Kingdom | posted: 2026-12-05 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-associate-clean-energy-at-capital-dynamics-4498978152 | Capital Dynamics | Investment Associate, Clean Energy | London Area, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-project-accountant-at-recruitme-4498966900 | RecruitME | Assistant Project Accountant | Stamford, England, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
 
 ## Processed
