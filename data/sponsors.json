@@ -6927,6 +6927,11 @@
    "register_name": "Horsefair Management Ltd T/A The Royal",
    "match": "trading name"
   },
+  "Royal Mail": {
+   "licensed": true,
+   "register_name": "Royal Mail Group Limited",
+   "match": "exact"
+  },
   "Royal United Hospitals Bath NHS Foundation Trust": {
    "licensed": true,
    "register_name": "Royal United Hospital Bath NHS Trust",

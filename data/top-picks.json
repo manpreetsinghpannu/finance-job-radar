@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T18:27:07.633Z",
+ "generated_at": "2026-12-06T19:30:18.794Z",
  "order": [
   "finance",
   "credit",
@@ -10144,6 +10144,16 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/quantity-surveyor-12-month-fixed-term-contract-at-royal-mail-4461163817": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://scotjobsnet.co.uk/job/portfolio-accountant/": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   }
  }
 }

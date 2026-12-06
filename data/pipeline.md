@@ -3649,5 +3649,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/opportunistic-credit-investment-analyst-to-associate-at-metis-search-4492602337 | Metis Search | Opportunistic Credit Investment Analyst to Associate | London Area, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/group-financial-controller-at-kennedy-pearce-consulting-4496410588 | Kennedy Pearce Consulting | Group Financial Controller | London, England, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-at-farrans-construction-4473353655 | Farrans Construction | Quantity Surveyor | Antrim, Northern Ireland, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-12-month-fixed-term-contract-at-royal-mail-4461163817 | Royal Mail | Quantity Surveyor - 12 Month Fixed Term Contract | Manchester, England, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
+- [ ] https://scotjobsnet.co.uk/job/portfolio-accountant/ | via ScotJobsNet | Portfolio Accountant | Lanarkshire, Scotland | posted: 2026-12-06 | note: via ScotJobsNet
 
 ## Processed
