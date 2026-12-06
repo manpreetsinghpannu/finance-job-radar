@@ -1732,6 +1732,11 @@
    "register_name": "Capgemini UK PLC",
    "match": "exact"
   },
+  "Capital Dynamics": {
+   "licensed": true,
+   "register_name": "Capital Dynamics Ltd.",
+   "match": "exact"
+  },
   "Capital One": {
    "licensed": true,
    "register_name": "CAPITAL ONE (EUROPE) PLC",
