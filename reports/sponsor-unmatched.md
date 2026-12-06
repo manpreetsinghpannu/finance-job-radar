@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1856 firms checked, 817 matched, 1039 not found.
+Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1858 firms checked, 818 matched, 1040 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1039)
+## Not found (1040)
 
 - &Dine
 - 01Health
@@ -911,6 +911,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - The Hain Celestial Group
 - The Honourable Society of the Middle Temple
 - The Independent Football Regulator
+- The List - The Services Business Network
 - The Newt in Somerset
 - The Niche Partnership
 - The Portfolio Group

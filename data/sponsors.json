@@ -8097,6 +8097,11 @@
    "register_name": "The Guinness Partnership",
    "match": "exact"
   },
+  "The Gym Group": {
+   "licensed": true,
+   "register_name": "The Gym Group Ltd",
+   "match": "exact"
+  },
   "The Hain Celestial Group": {
    "licensed": false,
    "register_name": null,
@@ -8113,6 +8118,11 @@
    "match": "prefix"
   },
   "The Independent Football Regulator": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "The List - The Services Business Network": {
    "licensed": false,
    "register_name": null,
    "match": "none"
