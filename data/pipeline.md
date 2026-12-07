@@ -3772,10 +3772,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/accountant-127832018 | S1Jobs | Accountant | Scotland | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/accountant-abc14042-127859592 | S1Jobs | Accountant Abc14042 | Scotland | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/qualified-accountant-127859678 | S1Jobs | Qualified Accountant | Scotland | note: via S1Jobs
-- [ ] https://www.linkedin.com/jobs/view/supplier-risk-associate-at-hays-4498611729 | Hays | Supplier Risk Associate | City Of London, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
-- [ ] https://www.linkedin.com/jobs/view/graduate-risk-m-f-d-at-sefe-energy-uk-4491501585 | SEFE Energy UK | Graduate - Risk (m/f/d) | Manchester, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/client-accountant-client-finance-birmingham-at-bnp-paribas-real-estate-4496496242 | BNP Paribas Real Estate | Client Accountant (Client Finance - Birmingham) | Birmingham, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/client-accountant-client-finance-birmingham-at-bnp-paribas-4499276396 | BNP Paribas | Client Accountant (Client Finance - Birmingham) | Birmingham, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-finance-m-f-d-at-sefe-marketing-trading-ltd-4496817178 | SEFE Marketing & Trading Ltd | Graduate - Finance (m/f/d) | London, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/operations-and-cost-accountant-at-secomak-4496475699 | SECOMAK | Operations and Cost Accountant | Borehamwood, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-at-digital-appointments-4496479080 | Digital Appointments | Accountant | Dudley, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/junior-finance-analyst-efinancialcareers/57658517 | eFinancialCareers | Junior Finance Analyst - eFinancialCareers | London | note: via Reed
 
 ## Processed

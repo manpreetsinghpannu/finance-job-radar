@@ -2497,6 +2497,11 @@
    "register_name": "Diageo plc",
    "match": "alias"
   },
+  "Digital Appointments": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Digital Skills ltd": {
    "licensed": false,
    "register_name": null,
@@ -7197,10 +7202,10 @@
    "register_name": null,
    "match": "none"
   },
-  "SEFE Energy UK": {
-   "licensed": false,
-   "register_name": null,
-   "match": "none"
+  "SECOMAK": {
+   "licensed": true,
+   "register_name": "Secomak Ltd",
+   "match": "exact"
   },
   "SEFE Marketing & Trading Ltd": {
    "licensed": true,

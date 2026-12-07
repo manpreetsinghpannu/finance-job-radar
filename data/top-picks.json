@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T22:20:58.541Z",
+ "generated_at": "2026-12-07T22:47:40.649Z",
  "order": [
   "finance",
   "credit",
@@ -6875,11 +6875,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 12
   },
-  "https://www.linkedin.com/jobs/view/european-graduate-programme-finance-at-targetjobs-uk-4495605886": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
   "https://www.linkedin.com/jobs/view/quantity-surveyor-at-rse-4413628350": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -7979,11 +7974,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 24
-  },
-  "https://www.linkedin.com/jobs/view/finance-business-partner-at-joe-the-juice-4497657102": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 16
   },
   "https://www.linkedin.com/jobs/view/quantitative-analyst-vn3223-at-marex-4480989556": {
    "id": "other",
@@ -10450,16 +10440,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 11
   },
-  "https://www.linkedin.com/jobs/view/supplier-risk-associate-at-hays-4498611729": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 13
-  },
-  "https://www.linkedin.com/jobs/view/graduate-risk-m-f-d-at-sefe-energy-uk-4491501585": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
   "https://www.linkedin.com/jobs/view/client-accountant-client-finance-birmingham-at-bnp-paribas-real-estate-4496496242": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -10469,6 +10449,21 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 11
+  },
+  "https://www.linkedin.com/jobs/view/graduate-finance-m-f-d-at-sefe-marketing-trading-ltd-4496817178": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/operations-and-cost-accountant-at-secomak-4496475699": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 11
+  },
+  "https://www.linkedin.com/jobs/view/accountant-at-digital-appointments-4496479080": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   },
   "https://www.reed.co.uk/jobs/junior-finance-analyst-efinancialcareers/57658517": {
    "id": "finance",
