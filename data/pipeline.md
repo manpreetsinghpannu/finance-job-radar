@@ -3685,5 +3685,12 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/management-accountant-at-mcs-group-your-specialist-recruitment-consultancy-4499232498 | MCS Group | Your Specialist Recruitment Consultancy | Management Accountant | Belfast, Northern Ireland, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/operations-analyst-private-credit-at-hayfin-capital-management-llp-4498987018 | Hayfin Capital Management LLP | Operations Analyst - Private Credit | London, England, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/group-financial-accountant/57655774 | Reed | Group Financial Accountant | Dundee, Angus | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/commercial-analyst-at-kdr-talent-solutions-4499238507 | KDR Talent Solutions | Commercial Analyst | Birmingham, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-accountant-at-parkside-recruitment-4499224836 | Parkside Recruitment | Assistant Accountant | Uxbridge, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-underwriter-at-pharos-search-partners-4489970830 | Pharos Search Partners | Credit Underwriter | Hertfordshire, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-quantitative-researcher-at-anson-mccade-4496454141 | Anson McCade | Graduate Quantitative Researcher | London Area, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/interim-financial-controller-at-jss-4496444486 | JSS | Interim Financial Controller | Bournemouth, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/strategy-analyst-at-fintech-startup-at-jumpstart-4499243027 | Jumpstart | Strategy Analyst at Fintech startup | London Area, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/mrics-valuation-surveyor-at-hays-4498404402 | Hays | MRICS Valuation Surveyor | Nottingham, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
 
 ## Processed

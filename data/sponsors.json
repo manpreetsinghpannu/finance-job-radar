@@ -552,6 +552,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Anson McCade": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Aon": {
    "licensed": true,
    "register_name": "Aon UK  Limited",
@@ -6386,6 +6391,11 @@
    "licensed": true,
    "register_name": "Pharmacy2U",
    "match": "exact"
+  },
+  "Pharos Search Partners": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Phoenix Group": {
    "licensed": true,

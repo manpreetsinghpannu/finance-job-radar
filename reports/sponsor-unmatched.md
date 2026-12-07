@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1881 firms checked, 831 matched, 1050 not found.
+Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1883 firms checked, 831 matched, 1052 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1050)
+## Not found (1052)
 
 - &Dine
 - 01Health
@@ -77,6 +77,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Annonymous
 - Anonymous
 - Anonymous Company Profile
+- Anson McCade
 - Apollo Global Management, Inc.
 - Appcast Enterprise
 - Appcastenterprise
@@ -726,6 +727,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Pertemps Network Group
 - Pertemps Scotland
 - Pestana Hotel Group
+- Pharos Search Partners
 - Pineapple Recruitment Ltd
 - Places Leisure
 - Platinum Recruitment Group
