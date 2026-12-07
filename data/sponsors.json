@@ -482,6 +482,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Amazon": {
+   "licensed": true,
+   "register_name": "Amazon UK Services Ltd",
+   "match": "exact"
+  },
   "Ambition Europe Limited": {
    "licensed": true,
    "register_name": "Ambition Europe Limited",
@@ -1821,6 +1826,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Carlsquare": {
+   "licensed": true,
+   "register_name": "Carlsquare Ltd",
+   "match": "exact"
   },
   "Carnegie Consulting": {
    "licensed": false,
@@ -3902,6 +3912,11 @@
    "register_name": "Hult International Business School",
    "match": "exact"
   },
+  "Human Capital Partners Limited": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Hunter Bond": {
    "licensed": true,
    "register_name": "HUNTER BOND LIMITED",
@@ -4020,6 +4035,11 @@
   "ITRS": {
    "licensed": true,
    "register_name": "ITRS Group Ltd",
+   "match": "exact"
+  },
+  "ITV": {
+   "licensed": true,
+   "register_name": "ITV plc",
    "match": "exact"
   },
   "IVC Evidensia": {
@@ -5056,6 +5076,11 @@
    "licensed": true,
    "register_name": "MSCI Limited",
    "match": "alias"
+  },
+  "MTrec Recruitment": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "MUFG": {
    "licensed": true,
@@ -6867,6 +6892,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Recruiit": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "RecruitME": {
    "licensed": false,
    "register_name": null,
@@ -7182,6 +7212,11 @@
    "register_name": "Scotia Gas Networks Ltd t/a SGN",
    "match": "trading name"
   },
+  "SJ Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "SJC Partners": {
    "licensed": false,
    "register_name": null,
@@ -7261,6 +7296,11 @@
    "licensed": true,
    "register_name": "The Sage Group plc",
    "match": "exact"
+  },
+  "Sailglobal": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Sainsbury's": {
    "licensed": true,

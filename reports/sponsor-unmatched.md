@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1901 firms checked, 838 matched, 1063 not found.
+Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1909 firms checked, 841 matched, 1068 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1063)
+## Not found (1068)
 
 - &Dine
 - 01Health
@@ -464,6 +464,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Howden, A Chart Industries Company
 - Howmet Aerospace
 - Hull College
+- Human Capital Partners Limited
 - Huntress
 - Hyered
 - Hyerhub
@@ -587,6 +588,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - MK CONSULT LTD
 - MM recruitment
 - MONTPELLIER RESOURCING ASSOCIATES LIMITED
+- MTrec Recruitment
 - MacGregor Black
 - Maceo Search Limited
 - Macildowie Recruitment and Retention
@@ -784,6 +786,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Raymond James, Thorpe Park Leeds
 - Reckitt
 - Record Currency Management
+- Recruiit
 - RecruitME
 - Redress Scotland
 - Reed
@@ -819,6 +822,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - SF Partners
 - SF Partners Admin
 - SF Search Partners
+- SJ Group
 - SJC Partners
 - SNG
 - SOCOTEC UK & Ireland
@@ -830,6 +834,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - STORMX RECRUITMENT LIMITED
 - SUEZ
 - Saffron Housing Trust Limited
+- Sailglobal
 - Salutem Care And Education
 - Samworth Brothers
 - Sanctuary Graduates & Apprentices

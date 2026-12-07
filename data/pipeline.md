@@ -3735,4 +3735,31 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/asssistant-accountant/57657005 | Financial Staffing Solutions | ASSSISTANT ACCOUNTANT | London | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/management-accountant-part-qualified/57657012 | Financial Staffing Solutions | MANAGEMENT ACCOUNTANT - PART QUALIFIED | London | note: via Reed
 
+- [ ] https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Canary-Wharf-1-Churchill-Place/CIO-Strategy---Quantitative-Analyst_JR-0000136207-1 | Barclays | CIO Strategy - Quantitative Analyst | Canary Wharf, 1 Churchill Place | posted: 2026-12-07
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-heathrow-4496488683 | Heathrow | Finance Analyst | London, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-amazon-leo-at-amazon-4499421119 | Amazon | Financial Analyst, Amazon Leo | London, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-spectrum-brands-uk-limited-4496465845 | Spectrum Brands (UK) Limited | Commercial Finance Analyst | Manchester, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-at-itv-4496479451 | ITV | FP&A Analyst | London Area, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-e-commerce-uk-at-sailglobal-4499276811 | Sailglobal | Management Accountant - E-commerce, UK | London Area, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-safran-4498471747 | Safran | Finance Business Partner | Burnley, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-heathrow-4496498221 | Heathrow | Finance Business Partner | London, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/debt-advisory-analyst-at-metis-search-4496490920 | Metis Search | Debt Advisory Analyst | London Area, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quant-researcher-stat-arb-at-selby-jennings-4499239377 | Selby Jennings | Quant Researcher - Stat Arb | London, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/m-a-associate-at-carlsquare-4498491344 | Carlsquare | M&A Associate | London, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-all-about-food-ltd-4498464851 | All About Food Ltd | Management Accountant | Manchester Area, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-accountant-at-fin-search-4496473318 | Fin Search | Assistant Accountant | Leeds, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/junior-accountant-at-sj-group-4499291186 | SJ Group | Junior Accountant | London Area, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/commercial-analyst-finance/57658197 | Atkinson Moss | Commercial Analyst - Finance | Norwich, Norfolk | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/finance-analyst/57658642 | Recruiit | Finance Analyst | Coventry, West Midlands (County) | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/finance-business-partner/57658587 | Human Capital Partners Limited | Finance Business Partner | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/production-accountant-tv-film/57658610 | Handle Recruitment | Production Accountant - TV/Film | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57657900 | MTrec Recruitment | Management Accountant | Sunderland, Tyne and Wear | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/assistant-accountant/57658233 | Page Group | assistant accountant | Cambridge, Cambridgeshire | note: via Reed
+- [ ] https://www.s1jobs.com/job/qualified-accountant-127859678 | FT Recruitment Group | Qualified Accountant | Dundee Area, Scotland | posted: 2026-12-07 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/assistant-management-accountant-127859423 | S1Jobs | Assistant Management Accountant | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/accountant-127832018 | S1Jobs | Accountant | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/accountant-abc14042-127859592 | S1Jobs | Accountant Abc14042 | Scotland | note: via S1Jobs
+- [ ] https://scotjobsnet.co.uk/job/revenue-accountant/ | via ScotJobsNet | Revenue Accountant | Aberdeenshire, Scotland | posted: 2026-12-07 | note: via ScotJobsNet
+- [ ] https://jobs.ashbyhq.com/griffin/4a10142f-2cf0-4d49-90ea-6597d533d6d0 | Griffin | Operational Risk Associate | London or remote within the UK · Remote · United Kingdom | posted: 2026-12-07 | note: via startup/SME (ashby)
+
 ## Processed
