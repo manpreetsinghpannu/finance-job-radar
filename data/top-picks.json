@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T02:26:58.174Z",
+ "generated_at": "2026-12-07T03:30:34.253Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 380,
+   "matching": 379,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -719,16 +719,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 7
-  },
-  "https://www.reed.co.uk/jobs/credit-analyst/57540471": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 15
-  },
-  "https://www.reed.co.uk/jobs/investment-analyst/57538040": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 8
   },
   "https://www.reed.co.uk/jobs/accounts-assistant-progression-to-chartered-accountant/57536249": {
    "id": "finance",
@@ -4279,11 +4269,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10
-  },
-  "https://ekeq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/77533": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 13
   },
   "https://www.linkedin.com/jobs/view/management-accountant-at-iss-facility-services-uk-4493621390": {
    "id": "finance",
@@ -10059,6 +10044,16 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 11
+  },
+  "https://www.linkedin.com/jobs/view/trainee-accountant-at-djh-4496411938": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/financial-controller-at-heap-co-accountancy-finance-recruitment-specialists-4495187904": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   }
  }
 }
