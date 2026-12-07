@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1890 firms checked, 834 matched, 1056 not found.
+Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1901 firms checked, 838 matched, 1063 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1056)
+## Not found (1063)
 
 - &Dine
 - 01Health
@@ -232,6 +232,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Checkatrade
 - Checkout.com
 - Chris Syrimis & Co
+- Chromatography Direct Ltd
 - Citibank
 - Citigroup
 - City Harvest London
@@ -293,6 +294,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Deutsche Asset Management
 - Deutsche Bank
 - Dexcom
+- Digital Skills ltd
 - Dignity Group
 - Diocese of Lincoln
 - Distinct Recruitment
@@ -303,6 +305,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Dot Partners
 - Dove & Hawk
 - Downey Osborne Limited
+- Draken
 - Driver and Vehicle Standards Agency
 - Dŵr Cymru Welsh Water
 - EA First
@@ -346,8 +349,10 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Farrer Barnes
 - Farrer Barnes Limited
 - Fin Search
+- Fin Search Ltd
 - Financial Control
 - Financial Divisions
+- Financial Staffing Solutions
 - Financial Technology Partners / FT Partners
 - Finatal
 - Finspire Talent
@@ -396,6 +401,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Gleeson Recruitment Group
 - Global Accounting Network
 - Global Corporate Investment Bank
+- Global University Systems
 - Go Off Road Powersports
 - Goodlord
 - Grafton Banks Finance Ltd
@@ -791,6 +797,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Richard James Recruitment Specialists Ltd
 - Right People Recruitment Solutions
 - Rise Resourcing
+- Riviera Travel
 - Roberts Bakery 1887
 - Robertson Bell
 - Robertson Wright
@@ -1063,7 +1070,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - via ScotJobsNet
 - Şişecam
 
-## Matched automatically by close name; worth a glance (117)
+## Matched automatically by close name; worth a glance (118)
 
 - 3S Money → 3S Money Club Limited (prefix)
 - AVEVA → AVEVA Solutions Ltd (prefix)
@@ -1142,6 +1149,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - OCS → OCS Consulting plc (prefix)
 - OCS Group → OCS Consulting plc (prefix)
 - Ocado Group → Ocado Retail Limited (prefix)
+- Octopus → Octopus Energy Limited (prefix)
 - Octopus Group → Octopus Energy Limited (prefix)
 - Ohme → Ohme Operations UK Limited (prefix)
 - Oliver James → Oliver James Homes Ltd (prefix)

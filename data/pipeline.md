@@ -3711,4 +3711,28 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/management-accountant/57656519 | Attic Recruitment Limited | Management Accountant | London | note: via Reed
 - [ ] https://scotjobsnet.co.uk/job/financial-services-accountant/ | via ScotJobsNet | Financial Services Accountant | Glasgow, Scotland | posted: 2026-12-07 | note: via ScotJobsNet
 
+- [ ] https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/Corporate-Banking-Associate----Technology--Media---Telecommunications_261009589-1 | Citi | Corporate Banking Associate - Technology, Media & Telecommunications | London United Kingdom | posted: 2026-12-07
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-seymour-john-4496470434 | Seymour John | Management Accountant | Wolverhampton, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-riviera-travel-4499263766 | Riviera Travel | Finance Business Partner | Burton Upon Trent, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-supply-chain-at-lemieux-4488856965 | LeMieux | Finance Analyst (Supply Chain) | Southampton, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/analyst-asset-management-private-equity-at-global-university-systems-4499254493 | Global University Systems | Analyst - Asset Management (Private Equity) | London, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-research-analyst-at-mason-blake-4457907505 | Mason Blake | Credit Research Analyst | London Area, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/equity-research-analyst-china-at-mason-blake-4456255035 | Mason Blake | Equity Research Analyst, China | London Area, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-octopus-4496466588 | Octopus | Financial Accountant | London, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-south-west-london-and-st-george-s-mental-health-nhs-trust-4499257604 | South West London and St George's Mental Health NHS Trust | Financial Accountant | London, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-financial-accountant-at-walker-hamill-4496458905 | Walker Hamill | Assistant Financial Accountant | London Area, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-12-month-ftc-at-draken-4496459616 | Draken | Finance Analyst - 12 month FTC | Bournemouth, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-associate-accounts-payable-at-kpmg-uk-4494567286 | KPMG UK | Finance Associate - Accounts Payable | Birmingham, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-chromatography-direct-ltd-4499245189 | Chromatography Direct Ltd | Management Accountant | Wellingborough, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/operational-management-accountant-at-all-about-food-ltd-4496470419 | All About Food Ltd | Operational Management Accountant | Manchester Area, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-and-analysis-at-digital-skills-ltd-4499248626 | Digital Skills ltd | Financial Planning and Analysis | Manchester Area, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/corporate-finance-analyst/57657581 | Cedar | Corporate Finance Analyst | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/portfolio-pricing-analyst/57657308 | Vermelo RPO | Portfolio Pricing Analyst | North East England | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/junior-finance-analyst/57656903 | Michael Page Finance | Junior Finance Analyst | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/quant-researcher-stat-arb-selby-jennings/57657238 | eFinancialCareers | Quant Researcher - Stat Arb - Selby Jennings | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/assistant-accountant/57657598 | Fin Search Ltd | Assistant Accountant | Leeds, West Yorkshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/assistant-accountant/57657135 | Agility | Assistant Accountant | Preston, Lancashire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/asssistant-accountant/57657005 | Financial Staffing Solutions | ASSSISTANT ACCOUNTANT | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/management-accountant-part-qualified/57657012 | Financial Staffing Solutions | MANAGEMENT ACCOUNTANT - PART QUALIFIED | London | note: via Reed
+
 ## Processed

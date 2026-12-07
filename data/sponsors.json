@@ -1962,6 +1962,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Chromatography Direct Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Chubb": {
    "licensed": true,
    "register_name": "Chubb Group Security Limited",
@@ -2467,6 +2472,11 @@
    "register_name": "Diageo plc",
    "match": "alias"
   },
+  "Digital Skills ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Dignity Group": {
    "licensed": false,
    "register_name": null,
@@ -2523,6 +2533,11 @@
    "match": "none"
   },
   "Downey Osborne Limited": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Draken": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -2902,6 +2917,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Fin Search Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Finalto": {
    "licensed": true,
    "register_name": "Finalto Financial Services Ltd",
@@ -2913,6 +2933,11 @@
    "match": "none"
   },
   "Financial Divisions": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Financial Staffing Solutions": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -3301,6 +3326,11 @@
    "licensed": true,
    "register_name": "Global Payments UK Ltd",
    "match": "exact"
+  },
+  "Global University Systems": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Go Off Road Powersports": {
    "licensed": false,
@@ -4367,6 +4397,11 @@
    "register_name": null,
    "match": "none"
   },
+  "KPMG UK": {
+   "licensed": true,
+   "register_name": "KPMG LLP",
+   "match": "exact"
+  },
   "Kainos": {
    "licensed": true,
    "register_name": "Kainos Software Ltd",
@@ -4591,6 +4626,11 @@
    "licensed": true,
    "register_name": "Lazard & Co., Services Limited",
    "match": "alias"
+  },
+  "LeMieux": {
+   "licensed": true,
+   "register_name": "LeMieux Limited",
+   "match": "exact"
   },
   "Ledger": {
    "licensed": true,
@@ -5977,6 +6017,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Octopus": {
+   "licensed": true,
+   "register_name": "Octopus Energy Limited",
+   "match": "prefix"
+  },
   "Octopus Energy": {
    "licensed": true,
    "register_name": "Octopus Energy Limited",
@@ -6952,6 +6997,11 @@
    "register_name": "RIVERSIDE (BOURNEMOUTH) LTD",
    "match": "exact"
   },
+  "Riviera Travel": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Robert Half": {
    "licensed": true,
    "register_name": "Robert Half Limited",
@@ -7606,6 +7656,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "South West London and St George's Mental Health NHS Trust": {
+   "licensed": true,
+   "register_name": "South West London & St George's Mental Health NHS Trust",
+   "match": "exact"
   },
   "South West London and St. George's Mental Health NHS Trust": {
    "licensed": true,
