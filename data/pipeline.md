@@ -3680,5 +3680,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.adzuna.co.uk/jobs/details/5992210848 | Chevron | Marine Commercial Analyst | London, UK | posted: 2026-12-06 | note: via Adzuna
 - [ ] https://www.adzuna.co.uk/jobs/details/5992198932 | Gunvor Group | Quantitative Analyst - Portfolio Optimization (Power and Gas) | London, UK | posted: 2026-12-06 | note: via Adzuna
 - [ ] https://www.linkedin.com/jobs/view/financial-accountant-uk-eu-at-kayali-4499233271 | KAYALI | Financial Accountant UK/EU | London, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-dca-design-international-4496438664 | DCA Design International | Management Accountant | Warwick, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-at-westmorland-and-furness-council-4496438673 | Westmorland and Furness Council | Accountant | Cumbria, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-mcs-group-your-specialist-recruitment-consultancy-4499232498 | MCS Group | Your Specialist Recruitment Consultancy | Management Accountant | Belfast, Northern Ireland, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/operations-analyst-private-credit-at-hayfin-capital-management-llp-4498987018 | Hayfin Capital Management LLP | Operations Analyst - Private Credit | London, England, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/group-financial-accountant/57655774 | Reed | Group Financial Accountant | Dundee, Angus | note: via Reed
 
 ## Processed

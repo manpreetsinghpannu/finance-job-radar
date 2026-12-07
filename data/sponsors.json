@@ -2327,6 +2327,11 @@
    "register_name": "Cushman & Wakefield Debenham Tie Leung Limited",
    "match": "prefix"
   },
+  "DCA Design International": {
+   "licensed": true,
+   "register_name": "DCA Design International",
+   "match": "exact"
+  },
   "DFDS": {
    "licensed": false,
    "register_name": null,
@@ -9076,6 +9081,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Westmorland and Furness Council": {
+   "licensed": true,
+   "register_name": "Westmorland & Furness Council",
+   "match": "exact"
   },
   "White Horse Employment": {
    "licensed": false,
