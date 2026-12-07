@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Mon 7 Dec, 23:30** (UK time) · **2046 open roles** at 1236 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Mon 7 Dec, 23:59** (UK time) · **2046 open roles** at 1236 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Mon 7 Dec, 23:18** · hourly scan · checked 202 boards · **2 new roles**
+**Mon 7 Dec, 23:46** · hourly scan · checked 202 boards · **2 new roles**
 
 ### Finance (FP&A) CV: 2
 
@@ -65,7 +65,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Monday 7 December
 
 <details>
-<summary><b>23:18</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
+<summary><b>23:46</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
 
 #### Finance (FP&A) CV: 2
 
