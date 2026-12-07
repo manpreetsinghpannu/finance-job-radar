@@ -827,6 +827,11 @@
    "register_name": "Atrium Workforce Solutions UK Ltd",
    "match": "exact"
   },
+  "Attic Recruitment Limited": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Attribution Search": {
    "licensed": false,
    "register_name": null,
@@ -1511,6 +1516,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Bytes Software Services": {
+   "licensed": true,
+   "register_name": "Bytes Software Services Limited",
+   "match": "exact"
   },
   "C&C Group": {
    "licensed": true,
@@ -5887,6 +5897,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Nuvo Hiring": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "OAK LIFE SCIENCE LTD": {
    "licensed": false,
    "register_name": null,
@@ -7802,6 +7817,11 @@
    "register_name": "Stryker UK Limited",
    "match": "exact"
   },
+  "Subsea7": {
+   "licensed": true,
+   "register_name": "Subsea 7 (UK Service Company) Limited",
+   "match": "exact"
+  },
   "Succeed Recruitment Solutions": {
    "licensed": false,
    "register_name": null,
@@ -8061,6 +8081,11 @@
    "licensed": true,
    "register_name": "Tarmac Trading Limited",
    "match": "exact"
+  },
+  "TaskVerse": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Tate Milton Keynes": {
    "licensed": false,
@@ -8422,6 +8447,11 @@
    "register_name": "Trace Group Limited",
    "match": "exact"
   },
+  "Tracsis": {
+   "licensed": true,
+   "register_name": "Tracsis PLC",
+   "match": "exact"
+  },
   "Tradeweb": {
    "licensed": true,
    "register_name": "Tradeweb Europe Limited",
@@ -8688,6 +8718,11 @@
    "match": "prefix"
   },
   "VIA MATCH LIMITED": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "VIRTUS Data Centres": {
    "licensed": false,
    "register_name": null,
    "match": "none"

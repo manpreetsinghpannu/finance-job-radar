@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1883 firms checked, 831 matched, 1052 not found.
+Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1890 firms checked, 834 matched, 1056 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1052)
+## Not found (1056)
 
 - &Dine
 - 01Health
@@ -109,6 +109,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Atom Bank
 - Atomic Practice Recruitment
 - Atomic Recruitment
+- Attic Recruitment Limited
 - Attribution Search
 - Augean
 - Auricoe
@@ -671,6 +672,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Numa
 - Nuveen Investments
 - Nuveen, a TIAA company
+- Nuvo Hiring
 - OAK LIFE SCIENCE LTD
 - OJK Business Management
 - Oakhill Recruitment
@@ -906,6 +908,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Talentedge
 - Talk Staff
 - Tandem Search
+- TaskVerse
 - Tate Milton Keynes
 - Tate Recruitment
 - Taylor Wimpey plc
@@ -972,6 +975,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Urban Outfitters, Inc.
 - VANRATH
 - VIA MATCH LIMITED
+- VIRTUS Data Centres
 - VNI Finance
 - VWA Ltd
 - Valeo Foods UK

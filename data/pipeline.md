@@ -3693,4 +3693,22 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/strategy-analyst-at-fintech-startup-at-jumpstart-4499243027 | Jumpstart | Strategy Analyst at Fintech startup | London Area, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/mrics-valuation-surveyor-at-hays-4498404402 | Hays | MRICS Valuation Surveyor | Nottingham, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
 
+- [ ] https://marex.breezy.hr/p/26c685a2a81101-operational-risk-associate-vn3387 | Marex | Operational Risk Associate (VN3387) | London, GB, United Kingdom | posted: 2026-12-07
+- [ ] https://www.linkedin.com/jobs/view/fp-a-business-partner-at-virtus-data-centres-4498416176 | VIRTUS Data Centres | FP&A Business Partner | London, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-taskverse-4499233624 | TaskVerse | Financial Analyst | United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/catastrophe-risk-analyst-at-wtw-4499246207 | WTW | Catastrophe Risk Analyst | London, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/debt-advisory-associate-senior-associate-abl-at-alvarez-marsal-4499254341 | Alvarez & Marsal | Debt Advisory - Associate & Senior Associate - ABL | Manchester, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-confidential-4498415784 | Confidential | Financial Analyst | Coventry, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-distinct-b-corp-4489440890 | Distinct | B Corp | Finance Analyst | Wakefield, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-at-marks-sattin-4496452915 | Marks Sattin | FP&A Analyst | London Area, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-fp-a-analyst-at-tracsis-4499244592 | Tracsis | Graduate FP&A Analyst | Leeds, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-distinct-b-corp-4488860745 | Distinct | B Corp | Finance Business Partner | Wakefield, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-subsea7-4499261027 | Subsea7 | Financial Accountant | Aberdeen, Scotland, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-associate-at-gresham-hunt-4490437869 | Gresham Hunt | Treasury Associate | London Area, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/junior-accountant-at-nuvo-hiring-4499241482 | Nuvo Hiring | Junior Accountant | Wellingborough, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-bytes-software-services-4498421025 | Bytes Software Services | Management Accountant | Leatherhead, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/finance-business-partner/57656812 | Michael Page Finance | Finance Business Partner | South Croydon, Surrey | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57656519 | Attic Recruitment Limited | Management Accountant | London | note: via Reed
+- [ ] https://scotjobsnet.co.uk/job/financial-services-accountant/ | via ScotJobsNet | Financial Services Accountant | Glasgow, Scotland | posted: 2026-12-07 | note: via ScotJobsNet
+
 ## Processed
