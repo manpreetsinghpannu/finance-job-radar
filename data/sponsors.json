@@ -1032,6 +1032,11 @@
    "register_name": null,
    "match": "none"
   },
+  "BNP Paribas Real Estate": {
+   "licensed": true,
+   "register_name": "BNP Paribas real Estate Advisory & Property Management UK Limited",
+   "match": "prefix"
+  },
   "BNY": {
    "licensed": true,
    "register_name": "Bank of New York Mellon",
@@ -7188,6 +7193,11 @@
    "match": "none"
   },
   "SD Business Management": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "SEFE Energy UK": {
    "licensed": false,
    "register_name": null,
    "match": "none"
