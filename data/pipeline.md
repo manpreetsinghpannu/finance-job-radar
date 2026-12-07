@@ -3656,5 +3656,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/interim-financial-accountant-ai-automation-experience-at-talentedge-4496406802 | Talentedge | Interim Financial Accountant - AI Automation Experience | London Area, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/interim-financial-accountant-at-talentedge-4496427004 | Talentedge | Interim Financial Accountant | London Area, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/associate-credit-at-healy-hunt-4496407908 | Healy Hunt | Associate, Credit | London Area, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/interim-management-accountant/57650338 | Robertson Bell | Interim Management Accountant | Southwark, London | note: via Reed
 
 ## Processed
