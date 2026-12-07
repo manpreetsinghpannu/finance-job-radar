@@ -3664,5 +3664,21 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/investment-banking-associate-remote-at-crewlia-4499209807 | Crewlia | Investment Banking Associate (Remote) | United Kingdom | posted: 2026-12-07 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/graduate-finance-broker-at-targetjobs-uk-4498008030 | targetjobs UK | Graduate Finance Broker | Northampton, England, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
 - [ ] https://www.s1jobs.com/job/h-t-6079-g3-quantity-surveyor-605033-127858744 | S1Jobs | H T 6079 G3 Quantity Surveyor 605033 | Scotland | note: via S1Jobs
+- [ ] https://www.adzuna.co.uk/jobs/details/5993051308 | MCS Group | Accountant | Lisburn, Northern Ireland | posted: 2026-12-07 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5993041701 | Next Generation Ltd | Management Accountant | UK | posted: 2026-12-07 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5993041630 | Parkdean Resorts | Group Technical Accountant | UK | posted: 2026-12-07 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5992864029 | Pratap Partnership Ltd | Financial Controller | Sheffield, South Yorkshire | posted: 2026-12-07 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5992661618 | Barton Marine Equipment Ltd | Management Accountant | Whitstable, Kent | posted: 2026-12-06 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5992581466 | Surrey County Council | Finance Business Partner | UK | posted: 2026-12-06 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5992580051 | Hull College | Financial Accountant (Interim) | UK | posted: 2026-12-06 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5992579963 | St. Helens and Knowsley Teaching Hospitals NHS Trust | Management Accountant | UK | posted: 2026-12-06 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5992546112 | Hayfin Capital Management | Operations Associate - Private Credit | London, UK | posted: 2026-12-06 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5992241160 | British Red Cross | Accountant (International) | Broadgate, Central London | posted: 2026-12-06 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5992239819 | Lineage Logistics | Financial Accountant | UK | posted: 2026-12-06 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5992225384 | Spinwell Global | Corporate Debt Assistant - Local Authority | Kent, South East England | posted: 2026-12-06 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5992210923 | Just | Investment Accountant | London, UK | posted: 2026-12-06 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5992210848 | Chevron | Marine Commercial Analyst | London, UK | posted: 2026-12-06 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5992198932 | Gunvor Group | Quantitative Analyst - Portfolio Optimization (Power and Gas) | London, UK | posted: 2026-12-06 | note: via Adzuna
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-uk-eu-at-kayali-4499233271 | KAYALI | Financial Accountant UK/EU | London, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
 
 ## Processed

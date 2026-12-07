@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1866 firms checked, 822 matched, 1044 not found.
+Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1879 firms checked, 829 matched, 1050 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1044)
+## Not found (1050)
 
 - &Dine
 - 01Health
@@ -136,6 +136,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Barbara Houghton Associates Limited
 - Barker Ross Group
 - Barratt Redrow
+- Barton Marine Equipment Ltd
 - Bear Consulting (UK) Ltd
 - Beaumont Select Ltd
 - Believ
@@ -406,6 +407,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Greenwich Partners
 - Gresham Hunt
 - Growth Drivers
+- Gunvor Group
 - HB Partners Limited
 - HFG Insurance Recruitment
 - HOPWOOD HALL COLLEGE
@@ -453,6 +455,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Hoop Recruitment
 - Howden, A Chart Industries Company
 - Howmet Aerospace
+- Hull College
 - Huntress
 - Hyered
 - Hyerhub
@@ -503,6 +506,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Johnsons Workwear Ltd
 - Journey recruitment
 - Jumpstart
+- KAYALI
 - KBRA
 - KBS Corporate
 - KCR Solutions
@@ -538,6 +542,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Lightsource bp
 - Lightspeed Commerce
 - Lime Talent
+- Lineage Logistics
 - Linear Partners
 - Little Dot Studios
 - LivGreen - Retrofit Specialists
@@ -731,6 +736,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Popeyes - UK
 - Portman Finance Group
 - Pratap Partnership
+- Pratap Partnership Ltd
 - Praxis Group
 - Premier Estates Limited
 - Prevail Partners Limited
@@ -1051,7 +1057,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - via ScotJobsNet
 - Şişecam
 
-## Matched automatically by close name; worth a glance (114)
+## Matched automatically by close name; worth a glance (117)
 
 - 3S Money → 3S Money Club Limited (prefix)
 - AVEVA → AVEVA Solutions Ltd (prefix)
@@ -1075,6 +1081,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Carter Jonas → Carter Jonas Service Company (prefix)
 - Catch Group → Catch Digital (prefix)
 - Cedar → Cedar Capital Partners Ltd (prefix)
+- Chevron → Chevron Energy Limited (prefix)
 - Citizens Advice → Citizens Advice 1066 (prefix)
 - Cobalt → Cobalt Labs UK Limited (prefix)
 - Compass Group UK & Ireland Ltd → Compass Group UK & Ireland Limited Registered Office (prefix)
@@ -1103,6 +1110,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Inchcape plc → Inchcape Management (Services) Limited (prefix)
 - Investec → Investec Bank PLC (prefix)
 - Janus Henderson → JANUS HENDERSON ADMINISTRATION UK LIMITED (prefix)
+- Just → Just Global UK Ltd (prefix)
 - Just Group plc → Just Global UK Ltd (prefix)
 - Kainos → Kainos Software Ltd (prefix)
 - Kroll → Kroll Advisory Ltd (prefix)
@@ -1119,6 +1127,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Moody's Corporation → Moody's Analytics UK Ltd (prefix)
 - NEXT → Next Retail Ltd (prefix)
 - Network Rail → Network Rail Infrastructure (prefix)
+- Next Generation Ltd → Next Generation ICT LTD (TA Fractional Teams) (prefix)
 - Nigel Wright Group → Nigel Wright Consultancy Limited (prefix)
 - Nium → Nium Fintech Ltd (prefix)
 - Norfolk and Norwich University Hospital → Norfolk and Norwich University Hospitals NHS Foundation Trust (prefix)

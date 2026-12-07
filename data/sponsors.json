@@ -1132,6 +1132,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Barton Marine Equipment Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Bath & North East Somerset Council": {
    "licensed": true,
    "register_name": "Bath and North East Somerset Council",
@@ -1400,6 +1405,11 @@
   "British International Investment": {
    "licensed": true,
    "register_name": "British International Investment plc",
+   "match": "exact"
+  },
+  "British Red Cross": {
+   "licensed": true,
+   "register_name": "British Red Cross",
    "match": "exact"
   },
   "Broaden": {
@@ -1921,6 +1931,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Chevron": {
+   "licensed": true,
+   "register_name": "Chevron Energy Limited",
+   "match": "prefix"
   },
   "Chip": {
    "licensed": true,
@@ -3412,6 +3427,11 @@
    "register_name": "Guinness Asset Management",
    "match": "prefix"
   },
+  "Gunvor Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "HARMAN International": {
    "licensed": true,
    "register_name": "Harman Retail Limited",
@@ -3622,6 +3642,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Hayfin Capital Management": {
+   "licensed": true,
+   "register_name": "Hayfin Capital Management LLP",
+   "match": "exact"
+  },
   "Hayfin Capital Management LLP": {
    "licensed": true,
    "register_name": "Hayfin Capital Management LLP",
@@ -3813,6 +3838,11 @@
    "match": "none"
   },
   "Howmet Aerospace": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Hull College": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -4272,10 +4302,20 @@
    "register_name": "Jupiter Asset Management Limited",
    "match": "exact"
   },
+  "Just": {
+   "licensed": true,
+   "register_name": "Just Global UK Ltd",
+   "match": "prefix"
+  },
   "Just Group plc": {
    "licensed": true,
    "register_name": "Just Global UK Ltd",
    "match": "prefix"
+  },
+  "KAYALI": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "KBRA": {
    "licensed": false,
@@ -4637,6 +4677,11 @@
    "register_name": "Lincoln International LLP",
    "match": "exact"
   },
+  "Lineage Logistics": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Linear Partners": {
    "licensed": false,
    "register_name": null,
@@ -4861,6 +4906,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "MCS Group": {
+   "licensed": true,
+   "register_name": "THE MCS SERVICE COMPANY LIMITED T/A MCS",
+   "match": "trading name"
   },
   "MDM Resourcing": {
    "licensed": false,
@@ -5647,6 +5697,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Next Generation Ltd": {
+   "licensed": true,
+   "register_name": "Next Generation ICT LTD (TA Fractional Teams)",
+   "match": "prefix"
+  },
   "Next Ventures": {
    "licensed": true,
    "register_name": "Next Ventures Limited",
@@ -6152,6 +6207,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Parkdean Resorts": {
+   "licensed": true,
+   "register_name": "Parkdean Resorts UK Limited",
+   "match": "exact"
+  },
   "Parkside Office Professional": {
    "licensed": false,
    "register_name": null,
@@ -6413,6 +6473,11 @@
    "match": "none"
   },
   "Pratap Partnership": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Pratap Partnership Ltd": {
    "licensed": false,
    "register_name": null,
    "match": "none"
