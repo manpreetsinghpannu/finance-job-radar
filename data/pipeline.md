@@ -3778,5 +3778,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/operations-and-cost-accountant-at-secomak-4496475699 | SECOMAK | Operations and Cost Accountant | Borehamwood, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/accountant-at-digital-appointments-4496479080 | Digital Appointments | Accountant | Dudley, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/junior-finance-analyst-efinancialcareers/57658517 | eFinancialCareers | Junior Finance Analyst - eFinancialCareers | London | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-the-one-group-ltd-4496452798 | The ONE Group Ltd | Finance Business Partner | Cambridge, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-entanet-4498647518 | entanet | Management Accountant | Telford, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
 
 ## Processed

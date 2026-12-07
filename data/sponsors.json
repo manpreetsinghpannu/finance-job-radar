@@ -9507,6 +9507,11 @@
    "register_name": "EMH Global Ltd",
    "match": "prefix"
   },
+  "entanet": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "euNetworks": {
    "licensed": false,
    "register_name": null,
