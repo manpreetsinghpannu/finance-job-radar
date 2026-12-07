@@ -3662,5 +3662,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/domain-researcher-finance-m-a-remote-at-crewlia-4499211787 | Crewlia | Domain Researcher, Finance (M&A) (Remote) | United Kingdom | posted: 2026-12-07 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/equity-credit-research-expert-remote-at-crewlia-4499219179 | Crewlia | Equity & Credit Research Expert (Remote) | United Kingdom | posted: 2026-12-07 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-banking-associate-remote-at-crewlia-4499209807 | Crewlia | Investment Banking Associate (Remote) | United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-finance-broker-at-targetjobs-uk-4498008030 | targetjobs UK | Graduate Finance Broker | Northampton, England, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
+- [ ] https://www.s1jobs.com/job/h-t-6079-g3-quantity-surveyor-605033-127858744 | S1Jobs | H T 6079 G3 Quantity Surveyor 605033 | Scotland | note: via S1Jobs
 
 ## Processed

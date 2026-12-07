@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Mon 7 Dec, 05:30** (UK time) · **1964 open roles** at 1186 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Mon 7 Dec, 06:27** (UK time) · **1963 open roles** at 1186 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,20 +10,14 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Mon 7 Dec, 05:16** · hourly scan · checked 201 boards · **3 new roles**
+**Mon 7 Dec, 06:16** · hourly scan · checked 201 boards · **2 new roles**
 
-### Credit CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-07 | [Equity & Credit Research Expert (Remote)](https://www.linkedin.com/jobs/view/equity-credit-research-expert-remote-at-crewlia-4499219179) | Crewlia | United Kingdom | ❔ |
-
-### Investment (IB / PE) CV: 2
+### Other (fits no CV closely, may still be worth a look): 2
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-07 | [Investment Banking Associate (Remote)](https://www.linkedin.com/jobs/view/investment-banking-associate-remote-at-crewlia-4499209807) | Crewlia | United Kingdom | ❔ |
-| 2026-12-07 | [Domain Researcher, Finance (M&A) (Remote)](https://www.linkedin.com/jobs/view/domain-researcher-finance-m-a-remote-at-crewlia-4499211787) | Crewlia | United Kingdom | ❔ |
+| 2026-12-06 | [Graduate Finance Broker](https://www.linkedin.com/jobs/view/graduate-finance-broker-at-targetjobs-uk-4498008030) | targetjobs UK | Northampton, England, United Kingdom | ❔ |
+| — | [H T 6079 G3 Quantity Surveyor 605033](https://www.s1jobs.com/job/h-t-6079-g3-quantity-surveyor-605033-127858744) | S1Jobs | Scotland | ❔ |
 
 ## Top picks for each CV
 
@@ -69,6 +63,18 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Monday 7 December
+
+<details>
+<summary><b>06:16</b> · hourly scan · <b>2 new</b> → Other 2</summary>
+
+#### Other (fits no CV closely, may still be worth a look): 2
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-06 | [Graduate Finance Broker](https://www.linkedin.com/jobs/view/graduate-finance-broker-at-targetjobs-uk-4498008030) | targetjobs UK | Northampton, England, United Kingdom | ❔ |
+| — | [H T 6079 G3 Quantity Surveyor 605033](https://www.s1jobs.com/job/h-t-6079-g3-quantity-surveyor-605033-127858744) | S1Jobs | Scotland | ❔ |
+
+</details>
 
 <details>
 <summary><b>05:16</b> · hourly scan · <b>3 new</b> → Credit 1 · Investment 2</summary>
@@ -2723,22 +2729,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 07:16</sub>
 
-<details>
-<summary><b>06:17</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-11-30 | [Quantitative Risk Analyst - Graduate](https://www.linkedin.com/jobs/view/quantitative-risk-analyst-graduate-at-swiss-re-4495903436) | Swiss Re | London, England, United Kingdom | ✅ |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1252)](#finance-fpa-cv-1252) · [Credit (186)](#credit-cv-186) · [Equity (61)](#equity-cv-61) · [Investment (186)](#investment-ib--pe-cv-186) · [Consulting (26)](#consulting-cv-26) · [Real Estate (28)](#real-estate-cv-28) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (178)](#other-fits-no-cv-closely-may-still-be-worth-a-look-178)
+Everything matched so far, newest first within each CV: [Finance (1250)](#finance-fpa-cv-1250) · [Credit (186)](#credit-cv-186) · [Equity (61)](#equity-cv-61) · [Investment (186)](#investment-ib--pe-cv-186) · [Consulting (26)](#consulting-cv-26) · [Real Estate (28)](#real-estate-cv-28) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (180)](#other-fits-no-cv-closely-may-still-be-worth-a-look-180)
 
-### Finance (FP&A) CV: 1252
+### Finance (FP&A) CV: 1250
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3637,7 +3632,6 @@ Everything matched so far, newest first within each CV: [Finance (1252)](#financ
 | — | [Commercial Finance Analyst](https://www.reed.co.uk/jobs/commercial-finance-analyst/57591276) | Robert Walters | London | ✅ |
 | 2026-11-19 | [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-goodman-masson-4492138390) | Goodman Masson | London Area, United Kingdom | ✅ |
 | — | [Commercial Finance Analyst](https://www.reed.co.uk/jobs/commercial-finance-analyst/57591514) | CMC Consulting Limited | London | ❔ |
-| 2026-11-19 | [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-futures-4492153927) | Futures | Manchester Area, United Kingdom | ❔ |
 | — | [Commercial Finance Analyst](https://www.reed.co.uk/jobs/commercial-finance-analyst/57593086) | Accountable Recruitment | Liverpool, Merseyside | ❔ |
 | 2026-11-19 | [Commercial Finance Business Partner](https://www.reed.co.uk/jobs/commercial-finance-business-partner/57590053) | Marks Sattin | Bradford, West Yorkshire | ❔ |
 | 2026-11-19 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-boots-uk-4492411933) | Boots UK | Nottingham, England, United Kingdom | ✅ |
@@ -3825,7 +3819,6 @@ Everything matched so far, newest first within each CV: [Finance (1252)](#financ
 | 2026-11-12 | [Finance (FP&A) Analyst - 12 month fixed-term contract](https://www.linkedin.com/jobs/view/finance-fp-a-analyst-12-month-fixed-term-contract-at-capital-one-4482153426) | Capital One | Nottingham, England, United Kingdom | ✅ |
 | 2026-11-12 | [Finance Business Partner Analyst](https://www.linkedin.com/jobs/view/finance-business-partner-analyst-at-malvern-panalytical-4489510214) | Malvern Panalytical | Great Malvern, England, United Kingdom | ✅ |
 | 2026-11-12 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-cms-uk-4482137543) | CMS UK | Greater London, England, United Kingdom | ❔ |
-| 2026-11-12 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-novuna-4481120231) | Novuna | Newbury, England, United Kingdom | ❔ |
 | 2026-11-12 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-alfa-ai-4489096950) | Alfa AI | Leicester, England, United Kingdom | ✅ |
 | 2026-11-12 | [Commercial Finance Partner](https://gsk.wd5.myworkdayjobs.com/gskcareers/job/Durham-Blackwell-Street/Commercial-Finance-Partner_451127-1) | GSK | Durham Blackwell Street | ✅ |
 | 2026-11-12 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-fox-s-burton-s-companies-fbc-uk-4454765293) | Fox's Burton's Companies (FBC) UK | Blackpool, England, United Kingdom | ✅ |
@@ -4507,7 +4500,7 @@ Everything matched so far, newest first within each CV: [Finance (1252)](#financ
 | 2026-11-09 | [Associate, Commercial Real Estate Debt (London)](https://www.linkedin.com/jobs/view/associate-commercial-real-estate-debt-london-at-cvc-marathon-4409579927) | CVC Marathon | London, England, United Kingdom | ❔ |
 | — | [Analyst, Real Estate Asset Management](https://aresmgmt.wd1.myworkdayjobs.com/external/job/London-UK/Analyst--Real-Estate-Asset-Management_R7979-1) | Ares Management | London, UK | ✅ |
 
-### Fund CV (written for India; tweak the header for UK roles): 47
+### Fund CV (written for India; tweak the header for UK roles): 46
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -4551,7 +4544,6 @@ Everything matched so far, newest first within each CV: [Finance (1252)](#financ
 | 2026-11-12 | [Fund Accountant](https://www.linkedin.com/jobs/view/fund-accountant-at-strand-hill-4489207033) | Strand Hill | London Area, United Kingdom | ❔ |
 | 2026-11-12 | [Fund Accountant](https://www.linkedin.com/jobs/view/fund-accountant-at-gp-fund-solutions-4481196846) | GP Fund Solutions | Brighton, England, United Kingdom | ❔ |
 | 2026-11-12 | [Specialist Investment Operations](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Glasgow-Campus/Specialist-Investment-Operations_JR-0000096434) | Barclays | Glasgow Campus | ✅ |
-| 2026-11-11 | [Private Credit Investment Operations](https://www.linkedin.com/jobs/view/private-credit-investment-operations-at-macquarie-group-4488253089) | Macquarie Group | London, England, United Kingdom | ❔ |
 | 2026-11-10 | [Investment Operations Technical Analyst](https://fa-enor-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21003) | Phoenix Group | Edinburgh, Scotland, United Kingdom · Hybrid | ✅ |
 | 2026-11-10 | [Investment Operations Technical Analyst](https://www.linkedin.com/jobs/view/investment-operations-technical-analyst-at-standard-life-plc-4489608965) | Standard Life plc | Edinburgh, Scotland, United Kingdom | ❔ |
 | — | [Fund Accountant](https://www.reed.co.uk/jobs/fund-accountant/57553811) | Hays Specialist Recruitment Limited | London | ❔ |
@@ -4559,15 +4551,17 @@ Everything matched so far, newest first within each CV: [Finance (1252)](#financ
 | 2026-11-08 | [Investment Operations Analyst](https://www.linkedin.com/jobs/view/investment-operations-analyst-at-lgps-central-4488771441) | LGPS Central | Wolverhampton, England, United Kingdom | ✅ |
 | 2026-11-03 | [UK Product Team – NAV & Valuation Oversight - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210804341) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 
-### Other (fits no CV closely, may still be worth a look): 178
+### Other (fits no CV closely, may still be worth a look): 180
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| — | [H T 6079 G3 Quantity Surveyor 605033](https://www.s1jobs.com/job/h-t-6079-g3-quantity-surveyor-605033-127858744) | S1Jobs | Scotland | ❔ |
 | — | [Quantity Surveyor](https://www.s1jobs.com/job/quantity-surveyor-127855836) | S1Jobs | Scotland | ❔ |
 | 2026-12-06 | [Finance - Shell Graduate Programme 2027](https://www.linkedin.com/jobs/view/finance-shell-graduate-programme-2027-at-targetjobs-uk-4498007153) | targetjobs UK | London Area, United Kingdom | ❔ |
 | 2026-12-06 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-fortiva-4497785957) | Fortiva | Sutton In Ashfield, England, United Kingdom | ❔ |
 | 2026-12-06 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-farrans-construction-4473353655) | Farrans Construction | Antrim, Northern Ireland, United Kingdom | ❔ |
 | 2026-12-06 | [Quantity Surveyor - 12 Month Fixed Term Contract](https://www.linkedin.com/jobs/view/quantity-surveyor-12-month-fixed-term-contract-at-royal-mail-4461163817) | Royal Mail | Manchester, England, United Kingdom | ✅ |
+| 2026-12-06 | [Graduate Finance Broker](https://www.linkedin.com/jobs/view/graduate-finance-broker-at-targetjobs-uk-4498008030) | targetjobs UK | Northampton, England, United Kingdom | ❔ |
 | 2026-12-05 | [Quantitative Analytics Associate Graduate Programme 2027 London](https://www.linkedin.com/jobs/view/quantitative-analytics-associate-graduate-programme-2027-london-at-archer-4498874454) | Archer | London, England, United Kingdom | ✅ |
 | 2026-12-05 | [2027 Finance Graduate Programme](https://www.linkedin.com/jobs/view/2027-finance-graduate-programme-at-targetjobs-uk-4498905690) | targetjobs UK | London Area, United Kingdom | ❔ |
 | 2026-12-05 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-taylor-wimpey-plc-4487754375) | Taylor Wimpey plc | Dunfermline, Scotland, United Kingdom | ❔ |
@@ -4745,10 +4739,13 @@ Everything matched so far, newest first within each CV: [Finance (1252)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>463 roles taken off the list because the firm closed the posting</summary>
+<summary>465 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Mon 7 Dec, 06:18 | Private Credit Investment Operations | Macquarie Group |
+| Mon 7 Dec, 06:18 | Financial Analyst | Novuna |
+| Mon 7 Dec, 06:17 | Commercial Finance Analyst | Futures |
 | Mon 7 Dec, 03:27 | Investment Analyst | Reed |
 | Mon 7 Dec, 03:27 | Credit Analyst | Reed |
 | Mon 7 Dec, 03:16 | Finance Business Partner - 12 month FTC | Next |
@@ -5211,6 +5208,5 @@ Everything matched so far, newest first within each CV: [Finance (1252)](#financ
 | Mon 30 Nov, 06:30 | Finance Analyst Based in Mauritius - The Mauritius Commercial Bank Limited | eFinancialCareers |
 | Mon 30 Nov, 06:30 | sterling swaps trader - Selby Jennings | eFinancialCareers |
 | Mon 30 Nov, 06:29 | Investment Banking Associate - Healthcare M&A - Selby Jennings | eFinancialCareers |
-| Mon 30 Nov, 06:19 | Finance Business Partner | We Do Group |
 
 </details>
