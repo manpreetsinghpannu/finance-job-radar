@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Mon 7 Dec, 01:04** (UK time) · **1964 open roles** at 1185 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Mon 7 Dec, 01:30** (UK time) · **1963 open roles** at 1184 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Mon 7 Dec, 00:53** · hourly scan · checked 201 boards · **0 new roles**
+**Mon 7 Dec, 01:18** · hourly scan · checked 201 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Mon 7 Dec, 00:16** (1: Finance 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Monday 7 December
 
-<sub>Nothing new at: 00:53</sub>
+<sub>Nothing new at: 01:18</sub>
 
 <details>
 <summary><b>00:16</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -2712,24 +2712,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 02:16</sub>
 
-<details>
-<summary><b>01:16</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-11-29 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-glenholme-specialist-healthcare-4495652355) | Glenholme Specialist Healthcare | Slough, England, United Kingdom | ✅ |
-
-<sub>15 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1253)](#finance-fpa-cv-1253) · [Credit (186)](#credit-cv-186) · [Equity (62)](#equity-cv-62) · [Investment (184)](#investment-ib--pe-cv-184) · [Consulting (26)](#consulting-cv-26) · [Real Estate (28)](#real-estate-cv-28) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (178)](#other-fits-no-cv-closely-may-still-be-worth-a-look-178)
+Everything matched so far, newest first within each CV: [Finance (1252)](#finance-fpa-cv-1252) · [Credit (186)](#credit-cv-186) · [Equity (62)](#equity-cv-62) · [Investment (184)](#investment-ib--pe-cv-184) · [Consulting (26)](#consulting-cv-26) · [Real Estate (28)](#real-estate-cv-28) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (178)](#other-fits-no-cv-closely-may-still-be-worth-a-look-178)
 
-### Finance (FP&A) CV: 1253
+### Finance (FP&A) CV: 1252
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3943,7 +3930,6 @@ Everything matched so far, newest first within each CV: [Finance (1253)](#financ
 | 2026-11-06 | [Finance Analyst](https://www.reed.co.uk/jobs/finance-analyst/57536084) | Harper May Ltd | City of London, London | ❔ |
 | 2026-11-06 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-transunion-4479373904) | TransUnion | Leeds, England, United Kingdom | ❔ |
 | 2026-11-06 | [V.I.E. - 12 months - Financial Planning &amp; Analysis F/M - London](https://www.linkedin.com/jobs/view/v-i-e-12-months-financial-planning-amp-analysis-f-m-london-at-natixis-investment-managers-4401611824) | Natixis Investment Managers | London, England, United Kingdom | ✅ |
-| 2026-11-06 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-spectrum-brands-uk-limited-4486986777) | Spectrum Brands (UK) Limited | Greater Manchester, England, United Kingdom | ✅ |
 | 2026-11-06 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-mears-group-plc-4434030589) | Mears Group PLC | Gloucestershire, England, United Kingdom | ✅ |
 | 2026-11-06 | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57534852) | Kennedy Pearce Consulting | London | ❔ |
 | 2026-11-06 | [Graduate Financial Accountant](https://www.reed.co.uk/jobs/graduate-financial-accountant/57537301) | Robert Walters | Birmingham, West Midlands (County) | ✅ |
@@ -4736,12 +4722,13 @@ Everything matched so far, newest first within each CV: [Finance (1253)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>483 roles taken off the list because the firm closed the posting</summary>
+<summary>480 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Mon 7 Dec, 00:54 | Systematic Credit Trader | Citi |
-| Mon 7 Dec, 00:54 | Front Office Quantitative Analyst - Equity Derivatives | Citi |
+| Mon 7 Dec, 01:21 | Management Accountant | Spectrum Brands (UK) Limited |
+| Mon 7 Dec, 01:20 | Front Office Quantitative Analyst - Equity Derivatives | Citi |
+| Mon 7 Dec, 01:20 | Systematic Credit Trader | Citi |
 | Mon 7 Dec, 00:27 | Company Accountant | RG Consultancy |
 | Mon 7 Dec, 00:27 | Tour Accountant - Live Music | Handle Recruitment |
 | Mon 7 Dec, 00:27 | Junior Accountant | Cameron Clarke Associates |
@@ -5219,9 +5206,5 @@ Everything matched so far, newest first within each CV: [Finance (1253)](#financ
 | Mon 30 Nov, 02:25 | Credit Risk Associate - FX Forwards - 3S Money | eFinancialCareers |
 | Mon 30 Nov, 02:25 | Operations Analyst - Macro / Credit | eFinancialCareers |
 | Mon 30 Nov, 02:20 | Corporate Banking Associate - Power, Energy and Commodity Traders UK Natural Resources - Citi | eFinancialCareers |
-| Mon 30 Nov, 01:28 | Analyst - Corporate Credit - Man Group plc | eFinancialCareers |
-| Mon 30 Nov, 01:27 | Prudential Risk Analyst - Empirical Search | eFinancialCareers |
-| Mon 30 Nov, 01:27 | Fund Accountant / Fund Control - Alternatives and/or Private Credit - Premier Hedge Fund - CassonX | eFinancialCareers |
-| Mon 30 Nov, 01:27 | Structured Credit Product Control | eFinancialCareers |
 
 </details>
