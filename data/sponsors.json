@@ -1477,6 +1477,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Buckinghamshire Council": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Buckley Prichard": {
    "licensed": false,
    "register_name": null,
@@ -2446,6 +2451,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Dechra": {
+   "licensed": true,
+   "register_name": "Dechra Limited",
+   "match": "exact"
   },
   "Deliveroo": {
    "licensed": true,
@@ -5145,6 +5155,11 @@
   "Man Group plc": {
    "licensed": true,
    "register_name": "MAN CORPORATION LIMITED",
+   "match": "exact"
+  },
+  "Manchester University NHS Foundation Trust": {
+   "licensed": true,
+   "register_name": "Manchester University NHS Foundation Trust",
    "match": "exact"
   },
   "Manpower": {
@@ -7901,6 +7916,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Strata": {
+   "licensed": true,
+   "register_name": "Strata Financial Services Consulting Ltd",
+   "match": "prefix"
   },
   "Stripe": {
    "licensed": true,

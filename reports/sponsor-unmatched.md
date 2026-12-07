@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1909 firms checked, 841 matched, 1068 not found.
+Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1913 firms checked, 844 matched, 1069 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1068)
+## Not found (1069)
 
 - &Dine
 - 01Health
@@ -175,6 +175,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Broster Buchanan
 - Bruin
 - Bruntwood SciTech
+- Buckinghamshire Council
 - Buckley Prichard
 - Bucks and Berks Recruitment
 - Burgess Pet Care
@@ -1075,7 +1076,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - via ScotJobsNet
 - Şişecam
 
-## Matched automatically by close name; worth a glance (118)
+## Matched automatically by close name; worth a glance (119)
 
 - 3S Money → 3S Money Club Limited (prefix)
 - AVEVA → AVEVA Solutions Ltd (prefix)
@@ -1174,6 +1175,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - SMBC → SMBC Bank International plc (prefix)
 - Silverfin → Silverfin Software Ltd (prefix)
 - Standard Chartered → Standard Chartered Bank (prefix)
+- Strata → Strata Financial Services Consulting Ltd (prefix)
 - SumUp → SumUp Payments Limited (prefix)
 - Sumitomo Electric → Sumitomo Electric Finance UK plc (prefix)
 - TALA → Tala Energy Ltd (prefix)

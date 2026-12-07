@@ -3761,5 +3761,16 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/accountant-abc14042-127859592 | S1Jobs | Accountant Abc14042 | Scotland | note: via S1Jobs
 - [ ] https://scotjobsnet.co.uk/job/revenue-accountant/ | via ScotJobsNet | Revenue Accountant | Aberdeenshire, Scotland | posted: 2026-12-07 | note: via ScotJobsNet
 - [ ] https://jobs.ashbyhq.com/griffin/4a10142f-2cf0-4d49-90ea-6597d533d6d0 | Griffin | Operational Risk Associate | London or remote within the UK · Remote · United Kingdom | posted: 2026-12-07 | note: via startup/SME (ashby)
+- [ ] https://www.linkedin.com/jobs/view/deputy-finance-business-partner-at-manchester-university-nhs-foundation-trust-4499260572 | Manchester University NHS Foundation Trust | Deputy Finance Business Partner | Manchester, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/the-finance-pathway-of-impact-cipfa-trainee-accountant-at-buckinghamshire-council-4498497257 | Buckinghamshire Council | The Finance Pathway of Impact - CIPFA Trainee Accountant | Aylesbury, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-analyst-at-trainline-4499404190 | Trainline | Treasury Analyst | London Area, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-systems-level-2-support-analyst-ideally-with-fis-integrity-experience-at-nexus-jobs-4499290704 | Nexus Jobs | Treasury Systems Level 2 Support Analyst - Ideally with FIS Integrity Experience | London, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-12-month-ftc-at-dechra-4496470880 | Dechra | Management Accountant (12 month FTC) | Manchester, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-strata-4496469654 | Strata | Management Accountant | London Area, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57658768 | Robertson Bell | Management Accountant | London | note: via Reed
+- [ ] https://www.s1jobs.com/job/assistant-management-accountant-127859423 | S1Jobs | Assistant Management Accountant | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/accountant-127832018 | S1Jobs | Accountant | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/accountant-abc14042-127859592 | S1Jobs | Accountant Abc14042 | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/qualified-accountant-127859678 | S1Jobs | Qualified Accountant | Scotland | note: via S1Jobs
 
 ## Processed
