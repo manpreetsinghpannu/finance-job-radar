@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1865 firms checked, 822 matched, 1043 not found.
+Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1866 firms checked, 822 matched, 1044 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1043)
+## Not found (1044)
 
 - &Dine
 - 01Health
@@ -270,6 +270,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Coutts
 - Cpl Life Sciences
 - CreditFlow
+- Crewlia
 - Cross Path
 - CrossTalent
 - Crossing Hurdles

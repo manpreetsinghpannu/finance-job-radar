@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T04:24:42.296Z",
+ "generated_at": "2026-12-07T05:30:08.579Z",
  "order": [
   "finance",
   "credit",
@@ -10054,6 +10054,21 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/domain-researcher-finance-m-a-remote-at-crewlia-4499211787": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/equity-credit-research-expert-remote-at-crewlia-4499219179": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/investment-banking-associate-remote-at-crewlia-4499209807": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 15
   }
  }
 }

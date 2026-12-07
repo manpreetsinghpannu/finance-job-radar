@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Mon 7 Dec, 04:24** (UK time) · **1961 open roles** at 1185 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Mon 7 Dec, 05:30** (UK time) · **1964 open roles** at 1186 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,9 +10,20 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Mon 7 Dec, 04:15** · hourly scan · checked 201 boards · **0 new roles**
+**Mon 7 Dec, 05:16** · hourly scan · checked 201 boards · **3 new roles**
 
-Nothing new this time. The last scan that found something was **Mon 7 Dec, 03:16** (2: Finance 2); open it in the scan log below.
+### Credit CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-07 | [Equity & Credit Research Expert (Remote)](https://www.linkedin.com/jobs/view/equity-credit-research-expert-remote-at-crewlia-4499219179) | Crewlia | United Kingdom | ❔ |
+
+### Investment (IB / PE) CV: 2
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-07 | [Investment Banking Associate (Remote)](https://www.linkedin.com/jobs/view/investment-banking-associate-remote-at-crewlia-4499209807) | Crewlia | United Kingdom | ❔ |
+| 2026-12-07 | [Domain Researcher, Finance (M&A) (Remote)](https://www.linkedin.com/jobs/view/domain-researcher-finance-m-a-remote-at-crewlia-4499211787) | Crewlia | United Kingdom | ❔ |
 
 ## Top picks for each CV
 
@@ -58,6 +69,24 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Monday 7 December
+
+<details>
+<summary><b>05:16</b> · hourly scan · <b>3 new</b> → Credit 1 · Investment 2</summary>
+
+#### Credit CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-07 | [Equity & Credit Research Expert (Remote)](https://www.linkedin.com/jobs/view/equity-credit-research-expert-remote-at-crewlia-4499219179) | Crewlia | United Kingdom | ❔ |
+
+#### Investment (IB / PE) CV: 2
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-07 | [Investment Banking Associate (Remote)](https://www.linkedin.com/jobs/view/investment-banking-associate-remote-at-crewlia-4499209807) | Crewlia | United Kingdom | ❔ |
+| 2026-12-07 | [Domain Researcher, Finance (M&A) (Remote)](https://www.linkedin.com/jobs/view/domain-researcher-finance-m-a-remote-at-crewlia-4499211787) | Crewlia | United Kingdom | ❔ |
+
+</details>
 
 <sub>Nothing new at: 04:15</sub>
 
@@ -2705,11 +2734,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 05:15</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1252)](#finance-fpa-cv-1252) · [Credit (185)](#credit-cv-185) · [Equity (61)](#equity-cv-61) · [Investment (184)](#investment-ib--pe-cv-184) · [Consulting (26)](#consulting-cv-26) · [Real Estate (28)](#real-estate-cv-28) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (178)](#other-fits-no-cv-closely-may-still-be-worth-a-look-178)
+Everything matched so far, newest first within each CV: [Finance (1252)](#finance-fpa-cv-1252) · [Credit (186)](#credit-cv-186) · [Equity (61)](#equity-cv-61) · [Investment (186)](#investment-ib--pe-cv-186) · [Consulting (26)](#consulting-cv-26) · [Real Estate (28)](#real-estate-cv-28) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (178)](#other-fits-no-cv-closely-may-still-be-worth-a-look-178)
 
 ### Finance (FP&A) CV: 1252
 
@@ -3968,10 +3995,11 @@ Everything matched so far, newest first within each CV: [Finance (1252)](#financ
 | 2026-10-20 | [Financial Planning & Analytics (FP&A) Analyst](https://capitalone.wd12.myworkdayjobs.com/capital_one/job/Nottingham--Eng/Financial-Planning---Analytics--FP-A--Analyst_R1004022) | Capital One UK | Nottingham, Eng | ✅ |
 | 2026-10-15 | [Management Accountant](https://jobs.lever.co/octoenergy/bb539cb7-8925-4292-b0c9-6da250488429) | Octopus Energy | Sheffield (GB) | ✅ |
 
-### Credit CV: 185
+### Credit CV: 186
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| 2026-12-07 | [Equity & Credit Research Expert (Remote)](https://www.linkedin.com/jobs/view/equity-credit-research-expert-remote-at-crewlia-4499219179) | Crewlia | United Kingdom | ❔ |
 | 2026-12-06 | [Real Estate Credit Risk Officer](https://www.linkedin.com/jobs/view/real-estate-credit-risk-officer-at-investec-4496405504) | Investec | London Area, United Kingdom | ✅ |
 | 2026-12-06 | [Operations Associate - Private Credit](https://www.linkedin.com/jobs/view/operations-associate-private-credit-at-hayfin-capital-management-llp-4498987018) | Hayfin Capital Management LLP | London, England, United Kingdom | ✅ |
 | 2026-12-06 | [Client - Citi Institutional Credit Management, Full Time Analyst, London, UK 2027](https://www.adzuna.co.uk/jobs/details/5991922577) | Citigroup | London, UK | ❔ |
@@ -4224,10 +4252,12 @@ Everything matched so far, newest first within each CV: [Finance (1252)](#financ
 | 2026-10-21 | [Quantitative Research Analyst](https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/London-GBR/Quantitative-Research-Analyst_R107074) | PIMCO | London, GBR | ✅ |
 | 2026-10-19 | [Quantitative Investment Analyst - Investment Data Insights](https://troweprice.wd5.myworkdayjobs.com/trowepriceinternational/job/London-Warwick-Court/Quantitative-Investment-Analyst---Investment-Data-Insights_83998-1) | T. Rowe Price | London, Warwick Court | ✅ |
 
-### Investment (IB / PE) CV: 184
+### Investment (IB / PE) CV: 186
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| 2026-12-07 | [Investment Banking Associate (Remote)](https://www.linkedin.com/jobs/view/investment-banking-associate-remote-at-crewlia-4499209807) | Crewlia | United Kingdom | ❔ |
+| 2026-12-07 | [Domain Researcher, Finance (M&A) (Remote)](https://www.linkedin.com/jobs/view/domain-researcher-finance-m-a-remote-at-crewlia-4499211787) | Crewlia | United Kingdom | ❔ |
 | 2026-12-06 | [Associate - Energy, Power and Utilities Investment Banking](https://www.adzuna.co.uk/jobs/details/5991924364) | TD Bank | London, UK | ❔ |
 | 2026-12-06 | [Investment Associate, Clean Energy](https://www.linkedin.com/jobs/view/investment-associate-clean-energy-at-capital-dynamics-4498978152) | Capital Dynamics | London Area, United Kingdom | ✅ |
 | — | [eFront Expert- Private Markets Funds Contract - Marks Sattin FS](https://www.reed.co.uk/jobs/efront-expert-private-markets-funds-contract-marks-sattin-fs/57646889) | eFinancialCareers | London | ✅ |
@@ -4715,7 +4745,7 @@ Everything matched so far, newest first within each CV: [Finance (1252)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>477 roles taken off the list because the firm closed the posting</summary>
+<summary>463 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -5182,19 +5212,5 @@ Everything matched so far, newest first within each CV: [Finance (1252)](#financ
 | Mon 30 Nov, 06:30 | sterling swaps trader - Selby Jennings | eFinancialCareers |
 | Mon 30 Nov, 06:29 | Investment Banking Associate - Healthcare M&A - Selby Jennings | eFinancialCareers |
 | Mon 30 Nov, 06:19 | Finance Business Partner | We Do Group |
-| Mon 30 Nov, 05:25 | Associate - Private Equity Funds & Co-investments - Universities Superannuation Scheme Limited | eFinancialCareers |
-| Mon 30 Nov, 05:25 | Data & MI Analyst Transformation & Reporting Investment Banking | eFinancialCareers |
-| Mon 30 Nov, 05:25 | French speaking Investment Banking M&A Generalist Analyst & Associate | eFinancialCareers |
-| Mon 30 Nov, 05:25 | Front Office Quantitative Analyst - Equity Derivatives - Citi | eFinancialCareers |
-| Mon 30 Nov, 05:24 | Portfolio Financing and Optimization Trader - Citi | eFinancialCareers |
-| Mon 30 Nov, 05:24 | Portfolio Financing and Optimization Trader - Citi | eFinancialCareers |
-| Mon 30 Nov, 05:24 | Valuations Associate - Universities Superannuation Scheme Limited | eFinancialCareers |
-| Mon 30 Nov, 05:24 | Systematic Credit Trader - Citi | eFinancialCareers |
-| Mon 30 Nov, 05:24 | Change BA - Market Risk / CCR FRTB, Python - CRISIL | eFinancialCareers |
-| Mon 30 Nov, 05:24 | Graduate Finance Assistant | eFinancialCareers |
-| Mon 30 Nov, 05:18 | Financial Analyst | We Do Group |
-| Mon 30 Nov, 04:25 | Quantitative Researcher - Systematic Equity Long/Short | eFinancialCareers |
-| Mon 30 Nov, 04:24 | Analyst, Portfolio Valuation - Goodman Masson | eFinancialCareers |
-| Mon 30 Nov, 04:24 | Credit Analyst / Data Reporting - CER Financial | eFinancialCareers |
 
 </details>

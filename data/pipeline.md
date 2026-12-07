@@ -3659,5 +3659,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/interim-management-accountant/57650338 | Robertson Bell | Interim Management Accountant | Southwark, London | note: via Reed
 - [ ] https://www.linkedin.com/jobs/view/trainee-accountant-at-djh-4496411938 | DJH | Trainee Accountant | Stoke-On-Trent, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-controller-at-heap-co-accountancy-finance-recruitment-specialists-4495187904 | Heap & Co - Accountancy & Finance Recruitment Specialists | Financial Controller | Haverhill, England, United Kingdom | posted: 2026-12-06 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/domain-researcher-finance-m-a-remote-at-crewlia-4499211787 | Crewlia | Domain Researcher, Finance (M&A) (Remote) | United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/equity-credit-research-expert-remote-at-crewlia-4499219179 | Crewlia | Equity & Credit Research Expert (Remote) | United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-associate-remote-at-crewlia-4499209807 | Crewlia | Investment Banking Associate (Remote) | United Kingdom | posted: 2026-12-07 | note: via LinkedIn
 
 ## Processed
