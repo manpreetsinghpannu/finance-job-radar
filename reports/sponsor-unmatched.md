@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1957 firms checked, 858 matched, 1099 not found.
+Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1962 firms checked, 859 matched, 1103 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1099)
+## Not found (1103)
 
 - &Dine
 - 01Health
@@ -348,6 +348,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Escape Recruitment Services
 - Essential Employment
 - Euro Car Parts Ltd.
+- Eutopia Search
 - Everet Marsh
 - Executive Talent Solutions
 - ExxonMobil
@@ -356,6 +357,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - FT Recruitment Group
 - Faith Recruitment
 - Fane Valley Cooperative Society Ltd
+- Farnell Global
 - Farrans Construction
 - Farrer Barnes
 - Farrer Barnes Limited
@@ -554,6 +556,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - L3Harris Technologies
 - LH Partners
 - Lagardère Travel Retail
+- Laithwaites Wine
 - Lalu
 - Landbay
 - Language Matters
@@ -1010,6 +1013,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - UK Staffing Group
 - UKPHARM LIMITED
 - USAA
+- Ultimate Banking
 - Undisclosed
 - Univar Solutions
 - University Hospitals Tees

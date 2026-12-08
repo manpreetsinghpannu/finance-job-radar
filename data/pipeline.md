@@ -3875,5 +3875,22 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/financial-accountant-3-month-contract/57661539 | Inventum Group | Financial Accountant - 3 Month Contract | London | note: via Reed
 - [ ] https://scotjobsnet.co.uk/job/pq-accountant/ | via ScotJobsNet | PQ Accountant | Lanarkshire, Scotland | posted: 2026-12-08 | note: via ScotJobsNet
 - [ ] https://scotjobsnet.co.uk/job/pq-management-accountant/ | via ScotJobsNet | PQ Management Accountant | Glasgow, Scotland | posted: 2026-12-08 | note: via ScotJobsNet
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-sefe-energy-uk-4500005281 | SEFE Energy UK | Financial Analyst | Manchester, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/consumer-credit-underwriter-at-ultimate-banking-4499880895 | Ultimate Banking | Consumer Credit Underwriter | Leicestershire, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/portfolio-analyst-portfolio-implementation-trade-execution-iad-wealth-management-at-jj-search-limited-4498676893 | JJ SEARCH LIMITED | Portfolio Analyst , Portfolio Implementation & Trade Execution , IAD , Wealth Management | London Area, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quant-researcher-multi-strat-at-man-group-4483540151 | Man Group | Quant Researcher - Multi Strat | London, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-executive-%E2%80%93-financial-reporting-at-frp-advisory-4497459146 | FRP Advisory | Graduate Executive – Financial Reporting | London, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-financial-accountant-at-itsu-4499890794 | itsu | Assistant Financial Accountant | London, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-finance-business-partner-at-eutopia-search-4500000072 | Eutopia Search | Commercial Finance Business Partner | St Albans, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/customer-pricing-analyst-at-farnell-global-4499281421 | Farnell Global | Customer Pricing Analyst | Leeds, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-laithwaites-wine-4499265899 | Laithwaites Wine | Financial Accountant | Theale, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/production-management-accountant-theatre/57661993 | Handle Recruitment | Production Management Accountant - Theatre | London | note: via Reed
+- [ ] https://www.s1jobs.com/job/accountant-127861466 | Link Group | Accountant | City of Edinburgh, Scotland | posted: 2026-12-08 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/management-accountant-127861468 | S1Jobs | Management Accountant | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/trainee-finance-assistant-graduate-127861440 | S1Jobs | Trainee Finance Assistant Graduate | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/reporting-accountant-127861434 | S1Jobs | Reporting Accountant | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/management-accountant-1-year-contract-part-time-127861431 | S1Jobs | Management Accountant 1 Year Contract Part Time | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/accountant-127861425 | S1Jobs | Accountant | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/management-accountant-127861437 | Liddle & Anderson LLP | Management Accountant | Scotland | posted: 2026-12-08 | note: via S1Jobs
 
 ## Processed

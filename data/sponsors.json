@@ -2877,6 +2877,11 @@
    "register_name": "Euronext London Limited",
    "match": "exact"
   },
+  "Eutopia Search": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Evelyn Partners": {
    "licensed": true,
    "register_name": "Evelyn Partners Group Limited",
@@ -2953,6 +2958,11 @@
    "match": "none"
   },
   "Fane Valley Cooperative Society Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Farnell Global": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -4707,6 +4717,11 @@
    "register_name": "Laing O'Rourke PLC",
    "match": "exact"
   },
+  "Laithwaites Wine": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Lalu": {
    "licensed": false,
    "register_name": null,
@@ -4876,6 +4891,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Link Group": {
+   "licensed": true,
+   "register_name": "Apex Group MCR Ltd T/A The Link",
+   "match": "trading name"
   },
   "Listers Group": {
    "licensed": true,
@@ -8923,6 +8943,11 @@
    "match": "none"
   },
   "USAA": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Ultimate Banking": {
    "licensed": false,
    "register_name": null,
    "match": "none"
