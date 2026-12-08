@@ -3919,6 +3919,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/risk-analyst-at-ice-4500048345 | ICE | Risk Analyst | London, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-banking-associate-technology-at-metis-search-4497472397 | Metis Search | Investment Banking Associate, Technology | London Area, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/materials-natural-resources-investment-banking-associate-at-metis-search-4497480201 | Metis Search | Materials & Natural Resources Investment Banking Associate | London Area, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
-- [ ] https://www.linkedin.com/jobs/view/junior-accountant-at-tc-group-4500017589 | TC Group | Junior Accountant | Andover, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-change-grow-live-4497443646 | Change Grow Live | Finance Analyst | All Cannings, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
 
 ## Processed

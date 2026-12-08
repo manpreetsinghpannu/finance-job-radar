@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T20:52:49.011Z",
+ "generated_at": "2026-12-08T21:15:00.783Z",
  "order": [
   "finance",
   "credit",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 84,
+   "matching": 83,
    "picks": [
     {
      "title": "Wholesale Credit Risk - London - 2027 ReEntry Program",
@@ -91,7 +91,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 31,
+   "matching": 30,
    "picks": [
     {
      "title": "Graduate Equity Research Analyst - 6-Month Programme",
@@ -221,7 +221,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 16,
+   "matching": 15,
    "picks": [
     {
      "title": "Investment Operations Analyst",
@@ -5676,11 +5676,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 10
   },
-  "https://www.linkedin.com/jobs/view/financial-analyst-at-bruin-4493819517": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 15
-  },
   "https://www.linkedin.com/jobs/view/financial-accountant-at-equifind-4495289359": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -7740,11 +7735,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 12
-  },
-  "https://www.linkedin.com/jobs/view/investment-associate-real-estate-private-equity-at-belmont-search-ltd-4495184137": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 18
   },
   "https://www.linkedin.com/jobs/view/assistant-accountant-at-alldus-4495158894": {
    "id": "finance",
@@ -10331,11 +10321,6 @@
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 18
   },
-  "https://www.reed.co.uk/jobs/credit-research-analyst-commodities-sector-hedge-fund-efinancialcareers/57659767": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 18
-  },
   "https://www.reed.co.uk/jobs/assistant-finance-business-partner/57659646": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -10820,6 +10805,21 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/commercial-analyst-12-month-ftc-at-lomond-4490930637": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 13
+  },
+  "https://www.linkedin.com/jobs/view/materials-natural-resources-investment-banking-associate-at-metis-search-4497480201": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 16
+  },
+  "https://www.linkedin.com/jobs/view/finance-analyst-at-change-grow-live-4497443646": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 21
   }
  }
 }
