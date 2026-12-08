@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T01:28:17.295Z",
+ "generated_at": "2026-12-08T02:26:37.500Z",
  "order": [
   "finance",
   "credit",
@@ -1144,11 +1144,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 17
-  },
-  "https://www.reed.co.uk/jobs/finance-business-partner/57545718": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
   },
   "https://www.reed.co.uk/jobs/management-accountant/57545863": {
    "id": "finance",
@@ -8290,11 +8285,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 8
   },
-  "https://www.reed.co.uk/jobs/treasury-financial-controller/57643696": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 12
-  },
   "https://www.reed.co.uk/jobs/process-modelling-ba-private-equity-twe46799/57643676": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -10384,6 +10374,11 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/accountant-up-to-%C2%A355k-%2B-bonus-at-hunter-bond-4496801298": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
   }
  }
 }

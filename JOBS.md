@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Tue 8 Dec, 01:28** (UK time) · **2027 open roles** at 1224 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Tue 8 Dec, 02:26** (UK time) · **2026 open roles** at 1224 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,19 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Tue 8 Dec, 01:18** · hourly scan · checked 202 boards · **2 new roles**
+**Tue 8 Dec, 02:17** · hourly scan · checked 202 boards · **1 new role**
 
-### Credit CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-07 | [Supplier Risk Associate](https://www.linkedin.com/jobs/view/supplier-risk-associate-at-hays-4498611729) | Hays | City Of London, England, United Kingdom | ✅ |
-
-### Other (fits no CV closely, may still be worth a look): 1
+### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-07 | [Graduate - Risk (m/f/d)](https://www.linkedin.com/jobs/view/graduate-risk-m-f-d-at-sefe-energy-uk-4491501585) | SEFE Energy UK | Manchester, England, United Kingdom | ❔ |
+| 2026-12-07 | [Accountant - Up to £55k + Bonus](https://www.linkedin.com/jobs/view/accountant-up-to-%C2%A355k-%2B-bonus-at-hunter-bond-4496801298) | Hunter Bond | London Area, United Kingdom | ✅ |
 
 ## Top picks for each CV
 
@@ -68,6 +62,17 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Tuesday 8 December
+
+<details>
+<summary><b>02:17</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-07 | [Accountant - Up to £55k + Bonus](https://www.linkedin.com/jobs/view/accountant-up-to-%C2%A355k-%2B-bonus-at-hunter-bond-4496801298) | Hunter Bond | London Area, United Kingdom | ✅ |
+
+</details>
 
 <details>
 <summary><b>01:18</b> · hourly scan · <b>2 new</b> → Credit 1 · Other 1</summary>
@@ -1830,9 +1835,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <details>
-<summary><b>18:12</b> · hourly scan · <b>16 new</b> → Finance 10 · Credit 1 · Equity 1 · Investment 1 · Real Estate 1 · Fund 2</summary>
+<summary><b>18:12</b> · hourly scan · <b>15 new</b> → Finance 9 · Credit 1 · Equity 1 · Investment 1 · Real Estate 1 · Fund 2</summary>
 
-#### Finance (FP&A) CV: 10
+#### Finance (FP&A) CV: 9
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -1840,7 +1845,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | 2026-12-02 | [Product Control Analyst: Marex Solutions (12 month FTC)](https://marex.breezy.hr/p/d634d8cbc70f01-product-control-analyst-marex-solutions-12-month-ftc) | Marex | London, GB, United Kingdom | ✅ |
 | 2026-12-02 | [Commercial Analyst](https://www.linkedin.com/jobs/view/commercial-analyst-at-fiserv-4496934670) | Fiserv | Basildon, England, United Kingdom | ✅ |
 | — | [Treasury Settlements Analyst - G MASS Consulting](https://www.reed.co.uk/jobs/treasury-settlements-analyst-g-mass-consulting/57644198) | eFinancialCareers | London | ✅ |
-| — | [Treasury Financial Controller](https://www.reed.co.uk/jobs/treasury-financial-controller/57643696) | eFinancialCareers | London | ✅ |
 | 2026-12-02 | [Accountant - Group Energy](https://www.linkedin.com/jobs/view/accountant-group-energy-at-morrisons-4495188573) | Morrisons | Bradford, England, United Kingdom | ✅ |
 | 2026-12-02 | [Systems Accountant (Oracle)](https://www.linkedin.com/jobs/view/systems-accountant-oracle-at-investigo-4497681589) | Investigo | Hertfordshire, England, United Kingdom | ✅ |
 | — | [Treasury Settlements](https://www.reed.co.uk/jobs/treasury-settlements/57642825) | eFinancialCareers | London | ✅ |
@@ -1878,7 +1882,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | 2026-12-02 | [Portfolio Pricing & Valuations Analyst [Global Hedge Fund]](https://www.linkedin.com/jobs/view/portfolio-pricing-valuations-analyst-global-hedge-fund-at-mondrian-alpha-4495423264) | Mondrian Alpha | London Area, United Kingdom | ✅ |
 | 2026-12-02 | [Fund Admin & Client Services Assistant, Investment Management 23013](https://www.linkedin.com/jobs/view/fund-admin-client-services-assistant-investment-management-23013-at-aldrich-co-4497632955) | Aldrich & Co | London Area, United Kingdom | ❔ |
 
-<sub>5 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
+<sub>6 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -2542,13 +2546,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 02:16</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1299)](#finance-fpa-cv-1299) · [Credit (195)](#credit-cv-195) · [Equity (62)](#equity-cv-62) · [Investment (189)](#investment-ib--pe-cv-189) · [Consulting (28)](#consulting-cv-28) · [Real Estate (27)](#real-estate-cv-27) · [Fund (45)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-45) · [Other (182)](#other-fits-no-cv-closely-may-still-be-worth-a-look-182)
+Everything matched so far, newest first within each CV: [Finance (1298)](#finance-fpa-cv-1298) · [Credit (195)](#credit-cv-195) · [Equity (62)](#equity-cv-62) · [Investment (189)](#investment-ib--pe-cv-189) · [Consulting (28)](#consulting-cv-28) · [Real Estate (27)](#real-estate-cv-27) · [Fund (45)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-45) · [Other (182)](#other-fits-no-cv-closely-may-still-be-worth-a-look-182)
 
-### Finance (FP&A) CV: 1299
+### Finance (FP&A) CV: 1298
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2596,6 +2598,7 @@ Everything matched so far, newest first within each CV: [Finance (1299)](#financ
 | 2026-12-07 | [Finance Associate - Accounts Payable](https://www.linkedin.com/jobs/view/finance-associate-accounts-payable-at-kpmg-uk-4494567286) | KPMG UK | Birmingham, England, United Kingdom | ✅ |
 | 2026-12-07 | [Assistant Accountant](https://www.linkedin.com/jobs/view/assistant-accountant-at-fin-search-4496473318) | Fin Search | Leeds, England, United Kingdom | ❔ |
 | 2026-12-07 | [The Finance Pathway of Impact - CIPFA Trainee Accountant](https://www.linkedin.com/jobs/view/the-finance-pathway-of-impact-cipfa-trainee-accountant-at-buckinghamshire-council-4498497257) | Buckinghamshire Council | Aylesbury, England, United Kingdom | ❔ |
+| 2026-12-07 | [Accountant - Up to £55k + Bonus](https://www.linkedin.com/jobs/view/accountant-up-to-%C2%A355k-%2B-bonus-at-hunter-bond-4496801298) | Hunter Bond | London Area, United Kingdom | ✅ |
 | — | [Interim Management Accountant](https://www.reed.co.uk/jobs/interim-management-accountant/57650338) | Robertson Bell | Southwark, London | ❔ |
 | 2026-12-07 | [Accountant](https://www.adzuna.co.uk/jobs/details/5993051308) | MCS Group | Lisburn, Northern Ireland | ✅ |
 | 2026-12-07 | [Group Technical Accountant](https://www.adzuna.co.uk/jobs/land/ad/5993041630) | Parkdean Resorts | UK | ✅ |
@@ -2866,7 +2869,6 @@ Everything matched so far, newest first within each CV: [Finance (1299)](#financ
 | 2026-12-02 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-south-staffs-water-4496915921) | South Staffs Water | Walsall, England, United Kingdom | ❔ |
 | 2026-12-02 | [Finance Business Partner (Performance Steering)](https://www.linkedin.com/jobs/view/finance-business-partner-performance-steering-at-aldi-uk-4495409347) | Aldi UK | Atherstone, England, United Kingdom | ❔ |
 | — | [Treasury Settlements Analyst - G MASS Consulting](https://www.reed.co.uk/jobs/treasury-settlements-analyst-g-mass-consulting/57644198) | eFinancialCareers | London | ✅ |
-| — | [Treasury Financial Controller](https://www.reed.co.uk/jobs/treasury-financial-controller/57643696) | eFinancialCareers | London | ✅ |
 | 2026-12-02 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-tate-recruitment-4496980299) | Tate Recruitment | Northampton, England, United Kingdom | ❔ |
 | 2026-12-02 | [Commercial Analyst](https://www.linkedin.com/jobs/view/commercial-analyst-at-dine-4497617373) | &Dine | London, England, United Kingdom | ❔ |
 | 2026-12-02 | [Reporting Accountant](https://scotjobsnet.co.uk/job/reporting-accountant/) | via ScotJobsNet | Glasgow, Scotland | ❔ |
@@ -3761,7 +3763,6 @@ Everything matched so far, newest first within each CV: [Finance (1299)](#financ
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57543746) | Zachary Daniels | South Croydon, Surrey | ❔ |
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57544054) | Agility | Leeds, West Yorkshire | ❔ |
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57544744) | No1 Legal and Professional | Sidcup, Kent | ❔ |
-| — | [Finance Business Partner](https://www.reed.co.uk/jobs/finance-business-partner/57545718) | PRATAP PARTNERSHIP LTD | Sheffield, South Yorkshire | ❔ |
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57545863) | Yolk Recruitment Ltd | Cardiff, South Glamorgan | ❔ |
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57546386) | ASC Connections Ltd | Leeds, West Yorkshire | ❔ |
 | — | [Jnr Management Accountant - Canterbury - CIMA Training](https://www.reed.co.uk/jobs/jnr-management-accountant-canterbury-cima-training/57546316) | Hawke Search | Canterbury, Kent | ❔ |
@@ -4622,6 +4623,8 @@ Everything matched so far, newest first within each CV: [Finance (1299)](#financ
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Tue 8 Dec, 02:26 | Finance Business Partner | PRATAP PARTNERSHIP LTD |
+| Tue 8 Dec, 02:26 | Treasury Financial Controller | eFinancialCareers |
 | Tue 8 Dec, 01:27 | Debt Recovery Officer Non Domestic Rates Nay18168 | S1Jobs |
 | Tue 8 Dec, 01:27 | Executive Accountant | TC Group |
 | Tue 8 Dec, 01:26 | FP&A Analyst | Mackie Myers |
@@ -5048,7 +5051,5 @@ Everything matched so far, newest first within each CV: [Finance (1299)](#financ
 | Tue 1 Dec, 04:17 | Investment Banking Associate | HireIQ |
 | Tue 1 Dec, 03:19 | Finance Associate - NQ ACA / CA | Aria Partners |
 | Tue 1 Dec, 03:16 | Financial Analyst (Costing & Management Reporting) | MECC ALTE (UK) LIMITED |
-| Tue 1 Dec, 02:22 | Equity Research Analyst - Partner level | Spectacled Bear AI |
-| Tue 1 Dec, 02:18 | Junior Financial Controller | Oakley Recruitment Ltd |
 
 </details>
