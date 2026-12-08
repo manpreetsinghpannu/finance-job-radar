@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Tue 8 Dec, 06:29** (UK time) · **2026 open roles** at 1225 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Tue 8 Dec, 07:27** (UK time) · **2023 open roles** at 1224 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,26 +10,15 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Tue 8 Dec, 06:15** · hourly scan · checked 202 boards · **3 new roles**
+**Tue 8 Dec, 07:16** · hourly scan · checked 202 boards · **0 new roles**
 
-### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| — | [Finance Business Partner](https://jobs.janushenderson.com/job/London-Finance-Business-Partner-EC2M-3AE/1456672300/) | Janus Henderson | London | ✅ |
-| — | [Finance Business Partner (COO)](https://jobs.janushenderson.com/job/London-Finance-Business-Partner-%28COO%29-EC2M-3AE/1456672400/) | Janus Henderson | London | ✅ |
-
-### Credit CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| — | [Debt Recovery Officer Non Domestic Rates Nay18168](https://www.s1jobs.com/job/debt-recovery-officer-non-domestic-rates-nay18168-127859985) | S1Jobs | Scotland | ❔ |
+Nothing new this time. The last scan that found something was **Tue 8 Dec, 06:15** (2: Finance 2); open it in the scan log below.
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days at firms with a sponsor licence, ranked on title fit, junior level, how recent, London and sponsor licence. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (392 matching)
+**Finance (FP&A) CV** (391 matching)
 
 1. [Financial Analyst II (FP&A & Commercial Finance)](https://www.linkedin.com/jobs/view/financial-analyst-ii-fp-a-commercial-finance-at-zebra-technologies-4495402547) · Zebra Technologies · Bourne End, England, United Kingdom · posted 2026-12-02 · ✅
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-spectrum-brands-uk-limited-4496465845) · Spectrum Brands (UK) Limited · Manchester, England, United Kingdom · posted 2026-12-07 · ✅
@@ -70,8 +59,10 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Tuesday 8 December
 
+<sub>Nothing new at: 07:16</sub>
+
 <details>
-<summary><b>06:15</b> · hourly scan · <b>3 new</b> → Finance 2 · Credit 1</summary>
+<summary><b>06:15</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
 
 #### Finance (FP&A) CV: 2
 
@@ -80,11 +71,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | — | [Finance Business Partner](https://jobs.janushenderson.com/job/London-Finance-Business-Partner-EC2M-3AE/1456672300/) | Janus Henderson | London | ✅ |
 | — | [Finance Business Partner (COO)](https://jobs.janushenderson.com/job/London-Finance-Business-Partner-%28COO%29-EC2M-3AE/1456672400/) | Janus Henderson | London | ✅ |
 
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| — | [Debt Recovery Officer Non Domestic Rates Nay18168](https://www.s1jobs.com/job/debt-recovery-officer-non-domestic-rates-nay18168-127859985) | S1Jobs | Scotland | ❔ |
+<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -1542,13 +1529,12 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <details>
-<summary><b>16:12</b> · hourly scan · <b>8 new</b> → Finance 6 · Other 2</summary>
+<summary><b>16:12</b> · hourly scan · <b>7 new</b> → Finance 5 · Other 2</summary>
 
-#### Finance (FP&A) CV: 6
+#### Finance (FP&A) CV: 5
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-03 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-work-life-4498166757) | Work.Life | London Area, United Kingdom | ✅ |
 | 2026-12-03 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-tripledot-studios-4472791812) | Tripledot Studios | London Area, United Kingdom | ✅ |
 | 2026-12-03 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-mckinlay-law-4497307023) | McKinlay Law | London Area, United Kingdom | ❔ |
 | 2026-12-03 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-g-s-group-4498182282) | G's Group | Barway, England, United Kingdom | ❔ |
@@ -1562,7 +1548,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | 2026-12-03 | [Valuations - Analyst - boutique investment bank](https://www.linkedin.com/jobs/view/valuations-analyst-boutique-investment-bank-4497313016) | Boutique investment bank | London Area, United Kingdom | ❔ |
 | 2026-12-03 | [Analyst, Valuations - Asset-Backed Finance](https://www.linkedin.com/jobs/view/analyst-valuations-asset-backed-finance-4497196703) | Boutique investment bank | London Area, United Kingdom | ❔ |
 
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
+<sub>2 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -2545,22 +2531,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 09:16, 08:14</sub>
 
-<details>
-<summary><b>07:14</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| — | [Part-Qualified Management Accountant](https://www.reed.co.uk/jobs/part-qualified-management-accountant/57627531) | Platinum Recruitment Group | Manchester, Lancashire | ❔ |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1299)](#finance-fpa-cv-1299) · [Credit (196)](#credit-cv-196) · [Equity (62)](#equity-cv-62) · [Investment (189)](#investment-ib--pe-cv-189) · [Consulting (27)](#consulting-cv-27) · [Real Estate (27)](#real-estate-cv-27) · [Fund (45)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-45) · [Other (181)](#other-fits-no-cv-closely-may-still-be-worth-a-look-181)
+Everything matched so far, newest first within each CV: [Finance (1297)](#finance-fpa-cv-1297) · [Credit (195)](#credit-cv-195) · [Equity (62)](#equity-cv-62) · [Investment (189)](#investment-ib--pe-cv-189) · [Consulting (27)](#consulting-cv-27) · [Real Estate (27)](#real-estate-cv-27) · [Fund (45)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-45) · [Other (181)](#other-fits-no-cv-closely-may-still-be-worth-a-look-181)
 
-### Finance (FP&A) CV: 1299
+### Finance (FP&A) CV: 1297
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2788,7 +2763,6 @@ Everything matched so far, newest first within each CV: [Finance (1299)](#financ
 | 2026-12-03 | [Assistant Management Accountant](https://www.linkedin.com/jobs/view/assistant-management-accountant-at-venture-recruitment-partners-4498137292) | Venture Recruitment Partners | Winchester, England, United Kingdom | ❔ |
 | 2026-12-03 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-scg-connected-4498135781) | SCG Connected | Dummer, England, United Kingdom | ❔ |
 | 2026-12-03 | [Management Accountant – Band 5](https://www.linkedin.com/jobs/view/management-accountant-%E2%80%93-band-5-at-north-london-nhs-foundation-trust-4498175024) | North London NHS Foundation Trust | London, England, United Kingdom | ✅ |
-| 2026-12-03 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-work-life-4498166757) | Work.Life | London Area, United Kingdom | ✅ |
 | 2026-12-03 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-tripledot-studios-4472791812) | Tripledot Studios | London Area, United Kingdom | ✅ |
 | 2026-12-03 | [Financial Analyst - Glasgow](https://www.linkedin.com/jobs/view/financial-analyst-glasgow-at-fitch-solutions-4489005926) | Fitch Solutions | Glasgow, Scotland, United Kingdom | ❔ |
 | 2026-12-03 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-west-of-england-mayoral-combined-authority-4498272147) | West of England Mayoral Combined Authority | Bristol, England, United Kingdom | ❔ |
@@ -3219,7 +3193,6 @@ Everything matched so far, newest first within each CV: [Finance (1299)](#financ
 | 2026-11-25 | [Assistant Management Accountant](https://www.linkedin.com/jobs/view/assistant-management-accountant-at-vervlife-4493421050) | VervLife | Harrogate, England, United Kingdom | ❔ |
 | 2026-11-25 | [FP&A ANALYST](https://www.linkedin.com/jobs/view/fp-a-analyst-at-cpl-life-sciences-4494629116) | Cpl Life Sciences | Basingstoke, England, United Kingdom | ❔ |
 | 2026-11-25 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-notemachine-uk-ltd-4493420536) | NoteMachine UK Ltd | Crickhowell, Wales, United Kingdom | ❔ |
-| 2026-11-25 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-kennedy-pearce-consulting-4493436081) | Kennedy Pearce Consulting | Portsmouth, England, United Kingdom | ❔ |
 | 2026-11-25 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-euro-car-parts-ltd-4479249437) | Euro Car Parts Ltd. | Birchmoor, England, United Kingdom | ❔ |
 | 2026-11-25 | [Assistant Finance Business Partner](https://www.linkedin.com/jobs/view/assistant-finance-business-partner-at-broster-buchanan-4493445110) | Broster Buchanan | Ashton-Under-Lyne, England, United Kingdom | ❔ |
 | 2026-11-25 | [Finance Analyst - Supply Chain & Capital Equipment UK](https://www.linkedin.com/jobs/view/finance-analyst-supply-chain-capital-equipment-uk-at-agratas-%E2%80%93-a-tata-enterprise-4479072913) | Agratas – A Tata Enterprise | Bridgwater, England, United Kingdom | ❔ |
@@ -3864,11 +3837,10 @@ Everything matched so far, newest first within each CV: [Finance (1299)](#financ
 | — | [Production Accountant - TV/Film](https://www.reed.co.uk/jobs/production-accountant-tv-film/57658610) | Handle Recruitment | London | ✅ |
 | — | [assistant accountant](https://www.reed.co.uk/jobs/assistant-accountant/57658233) | Page Group | Cambridge, Cambridgeshire | ❔ |
 
-### Credit CV: 196
+### Credit CV: 195
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| — | [Debt Recovery Officer Non Domestic Rates Nay18168](https://www.s1jobs.com/job/debt-recovery-officer-non-domestic-rates-nay18168-127859985) | S1Jobs | Scotland | ❔ |
 | 2026-12-07 | [Credit Research Analyst](https://www.linkedin.com/jobs/view/credit-research-analyst-at-mason-blake-4457907505) | Mason Blake | London Area, United Kingdom | ❔ |
 | 2026-12-07 | [Operational Risk Associate (VN3387)](https://marex.breezy.hr/p/26c685a2a81101-operational-risk-associate-vn3387) | Marex | London, GB, United Kingdom | ✅ |
 | 2026-12-07 | [Catastrophe Risk Analyst](https://www.linkedin.com/jobs/view/catastrophe-risk-analyst-at-wtw-4499246207) | WTW | London, England, United Kingdom | ❔ |
@@ -4629,10 +4601,13 @@ Everything matched so far, newest first within each CV: [Finance (1299)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>432 roles taken off the list because the firm closed the posting</summary>
+<summary>434 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Tue 8 Dec, 07:20 | Debt Recovery Officer Non Domestic Rates Nay18168 | S1Jobs |
+| Tue 8 Dec, 07:19 | Management Accountant | Work.Life |
+| Tue 8 Dec, 07:17 | Financial Analyst | Kennedy Pearce Consulting |
 | Tue 8 Dec, 05:28 | Graduate Financial Analyst | Hays Specialist Recruitment Limited |
 | Tue 8 Dec, 05:27 | Assistant Management Accountant | Connells Survey and Valuation |
 | Tue 8 Dec, 05:27 | Management Accountant | Connells Survey and Valuation |
@@ -5064,6 +5039,5 @@ Everything matched so far, newest first within each CV: [Finance (1299)](#financ
 | Tue 1 Dec, 09:18 | Associate, Private Credit Portfolio Analytics & Reporting, PFS - Edinburgh | BlackRock |
 | Tue 1 Dec, 09:18 | Quantitative Risk Analyst | Paragon Alpha - Hedge Fund Talent Business |
 | Tue 1 Dec, 09:17 | Private Markets Analytics, Associate | BlackRock |
-| Tue 1 Dec, 07:17 | Financial Accountant (Renewable Energy) | Hays |
 
 </details>
