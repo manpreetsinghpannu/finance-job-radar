@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T02:26:37.500Z",
+ "generated_at": "2026-12-08T04:25:20.739Z",
  "order": [
   "finance",
   "credit",
@@ -530,11 +530,6 @@
    "cv": "Consulting CV",
    "score": 6
   },
-  "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/London/Digital-Finance-Transformation-Consultant_R00362313": {
-   "id": "consulting",
-   "cv": "Consulting CV",
-   "score": 6
-  },
   "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/London/Automotive-Management-Consultant_R00362436": {
    "id": "consulting",
    "cv": "Consulting CV",
@@ -609,11 +604,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 12
-  },
-  "https://www.linkedin.com/jobs/view/performance-accountant-at-scottishpower-4477098794": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
   },
   "https://www.linkedin.com/jobs/view/wholesale-credit-risk-emea-emerging-markets-mena-associate-at-jpmorganchase-4403159570": {
    "id": "credit",
@@ -9570,11 +9560,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 12
   },
-  "https://www.s1jobs.com/job/quantity-surveyor-127855836": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
   "https://www.adzuna.co.uk/jobs/details/5991924364": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -10379,6 +10364,26 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 12
+  },
+  "https://www.s1jobs.com/job/assistant-financial-services-accountant-127859698": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.s1jobs.com/job/financial-services-accountant-127859689": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.s1jobs.com/job/debt-recovery-officer-non-domestic-rates-nay18168-127859751": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 4
+  },
+  "https://scotjobsnet.co.uk/job/qualified-accountant/": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   }
  }
 }

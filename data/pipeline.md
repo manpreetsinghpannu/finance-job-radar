@@ -3784,5 +3784,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/supplier-risk-associate-at-hays-4498611729 | Hays | Supplier Risk Associate | City Of London, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/graduate-risk-m-f-d-at-sefe-energy-uk-4491501585 | SEFE Energy UK | Graduate - Risk (m/f/d) | Manchester, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/accountant-up-to-%C2%A355k-%2B-bonus-at-hunter-bond-4496801298 | Hunter Bond | Accountant - Up to £55k + Bonus | London Area, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.s1jobs.com/job/assistant-financial-services-accountant-127859698 | Lochead Sandford Recruitment | Assistant Financial Services Accountant | City of Edinburgh, Scotland | posted: 2026-12-07 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/financial-services-accountant-127859689 | Lochead Sandford Recruitment | Financial Services Accountant | Scotland | posted: 2026-12-07 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/debt-recovery-officer-non-domestic-rates-nay18168-127859751 | S1Jobs | Debt Recovery Officer Non Domestic Rates Nay18168 | Scotland | note: via S1Jobs
+- [ ] https://scotjobsnet.co.uk/job/qualified-accountant/ | via ScotJobsNet | Qualified Accountant | Midlothian, Scotland | posted: 2026-12-08 | note: via ScotJobsNet
 
 ## Processed
