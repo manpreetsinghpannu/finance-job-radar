@@ -7207,6 +7207,11 @@
    "register_name": "Secomak Ltd",
    "match": "exact"
   },
+  "SEFE Energy UK": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "SEFE Marketing & Trading Ltd": {
    "licensed": true,
    "register_name": "SEFE Marketing & Trading Limited",

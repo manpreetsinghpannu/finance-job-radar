@@ -3781,5 +3781,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-the-one-group-ltd-4496452798 | The ONE Group Ltd | Finance Business Partner | Cambridge, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/management-accountant-at-entanet-4498647518 | entanet | Management Accountant | Telford, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/analyst-investment-banking-at-cibc-4499471260 | CIBC | Analyst, Investment Banking | London, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/supplier-risk-associate-at-hays-4498611729 | Hays | Supplier Risk Associate | City Of London, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-risk-m-f-d-at-sefe-energy-uk-4491501585 | SEFE Energy UK | Graduate - Risk (m/f/d) | Manchester, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
 
 ## Processed
