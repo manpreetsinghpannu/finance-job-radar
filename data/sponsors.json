@@ -2502,6 +2502,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Datapharm": {
+   "licensed": true,
+   "register_name": "Datapharm Ltd",
+   "match": "exact"
+  },
   "Day Lewis Pharmacy": {
    "licensed": false,
    "register_name": null,

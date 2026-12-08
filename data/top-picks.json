@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T22:29:54.160Z",
+ "generated_at": "2026-12-08T23:27:20.397Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 417,
+   "matching": 418,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 82,
+   "matching": 81,
    "picks": [
     {
      "title": "Wholesale Credit Risk - London - 2027 ReEntry Program",
@@ -74,12 +74,12 @@
      "sponsor": true
     },
     {
-     "title": "Credit Risk Analyst",
-     "company": "Aramco Trading Limited",
-     "location": "London Area, United Kingdom",
-     "posted": "2026-11-22",
-     "url": "https://www.linkedin.com/jobs/view/credit-risk-analyst-at-aramco-trading-limited-atl-4493601095",
-     "score": 22,
+     "title": "Customer Master Data and Credit Risk Analyst",
+     "company": "Safran",
+     "location": "West Midlands, England, United Kingdom",
+     "posted": "2026-11-23",
+     "url": "https://www.linkedin.com/jobs/view/customer-master-data-and-credit-risk-analyst-at-safran-4493739611",
+     "score": 21,
      "why": [
       "Credit Risk",
       "Risk Analyst"
@@ -1440,11 +1440,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
-  },
-  "https://www.linkedin.com/jobs/view/finance-analyst-reporting-at-tui-4489935324": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/emea-finance-analyst-at-watson-marlow-fluid-technology-solutions-4488699091": {
    "id": "finance",
@@ -4041,11 +4036,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 12
   },
-  "https://www.linkedin.com/jobs/view/credit-risk-analyst-at-aramco-trading-limited-atl-4493601095": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 22
-  },
   "https://www.reed.co.uk/jobs/operations-specialist-credit-and-loan-products/57596938": {
    "id": "credit",
    "cv": "Credit CV",
@@ -4676,11 +4666,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 15
   },
-  "https://www.linkedin.com/jobs/view/finance-business-partner-at-acca-careers-4494125609": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
   "https://www.linkedin.com/jobs/view/finance-graduate-at-tarmac-4486829067": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -4690,11 +4675,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/financial-accountant-at-hfg-insurance-recruitment-4494332484": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 5
   },
   "https://www.linkedin.com/jobs/view/fund-accountant-at-saltgate-4494131194": {
    "id": "fund",
@@ -10086,11 +10066,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 11
   },
-  "https://www.linkedin.com/jobs/view/graduate-finance-m-f-d-at-sefe-marketing-trading-ltd-4496817178": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
   "https://www.linkedin.com/jobs/view/operations-and-cost-accountant-at-secomak-4496475699": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -10777,6 +10752,11 @@
    "score": 20
   },
   "https://www.linkedin.com/jobs/view/junior-fp-a-analyst-at-morgan-mckinley-4499897236": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 21
+  },
+  "https://www.linkedin.com/jobs/view/fp-a-analyst-business-partner-at-datapharm-4499043756": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 21
