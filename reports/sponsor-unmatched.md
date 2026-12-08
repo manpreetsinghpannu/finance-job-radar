@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1919 firms checked, 846 matched, 1073 not found.
+Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1931 firms checked, 847 matched, 1084 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1073)
+## Not found (1084)
 
 - &Dine
 - 01Health
@@ -178,6 +178,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Buckinghamshire Council
 - Buckley Prichard
 - Bucks and Berks Recruitment
+- Bucks and Berks Recruitment plc
 - Burgess Pet Care
 - Burman Recruitment
 - Butler Rose
@@ -219,6 +220,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Care Visions Group
 - Career Legal
 - Carlsberg Britvic
+- Carlsquare GmbH
 - Carnegie Consulting
 - Carousel Consultancy Ltd
 - Carr Lyons Search & Selection
@@ -428,6 +430,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Halecroft Recruitment
 - Halliday Marx
 - Hamilton Woods
+- Hamilton Woods Associates
 - Handpicked Recruitment
 - Handpicked Recruitment Limited
 - Harcourt Matthews
@@ -574,6 +577,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Lucy Group Ltd
 - Lusona Consultancy
 - Lutyens Advisory
+- Luxe Recruitment
 - Lyons Recruitment
 - Lyreco
 - M&G FA Limited
@@ -590,6 +594,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - MK CONSULT LTD
 - MM recruitment
 - MONTPELLIER RESOURCING ASSOCIATES LIMITED
+- MTrec Ltd
 - MTrec Recruitment
 - MacGregor Black
 - Maceo Search Limited
@@ -759,6 +764,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Prime Personnel UK
 - Principality Building Society
 - Prospect Us
+- Prospectus
 - Public Sector Resourcing
 - Public Sector Resourcing CWS
 - Publicis Groupe UK
@@ -864,6 +870,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Seymour John
 - Sharp Consultancy
 - Sharp Europe
+- Sheffield Forgemasters Engineering Ltd
 - Sheridan Maine
 - Sheridan Maine - Accounting, Audit & Tax Recruitment
 - Shetland Space Centre Limited
@@ -880,12 +887,14 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - South Staffs Water
 - South Tyneside College
 - South West Water
+- Sovereign Network Group
 - Sowena Group
 - Spectacled Bear AI
 - Spectrum IT Recruitment
 - Spencer Clarke Group
 - Spinwell Global
 - SportPursuit
+- St Barnabas and Chestnut House Hospices
 - St Peter s Hospice
 - St. Helens and Knowsley Teaching Hospitals NHS Trust
 - Stafty.com
@@ -962,7 +971,9 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Thunes
 - TikTok
 - TipTopJob
+- Todd Hayes Ltd
 - Together - loans, mortgages & finance
+- Tomra
 - Top investment banking franchise
 - Torfaen County Borough Council
 - Totum Partners

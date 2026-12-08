@@ -612,6 +612,11 @@
    "register_name": "Aptura AI UK Ltd.",
    "match": "exact"
   },
+  "Aramark": {
+   "licensed": true,
+   "register_name": "Aramark Ltd",
+   "match": "exact"
+  },
   "Aramco Trading Limited": {
    "licensed": true,
    "register_name": "Aramco Trading Limited",
@@ -1497,6 +1502,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Bucks and Berks Recruitment plc": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Bupa UK": {
    "licensed": true,
    "register_name": "Bupa",
@@ -1841,6 +1851,11 @@
    "licensed": true,
    "register_name": "Carlsquare Ltd",
    "match": "exact"
+  },
+  "Carlsquare GmbH": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Carnegie Consulting": {
    "licensed": false,
@@ -3597,6 +3612,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Hamilton Woods Associates": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Handle Recruitment": {
    "licensed": true,
    "register_name": "Handle Recruitment",
@@ -4947,6 +4967,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Luxe Recruitment": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Lyons Recruitment": {
    "licensed": false,
    "register_name": null,
@@ -5096,6 +5121,11 @@
    "licensed": true,
    "register_name": "MSCI Limited",
    "match": "alias"
+  },
+  "MTrec Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "MTrec Recruitment": {
    "licensed": false,
@@ -6697,6 +6727,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Prospectus": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Public Sector Resourcing": {
    "licensed": false,
    "register_name": null,
@@ -7552,6 +7587,11 @@
    "register_name": "SHAWBROOK BANK LIMITED",
    "match": "alias"
   },
+  "Sheffield Forgemasters Engineering Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Shell": {
    "licensed": true,
    "register_name": "Shell and Beyond Projects Ltd",
@@ -7752,6 +7792,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Sovereign Network Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Sowena Group": {
    "licensed": false,
    "register_name": null,
@@ -7826,6 +7871,11 @@
    "licensed": true,
    "register_name": "ST AUSTELL BREWERY COMPANY LIMITED",
    "match": "exact"
+  },
+  "St Barnabas and Chestnut House Hospices": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "St Peter s Hospice": {
    "licensed": false,
@@ -8547,12 +8597,22 @@
    "register_name": null,
    "match": "none"
   },
+  "Todd Hayes Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Together": {
    "licensed": true,
    "register_name": "Together Group Holdings Limited",
    "match": "exact"
   },
   "Together - loans, mortgages & finance": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Tomra": {
    "licensed": false,
    "register_name": null,
    "match": "none"

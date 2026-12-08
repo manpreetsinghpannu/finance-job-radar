@@ -3793,5 +3793,32 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.janushenderson.com/job/London-Finance-Business-Partner-EC2M-3AE/1456672300/ | Janus Henderson | Finance Business Partner | London
 - [ ] https://jobs.janushenderson.com/job/London-Finance-Business-Partner-%28COO%29-EC2M-3AE/1456672400/ | Janus Henderson | Finance Business Partner (COO) | London
 - [ ] https://www.s1jobs.com/job/debt-recovery-officer-non-domestic-rates-nay18168-127859985 | S1Jobs | Debt Recovery Officer Non Domestic Rates Nay18168 | Scotland | note: via S1Jobs
+- [ ] https://www.adzuna.co.uk/jobs/details/5994294762 | Tomra | Financial Controller (12 Month Mat Cover) | London, UK | posted: 2026-12-08 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5994266619 | St Barnabas and Chestnut House Hospices | Financial Controller | UK | posted: 2026-12-08 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5994052601 | Aramark | Regional Accountant Americas | Aberdeen, Aberdeenshire | posted: 2026-12-08 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5994026380 | Carlsquare GmbH | M&A Associate | Charing Cross, Central London | posted: 2026-12-08 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5993906270 | Hamilton Woods Associates | Finance Business Partner | Coventry, West Midlands | posted: 2026-12-08 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5993906264 | Luxe Recruitment | Management Accountant | Ware, Hertfordshire | posted: 2026-12-08 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5993905997 | Sovereign Network Group | Finance Analyst - Development | Basingstoke, Hampshire | posted: 2026-12-08 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5993905958 | Prospectus | Property Rental Income Accountant | London, UK | posted: 2026-12-08 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5993902855 | HAYS | Qualified Accountant | Belfast, Northern Ireland | posted: 2026-12-08 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5993902726 | Bucks and Berks Recruitment plc | Assistant Management Accountant | Windsor, Windsor & Maidenhead | posted: 2026-12-08 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5993859490 | Sheffield Forgemasters Engineering Ltd | Finance Business Partner - Operations | Tinsley, Sheffield | posted: 2026-12-08 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5993731321 | Parkside Recruitment | Junior Commercial Management Accountant | London, UK | posted: 2026-12-07 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5993724499 | Trident International Associates | Residential Client Accountant | Farringdon, Central London | posted: 2026-12-07 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5993724492 | Breedon Holdings LTD | Finance Business Partner | Breedon-On-The-Hill, Derby | posted: 2026-12-07 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5993723614 | Axon Moore | Management Accountant | Leeds, West Yorkshire | posted: 2026-12-07 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5993652250 | Hays Senior Finance | Management Accountant | Farringdon, Central London | posted: 2026-12-07 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5993649932 | Todd Hayes Ltd | Commercial Analyst | West Pottergate, Norwich | posted: 2026-12-07 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5993639600 | MTrec Ltd | Management Accountant | Sunderland, Tyne & Wear | posted: 2026-12-07 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5993625833 | HireIQ | Accountant | County Tyrone, Northern Ireland | posted: 2026-12-07 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5993625649 | VANRATH | Finance Business Partner(NQ Accountant) | Belfast, Northern Ireland | posted: 2026-12-07 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5993625642 | VANRATH | Newly Qualified Accountant | Belfast, Northern Ireland | posted: 2026-12-07 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5993595147 | Nexus Jobs Limited | Treasury Systems Level 2 Support Analyst – Ideally with FIS Integrity Experience (IT) | London, UK | posted: 2026-12-07 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5993590521 | LH Partners | Financial Controller - Wealth Management Company - Up to £100,000 Bonus Full Benefits - London (with hybrid working) | London, UK | posted: 2026-12-07 | note: via Adzuna
+- [ ] https://www.linkedin.com/jobs/view/credit-research-analyst-commodities-sector-hedge-fund-at-selby-jennings-4499834114 | Selby Jennings | Credit Research Analyst - Commodities Sector - Hedge Fund | London, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-operations-analyst-at-magmas-4499835080 | MAGMAS | Investment Operations Analyst | Manchester, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/credit-research-analyst-commodities-sector-hedge-fund-efinancialcareers/57659767 | eFinancialCareers | Credit Research Analyst - Commodities Sector - Hedge Fund - eFinancialCareers | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/assistant-finance-business-partner/57659646 | Nigel Wright Group | Assistant Finance Business Partner | Newcastle Upon Tyne, Tyne and Wear | note: via Reed
 
 ## Processed
