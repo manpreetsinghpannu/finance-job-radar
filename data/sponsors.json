@@ -1417,6 +1417,11 @@
    "register_name": null,
    "match": "none"
   },
+  "BrightPath HR": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Brit Insurance": {
    "licensed": false,
    "register_name": null,
@@ -3772,6 +3777,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Headpoint Advisors": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Headstar": {
    "licensed": false,
    "register_name": null,
@@ -4773,6 +4783,11 @@
    "match": "alias"
   },
   "Liberty Bridge Partners": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Liddle & Anderson LLP": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -8233,6 +8248,11 @@
    "match": "none"
   },
   "TVF Media": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "TWU-Center for Women Entrepreneurs": {
    "licensed": false,
    "register_name": null,
    "match": "none"

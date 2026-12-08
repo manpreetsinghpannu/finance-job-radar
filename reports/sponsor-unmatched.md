@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1934 firms checked, 848 matched, 1086 not found.
+Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1938 firms checked, 848 matched, 1090 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1086)
+## Not found (1090)
 
 - &Dine
 - 01Health
@@ -167,6 +167,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Brewer Morris
 - Brex
 - Briggs Equipment
+- BrightPath HR
 - Brit Insurance
 - British Gas
 - Broaden
@@ -449,6 +450,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Hays Accounts and Finance
 - Hays Senior Finance
 - Hays Specialist Recruitment Limited
+- Headpoint Advisors
 - Headstar
 - Healy Hunt
 - Heap & Co
@@ -555,6 +557,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Lemonade
 - Leverton Search
 - Liberty Bridge Partners
+- Liddle & Anderson LLP
 - Lightsource bp
 - Lightspeed Commerce
 - Lime Talent
@@ -929,6 +932,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - TRP Recruitment ltd
 - TUI
 - TVF Media
+- TWU-Center for Women Entrepreneurs
 - Tailored Search Recruitment
 - Talan
 - Talent Guardian

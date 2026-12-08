@@ -3823,5 +3823,17 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-%E2%80%93-gtm-finance-at-ifs-4497405710 | IFS | FP&A Analyst – GTM Finance | Staines-Upon-Thames, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/treasury-analyst-6-month-ftc-at-reply-4490436042 | Reply | Treasury Analyst 6-Month FTC | London Area, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/financial-accountant-part-qualified/57660055 | Heathrow Personnel | Financial accountant - Part qualified | Slough, Berkshire | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-and-analysis-at-twu-center-for-women-entrepreneurs-4499817020 | TWU-Center for Women Entrepreneurs | Financial Planning and Analysis | Exeter, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-ocado-group-4490699254 | Ocado Group | Finance Business Partner | Hatfield, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-janus-henderson-investors-4496875442 | Janus Henderson Investors | Finance Business Partner | London Area, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-%E2%80%93-private-credit-asset-management-at-metis-search-4497416524 | Metis Search | Associate – Private Credit Asset Management | London Area, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/equity-research-associate-european-asset-management-firm-london-at-greenwich-partners-4499832732 | Greenwich Partners | Equity Research Associate, European Asset Management Firm, London | London Area, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/corporate-finance-m-a-associate-at-headpoint-advisors-4499829508 | Headpoint Advisors | Corporate Finance / M&A Associate | Birmingham, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-accountancy-action-a-factotum-company-4499833511 | Accountancy Action - A Factotum Company | Management Accountant | London Area, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-tether-io-4499832895 | Tether.io | Finance Analyst | London, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/group-finance-analyst-at-aggreko-4490110225 | Aggreko | Group Finance Analyst | Glasgow, Scotland, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/management-accountant-part-qualified/57660350 | VisionFR Ltd | Management Accountant (part-qualified) | London | note: via Reed
+- [ ] https://www.s1jobs.com/job/management-accountant-127861401 | BrightPath HR | Management Accountant | North Lanarkshire, Scotland | posted: 2026-12-08 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/financial-accountant-127861389 | Liddle & Anderson LLP | Financial Accountant | Falkirk, Scotland | posted: 2026-12-08 | note: via S1Jobs
 
 ## Processed
