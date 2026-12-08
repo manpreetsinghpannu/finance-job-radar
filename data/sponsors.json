@@ -5797,6 +5797,11 @@
    "register_name": "GB News Limited",
    "match": "exact"
   },
+  "Nexans": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Next": {
    "licensed": true,
    "register_name": "Next Retail Ltd",

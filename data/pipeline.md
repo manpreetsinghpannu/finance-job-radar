@@ -3788,5 +3788,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/financial-services-accountant-127859689 | Lochead Sandford Recruitment | Financial Services Accountant | Scotland | posted: 2026-12-07 | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/debt-recovery-officer-non-domestic-rates-nay18168-127859751 | S1Jobs | Debt Recovery Officer Non Domestic Rates Nay18168 | Scotland | note: via S1Jobs
 - [ ] https://scotjobsnet.co.uk/job/qualified-accountant/ | via ScotJobsNet | Qualified Accountant | Midlothian, Scotland | posted: 2026-12-08 | note: via ScotJobsNet
+- [ ] https://www.linkedin.com/jobs/view/assistant-accountant-at-nexans-4496851173 | Nexans | Assistant Accountant | Milton Keynes, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
 
 ## Processed

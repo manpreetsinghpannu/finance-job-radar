@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1918 firms checked, 846 matched, 1072 not found.
+Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1919 firms checked, 846 matched, 1073 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1072)
+## Not found (1073)
 
 - &Dine
 - 01Health
@@ -665,6 +665,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Neuberger
 - New Avenues
 - Newlon Housing Trust
+- Nexans
 - Next Best Move
 - Nexus Jobs
 - Nexus Jobs Limited
