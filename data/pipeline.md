@@ -3860,5 +3860,20 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/management-accountant/57661254 | Corestone Talent | Management Accountant | Cardiff, South Glamorgan | note: via Reed
 - [ ] https://www.s1jobs.com/job/management-accountant-127861408 | Cooper Parry Finance Recruitment | Management Accountant | Aberdeen Area, Scotland | posted: 2026-12-08 | note: via S1Jobs
 - [ ] https://jobs.ashbyhq.com/teya/a57fcdc6-6d8a-4e24-a329-13299fbffd24 | Teya | Graduate Credit & Strategy Analyst | London · United Kingdom · Remote | posted: 2026-12-08 | note: via startup/SME (ashby)
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-millenium-site-services-uk-4499489584 | Millenium Site Services UK | Management Accountant | Derby, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-oxleas-nhs-foundation-trust-4499863769 | Oxleas NHS Foundation Trust | Assistant Management Accountant | Dartford, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-loan-asset-management-commercial-real-estate-at-situsamc-europe-4473630843 | SitusAMC Europe | Associate- Loan Asset Management Commercial Real Estate | London, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-equity-research-analyst-6-month-programme-at-woozle-research-4499009103 | Woozle Research | Graduate Equity Research Analyst - 6-Month Programme | London, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fund-accountant-at-jss-4497436655 | JSS | Fund Accountant | London Area, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fund-financial-controller-at-allbyn-4499870815 | Allbyn | Fund Financial Controller | London Area, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-north-west-ambulance-service-nhs-trust-4499860786 | North West Ambulance Service NHS Trust | Assistant Management Accountant | Bolton, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-imultiply-4490445015 | iMultiply | Financial Accountant | Larbert, Scotland, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-eaton-syalon-ltd-4499862000 | Eaton Syalon Ltd | Financial Accountant | Derby, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-multiverse-4464798396 | Multiverse | Financial Accountant | London Area, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-operations-analyst-at-taptap-send-4482691420 | Taptap Send | Treasury Operations Analyst | London, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57661176 | Belinda Roberts Ltd | Management Accountant | Manchester, Lancashire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/financial-accountant-3-month-contract/57661539 | Inventum Group | Financial Accountant - 3 Month Contract | London | note: via Reed
+- [ ] https://scotjobsnet.co.uk/job/pq-accountant/ | via ScotJobsNet | PQ Accountant | Lanarkshire, Scotland | posted: 2026-12-08 | note: via ScotJobsNet
+- [ ] https://scotjobsnet.co.uk/job/pq-management-accountant/ | via ScotJobsNet | PQ Management Accountant | Glasgow, Scotland | posted: 2026-12-08 | note: via ScotJobsNet
 
 ## Processed

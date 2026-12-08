@@ -402,6 +402,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Allbyn": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Alldus": {
    "licensed": false,
    "register_name": null,
@@ -1198,6 +1203,11 @@
    "match": "exact"
   },
   "Believ": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Belinda Roberts Ltd": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -5587,6 +5597,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Millenium Site Services UK": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Millennium": {
    "licensed": true,
    "register_name": "Millennium Capital Management Limited",
@@ -6017,6 +6032,11 @@
    "register_name": "North London NHS Foundation Trust (NLFT)",
    "match": "exact"
   },
+  "North West Ambulance Service NHS Trust": {
+   "licensed": true,
+   "register_name": "North west Ambulance Service NHS Trust",
+   "match": "exact"
+  },
   "Northern Trust": {
    "licensed": true,
    "register_name": "Northern Trust Management Services Limited",
@@ -6310,6 +6330,11 @@
   "Oxfam": {
    "licensed": true,
    "register_name": "Oxfam GB",
+   "match": "exact"
+  },
+  "Oxleas NHS Foundation Trust": {
+   "licensed": true,
+   "register_name": "Oxleas NHS Foundation Trust",
    "match": "exact"
   },
   "P and I Generators": {
@@ -7747,6 +7772,11 @@
    "register_name": null,
    "match": "none"
   },
+  "SitusAMC Europe": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Sixth Street": {
    "licensed": true,
    "register_name": "Sixth Street Europe LLP",
@@ -8341,6 +8371,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Taptap Send": {
+   "licensed": true,
+   "register_name": "Taptap Send UK Ltd.",
+   "match": "exact"
   },
   "Tarmac": {
    "licensed": true,
@@ -9485,6 +9520,11 @@
   "Wood": {
    "licensed": true,
    "register_name": "Wood Group UK Limited",
+   "match": "exact"
+  },
+  "Woozle Research": {
+   "licensed": true,
+   "register_name": "Woozle Research Limited",
    "match": "exact"
   },
   "Wordsmith AI": {

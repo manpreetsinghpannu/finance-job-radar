@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1949 firms checked, 854 matched, 1095 not found.
+Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1957 firms checked, 858 matched, 1099 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1095)
+## Not found (1099)
 
 - &Dine
 - 01Health
@@ -59,6 +59,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Alf Recruit Limited
 - Alignerr
 - All About Food Ltd
+- Allbyn
 - Alldus
 - Allen Associates
 - Allianz Commercial
@@ -142,6 +143,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Bear Consulting (UK) Ltd
 - Beaumont Select Ltd
 - Believ
+- Belinda Roberts Ltd
 - Belmont Search Ltd
 - Bennett and Game Recruitment LTD
 - Berkeley Croft
@@ -651,6 +653,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Michael Page Finance
 - Michael Page Scotland
 - Midland Heart
+- Millenium Site Services UK
 - Miller Homes
 - Miller Homes Ltd
 - Millwall Football Club
@@ -889,6 +892,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Signet Resources
 - Singular Recruitment
 - SitusAMC
+- SitusAMC Europe
 - Small Batch Standard
 - Smurfit Westrock
 - Social Care Locums
