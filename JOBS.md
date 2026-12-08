@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Tue 8 Dec, 05:29** (UK time) · **2023 open roles** at 1225 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Tue 8 Dec, 06:29** (UK time) · **2026 open roles** at 1225 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,19 +10,26 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Tue 8 Dec, 05:15** · hourly scan · checked 202 boards · **1 new role**
+**Tue 8 Dec, 06:15** · hourly scan · checked 202 boards · **3 new roles**
 
-### Finance (FP&A) CV: 1
+### Finance (FP&A) CV: 2
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-08 | [Assistant Accountant](https://www.linkedin.com/jobs/view/assistant-accountant-at-nexans-4496851173) | Nexans | Milton Keynes, England, United Kingdom | ❔ |
+| — | [Finance Business Partner](https://jobs.janushenderson.com/job/London-Finance-Business-Partner-EC2M-3AE/1456672300/) | Janus Henderson | London | ✅ |
+| — | [Finance Business Partner (COO)](https://jobs.janushenderson.com/job/London-Finance-Business-Partner-%28COO%29-EC2M-3AE/1456672400/) | Janus Henderson | London | ✅ |
+
+### Credit CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| — | [Debt Recovery Officer Non Domestic Rates Nay18168](https://www.s1jobs.com/job/debt-recovery-officer-non-domestic-rates-nay18168-127859985) | S1Jobs | Scotland | ❔ |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days at firms with a sponsor licence, ranked on title fit, junior level, how recent, London and sponsor licence. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (390 matching)
+**Finance (FP&A) CV** (392 matching)
 
 1. [Financial Analyst II (FP&A & Commercial Finance)](https://www.linkedin.com/jobs/view/financial-analyst-ii-fp-a-commercial-finance-at-zebra-technologies-4495402547) · Zebra Technologies · Bourne End, England, United Kingdom · posted 2026-12-02 · ✅
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-spectrum-brands-uk-limited-4496465845) · Spectrum Brands (UK) Limited · Manchester, England, United Kingdom · posted 2026-12-07 · ✅
@@ -62,6 +69,24 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Tuesday 8 December
+
+<details>
+<summary><b>06:15</b> · hourly scan · <b>3 new</b> → Finance 2 · Credit 1</summary>
+
+#### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| — | [Finance Business Partner](https://jobs.janushenderson.com/job/London-Finance-Business-Partner-EC2M-3AE/1456672300/) | Janus Henderson | London | ✅ |
+| — | [Finance Business Partner (COO)](https://jobs.janushenderson.com/job/London-Finance-Business-Partner-%28COO%29-EC2M-3AE/1456672400/) | Janus Henderson | London | ✅ |
+
+#### Credit CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| — | [Debt Recovery Officer Non Domestic Rates Nay18168](https://www.s1jobs.com/job/debt-recovery-officer-non-domestic-rates-nay18168-127859985) | S1Jobs | Scotland | ❔ |
+
+</details>
 
 <details>
 <summary><b>05:15</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -2531,27 +2556,16 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>06:15</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| — | [Financial Accountant](https://www.reed.co.uk/jobs/financial-accountant/57627277) | Michael Page Scotland | Glasgow, Lanarkshire | ❔ |
-
-</details>
-
-<sub>Nothing new at: 05:39</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1297)](#finance-fpa-cv-1297) · [Credit (195)](#credit-cv-195) · [Equity (62)](#equity-cv-62) · [Investment (189)](#investment-ib--pe-cv-189) · [Consulting (27)](#consulting-cv-27) · [Real Estate (27)](#real-estate-cv-27) · [Fund (45)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-45) · [Other (181)](#other-fits-no-cv-closely-may-still-be-worth-a-look-181)
+Everything matched so far, newest first within each CV: [Finance (1299)](#finance-fpa-cv-1299) · [Credit (196)](#credit-cv-196) · [Equity (62)](#equity-cv-62) · [Investment (189)](#investment-ib--pe-cv-189) · [Consulting (27)](#consulting-cv-27) · [Real Estate (27)](#real-estate-cv-27) · [Fund (45)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-45) · [Other (181)](#other-fits-no-cv-closely-may-still-be-worth-a-look-181)
 
-### Finance (FP&A) CV: 1297
+### Finance (FP&A) CV: 1299
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| — | [Finance Business Partner](https://jobs.janushenderson.com/job/London-Finance-Business-Partner-EC2M-3AE/1456672300/) | Janus Henderson | London | ✅ |
+| — | [Finance Business Partner (COO)](https://jobs.janushenderson.com/job/London-Finance-Business-Partner-%28COO%29-EC2M-3AE/1456672400/) | Janus Henderson | London | ✅ |
 | 2026-12-08 | [Assistant Accountant](https://www.linkedin.com/jobs/view/assistant-accountant-at-nexans-4496851173) | Nexans | Milton Keynes, England, United Kingdom | ❔ |
 | 2026-12-08 | [Qualified Accountant](https://scotjobsnet.co.uk/job/qualified-accountant/) | via ScotJobsNet | Midlothian, Scotland | ❔ |
 | 2026-12-07 | [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-spectrum-brands-uk-limited-4496465845) | Spectrum Brands (UK) Limited | Manchester, England, United Kingdom | ✅ |
@@ -3850,10 +3864,11 @@ Everything matched so far, newest first within each CV: [Finance (1297)](#financ
 | — | [Production Accountant - TV/Film](https://www.reed.co.uk/jobs/production-accountant-tv-film/57658610) | Handle Recruitment | London | ✅ |
 | — | [assistant accountant](https://www.reed.co.uk/jobs/assistant-accountant/57658233) | Page Group | Cambridge, Cambridgeshire | ❔ |
 
-### Credit CV: 195
+### Credit CV: 196
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| — | [Debt Recovery Officer Non Domestic Rates Nay18168](https://www.s1jobs.com/job/debt-recovery-officer-non-domestic-rates-nay18168-127859985) | S1Jobs | Scotland | ❔ |
 | 2026-12-07 | [Credit Research Analyst](https://www.linkedin.com/jobs/view/credit-research-analyst-at-mason-blake-4457907505) | Mason Blake | London Area, United Kingdom | ❔ |
 | 2026-12-07 | [Operational Risk Associate (VN3387)](https://marex.breezy.hr/p/26c685a2a81101-operational-risk-associate-vn3387) | Marex | London, GB, United Kingdom | ✅ |
 | 2026-12-07 | [Catastrophe Risk Analyst](https://www.linkedin.com/jobs/view/catastrophe-risk-analyst-at-wtw-4499246207) | WTW | London, England, United Kingdom | ❔ |
@@ -4614,7 +4629,7 @@ Everything matched so far, newest first within each CV: [Finance (1297)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>433 roles taken off the list because the firm closed the posting</summary>
+<summary>432 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -5050,6 +5065,5 @@ Everything matched so far, newest first within each CV: [Finance (1297)](#financ
 | Tue 1 Dec, 09:18 | Quantitative Risk Analyst | Paragon Alpha - Hedge Fund Talent Business |
 | Tue 1 Dec, 09:17 | Private Markets Analytics, Associate | BlackRock |
 | Tue 1 Dec, 07:17 | Financial Accountant (Renewable Energy) | Hays |
-| Tue 1 Dec, 06:18 | Assistant Management Accountant – Consumer Brands | Growth Drivers |
 
 </details>

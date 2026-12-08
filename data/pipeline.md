@@ -3790,4 +3790,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://scotjobsnet.co.uk/job/qualified-accountant/ | via ScotJobsNet | Qualified Accountant | Midlothian, Scotland | posted: 2026-12-08 | note: via ScotJobsNet
 - [ ] https://www.linkedin.com/jobs/view/assistant-accountant-at-nexans-4496851173 | Nexans | Assistant Accountant | Milton Keynes, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
 
+- [ ] https://jobs.janushenderson.com/job/London-Finance-Business-Partner-EC2M-3AE/1456672300/ | Janus Henderson | Finance Business Partner | London
+- [ ] https://jobs.janushenderson.com/job/London-Finance-Business-Partner-%28COO%29-EC2M-3AE/1456672400/ | Janus Henderson | Finance Business Partner (COO) | London
+- [ ] https://www.s1jobs.com/job/debt-recovery-officer-non-domestic-rates-nay18168-127859985 | S1Jobs | Debt Recovery Officer Non Domestic Rates Nay18168 | Scotland | note: via S1Jobs
+
 ## Processed
