@@ -3820,5 +3820,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/investment-operations-analyst-at-magmas-4499835080 | MAGMAS | Investment Operations Analyst | Manchester, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/credit-research-analyst-commodities-sector-hedge-fund-efinancialcareers/57659767 | eFinancialCareers | Credit Research Analyst - Commodities Sector - Hedge Fund - eFinancialCareers | London | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/assistant-finance-business-partner/57659646 | Nigel Wright Group | Assistant Finance Business Partner | Newcastle Upon Tyne, Tyne and Wear | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-%E2%80%93-gtm-finance-at-ifs-4497405710 | IFS | FP&A Analyst – GTM Finance | Staines-Upon-Thames, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-analyst-6-month-ftc-at-reply-4490436042 | Reply | Treasury Analyst 6-Month FTC | London Area, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/financial-accountant-part-qualified/57660055 | Heathrow Personnel | Financial accountant - Part qualified | Slough, Berkshire | note: via Reed
 
 ## Processed

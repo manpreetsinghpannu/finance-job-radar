@@ -3807,6 +3807,11 @@
    "register_name": "Heathrow Airport Holdings Ltd",
    "match": "exact"
   },
+  "Heathrow Personnel": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Hedge Impact headhunting": {
    "licensed": false,
    "register_name": null,
@@ -4013,6 +4018,11 @@
    "match": "alias"
   },
   "IDA Recruitment Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "IFS": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -7006,6 +7016,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Reply": {
+   "licensed": true,
+   "register_name": "Reply Limited",
+   "match": "exact"
   },
   "Resilience Global Capital Partners Ltd.": {
    "licensed": false,

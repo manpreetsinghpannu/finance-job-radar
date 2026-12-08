@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1931 firms checked, 847 matched, 1084 not found.
+Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1934 firms checked, 848 matched, 1086 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1084)
+## Not found (1086)
 
 - &Dine
 - 01Health
@@ -455,6 +455,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Heap & Co - Accountancy & Finance Recruitment Specialists
 - Heap & Co Ltd
 - Heathrow
+- Heathrow Personnel
 - Hedge Impact headhunting
 - HelloFresh
 - High Finance (UK) Limited T/A HFG
@@ -476,6 +477,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - IAG Transform
 - ICAEW
 - IDA Recruitment Ltd
+- IFS
 - IGA Talent Solutions
 - IMC Trading
 - IN2 Consult
