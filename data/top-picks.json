@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T21:15:00.783Z",
+ "generated_at": "2026-12-08T21:38:23.341Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 418,
+   "matching": 417,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -7231,11 +7231,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 11
   },
-  "https://www.linkedin.com/jobs/view/group-accountant-junior-at-company-confidential-4494574380": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 9
-  },
   "https://www.linkedin.com/jobs/view/credit-analyst-at-hsbc-4496565290": {
    "id": "credit",
    "cv": "Credit CV",
@@ -9950,11 +9945,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 19
-  },
-  "https://www.linkedin.com/jobs/view/financial-analyst-amazon-leo-at-amazon-4499421119": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 22
   },
   "https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-spectrum-brands-uk-limited-4496465845": {
    "id": "finance",
