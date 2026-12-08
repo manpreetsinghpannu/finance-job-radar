@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T21:38:23.341Z",
+ "generated_at": "2026-12-08T22:29:54.160Z",
  "order": [
   "finance",
   "credit",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 83,
+   "matching": 82,
    "picks": [
     {
      "title": "Wholesale Credit Risk - London - 2027 ReEntry Program",
@@ -124,7 +124,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 81,
+   "matching": 80,
    "picks": [
     {
      "title": "Analyst, Leveraged Finance Capital Markets",
@@ -4636,11 +4636,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 5
   },
-  "https://www.linkedin.com/jobs/view/investment-operations-cash-equities-at-ipoe-consulting-4494103532": {
-   "id": "fund",
-   "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 11
-  },
   "https://www.reed.co.uk/jobs/assistant-accountant/57605449": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -6676,11 +6671,6 @@
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
   },
-  "https://www.linkedin.com/jobs/view/graduate-commercial-analyst-at-targetjobs-uk-4495613495": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 9
-  },
   "https://www.linkedin.com/jobs/view/technical-reporting-accountant-at-canonical-4434708896": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -7750,11 +7740,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/it-risk-analyst-at-icbc-standard-bank-plc-4494852952": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/analyst-utilities-and-renewbles-equity-research-at-hsbc-4497644334": {
    "id": "equity",
@@ -9341,11 +9326,6 @@
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
   },
-  "https://www.reed.co.uk/jobs/efront-expert-private-markets-funds-contract-marks-sattin-fs/57646889": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 2
-  },
   "https://www.reed.co.uk/jobs/management-accountant/57653295": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -10121,11 +10101,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 8
   },
-  "https://www.reed.co.uk/jobs/junior-finance-analyst-efinancialcareers/57658517": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 18
-  },
   "https://www.linkedin.com/jobs/view/finance-business-partner-at-the-one-group-ltd-4496452798": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -10791,22 +10766,17 @@
    "cv": "Investment (IB / PE) CV",
    "score": 16
   },
-  "https://www.linkedin.com/jobs/view/junior-accountant-at-tc-group-4500017589": {
+  "https://www.linkedin.com/jobs/view/financial-analyst-at-sefe-marketing-trading-ltd-4497495010": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 15
+   "score": 21
   },
-  "https://www.linkedin.com/jobs/view/commercial-analyst-12-month-ftc-at-lomond-4490930637": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 13
+  "https://www.linkedin.com/jobs/view/associate-real-estate-equity-asset-management-at-bellwether-4499039793": {
+   "id": "real_estate",
+   "cv": "Real Estate CV",
+   "score": 20
   },
-  "https://www.linkedin.com/jobs/view/materials-natural-resources-investment-banking-associate-at-metis-search-4497480201": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 16
-  },
-  "https://www.linkedin.com/jobs/view/finance-analyst-at-change-grow-live-4497443646": {
+  "https://www.linkedin.com/jobs/view/junior-fp-a-analyst-at-morgan-mckinley-4499897236": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 21

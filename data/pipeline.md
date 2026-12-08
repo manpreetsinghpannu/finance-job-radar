@@ -3920,5 +3920,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/investment-banking-associate-technology-at-metis-search-4497472397 | Metis Search | Investment Banking Associate, Technology | London Area, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/materials-natural-resources-investment-banking-associate-at-metis-search-4497480201 | Metis Search | Materials & Natural Resources Investment Banking Associate | London Area, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-change-grow-live-4497443646 | Change Grow Live | Finance Analyst | All Cannings, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-sefe-marketing-trading-ltd-4497495010 | SEFE Marketing & Trading Ltd | Financial Analyst | Manchester, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-real-estate-equity-asset-management-at-bellwether-4499039793 | Bellwether | Associate, Real Estate Equity Asset Management | London Area, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/junior-fp-a-analyst-at-morgan-mckinley-4499897236 | Morgan McKinley | Junior FP&A Analyst | Manchester, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
 
 ## Processed
