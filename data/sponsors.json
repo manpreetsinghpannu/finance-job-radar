@@ -2282,6 +2282,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Corestone Talent": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Cornell Search": {
    "licensed": false,
    "register_name": null,
@@ -2786,6 +2791,11 @@
    "licensed": true,
    "register_name": "Enra Specialist Finance Ltd",
    "match": "exact"
+  },
+  "Entain": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Epsilon": {
    "licensed": true,
@@ -4302,6 +4312,11 @@
    "register_name": "JD.COM International UK Ltd",
    "match": "exact"
   },
+  "JFD Global": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "JJ SEARCH LIMITED": {
    "licensed": false,
    "register_name": null,
@@ -4851,6 +4866,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Listers Group": {
+   "licensed": true,
+   "register_name": "Listers (UK) Limited",
+   "match": "exact"
   },
   "Little Dot Studios": {
    "licensed": false,
@@ -8942,6 +8962,11 @@
    "register_name": "University Hospitals of Derby and Burton NHS Foundation Trust",
    "match": "exact"
   },
+  "University Hospitals of Leicester NHS Trust": {
+   "licensed": true,
+   "register_name": "University Hospitals of Leicester NHS Trust",
+   "match": "exact"
+  },
   "University of Cambridge": {
    "licensed": true,
    "register_name": "The University of Cambridge",
@@ -9455,6 +9480,11 @@
   "Women in Data®": {
    "licensed": true,
    "register_name": "Women in Data Limited",
+   "match": "exact"
+  },
+  "Wood": {
+   "licensed": true,
+   "register_name": "Wood Group UK Limited",
    "match": "exact"
   },
   "Wordsmith AI": {

@@ -3847,5 +3847,18 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/financial-accountant/57660573 | Cameron James | Financial Accountant | London | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/group-accountant/57660429 | Spencer Clarke Group | Group Accountant | London | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/treasury-dealer/57660557 | Hays Specialist Recruitment Limited | Treasury Dealer | London | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-costing-at-university-hospitals-of-leicester-nhs-trust-4499870506 | University Hospitals of Leicester NHS Trust | Finance Business Partner - Costing | Leicester, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-accountable-recruitment-limited-4499871147 | Accountable Recruitment Limited | Management Accountant | Wirral, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/real-time-risk-analyst-in-play-at-entain-4499873105 | Entain | Real time Risk Analyst - In Play | London, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-newly-qualified-at-equifind-4499859515 | Equifind | Finance Analyst (Newly qualified) | London Area, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-jfd-global-4497440529 | JFD Global | Finance Analyst | Glasgow, Scotland, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-accountant-finance-associate-at-wood-4497417876 | Wood | Associate Accountant / Finance Associate | Reading, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-listers-group-4497453018 | Listers Group | Assistant Management Accountant | Stratford-Upon-Avon, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fund-operations-accountant-at-marks-sattin-4497440655 | Marks Sattin | Fund Operations Accountant | London Area, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/associate-corporate-finance/57660940 | Lord Accounting & Finance | Associate, Corporate Finance | Birmingham, West Midlands (County) | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/corporate-banking-associate-technology-media-telecommunications-citi/57661099 | eFinancialCareers | Corporate Banking Associate - Technology, Media & Telecommunications - Citi | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57661254 | Corestone Talent | Management Accountant | Cardiff, South Glamorgan | note: via Reed
+- [ ] https://www.s1jobs.com/job/management-accountant-127861408 | Cooper Parry Finance Recruitment | Management Accountant | Aberdeen Area, Scotland | posted: 2026-12-08 | note: via S1Jobs
+- [ ] https://jobs.ashbyhq.com/teya/a57fcdc6-6d8a-4e24-a329-13299fbffd24 | Teya | Graduate Credit & Strategy Analyst | London · United Kingdom · Remote | posted: 2026-12-08 | note: via startup/SME (ashby)
 
 ## Processed

@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1943 firms checked, 851 matched, 1092 not found.
+Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1949 firms checked, 854 matched, 1095 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1092)
+## Not found (1095)
 
 - &Dine
 - 01Health
@@ -272,6 +272,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Copthorne Tara Hotel London Kensington
 - Core3
 - Corecruitment International
+- Corestone Talent
 - Cornell Search
 - Corpay
 - Corriculo Ltd
@@ -334,6 +335,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Elevation Recruitment Group
 - Embat
 - Empirical Search
+- Entain
 - Equals One
 - Equans
 - Equifind
@@ -508,6 +510,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Ivy Rock Partners
 - J. Murphy & Sons Ltd
 - JAS LETTINGS & MANAGEMENT LTD
+- JFD Global
 - JJ SEARCH LIMITED
 - JJ Search Ltd
 - JLL
