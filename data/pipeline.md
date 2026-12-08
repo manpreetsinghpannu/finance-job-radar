@@ -3914,11 +3914,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/fund-accountant-at-trace-expert-accountancy-finance-recruitment-4497476036 | Trace | Expert Accountancy & Finance Recruitment | Fund Accountant | London Area, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/credit-officer-western-europe-nam-public-sector-citi/57663171 | eFinancialCareers | Credit Officer Western Europe/NAM Public Sector - Citi | London | note: via Reed
 - [ ] https://www.s1jobs.com/job/finance-business-partner-127861692 | Link Group | Finance Business Partner | City of Edinburgh, Scotland | posted: 2026-12-08 | note: via S1Jobs
-- [ ] https://www.linkedin.com/jobs/view/risk-analyst-at-ice-4500048345 | ICE | Risk Analyst | London, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-change-grow-live-4497443646 | Change Grow Live | Finance Analyst | All Cannings, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/underwriting-portfolio-analyst-at-broaden-4486901371 | Broaden | Underwriting Portfolio Analyst | Bristol, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/risk-analyst-at-ice-4500048345 | ICE | Risk Analyst | London, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-banking-associate-technology-at-metis-search-4497472397 | Metis Search | Investment Banking Associate, Technology | London Area, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
-- [ ] https://www.linkedin.com/jobs/view/junior-accountant-at-tc-group-4500017589 | TC Group | Junior Accountant | Andover, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
-- [ ] https://www.linkedin.com/jobs/view/commercial-analyst-12-month-ftc-at-lomond-4490930637 | Lomond | Commercial Analyst (12-month FTC) | London, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/materials-natural-resources-investment-banking-associate-at-metis-search-4497480201 | Metis Search | Materials & Natural Resources Investment Banking Associate | London Area, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/junior-accountant-at-tc-group-4500017589 | TC Group | Junior Accountant | Andover, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
 
 ## Processed

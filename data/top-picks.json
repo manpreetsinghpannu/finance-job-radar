@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T20:26:24.220Z",
+ "generated_at": "2026-12-08T20:52:49.011Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 417,
+   "matching": 418,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -10791,17 +10791,27 @@
    "cv": "Finance (FP&A) CV",
    "score": 17
   },
-  "https://www.linkedin.com/jobs/view/risk-analyst-at-ice-4500048345": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 16
+  "https://www.linkedin.com/jobs/view/finance-analyst-at-change-grow-live-4497443646": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 21
   },
   "https://www.linkedin.com/jobs/view/underwriting-portfolio-analyst-at-broaden-4486901371": {
    "id": "equity",
    "cv": "Equity CV",
    "score": 12
   },
+  "https://www.linkedin.com/jobs/view/risk-analyst-at-ice-4500048345": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 16
+  },
   "https://www.linkedin.com/jobs/view/investment-banking-associate-technology-at-metis-search-4497472397": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 16
+  },
+  "https://www.linkedin.com/jobs/view/materials-natural-resources-investment-banking-associate-at-metis-search-4497480201": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 16
@@ -10810,16 +10820,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/commercial-analyst-12-month-ftc-at-lomond-4490930637": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 13
-  },
-  "https://www.linkedin.com/jobs/view/materials-natural-resources-investment-banking-associate-at-metis-search-4497480201": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 16
   }
  }
 }

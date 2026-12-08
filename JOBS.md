@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Tue 8 Dec, 20:26** (UK time) · **2114 open roles** at 1279 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Tue 8 Dec, 20:52** (UK time) · **2114 open roles** at 1279 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,14 +10,14 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Tue 8 Dec, 20:15** · hourly scan · checked 202 boards · **6 new roles**
+**Tue 8 Dec, 20:41** · hourly scan · checked 202 boards · **6 new roles**
 
 ### Finance (FP&A) CV: 2
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| 2026-12-08 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-change-grow-live-4497443646) | Change Grow Live | All Cannings, England, United Kingdom | ✅ |
 | 2026-12-08 | [Junior Accountant](https://www.linkedin.com/jobs/view/junior-accountant-at-tc-group-4500017589) | TC Group | Andover, England, United Kingdom | ✅ |
-| 2026-12-08 | [Commercial Analyst (12-month FTC)](https://www.linkedin.com/jobs/view/commercial-analyst-12-month-ftc-at-lomond-4490930637) | Lomond | London, England, United Kingdom | ❔ |
 
 ### Credit CV: 1
 
@@ -42,7 +42,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 Best two open roles for each CV from the last 21 days at firms with a sponsor licence, ranked on title fit, junior level, how recent, London and sponsor licence. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (417 matching)
+**Finance (FP&A) CV** (418 matching)
 
 1. [Financial Analyst II (FP&A & Commercial Finance)](https://www.linkedin.com/jobs/view/financial-analyst-ii-fp-a-commercial-finance-at-zebra-technologies-4495402547) · Zebra Technologies · Bourne End, England, United Kingdom · posted 2026-12-02 · ✅
 2. [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-sodexo-4500008429) · Sodexo · England, United Kingdom · posted 2026-12-08 · ✅
@@ -84,14 +84,14 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Tuesday 8 December
 
 <details>
-<summary><b>20:15</b> · hourly scan · <b>6 new</b> → Finance 2 · Credit 1 · Equity 1 · Investment 2</summary>
+<summary><b>20:41</b> · hourly scan · <b>6 new</b> → Finance 2 · Credit 1 · Equity 1 · Investment 2</summary>
 
 #### Finance (FP&A) CV: 2
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| 2026-12-08 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-change-grow-live-4497443646) | Change Grow Live | All Cannings, England, United Kingdom | ✅ |
 | 2026-12-08 | [Junior Accountant](https://www.linkedin.com/jobs/view/junior-accountant-at-tc-group-4500017589) | TC Group | Andover, England, United Kingdom | ✅ |
-| 2026-12-08 | [Commercial Analyst (12-month FTC)](https://www.linkedin.com/jobs/view/commercial-analyst-12-month-ftc-at-lomond-4490930637) | Lomond | London, England, United Kingdom | ❔ |
 
 #### Credit CV: 1
 
@@ -2586,6 +2586,7 @@ Everything matched so far, newest first within each CV: [Finance (1370)](#financ
 | 2026-12-08 | [Assistant Management Accountant](https://www.linkedin.com/jobs/view/assistant-management-accountant-at-oxleas-nhs-foundation-trust-4499863769) | Oxleas NHS Foundation Trust | Dartford, England, United Kingdom | ✅ |
 | 2026-12-08 | [Assistant Management Accountant](https://www.linkedin.com/jobs/view/assistant-management-accountant-at-north-west-ambulance-service-nhs-trust-4499860786) | North West Ambulance Service NHS Trust | Bolton, England, United Kingdom | ✅ |
 | 2026-12-08 | [Assistant Management Accountant](https://www.linkedin.com/jobs/view/assistant-management-accountant-at-michael-page-4500016386) | Michael Page | Manchester, England, United Kingdom | ✅ |
+| 2026-12-08 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-change-grow-live-4497443646) | Change Grow Live | All Cannings, England, United Kingdom | ✅ |
 | 2026-12-08 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-tether-io-4499832895) | Tether.io | London, England, United Kingdom | ❔ |
 | 2026-12-08 | [Finance Analyst (Newly qualified)](https://www.linkedin.com/jobs/view/finance-analyst-newly-qualified-at-equifind-4499859515) | Equifind | London Area, United Kingdom | ❔ |
 | 2026-12-08 | [Finance Analyst - Development](https://www.adzuna.co.uk/jobs/land/ad/5993905997) | Sovereign Network Group | Basingstoke, Hampshire | ❔ |
@@ -4735,11 +4736,11 @@ Everything matched so far, newest first within each CV: [Finance (1370)](#financ
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Tue 8 Dec, 20:20 | Financial Trader | Rehyn |
-| Tue 8 Dec, 20:19 | Cost Accountant | targetjobs UK |
-| Tue 8 Dec, 20:17 | Analyst - Asset Management (Private Equity) | Global University Systems |
-| Tue 8 Dec, 20:16 | Business Risk Services Core Graduate Programme (Autumn 2027) | targetjobs UK |
-| Tue 8 Dec, 20:16 | Assistant Project Accountant | RecruitME |
+| Tue 8 Dec, 20:46 | Financial Trader | Rehyn |
+| Tue 8 Dec, 20:45 | Cost Accountant | targetjobs UK |
+| Tue 8 Dec, 20:44 | Analyst - Asset Management (Private Equity) | Global University Systems |
+| Tue 8 Dec, 20:42 | Business Risk Services Core Graduate Programme (Autumn 2027) | targetjobs UK |
+| Tue 8 Dec, 20:42 | Assistant Project Accountant | RecruitME |
 | Tue 8 Dec, 18:28 | Management Accountant | Pertemps Scotland |
 | Tue 8 Dec, 18:27 | Quant Researcher - Stat Arb - Selby Jennings | eFinancialCareers |
 | Tue 8 Dec, 18:21 | Strategic Finance Business Partner | Marble Mayne Recruitment |
