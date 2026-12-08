@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1966 firms checked, 862 matched, 1104 not found.
+Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1970 firms checked, 863 matched, 1107 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1104)
+## Not found (1107)
 
 - &Dine
 - 01Health
@@ -322,6 +322,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - EFG Private Banking
 - EMJ
 - EQUALS ONE LIMITED
+- ERGO UK SPECIALTY LIMITED
 - EVOLVE IN RECRUITMENT LTD
 - Eaglecliff Recruitment
 - EarnIn
@@ -818,6 +819,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Reed
 - Referment
 - Refresco
+- Rehyn
 - Rendall & Rittner
 - Rentokil Initial Careers
 - Resilience Global Capital Partners Ltd.
@@ -1098,6 +1100,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - dLocal
 - deverellsmith
 - e.surv Chartered Surveyors
+- easyJet
 - entanet
 - euNetworks
 - hireful.
@@ -1111,7 +1114,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - via ScotJobsNet
 - Şişecam
 
-## Matched automatically by close name; worth a glance (120)
+## Matched automatically by close name; worth a glance (121)
 
 - 3S Money → 3S Money Club Limited (prefix)
 - AVEVA → AVEVA Solutions Ltd (prefix)
@@ -1119,6 +1122,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Albany Beck → Albany Beck Worldwide Limited (prefix)
 - Alfa AI → Alfa Financial Software Ltd (prefix)
 - Allianz UK → Allianz Insurance plc (prefix)
+- Amcor → Amcor Europe Group Management (prefix)
 - Aries Global → ARIES GLOBAL SOFTWARE HOLDING LIMITED (prefix)
 - Atomos → Atomos Investments Limited (prefix)
 - Automata → Automata Technologies Limited (prefix)

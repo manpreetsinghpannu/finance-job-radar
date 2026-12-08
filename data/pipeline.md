@@ -3903,4 +3903,16 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/interim-financial-accountant/57663990 | Distinct Recruitment | Interim Financial Accountant | Derby, Derbyshire | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/fig-m-a-analyst-goodman-masson/57663806 | eFinancialCareers | FIG M&A Analyst - Goodman Masson | London | note: via Reed
 
+- [ ] https://hl.wd1.myworkdayjobs.com/campus/job/London-UK/XMLNAME-2027-Black-Heritage-M-A-Insight-Day_R3837 | Houlihan Lokey (Campus) | 2027 Black Heritage M&A Insight Day | London, UK | posted: 2026-12-08
+- [ ] https://www.linkedin.com/jobs/view/fp-a-talent-community-at-easyjet-4490901421 | easyJet | FP&A Talent Community | Luton, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/trading-market-risk-advisor-emea-power-at-exxonmobil-4421249677 | ExxonMobil | Trading Market Risk Advisor- EMEA Power | London, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-trader-at-rehyn-4499884549 | Rehyn | Financial Trader | United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-mediq-uk-4500017103 | Mediq UK | Management Accountant | Castle Donington, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/snr-management-accountant-at-amcor-4500007735 | Amcor | Snr Management Accountant | Bristol, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-medisort-at-inspiring-vet-care-4500012148 | Inspiring Vet Care | Management Accountant - Medisort | Littlehampton, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/iba-accountant-at-ergo-uk-specialty-limited-4500029077 | ERGO UK SPECIALTY LIMITED | IBA Accountant | Birmingham, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fund-accountant-at-trace-expert-accountancy-finance-recruitment-4497476036 | Trace | Expert Accountancy & Finance Recruitment | Fund Accountant | London Area, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/credit-officer-western-europe-nam-public-sector-citi/57663171 | eFinancialCareers | Credit Officer Western Europe/NAM Public Sector - Citi | London | note: via Reed
+- [ ] https://www.s1jobs.com/job/finance-business-partner-127861692 | Link Group | Finance Business Partner | City of Edinburgh, Scotland | posted: 2026-12-08 | note: via S1Jobs
+
 ## Processed

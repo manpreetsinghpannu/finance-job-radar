@@ -497,6 +497,11 @@
    "register_name": "Ambition Europe Limited",
    "match": "exact"
   },
+  "Amcor": {
+   "licensed": true,
+   "register_name": "Amcor Europe Group Management",
+   "match": "prefix"
+  },
   "Amentum": {
    "licensed": true,
    "register_name": "AMENTUM (UK) LTD",
@@ -2673,6 +2678,11 @@
    "match": "prefix"
   },
   "EQUALS ONE LIMITED": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "ERGO UK SPECIALTY LIMITED": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -7122,6 +7132,11 @@
    "register_name": "Regent College",
    "match": "exact"
   },
+  "Rehyn": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Rendall & Rittner": {
    "licensed": false,
    "register_name": null,
@@ -9746,6 +9761,11 @@
    "licensed": true,
    "register_name": "eFinancialCareers Ltd",
    "match": "exact"
+  },
+  "easyJet": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "emh": {
    "licensed": true,
