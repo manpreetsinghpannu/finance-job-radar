@@ -2937,6 +2937,11 @@
    "register_name": "FRP Advisory Group PLC",
    "match": "exact"
   },
+  "FRP Group": {
+   "licensed": true,
+   "register_name": "Fenland RP Ltd T/A FRP",
+   "match": "trading name"
+  },
   "FT Recruitment Group": {
    "licensed": false,
    "register_name": null,
@@ -5497,6 +5502,11 @@
    "register_name": "MediaKind Systems UK Limited",
    "match": "prefix"
   },
+  "Mediq UK": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Medlock Partners": {
    "licensed": false,
    "register_name": null,
@@ -7857,6 +7867,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Sodexo": {
+   "licensed": true,
+   "register_name": "Sodexo UK Limited",
+   "match": "exact"
+  },
   "Soho House & Co": {
    "licensed": false,
    "register_name": null,
@@ -8150,6 +8165,11 @@
   "Sumer": {
    "licensed": true,
    "register_name": "Sumer Group Holdings Limited",
+   "match": "exact"
+  },
+  "Sumitomo Corporation": {
+   "licensed": true,
+   "register_name": "Sumitomo Corporation Europe Ltd.",
    "match": "exact"
   },
   "Sumitomo Electric": {

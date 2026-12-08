@@ -3892,5 +3892,15 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/management-accountant-1-year-contract-part-time-127861431 | S1Jobs | Management Accountant 1 Year Contract Part Time | Scotland | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/accountant-127861425 | S1Jobs | Accountant | Scotland | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/management-accountant-127861437 | Liddle & Anderson LLP | Management Accountant | Scotland | posted: 2026-12-08 | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-mediq-uk-4500020039 | Mediq UK | Assistant Management Accountant | Castle Donington, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fund-accounting-middle-office-at-one-ten-associates-4499015343 | One Ten Associates | Fund Accounting / Middle Office | Greater London, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-michael-page-4500016386 | Michael Page | Assistant Management Accountant | Manchester, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-sodexo-4500008429 | Sodexo | Commercial Finance Analyst | England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-services-accountant-at-s1jobs-4500018135 | s1jobs | Financial Services Accountant | Glasgow, Scotland, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/treasury-executive/57662292 | Sumitomo Corporation | Treasury Executive | City of London, London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/fund-accountant/57662447 | Trace | Expert Accountancy & Finance Recruitment | Fund Accountant | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/graduate-executive--financial-reporting/57662555 | FRP Group | Graduate Executive – Financial Reporting | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/interim-financial-accountant/57663990 | Distinct Recruitment | Interim Financial Accountant | Derby, Derbyshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/fig-m-a-analyst-goodman-masson/57663806 | eFinancialCareers | FIG M&A Analyst - Goodman Masson | London | note: via Reed
 
 ## Processed
