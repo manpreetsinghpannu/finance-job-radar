@@ -1752,6 +1752,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Cameron James": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Cameron Kennedy": {
    "licensed": true,
    "register_name": "CKR CONSULTANTS LTD T/A CAMERON KENNEDY",
@@ -2361,6 +2366,11 @@
    "licensed": true,
    "register_name": "Croud Inc Ltd",
    "match": "exact"
+  },
+  "Cubic Corporation": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Culina": {
    "licensed": false,
@@ -4352,6 +4362,11 @@
    "register_name": null,
    "match": "none"
   },
+  "James Fisher and Sons plc": {
+   "licensed": true,
+   "register_name": "James Fisher and Sons plc",
+   "match": "exact"
+  },
   "Jane Street": {
    "licensed": true,
    "register_name": "Jane Street Europe Limited",
@@ -4600,6 +4615,11 @@
   "LEGO Digital Play": {
    "licensed": true,
    "register_name": "Lego Digital Play Limited",
+   "match": "exact"
+  },
+  "LGC": {
+   "licensed": true,
+   "register_name": "LGC LIMITED",
    "match": "exact"
   },
   "LGH Hotels Management Ltd": {
@@ -5166,6 +5186,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Mace": {
+   "licensed": true,
+   "register_name": "Mace Ltd",
+   "match": "exact"
   },
   "Maceo Search Limited": {
    "licensed": false,

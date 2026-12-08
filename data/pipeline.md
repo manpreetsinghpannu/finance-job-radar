@@ -3835,5 +3835,17 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/management-accountant-part-qualified/57660350 | VisionFR Ltd | Management Accountant (part-qualified) | London | note: via Reed
 - [ ] https://www.s1jobs.com/job/management-accountant-127861401 | BrightPath HR | Management Accountant | North Lanarkshire, Scotland | posted: 2026-12-08 | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/financial-accountant-127861389 | Liddle & Anderson LLP | Financial Accountant | Falkirk, Scotland | posted: 2026-12-08 | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/junior-finance-analyst-at-acca-careers-4499858352 | ACCA Careers | Junior Finance Analyst | London, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-analyst-at-vni-finance-4499864051 | VNI Finance | Financial Planning Analyst | Edinburgh, Scotland, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-james-fisher-and-sons-plc-4499859333 | James Fisher and Sons plc | Finance Analyst | Renfrew, Scotland, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-lgc-4497432286 | LGC | Management Accountant | Twickenham, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-tailored-search-recruitment-4497438051 | Tailored Search Recruitment | Finance Business Partner | London Area, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/project-accountant-at-cubic-corporation-4483534249 | Cubic Corporation | Project Accountant | Amesbury, England, United Kingdom | posted: 2026-12-07 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-%E2%80%93-cff-working-capital-and-risk-at-mace-4499862041 | Mace | Treasury – CFF, Working Capital and Risk | London, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-dealer-at-hays-4499862110 | Hays | Treasury Dealer | City Of London, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/assistant-accountant/57660799 | Morgan McKinley | Assistant Accountant | Guildford, Surrey | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/financial-accountant/57660573 | Cameron James | Financial Accountant | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/group-accountant/57660429 | Spencer Clarke Group | Group Accountant | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/treasury-dealer/57660557 | Hays Specialist Recruitment Limited | Treasury Dealer | London | note: via Reed
 
 ## Processed
