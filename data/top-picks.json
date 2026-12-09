@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T01:28:00.756Z",
+ "generated_at": "2026-12-09T02:29:17.140Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 408,
+   "matching": 407,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 76,
+   "matching": 74,
    "picks": [
     {
      "title": "Wholesale Credit Risk - London - 2027 ReEntry Program",
@@ -124,7 +124,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 77,
+   "matching": 75,
    "picks": [
     {
      "title": "Analyst, Leveraged Finance Capital Markets",
@@ -500,16 +500,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 10
   },
-  "https://capitalone.wd12.myworkdayjobs.com/capital_one/job/Nottingham--Eng/Finance--FP-A--Analyst_R249821": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
-  "https://capitalone.wd12.myworkdayjobs.com/capital_one/job/Nottingham--Eng/Financial-Planning---Analytics--FP-A--Analyst_R1004022": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 24
-  },
   "https://capitalone.wd12.myworkdayjobs.com/capital_one/job/London-Eng/Commercial-Analyst_R1000696": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -639,11 +629,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10
-  },
-  "https://www.linkedin.com/jobs/view/graduate-relationship-banking-at-archer-4487386781": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
   },
   "https://www.linkedin.com/jobs/view/finance-operations-graduate-programme-%E2%80%93-northern-ireland-september-2027-intake-at-ey-4471483351": {
    "id": "other",
@@ -5180,11 +5165,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 27
   },
-  "https://www.linkedin.com/jobs/view/fp-a-analyst-at-cpl-life-sciences-4494629116": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
   "https://www.linkedin.com/jobs/view/quantitative-analyst-market-risk-modelling-at-quanteam-uk-4483066591": {
    "id": "credit",
    "cv": "Credit CV",
@@ -7970,20 +7950,10 @@
    "cv": "Finance (FP&A) CV",
    "score": 25
   },
-  "https://www.reed.co.uk/jobs/emea-financing-trader-wellington-management-company-llp/57643061": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
   "https://www.reed.co.uk/jobs/group-accountant/57642557": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 5
-  },
-  "https://www.reed.co.uk/jobs/investor-relations-associate-private-markets/57643368": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 9
   },
   "https://marex.breezy.hr/p/d634d8cbc70f01-product-control-analyst-marex-solutions-12-month-ftc": {
    "id": "finance",
@@ -9230,16 +9200,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 9
   },
-  "https://www.reed.co.uk/jobs/client-citi-institutional-credit-management-full-time-analyst-london-uk-2027-citi/57653215": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 12
-  },
-  "https://www.reed.co.uk/jobs/markets-treasury-fixed-income-finance-quant-citi/57653219": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
-  },
   "https://www.linkedin.com/jobs/view/financial-planning-specialist-at-coutts-4498826193": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -10340,11 +10300,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 11
   },
-  "https://www.reed.co.uk/jobs/corporate-banking-associate-technology-media-telecommunications-citi/57661099": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 9
-  },
   "https://www.reed.co.uk/jobs/management-accountant/57661254": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -10664,6 +10619,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 28
+  },
+  "https://spgi.wd5.myworkdayjobs.com/spgi_careers/job/London-UK/Portfolio-Valuations---OTC-Derivatives-Analyst_333196-1": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }

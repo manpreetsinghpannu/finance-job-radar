@@ -3927,4 +3927,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/commercial-analyst-12-month-ftc-at-lomond-4490930637 | Lomond | Commercial Analyst (12-month FTC) | London, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/junior-finance-analyst-fp-a/57664380 | Randstad Delivery (GBS) | Junior Finance Analyst (FP&A) | Manchester, Lancashire | posted: 2026-12-08 | note: via Reed
 
+- [ ] https://spgi.wd5.myworkdayjobs.com/spgi_careers/job/London-UK/Portfolio-Valuations---OTC-Derivatives-Analyst_333196-1 | S&P Global | Portfolio Valuations - OTC Derivatives Analyst | London, UK | posted: 2026-12-09
+
 ## Processed
