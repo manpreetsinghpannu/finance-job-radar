@@ -3981,5 +3981,16 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/investment-analyst-at-scottish-friendly-4497964524 | Scottish Friendly | Investment Analyst | Greater Glasgow Area | posted: 2026-12-09 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/assistant-management-accountant/57665643 | RD Financial Recruitment | Assistant Management Accountant | Windsor, Berkshire | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/treasury-specialist-contract/57665650 | RD Financial Recruitment | Treasury Specialist (Contract) | Bracknell, Berkshire | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-sanctuary-4500290392 | Sanctuary | Management Accountant | Worcester, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-risk-analyst-12-month-ftc-at-zenith-vehicles-4500278240 | Zenith Vehicles | Credit Risk Analyst - 12 month FTC | Leeds, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-valuations-associate-at-chatham-financial-4499338890 | Chatham Financial | Associate, Valuations Associate | London Area, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-analyst-fund-accounting-12-month-fixed-term-contract-at-scottish-friendly-4497966486 | Scottish Friendly | Investment Analyst - Fund Accounting - 12 month Fixed Term Contract | Glasgow, Scotland, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-acca-careers-4500268653 | ACCA Careers | Assistant Management Accountant | Greater Manchester, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-marshall-motor-group-4497961184 | Marshall Motor Group | Management Accountant | Peterborough, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-medisort-at-ivc-evidensia-4499016406 | IVC Evidensia | Management Accountant - Medisort | Littlehampton, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-qinetiq-4499017561 | QinetiQ | Management Accountant | Portsmouth, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-fin-search-4497956445 | Fin Search | Financial Accountant | Bradford, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-finance-business-partner-at-the-works-stores-ltd-4497959578 | The Works Stores Ltd | Commercial Finance Business Partner | Coleshill, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/portfolio-valuations-otc-derivatives-analyst/57666181 | eFinancialCareers | Portfolio Valuations - OTC Derivatives Analyst | London | note: via Reed
 
 ## Processed
