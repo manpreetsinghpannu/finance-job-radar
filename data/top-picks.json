@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T21:52:08.827Z",
+ "generated_at": "2026-12-09T22:20:01.961Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 426,
+   "matching": 425,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -1034,11 +1034,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 10
   },
-  "https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-investigo-4488848869": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 28
-  },
   "https://www.linkedin.com/jobs/view/graduate-risk-assurance-analyst-ai-digital-controls-it-digital-warwick-at-national-grid-4487149775": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -1048,11 +1043,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 11
-  },
-  "https://www.linkedin.com/jobs/view/financial-accountant-at-gresham-hunt-4487161041": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 5
   },
   "https://www.linkedin.com/jobs/view/accounting-finance-graduate-warwick-at-national-grid-4487154539": {
    "id": "other",
@@ -6124,11 +6114,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 17
   },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-the-newt-in-somerset-4495846038": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
   "https://www.linkedin.com/jobs/view/corporate-credit-analyst-banking-at-market-talent-ltd-4495836714": {
    "id": "credit",
    "cv": "Credit CV",
@@ -10318,11 +10303,6 @@
    "id": "real_estate",
    "cv": "Real Estate CV",
    "score": 20
-  },
-  "https://www.linkedin.com/jobs/view/junior-fp-a-analyst-at-morgan-mckinley-4499897236": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 21
   },
   "https://www.linkedin.com/jobs/view/fp-a-analyst-business-partner-at-datapharm-4499043756": {
    "id": "finance",
