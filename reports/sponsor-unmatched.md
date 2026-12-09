@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 2005 firms checked, 875 matched, 1130 not found.
+Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 2012 firms checked, 879 matched, 1133 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1130)
+## Not found (1133)
 
 - &Dine
 - 01Health
@@ -414,6 +414,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - GP Fund Solutions
 - GREENE KING BREWING & RETAILING
 - GSR Markets
+- Gambit Search
 - Gemini
 - Gen II Fund Services
 - Generali Global Corporate & Commercial
@@ -845,6 +846,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Richard James Recruitment Specialists Ltd
 - Right People Recruitment Solutions
 - Rise Resourcing
+- Riverdale Healthcare
 - Riviera Travel
 - Roberts Bakery 1887
 - Robertson Bell
@@ -882,6 +884,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - SUEZ
 - Saffron Housing Trust Limited
 - Sailglobal
+- Sainsbury's Digital, Tech and Data
 - Salutem Care And Education
 - Samworth Brothers
 - Sanctuary Graduates & Apprentices

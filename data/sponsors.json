@@ -2967,6 +2967,11 @@
    "register_name": "Evergreen Garden Care (UK) Ltd",
    "match": "exact"
   },
+  "Everton Football Club": {
+   "licensed": true,
+   "register_name": "Everton Football Club Company Limited",
+   "match": "exact"
+  },
   "Executive Talent Solutions": {
    "licensed": false,
    "register_name": null,
@@ -3416,6 +3421,11 @@
    "licensed": true,
    "register_name": "Galliford Try Plc",
    "match": "exact"
+  },
+  "Gambit Search": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Gemini": {
    "licensed": false,
@@ -6982,6 +6992,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Protection Group International": {
+   "licensed": true,
+   "register_name": "Protection UK Ltd",
+   "match": "exact"
+  },
   "Public Sector Resourcing": {
    "licensed": false,
    "register_name": null,
@@ -7347,6 +7362,11 @@
    "register_name": "Risk Ledger Ltd",
    "match": "exact"
   },
+  "Riverdale Healthcare": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Riverlane": {
    "licensed": true,
    "register_name": "Riverlane Ltd",
@@ -7627,6 +7647,11 @@
    "register_name": null,
    "match": "none"
   },
+  "STRABAG": {
+   "licensed": true,
+   "register_name": "Strabag UK Limited",
+   "match": "exact"
+  },
   "SUEZ": {
    "licensed": false,
    "register_name": null,
@@ -7656,6 +7681,11 @@
    "licensed": true,
    "register_name": "J Sainsbury Plc",
    "match": "alias"
+  },
+  "Sainsbury's Digital, Tech and Data": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Salary Finance": {
    "licensed": true,
@@ -8491,6 +8521,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "TM": {
+   "licensed": true,
+   "register_name": "TM Group (UK) Ltd",
+   "match": "exact"
   },
   "TMR Group Ltd": {
    "licensed": false,

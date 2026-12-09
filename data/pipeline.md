@@ -4009,4 +4009,15 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-accountant-part-qualified-studying-at-searchlight-cyber-4497986221 | Searchlight Cyber | Financial Accountant (Part-Qualified / Studying) | United Kingdom | posted: 2026-12-09 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/commercial-analyst/57666828 | Pure Resourcing Solutions | Commercial Analyst | Bishop's Stortford, Hertfordshire | note: via Reed
 
+- [ ] https://ayvens.wd3.myworkdayjobs.com/ayvenscareers/job/Bristol-CEC/Credit-Support-Specialist_JR_10042682-1 | Ayvens | Credit Support Specialist | Bristol CEC | posted: 2026-12-08
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-fp-a-%E2%80%93-argos-at-sainsbury-s-digital-tech-and-data-4497975972 | Sainsbury's Digital, Tech and Data | Finance Analyst FP&A – Argos | London, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-protection-group-international-4500420618 | Protection Group International | Finance Business Partner | Bristol, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-everton-football-club-4497995459 | Everton Football Club | Management Accountant | Liverpool, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-perm-and-ftc-at-riverdale-healthcare-4497988774 | Riverdale Healthcare | Management Accountant perm and FTC | Stokesley, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/junior-equity-research-analyst-at-alan-mitchell-4499378490 | Alan Mitchell | Junior Equity Research Analyst | London Area, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/m-a-executive-at-gambit-search-4500400686 | Gambit Search | M&A Executive | London Area, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-strabag-4500405932 | STRABAG | Finance Business Partner | Manchester, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-associate-at-tm-4500422605 | TM | Treasury Associate | Greater London, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-assistant-at-jss-4497990560 | JSS | Treasury Assistant | Essex, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+
 ## Processed
