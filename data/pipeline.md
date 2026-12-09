@@ -3933,5 +3933,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/vodafonethree-graduate-finance-programme-customer-commercial-analytics-at-targetjobs-uk-4499097024 | targetjobs UK | VodafoneThree Graduate Finance Programme - Customer & Commercial Analytics | Newbury, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-quantity-surveyor-127862277 | S1Jobs | Quantity Surveyor Quantity Surveyor | Scotland | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/finance-analyst-127862399 | S1Jobs | Finance Analyst | Scotland | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/quantitative-analyst-prediction-markets-at-moreton-capital-partners-4500047605 | Moreton Capital Partners | Quantitative Analyst - Prediction Markets | United Kingdom | posted: 2026-12-08 | note: via LinkedIn
 
 ## Processed

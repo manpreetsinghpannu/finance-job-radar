@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1975 firms checked, 865 matched, 1110 not found.
+Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1976 firms checked, 865 matched, 1111 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1110)
+## Not found (1111)
 
 - &Dine
 - 01Health
@@ -673,6 +673,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Monmouthshire Building Society
 - Montpellier Resourcing
 - Moore Walker Partners
+- Moreton Capital Partners
 - Morgan Hunt
 - Morgan Hunt Group Limited
 - Morgan Hunt Recruitment
