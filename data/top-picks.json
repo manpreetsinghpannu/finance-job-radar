@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T22:20:01.961Z",
+ "generated_at": "2026-12-09T22:46:56.034Z",
  "order": [
   "finance",
   "credit",
@@ -1297,6 +1297,11 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210808312": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/fp-a-analyst-at-walker-hamill-4468597583": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
    "score": 18
   },
   "https://www.linkedin.com/jobs/view/vodafonethree-graduate-finance-programme-core-finance-at-vodafonethree-4487809200": {
@@ -2738,11 +2743,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 17
-  },
-  "https://www.linkedin.com/jobs/view/investment-analyst-associate-gp-stakes-fund-launches-at-edgworth-partners-4492047212": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 9
   },
   "https://www.linkedin.com/jobs/view/global-equities-financial-reporting-analysis-control-associate-at-jpmorganchase-4372709633": {
    "id": "finance",
@@ -4478,6 +4478,11 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/treasury-settlements-at-ipoe-consulting-4493992999": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 5
   },
   "https://www.reed.co.uk/jobs/assistant-accountant/57605449": {
    "id": "finance",
@@ -9605,6 +9610,11 @@
    "score": 12
   },
   "https://www.linkedin.com/jobs/view/treasury-analyst-at-trainline-4499404190": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 13
+  },
+  "https://www.linkedin.com/jobs/view/treasury-systems-level-2-support-analyst-ideally-with-fis-integrity-experience-at-nexus-jobs-4499290704": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 13
