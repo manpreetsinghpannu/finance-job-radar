@@ -3963,5 +3963,13 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/project-finance-assurance-accountant/57665095 | Eden Brown Synergy | Project Finance & Assurance Accountant | Swindon, Wiltshire | note: via Reed
 - [ ] https://www.s1jobs.com/job/regional-accountant-americas-127863457 | S1Jobs | Regional Accountant Americas | Scotland | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-127862844 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-distinct-b-corp-4500265303 | Distinct | B Corp | Financial Analyst | Wakefield, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-analyst-insurance-broker-at-woodland-partners-4497940935 | Woodland Partners | Financial Planning Analyst - Insurance Broker | London Area, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-remote-at-crossing-hurdles-4499334549 | Crossing Hurdles | Financial Analyst | Remote | United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/real-estate-investment-analyst-german-speaking-at-foundation-recruitment-4497434877 | Foundation Recruitment | Real Estate Investment Analyst - German Speaking | London Area, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.s1jobs.com/job/accountant-127865902 | S1Jobs | Accountant | Scotland | note: via S1Jobs
+- [ ] https://scotjobsnet.co.uk/job/finance-analyst-operations-ftc-up-to-12-months/ | via ScotJobsNet | Finance Analyst – Operations (FTC up to 12 months) | Glasgow, Scotland | posted: 2026-12-09 | note: via ScotJobsNet
+- [ ] https://scotjobsnet.co.uk/job/regional-accountant-americas/ | via ScotJobsNet | Regional Accountant Americas | Aberdeenshire, Scotland | posted: 2026-12-09 | note: via ScotJobsNet
+- [ ] https://scotjobsnet.co.uk/job/statutory-reporting-accountant-motherwell-ml1-1ru/ | via ScotJobsNet | Statutory Reporting Accountant – Motherwell, ML1 1RU | Lanarkshire, Scotland | posted: 2026-12-09 | note: via ScotJobsNet
 
 ## Processed

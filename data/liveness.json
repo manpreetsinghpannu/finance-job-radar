@@ -1209,11 +1209,13 @@
  },
  "https://www.linkedin.com/jobs/view/finance-analyst-at-eaton-4487144504": {
   "status": "live",
-  "checked_at": "2026-12-08T11:13:43Z"
+  "checked_at": "2026-12-09T11:19:43Z"
  },
  "https://www.linkedin.com/jobs/view/financial-planning-analyst-at-camino-search-4487136875": {
-  "status": "live",
-  "checked_at": "2026-12-08T11:13:47Z"
+  "status": "closed",
+  "checked_at": "2026-12-09T11:19:47Z",
+  "closed_at": "2026-12-09T11:19:47Z",
+  "reason": "LinkedIn shows \"No longer accepting applications\" and no apply control"
  },
  "https://www.linkedin.com/jobs/view/financial-analyst-at-achieve-together-4488847456": {
   "status": "closed",
@@ -1447,7 +1449,7 @@
  },
  "https://www.linkedin.com/jobs/view/treasury-risk-analyst-at-mercuria-4488899743": {
   "status": "live",
-  "checked_at": "2026-12-08T10:22:17Z"
+  "checked_at": "2026-12-09T11:19:15Z"
  },
  "https://www.linkedin.com/jobs/view/investment-analyst-at-ucea-family-office-group-4489102870": {
   "status": "live",
@@ -2258,8 +2260,10 @@
   "reason": "Workday CXS answers 403 S22 — posting withdrawn"
  },
  "https://www.linkedin.com/jobs/view/group-fp-a-analyst-at-thg-4489561644": {
-  "status": "live",
-  "checked_at": "2026-12-08T11:14:25Z"
+  "status": "closed",
+  "checked_at": "2026-12-09T11:20:22Z",
+  "closed_at": "2026-12-09T11:20:22Z",
+  "reason": "LinkedIn shows \"No longer accepting applications\" and no apply control"
  },
  "https://www.linkedin.com/jobs/view/investment-risk-analyst-1lod-performance-risk-investment-management-at-rothstein-recruitment-4490502333": {
   "status": "closed",
@@ -2355,7 +2359,7 @@
  },
  "https://mgpru.wd3.myworkdayjobs.com/mandgprudential/job/London/Non-Financial-Risk-Analyst--11-month-FTC-_R20521": {
   "status": "live",
-  "checked_at": "2026-12-08T10:17:17Z"
+  "checked_at": "2026-12-09T11:16:32Z"
  },
  "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400096075": {
   "status": "closed",
@@ -2481,7 +2485,7 @@
  },
  "https://www.linkedin.com/jobs/view/accountant-dairy-meal-solutions-at-morrisons-4488987860": {
   "status": "live",
-  "checked_at": "2026-12-08T11:14:15Z"
+  "checked_at": "2026-12-09T11:20:11Z"
  },
  "https://www.linkedin.com/jobs/view/management-accountant-at-priory-4490760211": {
   "status": "closed",
@@ -2491,7 +2495,7 @@
  },
  "https://www.linkedin.com/jobs/view/hospital-accountant-at-spire-healthcare-group-plc-4489595388": {
   "status": "live",
-  "checked_at": "2026-12-08T11:14:18Z"
+  "checked_at": "2026-12-09T11:20:15Z"
  },
  "https://www.linkedin.com/jobs/view/junior-finance-business-partner-at-totum-partners-4490755248": {
   "status": "live",
@@ -2817,7 +2821,7 @@
  },
  "https://www.linkedin.com/jobs/view/assistant-accountant-at-investigo-4490294395": {
   "status": "live",
-  "checked_at": "2026-12-08T10:18:09Z"
+  "checked_at": "2026-12-09T11:17:27Z"
  },
  "https://www.linkedin.com/jobs/view/management-accountant-at-venture-recruitment-partners-4489727981": {
   "status": "closed",
@@ -3025,7 +3029,7 @@
  },
  "https://www.linkedin.com/jobs/view/credit-analyst-at-summit-energy-europe-4490409871": {
   "status": "live",
-  "checked_at": "2026-12-08T11:13:40Z"
+  "checked_at": "2026-12-09T11:19:40Z"
  },
  "https://www.linkedin.com/jobs/view/investment-operations-associate-%E2%80%93-model-portfolio-service-mps-at-cameron-kennedy-4480650397": {
   "status": "closed",
@@ -3593,7 +3597,7 @@
  },
  "https://www.linkedin.com/jobs/view/experienced-analyst-%E2%80%93-investment-banking-technology-media-telecom-tmt-at-guggenheim-securities-4476931099": {
   "status": "live",
-  "checked_at": "2026-12-08T11:14:08Z"
+  "checked_at": "2026-12-09T11:20:08Z"
  },
  "https://www.linkedin.com/jobs/view/investment-analyst-private-equity-at-rothstein-recruitment-4492452372": {
   "status": "closed",
@@ -3629,7 +3633,7 @@
  },
  "https://www.linkedin.com/jobs/view/finance-analyst-at-phmg-4491615747": {
   "status": "live",
-  "checked_at": "2026-12-08T10:19:37Z"
+  "checked_at": "2026-12-09T11:18:55Z"
  },
  "https://www.linkedin.com/jobs/view/graduate-credit-risk-analyst-at-targetjobs-uk-4492156691": {
   "status": "closed",
@@ -4053,7 +4057,7 @@
  },
  "https://www.linkedin.com/jobs/view/graduate-finance-programme-at-targetjobs-uk-4492551053": {
   "status": "live",
-  "checked_at": "2026-12-08T11:13:51Z"
+  "checked_at": "2026-12-09T11:19:50Z"
  },
  "https://www.linkedin.com/jobs/view/fund-accounting-product-change-specialist-at-ramsey-portia-4492778475": {
   "status": "closed",
@@ -4525,11 +4529,11 @@
  },
  "https://www.linkedin.com/jobs/view/group-international-fp-a-analyst-at-pret-a-manger-4492839726": {
   "status": "live",
-  "checked_at": "2026-12-08T11:14:22Z"
+  "checked_at": "2026-12-09T11:20:18Z"
  },
  "https://www.linkedin.com/jobs/view/wholesale-finance-business-partner-at-morrisons-4491964316": {
   "status": "live",
-  "checked_at": "2026-12-08T11:14:29Z"
+  "checked_at": "2026-12-09T11:20:25Z"
  },
  "https://www.linkedin.com/jobs/view/investment-analyst-real-estate-at-london-lgps-civ-limited-4492832878": {
   "status": "live",
@@ -4677,11 +4681,11 @@
  },
  "https://www.linkedin.com/jobs/view/assistant-financial-accountant-at-acca-careers-4493276444": {
   "status": "live",
-  "checked_at": "2026-12-08T11:13:57Z"
+  "checked_at": "2026-12-09T11:19:57Z"
  },
  "https://www.linkedin.com/jobs/view/associate-corporate-banking-at-td-securities-4487506315": {
   "status": "live",
-  "checked_at": "2026-12-08T11:14:01Z"
+  "checked_at": "2026-12-09T11:20:01Z"
  },
  "https://www.linkedin.com/jobs/view/partnership-accountant-at-ampa-legal-professional-services-4484876306": {
   "status": "live",
@@ -4807,7 +4811,7 @@
  },
  "https://www.linkedin.com/jobs/view/netsuite-accountant-at-goodman-masson-4492875990": {
   "status": "live",
-  "checked_at": "2026-12-08T10:21:03Z"
+  "checked_at": "2026-12-09T11:19:08Z"
  },
  "https://www.linkedin.com/jobs/view/assistant-accountant-multi-franchise-at-stoneacre-motor-group-4493117630": {
   "status": "closed",
@@ -4935,7 +4939,7 @@
  },
  "https://www.linkedin.com/jobs/view/global-banking-markets-structured-credit-strats-london-at-goldman-sachs-4476862508": {
   "status": "live",
-  "checked_at": "2026-12-08T10:23:32Z"
+  "checked_at": "2026-12-09T11:19:22Z"
  },
  "https://www.linkedin.com/jobs/view/client-accountant-at-csc-4466692857": {
   "status": "live",
@@ -7613,7 +7617,7 @@
  },
  "https://www.s1jobs.com/job/accountant-127773759": {
   "status": "live",
-  "checked_at": "2026-12-09T06:39:05Z"
+  "checked_at": "2026-12-09T11:26:27Z"
  },
  "https://www.s1jobs.com/job/financial-controller-127773943": {
   "status": "closed",
@@ -7635,7 +7639,7 @@
  },
  "https://www.s1jobs.com/job/revenue-accountant-127783406": {
   "status": "live",
-  "checked_at": "2026-12-09T06:39:07Z"
+  "checked_at": "2026-12-09T11:26:29Z"
  },
  "https://www.s1jobs.com/job/assistant-management-accountant-127793459": {
   "status": "closed",
@@ -7645,15 +7649,15 @@
  },
  "https://www.s1jobs.com/job/quantity-surveyor-pqs-127793482": {
   "status": "live",
-  "checked_at": "2026-12-09T06:39:09Z"
+  "checked_at": "2026-12-09T11:26:31Z"
  },
  "https://www.s1jobs.com/job/quantity-surveyor-nec-127793480": {
   "status": "live",
-  "checked_at": "2026-12-09T06:39:11Z"
+  "checked_at": "2026-12-09T11:26:33Z"
  },
  "https://www.s1jobs.com/job/quantity-surveyor-127793488": {
   "status": "live",
-  "checked_at": "2026-12-09T06:39:13Z"
+  "checked_at": "2026-12-09T11:26:35Z"
  },
  "https://rothschildandco.wd3.myworkdayjobs.com/rothschildandco_lateral/job/London-Capital-House--Redburn/Research-Analyst--Metals---Mining_JR016472": {
   "status": "unknown",
@@ -7931,7 +7935,7 @@
  },
  "https://www.linkedin.com/jobs/view/financial-management-reporting-accountant-at-sharp-europe-4492632352": {
   "status": "live",
-  "checked_at": "2026-12-08T10:18:51Z"
+  "checked_at": "2026-12-09T11:18:09Z"
  },
  "https://www.linkedin.com/jobs/view/operational-management-accountant-at-robert-half-4492604790": {
   "status": "closed",
@@ -8189,7 +8193,7 @@
  },
  "https://www.s1jobs.com/job/quantity-surveyor-127793487": {
   "status": "live",
-  "checked_at": "2026-12-09T06:39:15Z"
+  "checked_at": "2026-12-09T11:26:37Z"
  },
  "https://www.s1jobs.com/job/financial-controller-127793540": {
   "status": "closed",
@@ -8445,19 +8449,19 @@
  },
  "https://www.reed.co.uk/jobs/commercial-finance-analyst/57591276": {
   "status": "live",
-  "checked_at": "2026-12-08T22:26:36Z"
+  "checked_at": "2026-12-09T11:25:03Z"
  },
  "https://www.reed.co.uk/jobs/commercial-finance-analyst/57591514": {
   "status": "live",
-  "checked_at": "2026-12-08T22:26:41Z"
+  "checked_at": "2026-12-09T11:25:08Z"
  },
  "https://www.reed.co.uk/jobs/m-a-analyst/57591863": {
   "status": "live",
-  "checked_at": "2026-12-08T22:26:43Z"
+  "checked_at": "2026-12-09T11:25:10Z"
  },
  "https://www.reed.co.uk/jobs/application-configuration-specialist-efront-private-markets/57591822": {
   "status": "live",
-  "checked_at": "2026-12-08T22:26:45Z"
+  "checked_at": "2026-12-09T11:25:12Z"
  },
  "https://www.reed.co.uk/jobs/finance-analyst/57592774": {
   "status": "closed",
@@ -8467,11 +8471,11 @@
  },
  "https://www.reed.co.uk/jobs/commercial-finance-analyst/57593086": {
   "status": "live",
-  "checked_at": "2026-12-08T22:26:47Z"
+  "checked_at": "2026-12-09T11:25:14Z"
  },
  "https://www.reed.co.uk/jobs/finance-analyst/57593394": {
   "status": "live",
-  "checked_at": "2026-12-08T22:26:50Z"
+  "checked_at": "2026-12-09T11:25:16Z"
  },
  "https://www.reed.co.uk/jobs/portfolio-analyst-part-time-21-hours-per-week/57593055": {
   "status": "closed",
@@ -8481,7 +8485,7 @@
  },
  "https://www.reed.co.uk/jobs/group-development-and-fixed-asset-accountant/57593231": {
   "status": "live",
-  "checked_at": "2026-12-08T22:27:01Z"
+  "checked_at": "2026-12-09T11:25:25Z"
  },
  "https://www.reed.co.uk/jobs/graduate-finance-assistant/57593634": {
   "status": "closed",
@@ -8491,7 +8495,7 @@
  },
  "https://www.reed.co.uk/jobs/treasury-accountant/57594158": {
   "status": "live",
-  "checked_at": "2026-12-08T22:27:10Z"
+  "checked_at": "2026-12-09T11:25:34Z"
  },
  "https://www.reed.co.uk/jobs/change-ba-market-risk-ccr-frtb-python-crisil/57590182": {
   "status": "closed",
@@ -8519,19 +8523,19 @@
  },
  "https://www.reed.co.uk/jobs/assistant-accountant/57582364": {
   "status": "live",
-  "checked_at": "2026-12-08T22:27:12Z"
+  "checked_at": "2026-12-09T11:25:36Z"
  },
  "https://www.reed.co.uk/jobs/assistant-accountant/57589454": {
   "status": "live",
-  "checked_at": "2026-12-08T22:27:14Z"
+  "checked_at": "2026-12-09T11:25:38Z"
  },
  "https://www.reed.co.uk/jobs/assistant-accountant/57589527": {
   "status": "live",
-  "checked_at": "2026-12-08T22:27:16Z"
+  "checked_at": "2026-12-09T11:25:40Z"
  },
  "https://www.reed.co.uk/jobs/assistant-accountant/57588480": {
   "status": "live",
-  "checked_at": "2026-12-08T22:27:18Z"
+  "checked_at": "2026-12-09T11:25:42Z"
  },
  "https://www.reed.co.uk/jobs/assistant-accountant/57581898": {
   "status": "closed",
@@ -8541,27 +8545,27 @@
  },
  "https://www.reed.co.uk/jobs/assistant-accountant/57594260": {
   "status": "live",
-  "checked_at": "2026-12-08T22:27:21Z"
+  "checked_at": "2026-12-09T11:25:44Z"
  },
  "https://www.reed.co.uk/jobs/junior-assistant-accountant/57583225": {
   "status": "live",
-  "checked_at": "2026-12-08T22:27:23Z"
+  "checked_at": "2026-12-09T11:25:45Z"
  },
  "https://www.reed.co.uk/jobs/assistant-accountant--study-support/57591005": {
   "status": "live",
-  "checked_at": "2026-12-08T22:27:27Z"
+  "checked_at": "2026-12-09T11:25:50Z"
  },
  "https://www.reed.co.uk/jobs/assistant-financial-accountant/57588409": {
   "status": "live",
-  "checked_at": "2026-12-08T22:27:30Z"
+  "checked_at": "2026-12-09T11:25:52Z"
  },
  "https://www.reed.co.uk/jobs/assistant-management-accountant/57591193": {
   "status": "live",
-  "checked_at": "2026-12-08T22:27:32Z"
+  "checked_at": "2026-12-09T11:25:54Z"
  },
  "https://www.reed.co.uk/jobs/part-qualified-management-accountant/57584994": {
   "status": "live",
-  "checked_at": "2026-12-08T23:26:03Z"
+  "checked_at": "2026-12-09T11:26:07Z"
  },
  "https://www.reed.co.uk/jobs/interim-part-qualified-management-accountant/57581266": {
   "status": "closed",
@@ -8577,11 +8581,11 @@
  },
  "https://www.reed.co.uk/jobs/new-role-in-privately-owned-accounting-firm-part-or-qualified-accountant/57582924": {
   "status": "live",
-  "checked_at": "2026-12-08T23:26:13Z"
+  "checked_at": "2026-12-09T11:26:18Z"
  },
  "https://www.reed.co.uk/jobs/german-or-dutch-speaking-assistant-accountant-remote/57591912": {
   "status": "live",
-  "checked_at": "2026-12-08T23:26:15Z"
+  "checked_at": "2026-12-09T11:26:20Z"
  },
  "https://www.reed.co.uk/jobs/commercial-finance-business-partner/57587672": {
   "status": "closed",
@@ -8591,7 +8595,7 @@
  },
  "https://www.reed.co.uk/jobs/commercial-finance-business-partner/57590053": {
   "status": "live",
-  "checked_at": "2026-12-08T23:26:17Z"
+  "checked_at": "2026-12-09T11:26:22Z"
  },
  "https://www.reed.co.uk/jobs/equity-analyst-global-equities-asset-management/57590184": {
   "status": "closed",
@@ -9161,7 +9165,7 @@
  },
  "https://www.linkedin.com/jobs/view/cost-finance-business-partner-at-premium-credit-ltd-4494096738": {
   "status": "live",
-  "checked_at": "2026-12-08T11:14:32Z"
+  "checked_at": "2026-12-09T11:20:29Z"
  },
  "https://www.linkedin.com/jobs/view/fp-a-analyst-at-goodman-masson-4494308715": {
   "status": "live",
@@ -9463,11 +9467,11 @@
  },
  "https://www.linkedin.com/jobs/view/finance-business-partner-at-greencore-4399530096": {
   "status": "live",
-  "checked_at": "2026-12-08T10:17:17Z"
+  "checked_at": "2026-12-09T11:23:48Z"
  },
  "https://www.linkedin.com/jobs/view/m-a-financial-accountant-at-alexander-daniels-finance-recruitment-4494148505": {
   "status": "live",
-  "checked_at": "2026-12-08T10:17:20Z"
+  "checked_at": "2026-12-09T11:24:55Z"
  },
  "https://www.linkedin.com/jobs/view/junior-commercial-analyst-at-booker-4494367989": {
   "status": "live",
@@ -9517,7 +9521,7 @@
  },
  "https://www.linkedin.com/jobs/view/strategy-analyst-at-abb-4494164283": {
   "status": "live",
-  "checked_at": "2026-12-08T10:18:55Z"
+  "checked_at": "2026-12-09T11:18:12Z"
  },
  "https://www.linkedin.com/jobs/view/management-accountant-at-mac-recruit-group-ltd-4494150527": {
   "status": "closed",
@@ -9543,27 +9547,27 @@
  },
  "https://www.linkedin.com/jobs/view/cost-accountant-at-walker-hamill-4480664116": {
   "status": "live",
-  "checked_at": "2026-12-08T11:13:54Z"
+  "checked_at": "2026-12-09T11:19:54Z"
  },
  "https://www.linkedin.com/jobs/view/reporting-performance-accountant-at-investigo-4494129161": {
   "status": "live",
-  "checked_at": "2026-12-08T10:18:13Z"
+  "checked_at": "2026-12-09T11:17:30Z"
  },
  "https://www.reed.co.uk/jobs/credit-analyst-front-office/57608370": {
   "status": "live",
-  "checked_at": "2026-12-08T23:26:05Z"
+  "checked_at": "2026-12-09T11:26:09Z"
  },
  "https://www.reed.co.uk/jobs/management-accountant/57607942": {
   "status": "live",
-  "checked_at": "2026-12-08T23:26:07Z"
+  "checked_at": "2026-12-09T11:26:11Z"
  },
  "https://www.reed.co.uk/jobs/financial-accountant-maternity-cover/57608282": {
   "status": "live",
-  "checked_at": "2026-12-08T23:26:09Z"
+  "checked_at": "2026-12-09T11:26:14Z"
  },
  "https://www.reed.co.uk/jobs/treasury-controller/57608042": {
   "status": "live",
-  "checked_at": "2026-12-08T23:26:11Z"
+  "checked_at": "2026-12-09T11:26:16Z"
  },
  "https://www.s1jobs.com/job/accountant-127795561": {
   "status": "closed",
@@ -9901,7 +9905,7 @@
  },
  "https://www.linkedin.com/jobs/view/emea-credit-risk-analyst-diversified-industries-at-jpmorganchase-4494480724": {
   "status": "live",
-  "checked_at": "2026-12-08T10:19:33Z"
+  "checked_at": "2026-12-09T11:18:51Z"
  },
  "https://www.linkedin.com/jobs/view/risk-analyst-at-united-utilities-4494483556": {
   "status": "closed",
@@ -10145,15 +10149,15 @@
  },
  "https://www.reed.co.uk/jobs/mandarin-speaking-credit-analyst-banking/57611586": {
   "status": "live",
-  "checked_at": "2026-12-08T22:26:52Z"
+  "checked_at": "2026-12-09T11:25:19Z"
  },
  "https://www.reed.co.uk/jobs/management-accountant-london/57611563": {
   "status": "live",
-  "checked_at": "2026-12-08T22:26:56Z"
+  "checked_at": "2026-12-09T11:25:21Z"
  },
  "https://www.reed.co.uk/jobs/management-accountant/57611554": {
   "status": "live",
-  "checked_at": "2026-12-08T22:26:58Z"
+  "checked_at": "2026-12-09T11:25:23Z"
  },
  "https://www.s1jobs.com/job/graduate-quantity-surveyor-127801603": {
   "status": "live",
@@ -10161,7 +10165,7 @@
  },
  "https://www.linkedin.com/jobs/view/fp-a-analyst-12-month-ftc-at-ciphr-4493430181": {
   "status": "live",
-  "checked_at": "2026-12-08T10:21:10Z"
+  "checked_at": "2026-12-09T11:19:12Z"
  },
  "https://www.linkedin.com/jobs/view/financial-accountant-at-certas-energy-4494623760": {
   "status": "closed",
@@ -10227,11 +10231,11 @@
  },
  "https://www.linkedin.com/jobs/view/finance-analyst-at-euro-car-parts-ltd-4479249437": {
   "status": "live",
-  "checked_at": "2026-12-08T10:17:59Z"
+  "checked_at": "2026-12-09T11:17:16Z"
  },
  "https://www.linkedin.com/jobs/view/assistant-finance-business-partner-at-broster-buchanan-4493445110": {
   "status": "live",
-  "checked_at": "2026-12-08T10:18:02Z"
+  "checked_at": "2026-12-09T11:17:20Z"
  },
  "https://www.linkedin.com/jobs/view/financial-planning-analyst-at-bms-group-4494672223": {
   "status": "live",
@@ -10261,7 +10265,7 @@
  },
  "https://www.linkedin.com/jobs/view/market-risk-analyst-at-rjc-group-4494663322": {
   "status": "live",
-  "checked_at": "2026-12-08T10:18:06Z"
+  "checked_at": "2026-12-09T11:17:23Z"
  },
  "https://www.linkedin.com/jobs/view/equity-research-associate-european-real-estate-companies-global-bank-at-greenwich-partners-4494655287": {
   "status": "closed",
@@ -10357,7 +10361,7 @@
  },
  "https://www.s1jobs.com/job/interim-accountant-127801617": {
   "status": "live",
-  "checked_at": "2026-12-09T06:39:57Z"
+  "checked_at": "2026-12-09T11:26:45Z"
  },
  "https://www.linkedin.com/jobs/view/management-accountant-at-wolseley-group-4494681271": {
   "status": "live",
@@ -10373,15 +10377,17 @@
  },
  "https://www.linkedin.com/jobs/view/financial-control-accountant-at-acca-careers-4494936673": {
   "status": "live",
-  "checked_at": "2026-12-08T10:18:23Z"
+  "checked_at": "2026-12-09T11:17:41Z"
  },
  "https://www.linkedin.com/jobs/view/strategy-analyst-at-vc-backed-fintech-startups-%C2%A335-45k-at-jumpstart-4494610455": {
-  "status": "live",
-  "checked_at": "2026-12-08T10:18:30Z"
+  "status": "closed",
+  "checked_at": "2026-12-09T11:17:48Z",
+  "closed_at": "2026-12-09T11:17:48Z",
+  "reason": "LinkedIn shows \"No longer accepting applications\" and no apply control"
  },
  "https://www.linkedin.com/jobs/view/assistant-management-accountant-at-xeinadin-4485077755": {
   "status": "live",
-  "checked_at": "2026-12-08T10:18:34Z"
+  "checked_at": "2026-12-09T11:17:51Z"
  },
  "https://www.linkedin.com/jobs/view/financial-accountant-at-chemanager-international-4494939520": {
   "status": "closed",
@@ -10391,11 +10397,11 @@
  },
  "https://www.linkedin.com/jobs/view/r2r-accountant-at-tarmac-4494684124": {
   "status": "live",
-  "checked_at": "2026-12-08T10:18:58Z"
+  "checked_at": "2026-12-09T11:18:16Z"
  },
  "https://www.linkedin.com/jobs/view/pricing-analyst-at-nuffield-health-4494687185": {
   "status": "live",
-  "checked_at": "2026-12-08T10:19:02Z"
+  "checked_at": "2026-12-09T11:18:19Z"
  },
  "https://www.reed.co.uk/jobs/commercial-analyst/57613227": {
   "status": "live",
@@ -11305,15 +11311,15 @@
  },
  "https://www.s1jobs.com/job/corporate-finance-specialist-127812945": {
   "status": "live",
-  "checked_at": "2026-12-09T06:39:51Z"
+  "checked_at": "2026-12-09T11:26:39Z"
  },
  "https://www.s1jobs.com/job/quantity-surveyor-127812955": {
   "status": "live",
-  "checked_at": "2026-12-09T06:39:53Z"
+  "checked_at": "2026-12-09T11:26:41Z"
  },
  "https://www.s1jobs.com/job/financial-accountant-127812949": {
   "status": "live",
-  "checked_at": "2026-12-09T06:39:55Z"
+  "checked_at": "2026-12-09T11:26:43Z"
  },
  "https://www.linkedin.com/jobs/view/finance-analyst-at-agratas-%E2%80%93-a-tata-enterprise-4479840446": {
   "status": "live",
@@ -11593,7 +11599,7 @@
  },
  "https://www.linkedin.com/jobs/view/finance-business-partner-at-gkn-aerospace-4495345523": {
   "status": "live",
-  "checked_at": "2026-12-08T10:23:25Z"
+  "checked_at": "2026-12-09T11:19:19Z"
  },
  "https://www.reed.co.uk/jobs/assistant-accountant-bookkeeper/57617393": {
   "status": "live",
@@ -11671,19 +11677,19 @@
  },
  "https://www.linkedin.com/jobs/view/management-accountant-integrations-%E2%80%93-global-business-services-fixed-term-contract-at-ivc-evidensia-4460981986": {
   "status": "live",
-  "checked_at": "2026-12-08T10:18:41Z"
+  "checked_at": "2026-12-09T11:17:58Z"
  },
  "https://www.linkedin.com/jobs/view/quantitative-defi-specialist-at-ripple-4486994484": {
   "status": "live",
-  "checked_at": "2026-12-08T10:18:44Z"
+  "checked_at": "2026-12-09T11:18:02Z"
  },
  "https://www.linkedin.com/jobs/view/finance-business-partner-6-month-ftc-at-beckett-s-foods-ltd-4495825905": {
   "status": "live",
-  "checked_at": "2026-12-08T10:18:48Z"
+  "checked_at": "2026-12-09T11:18:05Z"
  },
  "https://www.linkedin.com/jobs/view/risk-officer-%E2%80%93-wealth-management-structured-credit-at-deutsche-bank-4480529518": {
   "status": "live",
-  "checked_at": "2026-12-08T10:18:27Z"
+  "checked_at": "2026-12-09T11:17:44Z"
  },
  "https://www.linkedin.com/jobs/view/sga-and-fp-a-expert-at-sony-europe-4488171943": {
   "status": "live",
@@ -11897,11 +11903,11 @@
  },
  "https://www.linkedin.com/jobs/view/management-accountant-at-pratap-partnership-4496021415": {
   "status": "live",
-  "checked_at": "2026-12-08T10:20:56Z"
+  "checked_at": "2026-12-09T11:19:05Z"
  },
  "https://www.linkedin.com/jobs/view/finance-business-partner-at-goodman-masson-4495611210": {
   "status": "live",
-  "checked_at": "2026-12-08T10:18:37Z"
+  "checked_at": "2026-12-09T11:17:55Z"
  },
  "https://scotjobsnet.co.uk/job/r2r-accountant/": {
   "status": "closed",
@@ -12103,7 +12109,7 @@
  },
  "https://www.linkedin.com/jobs/view/financial-controller-at-glenholme-specialist-healthcare-4495652355": {
   "status": "live",
-  "checked_at": "2026-12-08T11:14:04Z"
+  "checked_at": "2026-12-09T11:20:04Z"
  },
  "https://www.reed.co.uk/jobs/corporate-banking-associate-power-energy-and-commodity-traders-uk-natural-resources-citi/57620609": {
   "status": "closed",
@@ -12457,7 +12463,7 @@
  },
  "https://www.linkedin.com/jobs/view/workforce-finance-analyst-at-bmj-4496353900": {
   "status": "live",
-  "checked_at": "2026-12-08T10:24:46Z"
+  "checked_at": "2026-12-09T11:19:29Z"
  },
  "https://www.linkedin.com/jobs/view/investment-analyst-at-brock-decker-4496356663": {
   "status": "closed",
@@ -12535,7 +12541,7 @@
  },
  "https://www.linkedin.com/jobs/view/management-accountant-at-zigup-4494551486": {
   "status": "live",
-  "checked_at": "2026-12-08T10:25:53Z"
+  "checked_at": "2026-12-09T11:19:33Z"
  },
  "https://www.linkedin.com/jobs/view/management-accountant-at-emj-4495981713": {
   "status": "closed",
@@ -12545,7 +12551,7 @@
  },
  "https://www.linkedin.com/jobs/view/graduate-accountant-at-citygrad-4496362084": {
   "status": "live",
-  "checked_at": "2026-12-08T10:27:01Z"
+  "checked_at": "2026-12-09T11:19:37Z"
  },
  "https://www.linkedin.com/jobs/view/financial-accountant-at-investigo-4496368648": {
   "status": "live",
@@ -12581,7 +12587,7 @@
  },
  "https://www.linkedin.com/jobs/view/commercial-analyst-at-booker-4496209349": {
   "status": "live",
-  "checked_at": "2026-12-08T10:17:24Z"
+  "checked_at": "2026-12-09T11:16:41Z"
  },
  "https://www.linkedin.com/jobs/view/assistant-finance-analyst-at-vistry-group-4494561389": {
   "status": "live",
@@ -12805,7 +12811,7 @@
  },
  "https://www.reed.co.uk/jobs/qualified-accountant/57628358": {
   "status": "live",
-  "checked_at": "2026-12-08T22:26:38Z"
+  "checked_at": "2026-12-09T11:25:05Z"
  },
  "https://www.reed.co.uk/jobs/property-valuation-consultant/57628070": {
   "status": "closed",
@@ -13285,7 +13291,7 @@
  },
  "https://www.linkedin.com/jobs/view/finance-associate-at-uk-regulators-%E2%80%8B-network-4495125434": {
   "status": "live",
-  "checked_at": "2026-12-08T10:19:05Z"
+  "checked_at": "2026-12-09T11:18:23Z"
  },
  "https://scotjobsnet.co.uk/job/reporting-accountant/": {
   "status": "live",
@@ -13511,7 +13517,7 @@
  },
  "https://www.reed.co.uk/jobs/finance-analyst/57641856": {
   "status": "live",
-  "checked_at": "2026-12-08T23:26:19Z"
+  "checked_at": "2026-12-09T11:26:25Z"
  },
  "https://www.reed.co.uk/jobs/quantitative-researcher--short-horizon-systematic-trading/57641519": {
   "status": "closed",
@@ -13527,7 +13533,7 @@
  },
  "https://www.s1jobs.com/job/quantity-surveyor-127828711": {
   "status": "live",
-  "checked_at": "2026-12-09T06:40:18Z"
+  "checked_at": "2026-12-09T11:26:57Z"
  },
  "https://job-boards.greenhouse.io/rothesaygraduates/jobs/8811239002": {
   "status": "live",
@@ -13757,7 +13763,7 @@
  },
  "https://www.s1jobs.com/job/managing-quantity-surveyor-127828913": {
   "status": "live",
-  "checked_at": "2026-12-09T06:40:16Z"
+  "checked_at": "2026-12-09T11:26:55Z"
  },
  "https://www.linkedin.com/jobs/view/cost-accountant-at-michael-page-4497825332": {
   "status": "live",
@@ -13769,11 +13775,11 @@
  },
  "https://www.linkedin.com/jobs/view/financial-analyst-at-tate-recruitment-4496980299": {
   "status": "live",
-  "checked_at": "2026-12-08T10:18:16Z"
+  "checked_at": "2026-12-09T11:17:34Z"
  },
  "https://www.linkedin.com/jobs/view/investment-executive-leading-mid-market-private-equity-london-uk-at-per-4496975351": {
   "status": "live",
-  "checked_at": "2026-12-08T10:18:20Z"
+  "checked_at": "2026-12-09T11:17:37Z"
  },
  "https://www.adzuna.co.uk/jobs/details/5982741891": {
   "status": "closed",
@@ -14151,23 +14157,23 @@
  },
  "https://www.linkedin.com/jobs/view/associate-private-credit-direct-lending-nordic-speaker-credit-investor-at-flynn-and-chase-4498172440": {
   "status": "live",
-  "checked_at": "2026-12-08T10:19:12Z"
+  "checked_at": "2026-12-09T11:18:30Z"
  },
  "https://www.linkedin.com/jobs/view/management-accountant-at-corona-energy-4498189404": {
   "status": "live",
-  "checked_at": "2026-12-08T10:19:19Z"
+  "checked_at": "2026-12-09T11:18:37Z"
  },
  "https://www.linkedin.com/jobs/view/management-accountant-at-the-cake-crew-4495706411": {
   "status": "live",
-  "checked_at": "2026-12-08T10:19:23Z"
+  "checked_at": "2026-12-09T11:18:40Z"
  },
  "https://www.linkedin.com/jobs/view/operations-accountant-at-the-hain-celestial-group-4489083932": {
   "status": "live",
-  "checked_at": "2026-12-08T10:19:26Z"
+  "checked_at": "2026-12-09T11:18:44Z"
  },
  "https://www.linkedin.com/jobs/view/finance-business-partner-at-counted-4497320123": {
   "status": "live",
-  "checked_at": "2026-12-08T10:19:30Z"
+  "checked_at": "2026-12-09T11:18:47Z"
  },
  "https://www.reed.co.uk/jobs/quant-analyst/57648001": {
   "status": "live",
@@ -14183,11 +14189,11 @@
  },
  "https://www.linkedin.com/jobs/view/finance-business-partner-at-tate-recruitment-4496980299": {
   "status": "live",
-  "checked_at": "2026-12-08T10:19:09Z"
+  "checked_at": "2026-12-09T11:18:26Z"
  },
  "https://www.linkedin.com/jobs/view/finance-business-partner-at-elevation-recruitment-group-4495703953": {
   "status": "live",
-  "checked_at": "2026-12-08T10:19:16Z"
+  "checked_at": "2026-12-09T11:18:33Z"
  },
  "https://www.linkedin.com/jobs/view/investment-analyst-at-agora-talent-4495708510": {
   "status": "live",
@@ -14423,11 +14429,11 @@
  },
  "https://www.s1jobs.com/job/pricing-analyst-127836269": {
   "status": "live",
-  "checked_at": "2026-12-09T06:40:01Z"
+  "checked_at": "2026-12-09T11:26:47Z"
  },
  "https://www.s1jobs.com/job/statutory-accountant-part-qualified-127836115": {
   "status": "live",
-  "checked_at": "2026-12-09T06:40:03Z"
+  "checked_at": "2026-12-09T11:26:49Z"
  },
  "https://www.s1jobs.com/job/housing-debt-advisor-for-prevention-support-127835765": {
   "status": "closed",
@@ -14590,8 +14596,10 @@
   "checked_at": "2026-12-09T10:26:30Z"
  },
  "https://www.s1jobs.com/job/gaelic-evaluation-information-officer-stornoway-11352-fixed-127841104": {
-  "status": "live",
-  "checked_at": "2026-12-09T06:40:14Z"
+  "status": "closed",
+  "checked_at": "2026-12-09T11:26:53Z",
+  "closed_at": "2026-12-09T11:26:53Z",
+  "reason": "s1jobs: HTTP 410"
  },
  "https://jobs.ashbyhq.com/clearbank/3f56399d-d086-4c7a-9a33-ecae95432ba7": {
   "status": "live",
@@ -14603,51 +14611,51 @@
  },
  "https://www.linkedin.com/jobs/view/credit-risk-partner-at-principality-building-society-4497524921": {
   "status": "live",
-  "checked_at": "2026-12-08T10:17:27Z"
+  "checked_at": "2026-12-09T11:16:45Z"
  },
  "https://www.linkedin.com/jobs/view/junior-management-accountant-at-g-m-eurotex-ltd-4498549522": {
   "status": "live",
-  "checked_at": "2026-12-08T10:17:31Z"
+  "checked_at": "2026-12-09T11:16:48Z"
  },
  "https://www.linkedin.com/jobs/view/assistant-financial-accountant-at-ballymore-4498564908": {
   "status": "live",
-  "checked_at": "2026-12-08T10:17:34Z"
+  "checked_at": "2026-12-09T11:16:52Z"
  },
  "https://www.linkedin.com/jobs/view/assistant-accountant-at-shoosmiths-4498565895": {
   "status": "live",
-  "checked_at": "2026-12-08T10:17:38Z"
+  "checked_at": "2026-12-09T11:16:55Z"
  },
  "https://www.linkedin.com/jobs/view/management-accountant-at-haven-4496142002": {
   "status": "live",
-  "checked_at": "2026-12-08T10:17:41Z"
+  "checked_at": "2026-12-09T11:16:59Z"
  },
  "https://www.linkedin.com/jobs/view/commercial-finance-business-partner-at-hologic-inc-4489286322": {
   "status": "live",
-  "checked_at": "2026-12-08T10:17:45Z"
+  "checked_at": "2026-12-09T11:17:02Z"
  },
  "https://www.linkedin.com/jobs/view/treasury-dealer-at-jss-4496132600": {
   "status": "live",
-  "checked_at": "2026-12-08T10:17:48Z"
+  "checked_at": "2026-12-09T11:17:06Z"
  },
  "https://www.linkedin.com/jobs/view/middle-office-valuations-hedge-fund-at-attribution-search-4498570196": {
   "status": "live",
-  "checked_at": "2026-12-08T10:17:52Z"
+  "checked_at": "2026-12-09T11:17:09Z"
  },
  "https://www.linkedin.com/jobs/view/accountant-investment-management-at-alterna-search-4496115631": {
   "status": "live",
-  "checked_at": "2026-12-08T10:17:55Z"
+  "checked_at": "2026-12-09T11:17:13Z"
  },
  "https://www.reed.co.uk/jobs/financial-reporting-analyst/57651956": {
   "status": "live",
-  "checked_at": "2026-12-08T22:27:03Z"
+  "checked_at": "2026-12-09T11:25:27Z"
  },
  "https://www.reed.co.uk/jobs/finance-analyst/57651817": {
   "status": "live",
-  "checked_at": "2026-12-08T22:27:05Z"
+  "checked_at": "2026-12-09T11:25:30Z"
  },
  "https://www.reed.co.uk/jobs/supply-chain-finance-analyst/57651855": {
   "status": "live",
-  "checked_at": "2026-12-08T22:27:07Z"
+  "checked_at": "2026-12-09T11:25:32Z"
  },
  "https://www.s1jobs.com/job/financial-controller-127842219": {
   "status": "live",
@@ -14703,7 +14711,7 @@
  },
  "https://www.s1jobs.com/job/quantity-surveyor-127844470": {
   "status": "live",
-  "checked_at": "2026-12-09T06:40:07Z"
+  "checked_at": "2026-12-09T11:26:51Z"
  },
  "https://umusic.wd5.myworkdayjobs.com/umguk/job/Kings-Cross-London/Financial-Controller_UMG-28169": {
   "status": "unknown",
@@ -14977,7 +14985,7 @@
  },
  "https://www.linkedin.com/jobs/view/finance-business-partner-at-icaew-4498546728": {
   "status": "live",
-  "checked_at": "2026-12-08T10:23:39Z"
+  "checked_at": "2026-12-09T11:19:26Z"
  },
  "https://www.reed.co.uk/jobs/finance-analyst/57652898": {
   "status": "live",
@@ -15135,23 +15143,23 @@
  },
  "https://www.reed.co.uk/jobs/management-accountant/57653295": {
   "status": "live",
-  "checked_at": "2026-12-08T22:27:37Z"
+  "checked_at": "2026-12-09T11:25:56Z"
  },
  "https://www.reed.co.uk/jobs/temporary-management-accountant/57645582": {
   "status": "live",
-  "checked_at": "2026-12-08T22:27:39Z"
+  "checked_at": "2026-12-09T11:25:58Z"
  },
  "https://www.reed.co.uk/jobs/interim-management-accountant/57647428": {
   "status": "live",
-  "checked_at": "2026-12-08T23:25:56Z"
+  "checked_at": "2026-12-09T11:26:00Z"
  },
  "https://www.reed.co.uk/jobs/part-time-assistant-practice-accountant/57647143": {
   "status": "live",
-  "checked_at": "2026-12-08T23:25:58Z"
+  "checked_at": "2026-12-09T11:26:03Z"
  },
  "https://www.reed.co.uk/jobs/part-time-company-accountant/57647079": {
   "status": "live",
-  "checked_at": "2026-12-08T23:26:01Z"
+  "checked_at": "2026-12-09T11:26:05Z"
  },
  "https://www.linkedin.com/jobs/view/market-risk-quantitative-analyst-at-bonhill-partners-4498897682": {
   "status": "live",
@@ -15687,11 +15695,11 @@
  },
  "https://www.s1jobs.com/job/qualified-accountant-127859678": {
   "status": "live",
-  "checked_at": "2026-12-09T06:40:36Z"
+  "checked_at": "2026-12-09T11:27:03Z"
  },
  "https://www.s1jobs.com/job/assistant-management-accountant-127859423": {
   "status": "live",
-  "checked_at": "2026-12-09T06:40:38Z"
+  "checked_at": "2026-12-09T11:27:05Z"
  },
  "https://www.s1jobs.com/job/accountant-127832018": {
   "status": "live",
@@ -15865,11 +15873,11 @@
  },
  "https://www.s1jobs.com/job/assistant-financial-services-accountant-127859698": {
   "status": "live",
-  "checked_at": "2026-12-09T06:40:30Z"
+  "checked_at": "2026-12-09T11:26:59Z"
  },
  "https://www.s1jobs.com/job/financial-services-accountant-127859689": {
   "status": "live",
-  "checked_at": "2026-12-09T06:40:32Z"
+  "checked_at": "2026-12-09T11:27:01Z"
  },
  "https://www.s1jobs.com/job/debt-recovery-officer-non-domestic-rates-nay18168-127859751": {
   "status": "closed",
@@ -15893,11 +15901,11 @@
  },
  "https://www.linkedin.com/jobs/view/credit-research-analyst-commodities-sector-hedge-fund-at-selby-jennings-4499834114": {
   "status": "live",
-  "checked_at": "2026-12-08T10:19:37Z"
+  "checked_at": "2026-12-09T11:18:58Z"
  },
  "https://www.linkedin.com/jobs/view/investment-operations-analyst-at-magmas-4499835080": {
   "status": "live",
-  "checked_at": "2026-12-08T10:20:44Z"
+  "checked_at": "2026-12-09T11:19:01Z"
  },
  "https://www.reed.co.uk/jobs/credit-research-analyst-commodities-sector-hedge-fund-efinancialcareers/57659767": {
   "status": "closed",
@@ -15919,7 +15927,7 @@
  },
  "https://www.reed.co.uk/jobs/financial-accountant-part-qualified/57660055": {
   "status": "live",
-  "checked_at": "2026-12-08T22:27:25Z"
+  "checked_at": "2026-12-09T11:25:48Z"
  },
  "https://www.linkedin.com/jobs/view/financial-planning-and-analysis-at-twu-center-for-women-entrepreneurs-4499817020": {
   "status": "live",
@@ -16439,14 +16447,70 @@
  },
  "https://www.s1jobs.com/job/quantity-surveyor-quantity-surveyor-127862277": {
   "status": "live",
-  "checked_at": "2026-12-09T07:18:33Z"
+  "checked_at": "2026-12-09T11:27:07Z"
  },
  "https://www.s1jobs.com/job/finance-analyst-127862399": {
   "status": "live",
-  "checked_at": "2026-12-09T07:18:35Z"
+  "checked_at": "2026-12-09T11:27:09Z"
  },
  "https://www.linkedin.com/jobs/view/quantitative-analyst-prediction-markets-at-moreton-capital-partners-4500047605": {
   "status": "live",
   "checked_at": "2026-12-09T10:21:31Z"
+ },
+ "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY/job/84702": {
+  "status": "live",
+  "checked_at": "2026-12-09T11:15:59Z"
+ },
+ "https://www.linkedin.com/jobs/view/debt-analyst-central-london-offices-at-chattertons-recruitment-4500247310": {
+  "status": "live",
+  "checked_at": "2026-12-09T11:20:29Z"
+ },
+ "https://www.linkedin.com/jobs/view/investment-analyst-opportunistic-credit-at-pearse-partners-4499331527": {
+  "status": "live",
+  "checked_at": "2026-12-09T11:20:36Z"
+ },
+ "https://www.linkedin.com/jobs/view/prudential-risk-analyst-at-empirical-search-4497942628": {
+  "status": "live",
+  "checked_at": "2026-12-09T11:21:44Z"
+ },
+ "https://www.linkedin.com/jobs/view/management-accountant-at-lyle-scott-4497940551": {
+  "status": "live",
+  "checked_at": "2026-12-09T11:21:51Z"
+ },
+ "https://www.linkedin.com/jobs/view/graduate-chartered-accountant-ca-2027-at-henderson-loggie-4500249019": {
+  "status": "live",
+  "checked_at": "2026-12-09T11:21:58Z"
+ },
+ "https://www.linkedin.com/jobs/view/junior-management-accountant-at-lyle-scott-4497946203": {
+  "status": "live",
+  "checked_at": "2026-12-09T11:22:05Z"
+ },
+ "https://www.linkedin.com/jobs/view/corporate-accountant-at-shiseido-4491153732": {
+  "status": "unknown",
+  "checked_at": "2026-12-09T11:23:12Z"
+ },
+ "https://www.linkedin.com/jobs/view/treasury-analyst-at-communicate-recruitment-solutions-4497937741": {
+  "status": "live",
+  "checked_at": "2026-12-09T11:23:20Z"
+ },
+ "https://www.linkedin.com/jobs/view/treasury-analyst-front-office-at-empirical-search-4497945502": {
+  "status": "live",
+  "checked_at": "2026-12-09T11:23:27Z"
+ },
+ "https://www.linkedin.com/jobs/view/associate-valuation-advisory-at-cushman-wakefield-4413978155": {
+  "status": "live",
+  "checked_at": "2026-12-09T11:23:34Z"
+ },
+ "https://www.reed.co.uk/jobs/project-finance-assurance-accountant/57665095": {
+  "status": "live",
+  "checked_at": "2026-12-09T11:23:42Z"
+ },
+ "https://www.s1jobs.com/job/regional-accountant-americas-127863457": {
+  "status": "live",
+  "checked_at": "2026-12-09T11:23:45Z"
+ },
+ "https://www.s1jobs.com/job/quantity-surveyor-127862844": {
+  "status": "live",
+  "checked_at": "2026-12-09T11:23:47Z"
  }
 }
