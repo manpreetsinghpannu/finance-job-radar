@@ -3997,4 +3997,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/investment-banking-associate-tmt-at-austin-rose-associates-4491630045 | Austin Rose Associates | Investment Banking Associate - TMT | London Area, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/risk-analyst/57666227 | eFinancialCareers | Risk Analyst | London | note: via Reed
 
+- [ ] https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400089751 | Sainsbury's | Finance Analyst FP&A - Argos | London, London, United Kingdom | posted: 2026-12-09
+- [ ] https://www.linkedin.com/jobs/view/portfolio-monitoring-associate-%E2%80%93-private-markets-at-marshall-machado-recruitment-services-ltd-4497985147 | Marshall & Machado Recruitment Services Ltd | Portfolio Monitoring Associate – Private Markets | London Area, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-associate-at-infrassocs-4500286950 | Infrassocs | Investment Banking Associate | London Area, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-greensquareaccord-4499094391 | GreenSquareAccord | Finance Business Partner | West Midlands, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+
 ## Processed

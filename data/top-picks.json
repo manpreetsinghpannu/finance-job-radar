@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T14:29:22.179Z",
+ "generated_at": "2026-12-09T15:26:31.497Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 416,
+   "matching": 417,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -41,15 +41,15 @@
      "sponsor": true
     },
     {
-     "title": "Commercial Finance Analyst",
-     "company": "Sodexo",
-     "location": "England, United Kingdom",
-     "posted": "2026-12-08",
-     "url": "https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-sodexo-4500008429",
-     "score": 31,
+     "title": "Finance Analyst FP&A - Argos",
+     "company": "Sainsbury's",
+     "location": "London, London, United Kingdom",
+     "posted": "2026-12-09",
+     "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400089751",
+     "score": 32,
      "why": [
-      "Finance Analyst",
-      "Commercial Finance"
+      "FP&A",
+      "Finance Analyst"
      ],
      "sponsor": true
     }
@@ -4314,11 +4314,6 @@
    "cv": "Equity CV",
    "score": 18
   },
-  "https://ekbq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2521": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
   "https://www.linkedin.com/jobs/view/finance-analyst-at-iris-london-4492611989": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5345,11 +5340,6 @@
    "score": 14
   },
   "https://www.reed.co.uk/jobs/part-time-accountant/57612531": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
-  },
-  "https://www.s1jobs.com/job/interim-accountant-127801617": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
@@ -6408,11 +6398,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 24
-  },
-  "https://www.linkedin.com/jobs/view/associate-debt-advisory-french-speaker-at-flynn-and-chase-4495819413": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 6
   },
   "https://www.linkedin.com/jobs/view/credit-specialist-%E2%80%93-financial-support-team-start-date-monday-1st-february-2027-at-american-express-4487316873": {
    "id": "credit",
@@ -8844,11 +8829,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 14
   },
-  "https://www.s1jobs.com/job/quantity-surveyor-127844470": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
   "https://umusic.wd5.myworkdayjobs.com/umguk/job/Kings-Cross-London/Financial-Controller_UMG-28169": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -9268,11 +9248,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 8
-  },
-  "https://www.reed.co.uk/jobs/interim-management-accountant/57650338": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
   },
   "https://www.linkedin.com/jobs/view/trainee-accountant-at-djh-4496411938": {
    "id": "finance",
@@ -10773,6 +10748,26 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 12
+  },
+  "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400089751": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 32
+  },
+  "https://www.linkedin.com/jobs/view/portfolio-monitoring-associate-%E2%80%93-private-markets-at-marshall-machado-recruitment-services-ltd-4497985147": {
+   "id": "fund",
+   "cv": "Fund CV (written for India; tweak the header for UK roles)",
+   "score": 16
+  },
+  "https://www.linkedin.com/jobs/view/investment-banking-associate-at-infrassocs-4500286950": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 16
+  },
+  "https://www.linkedin.com/jobs/view/finance-business-partner-at-greensquareaccord-4499094391": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
   }
  }
 }
