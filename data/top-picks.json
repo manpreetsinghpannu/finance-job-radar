@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T04:27:58.220Z",
+ "generated_at": "2026-12-09T05:27:15.248Z",
  "order": [
   "finance",
   "credit",
@@ -269,11 +269,6 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 13
-  },
-  "https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/ED3---20-Brandon-Street-Edinburgh/Associate--Portfolio-Analytics---Reporting--PFS_R265358": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 5
   },
   "https://mfs.wd1.myworkdayjobs.com/mfs-careers/job/London/EMEA-Rates-Trader_MFS-231851": {
    "id": "other",
@@ -10589,6 +10584,16 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/emea-finance-analyst-at-spirax-group-4499093380": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/vodafonethree-graduate-finance-programme-customer-commercial-analytics-at-targetjobs-uk-4499097024": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }

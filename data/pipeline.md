@@ -3929,5 +3929,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://spgi.wd5.myworkdayjobs.com/spgi_careers/job/London-UK/Portfolio-Valuations---OTC-Derivatives-Analyst_333196-1 | S&P Global | Portfolio Valuations - OTC Derivatives Analyst | London, UK | posted: 2026-12-09
 - [ ] https://scotjobsnet.co.uk/job/financial-planning-analysis-analyst/ | via ScotJobsNet | Financial Planning & Analysis Analyst | Kincardineshire, Scotland | posted: 2026-12-09 | note: via ScotJobsNet
+- [ ] https://www.linkedin.com/jobs/view/emea-finance-analyst-at-spirax-group-4499093380 | Spirax Group | EMEA Finance Analyst | Cheltenham, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/vodafonethree-graduate-finance-programme-customer-commercial-analytics-at-targetjobs-uk-4499097024 | targetjobs UK | VodafoneThree Graduate Finance Programme - Customer & Commercial Analytics | Newbury, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
 
 ## Processed
