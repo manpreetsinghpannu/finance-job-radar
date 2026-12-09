@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Wed 9 Dec, 21:22** (UK time) · **2112 open roles** at 1280 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Wed 9 Dec, 21:52** (UK time) · **2114 open roles** at 1282 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Wed 9 Dec, 21:10** · hourly scan · checked 202 boards · **0 new roles**
+**Wed 9 Dec, 21:38** · hourly scan · checked 202 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Wed 9 Dec, 20:14** (1: Finance 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Wednesday 9 December
 
-<sub>Nothing new at: 21:10</sub>
+<sub>Nothing new at: 21:38</sub>
 
 <details>
 <summary><b>20:14</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -2481,9 +2481,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1377)](#finance-fpa-cv-1377) · [Credit (202)](#credit-cv-202) · [Equity (64)](#equity-cv-64) · [Investment (185)](#investment-ib--pe-cv-185) · [Consulting (27)](#consulting-cv-27) · [Real Estate (30)](#real-estate-cv-30) · [Fund (51)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-51) · [Other (176)](#other-fits-no-cv-closely-may-still-be-worth-a-look-176)
+Everything matched so far, newest first within each CV: [Finance (1379)](#finance-fpa-cv-1379) · [Credit (202)](#credit-cv-202) · [Equity (64)](#equity-cv-64) · [Investment (185)](#investment-ib--pe-cv-185) · [Consulting (27)](#consulting-cv-27) · [Real Estate (30)](#real-estate-cv-30) · [Fund (51)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-51) · [Other (176)](#other-fits-no-cv-closely-may-still-be-worth-a-look-176)
 
-### Finance (FP&A) CV: 1377
+### Finance (FP&A) CV: 1379
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3495,7 +3495,6 @@ Everything matched so far, newest first within each CV: [Finance (1377)](#financ
 | 2026-11-20 | [Finance Business Partner - SoundOn (Mandarin Speaking)](https://www.linkedin.com/jobs/view/finance-business-partner-soundon-mandarin-speaking-at-tiktok-4492825854) | TikTok | London, England, United Kingdom | ❔ |
 | — | [Part Qualified Management Accountant](https://www.reed.co.uk/jobs/part-qualified-management-accountant/57584994) | Marks Sattin | Leeds, West Yorkshire | ❔ |
 | 2026-11-20 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-johnson-controls-4483404082) | Johnson Controls | Manchester, England, United Kingdom | ❔ |
-| 2026-11-20 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-trostan-dene-4492919005) | Trostan Dene | Horwich, England, United Kingdom | ❔ |
 | 2026-11-20 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-howden-a-chart-industries-company-4483412862) | Howden, A Chart Industries Company | Renfrew, Scotland, United Kingdom | ❔ |
 | — | [Management Accountant (9m FTC)](https://www.reed.co.uk/jobs/management-accountant-9m-ftc/57596203) | Butler Rose | Plymouth, Devon | ❔ |
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57596416) | Pure Resourcing Solutions | Chelmsford, Essex | ❔ |
@@ -4638,18 +4637,16 @@ Everything matched so far, newest first within each CV: [Finance (1377)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>470 roles taken off the list because the firm closed the posting</summary>
+<summary>468 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Wed 9 Dec, 21:18 | Local Financial Controller (Junior) | DFDS |
-| Wed 9 Dec, 21:13 | Financial Planning Analyst | Marks Sattin |
-| Wed 9 Dec, 21:12 | Quantitative Risk Analyst | AAA Global |
-| Wed 9 Dec, 21:12 | Treasury Settlements | IPOE Consulting |
-| Wed 9 Dec, 21:12 | Treasury Systems Level 2 Support Analyst - Ideally with FIS Integrity Experience | Nexus Jobs |
-| Wed 9 Dec, 21:12 | FP&A Analyst | Walker Hamill |
-| Wed 9 Dec, 21:12 | Commercial Finance Analyst | Accountable Recruitment Limited |
-| Wed 9 Dec, 21:11 | Assistant Accountant | Broster Buchanan |
+| Wed 9 Dec, 21:46 | Local Financial Controller (Junior) | DFDS |
+| Wed 9 Dec, 21:46 | Finance Business Partner | Trostan Dene |
+| Wed 9 Dec, 21:41 | Financial Planning Analyst | Marks Sattin |
+| Wed 9 Dec, 21:41 | Quantitative Risk Analyst | AAA Global |
+| Wed 9 Dec, 21:40 | Commercial Finance Analyst | Accountable Recruitment Limited |
+| Wed 9 Dec, 21:39 | Assistant Accountant | Broster Buchanan |
 | Wed 9 Dec, 20:25 | Junior Accountant | Accountancy Action |
 | Wed 9 Dec, 20:24 | Graduate Finance Assistant | Trinity House Group |
 | Wed 9 Dec, 20:17 | Assistant Management Accountant - PQ | Hays |
