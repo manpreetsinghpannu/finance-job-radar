@@ -3992,5 +3992,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-fin-search-4497956445 | Fin Search | Financial Accountant | Bradford, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/commercial-finance-business-partner-at-the-works-stores-ltd-4497959578 | The Works Stores Ltd | Commercial Finance Business Partner | Coleshill, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/portfolio-valuations-otc-derivatives-analyst/57666181 | eFinancialCareers | Portfolio Valuations - OTC Derivatives Analyst | London | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-trostan-dene-4500296181 | Trostan Dene | Management Accountant | Burnley, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-elevation-recruitment-group-4497984110 | Elevation Recruitment Group | Assistant Management Accountant | Bridlington, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-associate-tmt-at-austin-rose-associates-4491630045 | Austin Rose Associates | Investment Banking Associate - TMT | London Area, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/risk-analyst/57666227 | eFinancialCareers | Risk Analyst | London | note: via Reed
 
 ## Processed
