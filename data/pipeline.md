@@ -4028,5 +4028,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/financial-analyst/57667959 | Talentedge | Financial Analyst | Hammersmith, London, London | note: via Reed
 - [ ] https://www.linkedin.com/jobs/view/management-accountant-at-smartestenergy-4491711945 | SmartestEnergy | Management Accountant | London, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/pensions-finance-associate-at-pwc-uk-4500455013 | PwC UK | Pensions Finance Associate | London, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-operations-at-michael-page-4500465195 | Michael Page | Finance Business Partner - Operations | Warrington, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
 
 ## Processed

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T19:24:29.222Z",
+ "generated_at": "2026-12-09T20:26:19.470Z",
  "order": [
   "finance",
   "credit",
@@ -4459,11 +4459,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 11
   },
-  "https://www.reed.co.uk/jobs/junior-accountant/57603375": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
-  },
   "https://www.linkedin.com/jobs/view/valuation-finance-operations-co-ordinator-12-months-ftc-at-cbre-4493932405": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -4488,11 +4483,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
-  },
-  "https://www.linkedin.com/jobs/view/assistant-management-accountant-pq-at-hays-4494311850": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 17
   },
   "https://www.reed.co.uk/jobs/assistant-accountant/57605153": {
    "id": "finance",
@@ -4703,11 +4693,6 @@
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 11
-  },
-  "https://www.reed.co.uk/jobs/graduate-finance-assistant/57607222": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
   },
   "https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/London-Greater-London/Associate--Private-Markets-Data-Management_R266629": {
    "id": "investment",
@@ -10858,6 +10843,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10
+  },
+  "https://www.linkedin.com/jobs/view/finance-business-partner-operations-at-michael-page-4500465195": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 17
   }
  }
 }
