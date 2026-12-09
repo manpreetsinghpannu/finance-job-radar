@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T06:10:42.299Z",
+ "generated_at": "2026-12-09T06:40:42.191Z",
  "order": [
   "finance",
   "credit",
@@ -8600,11 +8600,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 4
   },
-  "https://www.s1jobs.com/job/housing-debt-advisor-for-prevention-support-127835765": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 4
-  },
   "https://www.linkedin.com/jobs/view/accountant-at-acca-careers-4498515863": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -8629,11 +8624,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/investment-analyst-early-stage-investments-venture-capital-private-family-office-big-four-corporate-finance-ts-advisors-considered-at-greenwich-partners-4498535466": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 17
   },
   "https://www.linkedin.com/jobs/view/investment-accountant-at-just-group-plc-4498533212": {
    "id": "finance",
@@ -10574,6 +10564,16 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
+  },
+  "https://www.s1jobs.com/job/quantity-surveyor-quantity-surveyor-127862277": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.s1jobs.com/job/finance-analyst-127862399": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
   }
  }
 }
