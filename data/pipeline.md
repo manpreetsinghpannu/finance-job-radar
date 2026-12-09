@@ -3928,5 +3928,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/junior-finance-analyst-fp-a/57664380 | Randstad Delivery (GBS) | Junior Finance Analyst (FP&A) | Manchester, Lancashire | posted: 2026-12-08 | note: via Reed
 
 - [ ] https://spgi.wd5.myworkdayjobs.com/spgi_careers/job/London-UK/Portfolio-Valuations---OTC-Derivatives-Analyst_333196-1 | S&P Global | Portfolio Valuations - OTC Derivatives Analyst | London, UK | posted: 2026-12-09
+- [ ] https://scotjobsnet.co.uk/job/financial-planning-analysis-analyst/ | via ScotJobsNet | Financial Planning & Analysis Analyst | Kincardineshire, Scotland | posted: 2026-12-09 | note: via ScotJobsNet
 
 ## Processed
