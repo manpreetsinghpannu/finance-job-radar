@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1991 firms checked, 869 matched, 1122 not found.
+Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1996 firms checked, 870 matched, 1126 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1122)
+## Not found (1126)
 
 - &Dine
 - 01Health
@@ -171,6 +171,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Brex
 - Briggs Equipment
 - BrightPath HR
+- Brightwater Recruitment
 - Brit Insurance
 - British Gas
 - Broaden
@@ -493,6 +494,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Huntress
 - Hyered
 - Hyerhub
+- Hygen Energy
 - IAG Transform
 - ICAEW
 - IDA Recruitment Ltd
@@ -807,6 +809,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Quanex
 - Quantum Search Group
 - Quilter Cheviot
+- RD Financial Recruitment
 - REFYT
 - RG Consultancy
 - RG Consultancy Ltd
@@ -885,6 +888,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Scanlans Property Management
 - Scot Lewis Associates
 - ScotRail
+- Scottish Friendly
 - Scottish public sector
 - Scout Global
 - Screwfix

@@ -1442,6 +1442,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Brightwater Recruitment": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Brit Insurance": {
    "licensed": false,
    "register_name": null,
@@ -4098,6 +4103,11 @@
    "match": "none"
   },
   "Hyerhub": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Hygen Energy": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -7062,6 +7072,11 @@
    "register_name": "RBC Group",
    "match": "exact"
   },
+  "RD Financial Recruitment": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "REFYT": {
    "licensed": false,
    "register_name": null,
@@ -7716,6 +7731,11 @@
    "licensed": true,
    "register_name": "Scottish Football Association Ltd. (The)",
    "match": "exact"
+  },
+  "Scottish Friendly": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Scottish public sector": {
    "licensed": false,
@@ -8960,6 +8980,11 @@
   "Transport for London": {
    "licensed": true,
    "register_name": "Transport for London",
+   "match": "exact"
+  },
+  "Trayport": {
+   "licensed": true,
+   "register_name": "Trayport Limited",
    "match": "exact"
   },
   "Trelleborg Sealing Solutions": {

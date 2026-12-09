@@ -3972,4 +3972,14 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://scotjobsnet.co.uk/job/regional-accountant-americas/ | via ScotJobsNet | Regional Accountant Americas | Aberdeenshire, Scotland | posted: 2026-12-09 | note: via ScotJobsNet
 - [ ] https://scotjobsnet.co.uk/job/statutory-reporting-accountant-motherwell-ml1-1ru/ | via ScotJobsNet | Statutory Reporting Accountant – Motherwell, ML1 1RU | Lanarkshire, Scotland | posted: 2026-12-09 | note: via ScotJobsNet
 
+- [ ] https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/Portfolio-Financing-and-Optimization-Trader_261014276 | Citi | Portfolio Financing and Optimization Trader | London United Kingdom | posted: 2026-12-09
+- [ ] https://www.linkedin.com/jobs/view/commercial-finance-associate-energy-transition-at-hygen-energy-4500280042 | Hygen Energy | Commercial Finance Associate- Energy Transition | Oxford, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/risk-analyst-at-brightwater-recruitment-4500265516 | Brightwater Recruitment | Risk Analyst | London Area, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/risk-analyst-at-trayport-4497957150 | Trayport | Risk Analyst | London, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-specialist-at-goodman-masson-4499348035 | Goodman Masson | Treasury Specialist | London Area, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/junior-finance-analyst-at-robert-walters-4500281061 | Robert Walters | Junior Finance Analyst | Glasgow, Scotland, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-analyst-at-scottish-friendly-4497964524 | Scottish Friendly | Investment Analyst | Greater Glasgow Area | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/assistant-management-accountant/57665643 | RD Financial Recruitment | Assistant Management Accountant | Windsor, Berkshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/treasury-specialist-contract/57665650 | RD Financial Recruitment | Treasury Specialist (Contract) | Bracknell, Berkshire | note: via Reed
+
 ## Processed
