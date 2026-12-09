@@ -4002,4 +4002,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/investment-banking-associate-at-infrassocs-4500286950 | Infrassocs | Investment Banking Associate | London Area, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-greensquareaccord-4499094391 | GreenSquareAccord | Finance Business Partner | West Midlands, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
 
+- [ ] https://job-boards.greenhouse.io/drweng/jobs/8467695 | DRW | Execution Trader - Commodities | London | posted: 2026-12-09
+- [ ] https://www.linkedin.com/jobs/view/trading-market-risk-advisor-eame-freight-at-exxonmobil-4421240877 | ExxonMobil | Trading Market Risk Advisor - EAME Freight | London, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-fund-accountant-at-17capital-4500412218 | 17Capital | Associate, Fund Accountant | Greater London, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-accountant-at-your-recruitment-partner-4499359702 | Your Recruitment Partner | Assistant Accountant | Manchester Area, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-part-qualified-studying-at-searchlight-cyber-4497986221 | Searchlight Cyber | Financial Accountant (Part-Qualified / Studying) | United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/commercial-analyst/57666828 | Pure Resourcing Solutions | Commercial Analyst | Bishop's Stortford, Hertfordshire | note: via Reed
+
 ## Processed

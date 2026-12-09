@@ -17,6 +17,11 @@
    "register_name": "10X Banking Technology Services Ltd",
    "match": "alias"
   },
+  "17Capital": {
+   "licensed": true,
+   "register_name": "17 Capital Services Ltd",
+   "match": "exact"
+  },
   "2 Sisters Food Group": {
    "licensed": true,
    "register_name": "2 Sisters Food Group Limited",
@@ -7787,6 +7792,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Searchlight Cyber": {
+   "licensed": true,
+   "register_name": "Searchlight Cyber Ltd",
+   "match": "exact"
+  },
   "Seccl": {
    "licensed": false,
    "register_name": null,
@@ -9821,6 +9831,11 @@
    "licensed": true,
    "register_name": "Yorkshire Building Society",
    "match": "exact"
+  },
+  "Your Recruitment Partner": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "ZIGUP": {
    "licensed": false,
