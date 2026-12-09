@@ -3935,4 +3935,33 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/finance-analyst-127862399 | S1Jobs | Finance Analyst | Scotland | note: via S1Jobs
 - [ ] https://www.linkedin.com/jobs/view/quantitative-analyst-prediction-markets-at-moreton-capital-partners-4500047605 | Moreton Capital Partners | Quantitative Analyst - Prediction Markets | United Kingdom | posted: 2026-12-08 | note: via LinkedIn
 
+- [ ] https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY/job/84702 | BNY | Associate – Regulatory Reporting Production Accountant, EMEA | Manchester, Greater Manchester, United Kingdom | posted: 2026-12-09
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5995782255 | itsu | Assistant Financial Accountant - London | London, UK | posted: 2026-12-09 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5995712863 | Robert Half | Finance Analyst - Interim | Staines, Surrey | posted: 2026-12-09 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5995404259 | Castle Employment Group | Trainee Accountant | Hull, East Riding Of Yorkshire | posted: 2026-12-09 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5995404343 | Pertemps | Finance Transformation Analyst | Reading, Berkshire | posted: 2026-12-09 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5995393603 | Citigroup | Credit Officer | London, UK | posted: 2026-12-09 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5995393605 | Citigroup | Corporate Banking Associate - Technology, Media & Telecommunications | London, UK | posted: 2026-12-09 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5995294841 | Robert Half | Financial Controller | Hammersmith, West London | posted: 2026-12-09 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5995058575 | Office Angels | P/T Accountant | Flexible hours | Friendly team | £45k FTE | Ashford, Kent | posted: 2026-12-09 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5995058578 | Hydrasun Group Ltd | Financial Planning & Analysis Analyst | Aberdeen, Aberdeenshire | posted: 2026-12-09 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5995017531 | People First Ltd | Mandarin speaking Credit Analyst (Banking) | Farringdon, Central London | posted: 2026-12-08 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5994999480 | Legends Global | Finance Business Partner | Aberdeen, Aberdeenshire | posted: 2026-12-08 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5994934585 | HireIQ | Assistant Accountant - 12 - 18 Month Contract | Craigavon, Northern Ireland | posted: 2026-12-08 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5994933991 | Rubicon Recruitment Agency | Financial Controller | Poole, Dorset | posted: 2026-12-08 | note: via Adzuna
+- [ ] https://www.linkedin.com/jobs/view/debt-analyst-central-london-offices-at-chattertons-recruitment-4500247310 | Chattertons Recruitment | Debt Analyst - Central London Offices | London Area, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-analyst-opportunistic-credit-at-pearse-partners-4499331527 | Pearse Partners | Investment Analyst, Opportunistic Credit | London Area, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/prudential-risk-analyst-at-empirical-search-4497942628 | Empirical Search | Prudential Risk Analyst | London Area, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-at-cathedral-appointments-b-corp%E2%84%A2-4497930989 | Cathedral Appointments | B Corp™ | FP&A Analyst | Exeter, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-lyle-scott-4497940551 | Lyle & Scott | Management Accountant | London Area, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-chartered-accountant-ca-2027-at-henderson-loggie-4500249019 | Henderson Loggie | Graduate Chartered Accountant (CA) 2027 | Dundee, Scotland, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/junior-management-accountant-at-lyle-scott-4497946203 | Lyle & Scott | Junior Management Accountant | London Area, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/corporate-accountant-at-shiseido-4491153732 | Shiseido | CORPORATE ACCOUNTANT | London Area, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-analyst-at-communicate-recruitment-solutions-4497937741 | Communicate Recruitment Solutions | Treasury Analyst | London Area, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-analyst-front-office-at-empirical-search-4497945502 | Empirical Search | Treasury Analyst (Front Office) | London Area, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-valuation-advisory-at-cushman-wakefield-4413978155 | Cushman & Wakefield | Associate - Valuation Advisory | Leeds, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/project-finance-assurance-accountant/57665095 | Eden Brown Synergy | Project Finance & Assurance Accountant | Swindon, Wiltshire | note: via Reed
+- [ ] https://www.s1jobs.com/job/regional-accountant-americas-127863457 | S1Jobs | Regional Accountant Americas | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/quantity-surveyor-127862844 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
+
 ## Processed

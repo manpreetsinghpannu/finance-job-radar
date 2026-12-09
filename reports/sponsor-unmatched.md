@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1976 firms checked, 865 matched, 1111 not found.
+Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 1989 firms checked, 869 matched, 1120 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1111)
+## Not found (1120)
 
 - &Dine
 - 01Health
@@ -230,13 +230,16 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Carousel Consultancy Ltd
 - Carr Lyons Search & Selection
 - CassonX
+- Castle Employment Group
 - Castrol
+- Cathedral Appointments
 - Cazoo
 - Centene
 - Centralis Group
 - Centrica Energy
 - Chalk Hill Group
 - Chambers and Partners
+- Chattertons Recruitment
 - Checkatrade
 - Checkout.com
 - Chris Syrimis & Co
@@ -257,6 +260,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Coinbase
 - Collective.work
 - Collins Aerospace
+- Communicate Recruitment Solutions
 - Company Confidential
 - Computershare
 - Computershare UK
@@ -332,6 +336,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Eaton Syalon Ltd
 - Echo
 - Edelman
+- Eden Brown Synergy
 - Eden Scott
 - Edgworth Partners
 - Edward Mann
@@ -470,6 +475,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Heathrow Personnel
 - Hedge Impact headhunting
 - HelloFresh
+- Henderson Loggie
 - High Finance (UK) Limited T/A HFG
 - Higher Capital Consulting
 - Hillingdon Council
@@ -565,6 +571,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Larbey Evans
 - Latus Group
 - Latymer Search
+- Legends Global
 - Leisure
 - Lemonade
 - Leverton Search
@@ -761,6 +768,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Peak Venues
 - Pear Talent - Finance Recruitment
 - Pearse Portfolio
+- Pertemps
 - Pertemps Glasgow Perms
 - Pertemps Network Group
 - Pertemps Scotland
@@ -840,6 +848,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Rothstein Recruitment
 - Royal Caribbean Group
 - Royal College Of Physicians & Surgeons Of Glasgow
+- Rubicon Recruitment Agency
 - Rushlift GSE
 - Rutherford Briant
 - Rutherford Cross
@@ -1118,7 +1127,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - via ScotJobsNet
 - Şişecam
 
-## Matched automatically by close name; worth a glance (121)
+## Matched automatically by close name; worth a glance (122)
 
 - 3S Money → 3S Money Club Limited (prefix)
 - AVEVA → AVEVA Solutions Ltd (prefix)
@@ -1208,6 +1217,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Pantheon → Pantheon Platform UK Limited (prefix)
 - Paxos → Paxos Technology Limited (prefix)
 - People First → People First Care (Rennington) Ltd (prefix)
+- People First Ltd → People First Care (Rennington) Ltd (prefix)
 - PingPong Payments → PingPong Payment (UK) Limited (similar (0.97))
 - Pliant → Pliant Payments Limited (prefix)
 - Plum → Plum Fintech (prefix)
