@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 2015 firms checked, 881 matched, 1134 not found.
+Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 2016 firms checked, 881 matched, 1135 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1134)
+## Not found (1135)
 
 - &Dine
 - 01Health
@@ -808,6 +808,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Pure Resourcing Solutions
 - Pure Resourcing Solutions Limited
 - Pure Search
+- PwC UK
 - QS Recruitment
 - Qh4 Consulting
 - Quanex

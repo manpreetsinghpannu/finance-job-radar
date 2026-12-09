@@ -7052,6 +7052,11 @@
    "register_name": "PricewaterhouseCoopers (Northern Ireland) LLP",
    "match": "alias"
   },
+  "PwC UK": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "QBE": {
    "licensed": true,
    "register_name": "QBE Management Services (UK) Limited",

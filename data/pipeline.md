@@ -4026,5 +4026,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/treasury-assistant-global-business-solutions-at-crowe-uk-4498311198 | Crowe UK | Treasury Assistant - Global Business Solutions | Cheltenham, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-wex-4500434340 | WEX | Assistant Management Accountant | Manchester, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/financial-analyst/57667959 | Talentedge | Financial Analyst | Hammersmith, London, London | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-smartestenergy-4491711945 | SmartestEnergy | Management Accountant | London, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/pensions-finance-associate-at-pwc-uk-4500455013 | PwC UK | Pensions Finance Associate | London, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
 
 ## Processed

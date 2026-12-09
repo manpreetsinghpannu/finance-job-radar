@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T18:29:11.183Z",
+ "generated_at": "2026-12-09T19:24:29.222Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 425,
+   "matching": 426,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -9749,11 +9749,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 12
   },
-  "https://www.s1jobs.com/job/assistant-financial-services-accountant-127859698": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 12
-  },
   "https://www.s1jobs.com/job/financial-services-accountant-127859689": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -10853,6 +10848,16 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/management-accountant-at-smartestenergy-4491711945": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/pensions-finance-associate-at-pwc-uk-4500455013": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 10
   }
  }
 }
