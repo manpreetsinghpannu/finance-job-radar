@@ -4029,5 +4029,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/management-accountant-at-smartestenergy-4491711945 | SmartestEnergy | Management Accountant | London, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/pensions-finance-associate-at-pwc-uk-4500455013 | PwC UK | Pensions Finance Associate | London, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-business-partner-operations-at-michael-page-4500465195 | Michael Page | Finance Business Partner - Operations | Warrington, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://scotjobsnet.co.uk/job/associate-accountant-finance-associate/ | via ScotJobsNet | Associate Accountant / Finance Associate | Aberdeenshire, Scotland | posted: 2026-12-09 | note: via ScotJobsNet
+- [ ] https://scotjobsnet.co.uk/job/group-finance-analyst/ | via ScotJobsNet | Group Finance Analyst | Glasgow, Scotland | posted: 2026-12-09 | note: via ScotJobsNet
+- [ ] https://scotjobsnet.co.uk/job/investment-operations-analyst/ | via ScotJobsNet | Investment Operations Analyst | Midlothian, Scotland | posted: 2026-12-09 | note: via ScotJobsNet
+- [ ] https://scotjobsnet.co.uk/job/accountant-uk-fuels/ | via ScotJobsNet | Accountant – UK Fuels | Aberdeenshire, Scotland | posted: 2026-12-09 | note: via ScotJobsNet
+- [ ] https://scotjobsnet.co.uk/job/associate-accountant-healthcare-edinburgh-uk-edinburgh-scotland/ | via ScotJobsNet | Associate Accountant – Healthcare – Edinburgh, UK Edinburgh, Scotland | Midlothian, Scotland | posted: 2026-12-09 | note: via ScotJobsNet
 
 ## Processed
