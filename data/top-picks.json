@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T23:27:20.397Z",
+ "generated_at": "2026-12-09T01:28:00.756Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 418,
+   "matching": 408,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 81,
+   "matching": 76,
    "picks": [
     {
      "title": "Wholesale Credit Risk - London - 2027 ReEntry Program",
@@ -91,7 +91,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 30,
+   "matching": 26,
    "picks": [
     {
      "title": "Graduate Equity Research Analyst - 6-Month Programme",
@@ -124,7 +124,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 80,
+   "matching": 77,
    "picks": [
     {
      "title": "Analyst, Leveraged Finance Capital Markets",
@@ -156,7 +156,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 30,
+   "matching": 27,
    "picks": [
     {
      "title": "Graduate Credit & Strategy Analyst",
@@ -171,15 +171,14 @@
      "sponsor": true
     },
     {
-     "title": "Strategy Associate Consultant, Generalist (M, F, D) – (Hybrid Arrangement)",
-     "company": "L.E.K. Consulting",
-     "location": "London Area, United Kingdom",
-     "posted": "2026-11-17",
-     "url": "https://www.linkedin.com/jobs/view/strategy-associate-consultant-generalist-m-f-d-%E2%80%93-hybrid-arrangement-at-l-e-k-consulting-4478950065",
-     "score": 19,
+     "title": "Credit Strategy Analyst",
+     "company": "iwoca",
+     "location": "London, England, United Kingdom",
+     "posted": "2026-11-25",
+     "url": "https://www.linkedin.com/jobs/view/credit-strategy-analyst-at-iwoca-4494618453",
+     "score": 18,
      "why": [
-      "Strategy Associate",
-      "Consultant"
+      "Strategy Analyst"
      ],
      "sponsor": true
     }
@@ -595,11 +594,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 11
-  },
-  "https://www.linkedin.com/jobs/view/financial-analyst-performance-value-assurance-at-iag-transform-4486991581": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 12
   },
   "https://www.linkedin.com/jobs/view/wholesale-credit-risk-emea-emerging-markets-mena-associate-at-jpmorganchase-4403159570": {
    "id": "credit",
@@ -1725,11 +1719,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 24
-  },
-  "https://www.linkedin.com/jobs/view/finance-analyst-at-london-borough-of-havering-4490308858": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 18
   },
   "https://www.linkedin.com/jobs/view/finance-fp-a-analyst-12-month-fixed-term-contract-at-capital-one-4482153426": {
    "id": "finance",
@@ -4145,11 +4134,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/interim-exit-support-m-a-consultant-at-finatal-4493634239": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 11
   },
   "https://www.reed.co.uk/jobs/management-accountant/57600828": {
    "id": "finance",
@@ -8556,16 +8540,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 19
   },
-  "https://www.reed.co.uk/jobs/valuations-analyst-corporate-finance-global-bank-goodman-masson/57648736": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 18
-  },
-  "https://www.reed.co.uk/jobs/analyst-valuations-asset-backed-finance-goodman-masson/57648740": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
   "https://www.linkedin.com/jobs/view/finance-analyst-at-west-of-england-mayoral-combined-authority-4498272147": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -9116,16 +9090,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 15
   },
-  "https://www.adzuna.co.uk/jobs/details/5990439172": {
-   "id": "real_estate",
-   "cv": "Real Estate CV",
-   "score": 17
-  },
-  "https://www.adzuna.co.uk/jobs/details/5990353657": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 7
-  },
   "https://www.linkedin.com/jobs/view/quantitative-analytics-associate-graduate-programme-2027-london-at-archer-4498874454": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -9365,76 +9329,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 21
-  },
-  "https://www.adzuna.co.uk/jobs/land/ad/5991451859": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
-  "https://www.adzuna.co.uk/jobs/details/5991360085": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 6
-  },
-  "https://www.adzuna.co.uk/jobs/details/5991359832": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 13
-  },
-  "https://www.adzuna.co.uk/jobs/details/5991359121": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 13
-  },
-  "https://www.adzuna.co.uk/jobs/details/5991294999": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 14
-  },
-  "https://www.adzuna.co.uk/jobs/details/5991294496": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
-  "https://www.adzuna.co.uk/jobs/land/ad/5991284329": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 12
-  },
-  "https://www.adzuna.co.uk/jobs/details/5991246373": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
-  },
-  "https://www.adzuna.co.uk/jobs/details/5991246154": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 16
-  },
-  "https://www.adzuna.co.uk/jobs/details/5990952541": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 9
-  },
-  "https://www.adzuna.co.uk/jobs/details/5990951735": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 20
-  },
-  "https://www.adzuna.co.uk/jobs/details/5990951045": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
-  },
-  "https://www.adzuna.co.uk/jobs/details/5990941398": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 13
-  },
-  "https://www.adzuna.co.uk/jobs/details/5990940699": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 12
   },
   "https://www.s1jobs.com/job/systems-accountant-127857745": {
    "id": "finance",
@@ -10760,6 +10654,16 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 21
+  },
+  "https://www.linkedin.com/jobs/view/commercial-analyst-12-month-ftc-at-lomond-4490930637": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 13
+  },
+  "https://www.reed.co.uk/jobs/junior-finance-analyst-fp-a/57664380": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 28
   }
  }
 }

@@ -7072,6 +7072,11 @@
    "register_name": "Randstad UK Holding Ltd",
    "match": "exact"
   },
+  "Randstad Delivery": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Randstad Finance": {
    "licensed": false,
    "register_name": null,

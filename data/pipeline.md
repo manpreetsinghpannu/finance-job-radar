@@ -3924,5 +3924,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/associate-real-estate-equity-asset-management-at-bellwether-4499039793 | Bellwether | Associate, Real Estate Equity Asset Management | London Area, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/junior-fp-a-analyst-at-morgan-mckinley-4499897236 | Morgan McKinley | Junior FP&A Analyst | Manchester, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-business-partner-at-datapharm-4499043756 | Datapharm | FP&A Analyst / Business Partner | Leatherhead, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-analyst-12-month-ftc-at-lomond-4490930637 | Lomond | Commercial Analyst (12-month FTC) | London, England, United Kingdom | posted: 2026-12-08 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/junior-finance-analyst-fp-a/57664380 | Randstad Delivery (GBS) | Junior Finance Analyst (FP&A) | Manchester, Lancashire | posted: 2026-12-08 | note: via Reed
 
 ## Processed
