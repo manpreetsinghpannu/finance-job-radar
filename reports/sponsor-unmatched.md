@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 2012 firms checked, 879 matched, 1133 not found.
+Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 2015 firms checked, 881 matched, 1134 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1133)
+## Not found (1134)
 
 - &Dine
 - 01Health
@@ -426,6 +426,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Global Accounting Network
 - Global Corporate Investment Bank
 - Global University Systems
+- Global investment bank
 - Go Off Road Powersports
 - Goodlord
 - Grafton Banks Finance Ltd

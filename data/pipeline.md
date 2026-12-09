@@ -4019,5 +4019,12 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-strabag-4500405932 | STRABAG | Finance Business Partner | Manchester, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/treasury-associate-at-tm-4500422605 | TM | Treasury Associate | Greater London, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/treasury-assistant-at-jss-4497990560 | JSS | Treasury Assistant | Essex, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fp-a-systems-accountant-at-michael-page-4499378701 | Michael Page | FP&A/ Systems Accountant | Stoke-On-Trent, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-underwriter-corporates-credit-at-bank-of-america-4497992822 | Bank of America | Credit Underwriter - Corporates Credit | London, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-associate-1-2-generalist-4499601073 | Global investment bank | Investment Banking Associate 1-2 (Generalist) | London Area, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-underwriting-ledgers-at-edenbrook-4497972925 | Edenbrook | Financial Accountant - Underwriting Ledgers | London Area, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-assistant-global-business-solutions-at-crowe-uk-4498311198 | Crowe UK | Treasury Assistant - Global Business Solutions | Cheltenham, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-wex-4500434340 | WEX | Assistant Management Accountant | Manchester, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/financial-analyst/57667959 | Talentedge | Financial Analyst | Hammersmith, London, London | note: via Reed
 
 ## Processed

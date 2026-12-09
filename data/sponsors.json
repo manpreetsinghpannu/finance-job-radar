@@ -2437,6 +2437,11 @@
    "register_name": "Croud Inc Ltd",
    "match": "exact"
   },
+  "Crowe UK": {
+   "licensed": true,
+   "register_name": "CROWE U.K. LLP",
+   "match": "exact"
+  },
   "Cubic Corporation": {
    "licensed": false,
    "register_name": null,
@@ -3508,6 +3513,11 @@
    "match": "exact"
   },
   "Global University Systems": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Global investment bank": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -9546,6 +9556,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "WEX": {
+   "licensed": true,
+   "register_name": "WEX Europe Limited",
+   "match": "exact"
   },
   "WH Finance Ltd": {
    "licensed": false,
