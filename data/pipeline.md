@@ -4041,5 +4041,12 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/accountant-at-murphy-4500667011 | Murphy | Accountant | Hemel Hempstead, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/junior-project-accountant-at-hitachi-rail-4498309412 | Hitachi Rail | Junior Project Accountant | London, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-radius-4500400956 | Radius | Finance Business Partner | Crewe, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/group-fp-a-analyst-at-finatal-4500689056 | Finatal | Group FP&A Analyst | London Area, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/pricing-analyst-at-vital-healthcare-4500424795 | Vital Healthcare | Pricing Analyst | Larbert, Scotland, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/finance-analyst-temporary/57669023 | Talentedge | Finance Analyst (Temporary) | Hammersmith, London, London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/long-term-financial-planning-treasury-accountant/57669133 | Robertson Bell | Long Term Financial Planning & Treasury Accountant | Bristol, Avon | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/assistant-accountant/57669092 | CMC Consulting Limited | Assistant Accountant | Milton Keynes, Buckinghamshire | note: via Reed
+- [ ] https://www.s1jobs.com/job/quantity-surveyor-127870642 | PFC Careers Limited | Quantity Surveyor | Falkirk, Scotland | posted: 2026-12-10 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/assistant-quantity-surveyor-127870641 | S1Jobs | Assistant Quantity Surveyor | Scotland | note: via S1Jobs
 
 ## Processed
