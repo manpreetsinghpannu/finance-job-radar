@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 2039 firms checked, 887 matched, 1152 not found.
+Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 2042 firms checked, 887 matched, 1155 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1152)
+## Not found (1155)
 
 - &Dine
 - 01Health
@@ -344,6 +344,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Eden Brown Synergy
 - Eden Scott
 - Edgworth Partners
+- EduExec Recruitment Limited
 - Edward Mann
 - Element Recruitment UK
 - Elevation Recruitment Group
@@ -524,6 +525,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Infinite Talent
 - Infrassocs
 - Insight Recruitment Solutions Limited
+- Insight Recruitment Solutions Ltd
 - Insight Select
 - Insite Energy
 - Inspired Education Group
@@ -824,6 +826,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Quantum Search Group
 - Quilter Cheviot
 - RD Financial Recruitment
+- RD Financial Recruitment Limited
 - REFYT
 - RG Consultancy
 - RG Consultancy Ltd

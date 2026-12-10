@@ -2842,6 +2842,11 @@
    "register_name": null,
    "match": "none"
   },
+  "EduExec Recruitment Limited": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Edward Mann": {
    "licensed": false,
    "register_name": null,
@@ -4373,6 +4378,11 @@
    "match": "exact"
   },
   "Insight Recruitment Solutions Limited": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Insight Recruitment Solutions Ltd": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -7183,6 +7193,11 @@
    "match": "exact"
   },
   "RD Financial Recruitment": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "RD Financial Recruitment Limited": {
    "licensed": false,
    "register_name": null,
    "match": "none"

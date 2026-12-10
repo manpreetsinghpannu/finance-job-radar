@@ -4103,5 +4103,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/management-accountant-at-brellis-recruitment-limited-4498769123 | Brellis Recruitment Limited | Management Accountant | Kidlington, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/treasury-assistant-at-mcs-group-your-specialist-recruitment-consultancy-4500855626 | MCS Group | Your Specialist Recruitment Consultancy | Treasury Assistant | Belfast, Northern Ireland, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
 - [ ] https://www.s1jobs.com/job/accountant-127870683 | P&L Recruitment Ltd | Accountant | Glasgow Area, Scotland | posted: 2026-12-10 | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-cash-fp-a-argos-at-sainsbury-s-4499373867 | Sainsbury's | Finance Analyst Cash FP&A - Argos | London, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-rd-financial-recruitment-limited-4500861050 | RD Financial Recruitment Limited | Management Accountant | Windsor, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-business-partner-at-insight-recruitment-solutions-ltd-4498777133 | Insight Recruitment Solutions Ltd | Financial Analyst/Business Partner | City Of London, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57675384 | EduExec Recruitment Limited | Management Accountant | Notting Hill, London | note: via Reed
 
 ## Processed
