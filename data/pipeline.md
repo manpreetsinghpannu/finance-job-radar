@@ -4107,5 +4107,12 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/management-accountant-at-rd-financial-recruitment-limited-4500861050 | RD Financial Recruitment Limited | Management Accountant | Windsor, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-business-partner-at-insight-recruitment-solutions-ltd-4498777133 | Insight Recruitment Solutions Ltd | Financial Analyst/Business Partner | City Of London, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/management-accountant/57675384 | EduExec Recruitment Limited | Management Accountant | Notting Hill, London | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/esg-quantitative-analyst-at-mason-blake-4499712533 | Mason Blake | ESG Quantitative Analyst | London Area, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-kennedy-pearce-consulting-4498754907 | Kennedy Pearce Consulting | Financial Accountant | Slough, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-ontic-4500868081 | Ontic | Financial Accountant | Staverton, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/regional-accountant-americas-at-aramark-global-energy-4500864076 | Aramark Global Energy | Regional Accountant (Americas) | Aberdeen, Scotland, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fis-quantum-consultant-at-michael-page-4500452894 | Michael Page | FIS Quantum Consultant | Nottingham, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/group-financial-controller/57675887 | Harper May Ltd | Group Financial Controller | Settlement of Edinburgh, St. Helena, Tristan da Cunha | note: via Reed
+- [ ] https://scotjobsnet.co.uk/job/interim-management-accountant/ | via ScotJobsNet | Interim Management Accountant | Lanarkshire, Scotland | posted: 2026-12-10 | note: via ScotJobsNet
 
 ## Processed

@@ -637,6 +637,11 @@
    "register_name": "Aramark Ltd",
    "match": "exact"
   },
+  "Aramark Global Energy": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Aramco Trading Limited": {
    "licensed": true,
    "register_name": "Aramco Trading Limited",
@@ -6488,6 +6493,11 @@
    "match": "none"
   },
   "Onmo": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Ontic": {
    "licensed": false,
    "register_name": null,
    "match": "none"
