@@ -4096,4 +4096,12 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/valuation-surveyor-mrics-at-finvise-4473278219 | FINVISE | Valuation Surveyor (MRICS) | West Midlands, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/finance-analyst-business-partner/57671253 | Insight Recruitment Solutions Limited | FInance Analyst / Business Partner | London | note: via Reed
 
+- [ ] https://morganstanley.eightfold.ai/careers?pid=549801834543&domain=morganstanley.com | Morgan Stanley | Investment Banking Division - Consumer Retail Group - Associate | London, United Kingdom | posted: 2026-12-10
+- [ ] https://www.linkedin.com/jobs/view/credit-risk-and-debt-investigator-at-verastar-4499691977 | Verastar | Credit Risk and Debt Investigator | Sale, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-babcock-international-group-4498753740 | Babcock International Group | Finance Business Partner | Bristol, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-the-fedcap-group-4500843959 | The Fedcap Group | Financial Accountant | Stockton-On-Tees, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-brellis-recruitment-limited-4498769123 | Brellis Recruitment Limited | Management Accountant | Kidlington, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-assistant-at-mcs-group-your-specialist-recruitment-consultancy-4500855626 | MCS Group | Your Specialist Recruitment Consultancy | Treasury Assistant | Belfast, Northern Ireland, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.s1jobs.com/job/accountant-127870683 | P&L Recruitment Ltd | Accountant | Glasgow Area, Scotland | posted: 2026-12-10 | note: via S1Jobs
+
 ## Processed

@@ -1432,6 +1432,11 @@
    "register_name": "Breedon Group Services Ltd",
    "match": "exact"
   },
+  "Brellis Recruitment Limited": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Brevan Howard": {
    "licensed": true,
    "register_name": "BREVAN HOWARD ASSET MANAGEMENT SERVICES LIMITED",
@@ -6542,6 +6547,11 @@
    "register_name": null,
    "match": "none"
   },
+  "P&L Recruitment Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "PA Consulting": {
    "licensed": false,
    "register_name": null,
@@ -8837,6 +8847,11 @@
    "register_name": null,
    "match": "none"
   },
+  "The Fedcap Group": {
+   "licensed": true,
+   "register_name": "Fedcap UK",
+   "match": "exact"
+  },
   "The Fidelis Partnership": {
    "licensed": false,
    "register_name": null,
@@ -9501,6 +9516,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Verastar": {
+   "licensed": true,
+   "register_name": "Verastar Limited",
+   "match": "exact"
   },
   "Verlume": {
    "licensed": true,
