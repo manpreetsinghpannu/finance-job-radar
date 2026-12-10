@@ -582,6 +582,11 @@
    "register_name": "Aon UK  Limited",
    "match": "exact"
   },
+  "Apointe": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Apollo Global Management, Inc.": {
    "licensed": false,
    "register_name": null,
@@ -728,6 +733,11 @@
    "match": "none"
   },
   "Arup": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Arval BNP Paribas Group": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -3003,6 +3013,11 @@
    "match": "none"
   },
   "FERA": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "FINVISE": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -9037,6 +9052,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Tokio Marine Kiln": {
+   "licensed": true,
+   "register_name": "Tokio Marine Kiln Insurance Services Ltd",
+   "match": "prefix"
+  },
   "Tomra": {
    "licensed": false,
    "register_name": null,
@@ -9956,6 +9976,11 @@
    "licensed": true,
    "register_name": "Yorkshire Building Society",
    "match": "exact"
+  },
+  "Your Golf Travel": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Your Recruitment Partner": {
    "licensed": false,

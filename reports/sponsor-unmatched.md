@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 2030 firms checked, 884 matched, 1146 not found.
+Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 2035 firms checked, 885 matched, 1150 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1146)
+## Not found (1150)
 
 - &Dine
 - 01Health
@@ -79,6 +79,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Anonymous
 - Anonymous Company Profile
 - Anson McCade
+- Apointe
 - Apollo Global Management, Inc.
 - Appcast Enterprise
 - Appcastenterprise
@@ -95,6 +96,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Artemis Human Capital
 - Artscapy
 - Arup
+- Arval BNP Paribas Group
 - Ascent Recruitment Limited
 - Ashbury
 - Ashdown Group
@@ -364,6 +366,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - ExxonMobil
 - F5
 - FERA
+- FINVISE
 - FT Recruitment Group
 - Faith Recruitment
 - Fane Valley Cooperative Society Ltd
@@ -1125,6 +1128,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - YO HR Consultancy
 - YRH Finance Team Limited
 - Yolk Recruitment Ltd
+- Your Golf Travel
 - Your Recruitment Partner
 - ZIGUP
 - Zachary Daniels
@@ -1153,7 +1157,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - via ScotJobsNet
 - Şişecam
 
-## Matched automatically by close name; worth a glance (123)
+## Matched automatically by close name; worth a glance (124)
 
 - 3S Money → 3S Money Club Limited (prefix)
 - AVEVA → AVEVA Solutions Ltd (prefix)
@@ -1264,6 +1268,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - The Dune Group → Dune Advisors Limited (prefix)
 - The Hyde Group → Hyde Global Ltd (prefix)
 - The ONE Group Ltd → One Retail Group Limited (prefix)
+- Tokio Marine Kiln → Tokio Marine Kiln Insurance Services Ltd (prefix)
 - Triple Point → Triple Point Servco Limited (prefix)
 - U.S. Bank → U.S. Bank Europe DAC (prefix)
 - United Infrastructure Ltd → United Infrastructure Management Limited (prefix)

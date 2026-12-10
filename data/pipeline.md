@@ -4085,5 +4085,15 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/management-accountant-at-shepley-engineers-4500825434 | Shepley Engineers | Management Accountant | Whitehaven, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/finance-analyst/57670780 | Vitae Financial Recruitment Limited | Finance Analyst | London | note: via Reed
 - [ ] https://scotjobsnet.co.uk/job/trainee-accountant/ | via ScotJobsNet | Trainee Accountant | Glasgow, Scotland | posted: 2026-12-10 | note: via ScotJobsNet
+- [ ] https://www.linkedin.com/jobs/view/third-party-risk-analyst-at-tokio-marine-kiln-4491868827 | Tokio Marine Kiln | Third Party Risk Analyst | London Area, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fund-controller-valuations-private-equity-at-93-mgmt-4500854148 | 93 MGMT | Fund Controller - Valuations | Private Equity | London Area, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fund-finance-analyst-private-equity-aca-at-93-mgmt-4500850132 | 93 MGMT | Fund Finance Analyst | Private Equity | ACA | London Area, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/hedge-fund-financial-controller-at-jss-4498751724 | JSS | Hedge Fund - Financial Controller | London Area, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-apointe-4500840556 | Apointe | Management Accountant | Leicestershire, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-responsible-investment-programme-at-targetjobs-uk-4499710210 | targetjobs UK | Graduate - Responsible Investment Programme | London Area, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-your-golf-travel-4499707604 | Your Golf Travel | Finance Analyst | London Area, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/asset-valuation-analyst-at-arval-bnp-paribas-group-4500848115 | Arval BNP Paribas Group | Asset Valuation Analyst | Swindon, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/valuation-surveyor-mrics-at-finvise-4473278219 | FINVISE | Valuation Surveyor (MRICS) | West Midlands, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/finance-analyst-business-partner/57671253 | Insight Recruitment Solutions Limited | FInance Analyst / Business Partner | London | note: via Reed
 
 ## Processed
