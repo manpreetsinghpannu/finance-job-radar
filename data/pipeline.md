@@ -4040,5 +4040,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/assistant-financial-services-accountant-127866588 | S1Jobs | Assistant Financial Services Accountant | Scotland | note: via S1Jobs
 - [ ] https://www.linkedin.com/jobs/view/accountant-at-murphy-4500667011 | Murphy | Accountant | Hemel Hempstead, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/junior-project-accountant-at-hitachi-rail-4498309412 | Hitachi Rail | Junior Project Accountant | London, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-radius-4500400956 | Radius | Finance Business Partner | Crewe, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
 
 ## Processed
