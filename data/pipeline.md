@@ -4078,5 +4078,12 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/investment-banking-emea-strategic-investors-group-sig-associate-family-investment-firms-coverage-london-at-jpmorganchase-4467432684 | JPMorganChase | Investment Banking - EMEA Strategic Investors Group (SIG) - Associate - Family Investment Firms Coverage - London | Greater London, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-business-partner-rms-at-senceive-4492048163 | Senceive | Finance Business Partner - RMS | Milton Keynes, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/junior-portfolio-analyst-hedge-fund-at-ocr-alpha-4500818649 | OCR Alpha | Junior Portfolio Analyst - Hedge Fund | London Area, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-vitae-financial-recruitment-4498758037 | Vitae Financial Recruitment | Financial Analyst | London Area, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/real-estate-investment-analyst-at-caravel-4498763053 | Caravel | Real Estate Investment Analyst | London Area, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-accountant-hedge-fund-london-uk-at-vennbridge-4500839497 | Vennbridge | Assistant Accountant - Hedge Fund - London, UK | London Area, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-broaden-4498742647 | Broaden | Management Accountant | Bristol, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-shepley-engineers-4500825434 | Shepley Engineers | Management Accountant | Whitehaven, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/finance-analyst/57670780 | Vitae Financial Recruitment Limited | Finance Analyst | London | note: via Reed
+- [ ] https://scotjobsnet.co.uk/job/trainee-accountant/ | via ScotJobsNet | Trainee Accountant | Glasgow, Scotland | posted: 2026-12-10 | note: via ScotJobsNet
 
 ## Processed

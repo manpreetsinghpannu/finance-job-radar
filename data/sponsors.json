@@ -7967,6 +7967,11 @@
    "register_name": "Shell and Beyond Projects Ltd",
    "match": "alias"
   },
+  "Shepley Engineers": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Sheridan Maine": {
    "licensed": false,
    "register_name": null,
@@ -9431,6 +9436,11 @@
    "licensed": true,
    "register_name": "Venn Partners LLP",
    "match": "prefix"
+  },
+  "Vennbridge": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Ventula Consulting": {
    "licensed": false,

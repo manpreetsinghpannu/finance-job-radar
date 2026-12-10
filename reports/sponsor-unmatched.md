@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 2028 firms checked, 884 matched, 1144 not found.
+Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 2030 firms checked, 884 matched, 1146 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1144)
+## Not found (1146)
 
 - &Dine
 - 01Health
@@ -919,6 +919,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Sharp Consultancy
 - Sharp Europe
 - Sheffield Forgemasters Engineering Ltd
+- Shepley Engineers
 - Sheridan Maine
 - Sheridan Maine - Accounting, Audit & Tax Recruitment
 - Shetland Space Centre Limited
@@ -1062,6 +1063,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Valuations
 - Vanilla Recruitment
 - Vecta
+- Vennbridge
 - Ventula Consulting
 - Venture Recruitment Partners
 - Venture Search
