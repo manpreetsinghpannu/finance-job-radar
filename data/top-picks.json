@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T20:28:38.555Z",
+ "generated_at": "2026-12-10T21:29:33.339Z",
  "order": [
   "finance",
   "credit",
@@ -2457,11 +2457,6 @@
    "cv": "Equity CV",
    "score": 28
   },
-  "https://www.linkedin.com/jobs/view/fp-a-analyst-4355-at-wade-macdonald-4491306252": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
   "https://www.linkedin.com/jobs/view/global-risk-analyst-at-smartestenergy-uk-4467067906": {
    "id": "credit",
    "cv": "Credit CV",
@@ -2651,11 +2646,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 6
-  },
-  "https://www.linkedin.com/jobs/view/capital-investment-accountant-at-ivy-rock-partners-4492023368": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
   },
   "https://www.linkedin.com/jobs/view/management-accountant-welsh-desirable-at-acca-careers-4492149548": {
    "id": "finance",
@@ -9966,11 +9956,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 21
-  },
-  "https://www.linkedin.com/jobs/view/underwriting-portfolio-analyst-at-broaden-4486901371": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 12
   },
   "https://www.linkedin.com/jobs/view/risk-analyst-at-ice-4500048345": {
    "id": "credit",
