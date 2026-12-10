@@ -4119,5 +4119,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/ceemea-emerging-markets-investment-banking-associate-at-deutsche-bank-4500894005 | Deutsche Bank | CEEMEA (Emerging Markets) Investment Banking Associate | London, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-business-partner-international-at-dechra-4498788054 | Dechra | Finance Business Partner - International | Manchester, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/management-accountant-at-national-unplanned-pregnancy-advisory-service-nupas-4501043153 | National Unplanned Pregnancy Advisory Service (NUPAS) | Management Accountant | Manchester, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-accounts-receivable-at-hawk-eye-innovations-4501048643 | Hawk-Eye Innovations | Treasury & Accounts Receivable | Basingstoke, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-officer-at-megaport-4501056554 | Megaport | Credit Officer | London Area, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
 
 ## Processed

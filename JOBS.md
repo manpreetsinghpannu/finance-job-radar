@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Thu 10 Dec, 22:26** (UK time) · **2122 open roles** at 1277 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Thu 10 Dec, 23:26** (UK time) · **2124 open roles** at 1279 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,19 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Thu 10 Dec, 22:16** · hourly scan · checked 202 boards · **1 new role**
+**Thu 10 Dec, 23:15** · hourly scan · checked 202 boards · **2 new roles**
 
 ### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-10 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-national-unplanned-pregnancy-advisory-service-nupas-4501043153) | National Unplanned Pregnancy Advisory Service | Manchester, England, United Kingdom | ✅ |
+| 2026-12-10 | [Treasury & Accounts Receivable](https://www.linkedin.com/jobs/view/treasury-accounts-receivable-at-hawk-eye-innovations-4501048643) | Hawk-Eye Innovations | Basingstoke, England, United Kingdom | ❔ |
+
+### Credit CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-10 | [Credit Officer](https://www.linkedin.com/jobs/view/credit-officer-at-megaport-4501056554) | Megaport | London Area, United Kingdom | ✅ |
 
 ## Top picks for each CV
 
@@ -27,7 +33,7 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 1. [Financial Analyst II (FP&A & Commercial Finance)](https://www.linkedin.com/jobs/view/financial-analyst-ii-fp-a-commercial-finance-at-zebra-technologies-4495402547) · Zebra Technologies · Bourne End, England, United Kingdom · posted 2026-12-02 · ✅
 2. [Finance Analyst FP&A - Argos](https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400089751) · Sainsbury's · London, London, United Kingdom · posted 2026-12-09 · ✅
 
-**Credit CV** (75 matching)
+**Credit CV** (76 matching)
 
 1. [Wholesale Credit Risk - London - 2027 ReEntry Program](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210811157) · JPMorgan Chase · LONDON, United Kingdom · posted 2026-11-24 · ✅
 2. [Mandarin speaking Credit Analyst (Banking)](https://www.adzuna.co.uk/jobs/land/ad/5995017531) · People First Ltd · Farringdon, Central London · posted 2026-12-08 · ✅
@@ -62,6 +68,23 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Thursday 10 December
+
+<details>
+<summary><b>23:15</b> · hourly scan · <b>2 new</b> → Finance 1 · Credit 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-10 | [Treasury & Accounts Receivable](https://www.linkedin.com/jobs/view/treasury-accounts-receivable-at-hawk-eye-innovations-4501048643) | Hawk-Eye Innovations | Basingstoke, England, United Kingdom | ❔ |
+
+#### Credit CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-10 | [Credit Officer](https://www.linkedin.com/jobs/view/credit-officer-at-megaport-4501056554) | Megaport | London Area, United Kingdom | ✅ |
+
+</details>
 
 <details>
 <summary><b>22:16</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -2353,40 +2376,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-### Thursday 3 December
-
-<details>
-<summary><b>23:14</b> · hourly scan · <b>4 new</b> → Finance 4</summary>
-
-#### Finance (FP&A) CV: 4
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-03 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-west-of-england-mayoral-combined-authority-4498272147) | West of England Mayoral Combined Authority | Bristol, England, United Kingdom | ❔ |
-| 2026-12-03 | [Assistant Finance Business Partner](https://www.linkedin.com/jobs/view/assistant-finance-business-partner-at-west-of-england-mayoral-combined-authority-4498205225) | West of England Mayoral Combined Authority | Bristol, England, United Kingdom | ❔ |
-| 2026-12-03 | [Commercial Management Accountant](https://www.linkedin.com/jobs/view/commercial-management-accountant-at-infinite-talent-4497308321) | Infinite Talent | Birmingham, England, United Kingdom | ❔ |
-| 2026-12-03 | [Commercial Analyst](https://scotjobsnet.co.uk/job/commercial-analyst/) | via ScotJobsNet | Caithness, Scotland | ❔ |
-
-</details>
-
-<details>
-<summary><b>22:29</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-03 | [Assistant Management Accountant](https://www.linkedin.com/jobs/view/assistant-management-accountant-at-frasers-group-4497330677) | Frasers Group | Shirebrook, England, United Kingdom | ✅ |
-
-<sub>2 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1387)](#finance-fpa-cv-1387) · [Credit (200)](#credit-cv-200) · [Equity (63)](#equity-cv-63) · [Investment (185)](#investment-ib--pe-cv-185) · [Consulting (27)](#consulting-cv-27) · [Real Estate (30)](#real-estate-cv-30) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (180)](#other-fits-no-cv-closely-may-still-be-worth-a-look-180)
+Everything matched so far, newest first within each CV: [Finance (1388)](#finance-fpa-cv-1388) · [Credit (201)](#credit-cv-201) · [Equity (63)](#equity-cv-63) · [Investment (185)](#investment-ib--pe-cv-185) · [Consulting (27)](#consulting-cv-27) · [Real Estate (30)](#real-estate-cv-30) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (180)](#other-fits-no-cv-closely-may-still-be-worth-a-look-180)
 
-### Finance (FP&A) CV: 1387
+### Finance (FP&A) CV: 1388
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2434,6 +2428,7 @@ Everything matched so far, newest first within each CV: [Finance (1387)](#financ
 | 2026-12-10 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-kennedy-pearce-consulting-4498754907) | Kennedy Pearce Consulting | Slough, England, United Kingdom | ❔ |
 | 2026-12-10 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-ontic-4500868081) | Ontic | Staverton, England, United Kingdom | ❔ |
 | 2026-12-10 | [Regional Accountant (Americas)](https://www.linkedin.com/jobs/view/regional-accountant-americas-at-aramark-global-energy-4500864076) | Aramark Global Energy | Aberdeen, Scotland, United Kingdom | ❔ |
+| 2026-12-10 | [Treasury & Accounts Receivable](https://www.linkedin.com/jobs/view/treasury-accounts-receivable-at-hawk-eye-innovations-4501048643) | Hawk-Eye Innovations | Basingstoke, England, United Kingdom | ❔ |
 | — | [Group Financial Controller](https://www.reed.co.uk/jobs/group-financial-controller/57675887) | Harper May Ltd | Settlement of Edinburgh, St. Helena, Tristan da Cu | ❔ |
 | 2026-12-09 | [Finance Analyst FP&A - Argos](https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400089751) | Sainsbury's | London, London, United Kingdom | ✅ |
 | 2026-12-09 | [Finance Analyst Cash FP&A - Argos](https://www.linkedin.com/jobs/view/finance-analyst-cash-fp-a-argos-at-sainsbury-s-4499373867) | Sainsbury's | London, England, United Kingdom | ✅ |
@@ -3778,7 +3773,7 @@ Everything matched so far, newest first within each CV: [Finance (1387)](#financ
 | — | [Production Accountant - TV/Film](https://www.reed.co.uk/jobs/production-accountant-tv-film/57658610) | Handle Recruitment | London | ✅ |
 | — | [assistant accountant](https://www.reed.co.uk/jobs/assistant-accountant/57658233) | Page Group | Cambridge, Cambridgeshire | ❔ |
 
-### Credit CV: 200
+### Credit CV: 201
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3787,6 +3782,7 @@ Everything matched so far, newest first within each CV: [Finance (1387)](#financ
 | 2026-12-10 | [Third Party Risk Analyst](https://www.linkedin.com/jobs/view/third-party-risk-analyst-at-tokio-marine-kiln-4491868827) | Tokio Marine Kiln | London Area, United Kingdom | ✅ |
 | 2026-12-10 | [Private Credit Business/Investment Analytics Associate](https://www.linkedin.com/jobs/view/private-credit-business-investment-analytics-associate-at-attribution-search-4500684574) | Attribution Search | London Area, United Kingdom | ❔ |
 | 2026-12-10 | [Credit & Receivables Assistant](https://www.linkedin.com/jobs/view/credit-receivables-assistant-at-dp-world-4500880595) | DP World | Bicester, England, United Kingdom | ❔ |
+| 2026-12-10 | [Credit Officer](https://www.linkedin.com/jobs/view/credit-officer-at-megaport-4501056554) | Megaport | London Area, United Kingdom | ✅ |
 | 2026-12-09 | [Credit Risk Analyst - 12 month FTC](https://www.linkedin.com/jobs/view/credit-risk-analyst-12-month-ftc-at-zenith-vehicles-4500278240) | Zenith Vehicles | Leeds, England, United Kingdom | ❔ |
 | 2026-12-09 | [Investment Analyst, Opportunistic Credit](https://www.linkedin.com/jobs/view/investment-analyst-opportunistic-credit-at-pearse-partners-4499331527) | Pearse Partners | London Area, United Kingdom | ✅ |
 | 2026-12-09 | [Risk Analyst](https://www.linkedin.com/jobs/view/risk-analyst-at-trayport-4497957150) | Trayport | London, England, United Kingdom | ✅ |
@@ -4551,7 +4547,7 @@ Everything matched so far, newest first within each CV: [Finance (1387)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>486 roles taken off the list because the firm closed the posting</summary>
+<summary>480 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -5035,11 +5031,5 @@ Everything matched so far, newest first within each CV: [Finance (1387)](#financ
 | Fri 4 Dec, 00:19 | Trainee Fee Analyst , Investment Operations & Client Data , Wealth Management , Edinburgh | JJ SEARCH LIMITED |
 | Fri 4 Dec, 00:19 | Group Management Accountant | Forge Talent |
 | Fri 4 Dec, 00:16 | EMEIA Credit Analyst | Apple |
-| Thu 3 Dec, 23:22 | Assistant Management Accountant | Service Care Solutions |
-| Thu 3 Dec, 23:19 | Management Accountant | Goodman Masson |
-| Thu 3 Dec, 23:17 | Investment Associate | Finatal |
-| Thu 3 Dec, 23:15 | Management Accountant (4354) | Wade Macdonald |
-| Thu 3 Dec, 22:32 | Economic Research Analyst | MRA Search |
-| Thu 3 Dec, 22:30 | Management Accountant | Pertemps Network Group |
 
 </details>

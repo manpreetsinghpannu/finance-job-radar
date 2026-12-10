@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T22:26:44.259Z",
+ "generated_at": "2026-12-10T23:26:42.029Z",
  "order": [
   "finance",
   "credit",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 75,
+   "matching": 76,
    "picks": [
     {
      "title": "Wholesale Credit Risk - London - 2027 ReEntry Program",
@@ -10856,6 +10856,16 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 17
+  },
+  "https://www.linkedin.com/jobs/view/treasury-accounts-receivable-at-hawk-eye-innovations-4501048643": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/credit-officer-at-megaport-4501056554": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 12
   }
  }
 }

@@ -3932,6 +3932,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Hawk-Eye Innovations": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Hawke Search": {
    "licensed": false,
    "register_name": null,
@@ -5715,6 +5720,11 @@
   "Medpace": {
    "licensed": true,
    "register_name": "Medpace UK Limited",
+   "match": "exact"
+  },
+  "Megaport": {
+   "licensed": true,
+   "register_name": "Megaport (UK) Limited",
    "match": "exact"
   },
   "Mego Employment": {
