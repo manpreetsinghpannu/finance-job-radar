@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T00:27:50.416Z",
+ "generated_at": "2026-12-10T01:28:55.494Z",
  "order": [
   "finance",
   "credit",
@@ -5052,16 +5052,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 6
-  },
-  "https://www.linkedin.com/jobs/view/asset-management-associate-%E2%80%93-private-equity-at-eaton-recruitment-4493424235": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 12
-  },
-  "https://www.linkedin.com/jobs/view/financial-accountant-at-nottinghamshire-police-4494904952": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
   },
   "https://www.linkedin.com/jobs/view/r2r-accountant-at-sse-plc-4494620706": {
    "id": "finance",
@@ -10697,6 +10687,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/global-credit-trainee-at-targetjobs-uk-4499622921": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 19
   }
  }
 }
