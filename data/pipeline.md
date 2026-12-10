@@ -4114,5 +4114,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/fis-quantum-consultant-at-michael-page-4500452894 | Michael Page | FIS Quantum Consultant | Nottingham, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/group-financial-controller/57675887 | Harper May Ltd | Group Financial Controller | Settlement of Edinburgh, St. Helena, Tristan da Cunha | note: via Reed
 - [ ] https://scotjobsnet.co.uk/job/interim-management-accountant/ | via ScotJobsNet | Interim Management Accountant | Lanarkshire, Scotland | posted: 2026-12-10 | note: via ScotJobsNet
+- [ ] https://www.linkedin.com/jobs/view/credit-receivables-assistant-at-dp-world-4500880595 | DP World | Credit & Receivables Assistant | Bicester, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quantitative-strategist-trading-and-client-controls-at-deutsche-bank-4500890152 | Deutsche Bank | Quantitative Strategist, Trading and Client Controls | London, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/ceemea-emerging-markets-investment-banking-associate-at-deutsche-bank-4500894005 | Deutsche Bank | CEEMEA (Emerging Markets) Investment Banking Associate | London, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-international-at-dechra-4498788054 | Dechra | Finance Business Partner - International | Manchester, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
 
 ## Processed
