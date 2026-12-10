@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Thu 10 Dec, 04:24** (UK time) · **2087 open roles** at 1261 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Thu 10 Dec, 06:30** (UK time) · **2089 open roles** at 1261 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,15 +10,20 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Thu 10 Dec, 04:15** · hourly scan · checked 202 boards · **0 new roles**
+**Thu 10 Dec, 06:15** · hourly scan · checked 202 boards · **2 new roles**
 
-Nothing new this time. The last scan that found something was **Thu 10 Dec, 03:16** (1: Finance 1); open it in the scan log below.
+### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-09 | [Junior Project Accountant](https://www.linkedin.com/jobs/view/junior-project-accountant-at-hitachi-rail-4498309412) | Hitachi Rail | London, England, United Kingdom | ✅ |
+| 2026-12-10 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-murphy-4500667011) | Murphy | Hemel Hempstead, England, United Kingdom | ❔ |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days at firms with a sponsor licence, ranked on title fit, junior level, how recent, London and sponsor licence. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (413 matching)
+**Finance (FP&A) CV** (414 matching)
 
 1. [Financial Analyst II (FP&A & Commercial Finance)](https://www.linkedin.com/jobs/view/financial-analyst-ii-fp-a-commercial-finance-at-zebra-technologies-4495402547) · Zebra Technologies · Bourne End, England, United Kingdom · posted 2026-12-02 · ✅
 2. [Finance Analyst FP&A - Argos](https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400089751) · Sainsbury's · London, London, United Kingdom · posted 2026-12-09 · ✅
@@ -58,6 +63,18 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Thursday 10 December
+
+<details>
+<summary><b>06:15</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
+
+#### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-09 | [Junior Project Accountant](https://www.linkedin.com/jobs/view/junior-project-accountant-at-hitachi-rail-4498309412) | Hitachi Rail | London, England, United Kingdom | ✅ |
+| 2026-12-10 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-murphy-4500667011) | Murphy | Hemel Hempstead, England, United Kingdom | ❔ |
+
+</details>
 
 <sub>Nothing new at: 04:15</sub>
 
@@ -2417,17 +2434,16 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 05:14</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1363)](#finance-fpa-cv-1363) · [Credit (199)](#credit-cv-199) · [Equity (63)](#equity-cv-63) · [Investment (180)](#investment-ib--pe-cv-180) · [Consulting (27)](#consulting-cv-27) · [Real Estate (30)](#real-estate-cv-30) · [Fund (51)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-51) · [Other (174)](#other-fits-no-cv-closely-may-still-be-worth-a-look-174)
+Everything matched so far, newest first within each CV: [Finance (1365)](#finance-fpa-cv-1365) · [Credit (199)](#credit-cv-199) · [Equity (63)](#equity-cv-63) · [Investment (180)](#investment-ib--pe-cv-180) · [Consulting (27)](#consulting-cv-27) · [Real Estate (30)](#real-estate-cv-30) · [Fund (51)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-51) · [Other (174)](#other-fits-no-cv-closely-may-still-be-worth-a-look-174)
 
-### Finance (FP&A) CV: 1363
+### Finance (FP&A) CV: 1365
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | — | [Assistant Financial Services Accountant](https://www.s1jobs.com/job/assistant-financial-services-accountant-127866588) | S1Jobs | Scotland | ❔ |
+| 2026-12-10 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-murphy-4500667011) | Murphy | Hemel Hempstead, England, United Kingdom | ❔ |
 | 2026-12-09 | [Finance Analyst FP&A - Argos](https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400089751) | Sainsbury's | London, London, United Kingdom | ✅ |
 | 2026-12-09 | [Finance Analyst FP&A – Argos](https://www.linkedin.com/jobs/view/finance-analyst-fp-a-%E2%80%93-argos-at-sainsbury-s-digital-tech-and-data-4497975972) | Sainsbury's Digital, Tech and Data | London, England, United Kingdom | ❔ |
 | 2026-12-09 | [Commercial Finance Business Partner](https://www.linkedin.com/jobs/view/commercial-finance-business-partner-at-the-works-stores-ltd-4497959578) | The Works Stores Ltd | Coleshill, England, United Kingdom | ✅ |
@@ -2455,6 +2471,7 @@ Everything matched so far, newest first within each CV: [Finance (1363)](#financ
 | 2026-12-09 | [Finance Business Partner - Operations](https://www.linkedin.com/jobs/view/finance-business-partner-operations-at-michael-page-4500465195) | Michael Page | Warrington, England, United Kingdom | ✅ |
 | 2026-12-09 | [Associate – Regulatory Reporting Production Accountant, EMEA](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY/job/84702) | BNY | Manchester, Greater Manchester, United Kingdom | ✅ |
 | 2026-12-09 | [Assistant Financial Accountant - London](https://www.adzuna.co.uk/jobs/land/ad/5995782255) | itsu | London, UK | ✅ |
+| 2026-12-09 | [Junior Project Accountant](https://www.linkedin.com/jobs/view/junior-project-accountant-at-hitachi-rail-4498309412) | Hitachi Rail | London, England, United Kingdom | ✅ |
 | 2026-12-09 | [Treasury Assistant - Global Business Solutions](https://www.linkedin.com/jobs/view/treasury-assistant-global-business-solutions-at-crowe-uk-4498311198) | Crowe UK | Cheltenham, England, United Kingdom | ✅ |
 | — | [Financial Analyst](https://www.reed.co.uk/jobs/financial-analyst/57667959) | Talentedge | Hammersmith, London, London | ❔ |
 | — | [Finance Analyst](https://www.s1jobs.com/job/finance-analyst-127862399) | S1Jobs | Scotland | ❔ |
@@ -4553,7 +4570,7 @@ Everything matched so far, newest first within each CV: [Finance (1363)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>478 roles taken off the list because the firm closed the posting</summary>
+<summary>475 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -5032,8 +5049,5 @@ Everything matched so far, newest first within each CV: [Finance (1363)](#financ
 | Thu 3 Dec, 07:20 | Oracle Treasury Professional | Ventula Consulting |
 | Thu 3 Dec, 07:18 | Graduate Business Finance Advisor | Westminster Commercial Finance |
 | Thu 3 Dec, 07:18 | Graduate Business Finance Advisor | Westminster Commercial Finance |
-| Thu 3 Dec, 05:21 | Management Accountant | The Dune Group |
-| Thu 3 Dec, 05:18 | Investment Analyst/Associate - Real Estate Debt | Belmont Search Ltd |
-| Thu 3 Dec, 05:15 | Investment Professional - Credit Opportunities (London) | Confidential Careers |
 
 </details>
