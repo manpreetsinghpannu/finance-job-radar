@@ -4076,5 +4076,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-distinct-b-corp-4500810288 | Distinct | B Corp | Financial Accountant | North Lincolnshire, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/eic-leeds-valuation-advisory-graduate-programme-at-targetjobs-uk-4499654302 | targetjobs UK | EIC Leeds Valuation & Advisory Graduate Programme | Leeds, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-banking-emea-strategic-investors-group-sig-associate-family-investment-firms-coverage-london-at-jpmorganchase-4467432684 | JPMorganChase | Investment Banking - EMEA Strategic Investors Group (SIG) - Associate - Family Investment Firms Coverage - London | Greater London, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-rms-at-senceive-4492048163 | Senceive | Finance Business Partner - RMS | Milton Keynes, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/junior-portfolio-analyst-hedge-fund-at-ocr-alpha-4500818649 | OCR Alpha | Junior Portfolio Analyst - Hedge Fund | London Area, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
 
 ## Processed
