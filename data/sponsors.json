@@ -6092,6 +6092,11 @@
    "register_name": "National Grid plc",
    "match": "exact"
   },
+  "National Unplanned Pregnancy Advisory Service": {
+   "licensed": true,
+   "register_name": "National Unplanned Pregnancy Advisory Service Limited",
+   "match": "exact"
+  },
   "Natixis Corporate & Investment Banking": {
    "licensed": false,
    "register_name": null,
