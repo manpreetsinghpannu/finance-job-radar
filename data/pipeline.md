@@ -4069,5 +4069,12 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/interim-management-accountant/57670077 | Three Bridges Recruitment LTD | Interim Management Accountant | Glasgow, Lanarkshire | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/junior-fp-a-analyst/57669911 | Fin Search Ltd | Junior FP&A Analyst | Bradford, West Yorkshire | note: via Reed
 - [ ] https://scotjobsnet.co.uk/job/financial-analyst-glasgow/ | via ScotJobsNet | Financial Analyst – Glasgow | Glasgow, Scotland | posted: 2026-12-10 | note: via ScotJobsNet
+- [ ] https://www.linkedin.com/jobs/view/fp-a-business-partner-at-idx%E2%84%A2-4499665302 | IDX™ | FP&A Business Partner | London Area, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-schneider-electric-4500689626 | Schneider Electric | Management Accountant | Plymouth, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/structurer-capital-markets-at-waterhouse-kern-associates-4500828057 | Waterhouse-Kern Associates | Structurer - Capital Markets | London Area, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/practice-accountant-at-fin-search-4498706311 | Fin Search | Practice Accountant | Leeds, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-distinct-b-corp-4500810288 | Distinct | B Corp | Financial Accountant | North Lincolnshire, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/eic-leeds-valuation-advisory-graduate-programme-at-targetjobs-uk-4499654302 | targetjobs UK | EIC Leeds Valuation & Advisory Graduate Programme | Leeds, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-emea-strategic-investors-group-sig-associate-family-investment-firms-coverage-london-at-jpmorganchase-4467432684 | JPMorganChase | Investment Banking - EMEA Strategic Investors Group (SIG) - Associate - Family Investment Firms Coverage - London | Greater London, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
 
 ## Processed

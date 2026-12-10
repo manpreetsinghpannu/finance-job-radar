@@ -4207,6 +4207,11 @@
    "register_name": null,
    "match": "none"
   },
+  "IDX™": {
+   "licensed": true,
+   "register_name": "IDX Technology Europe Ltd",
+   "match": "prefix"
+  },
   "IFS": {
    "licensed": false,
    "register_name": null,
@@ -7807,6 +7812,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Schneider Electric": {
+   "licensed": true,
+   "register_name": "Schneider Electric UK Ltd",
+   "match": "exact"
+  },
   "Schroders": {
    "licensed": true,
    "register_name": "Schroder Investment Management Limited",
@@ -9691,6 +9701,11 @@
    "licensed": true,
    "register_name": "WaterAid",
    "match": "exact"
+  },
+  "Waterhouse-Kern Associates": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Waters Corporation": {
    "licensed": true,
