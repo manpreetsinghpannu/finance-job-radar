@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Thu 10 Dec, 03:30** (UK time) · **2087 open roles** at 1261 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Thu 10 Dec, 04:24** (UK time) · **2087 open roles** at 1261 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Thu 10 Dec, 03:16** · hourly scan · checked 202 boards · **1 new role**
+**Thu 10 Dec, 04:15** · hourly scan · checked 202 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| — | [Assistant Financial Services Accountant](https://www.s1jobs.com/job/assistant-financial-services-accountant-127866588) | S1Jobs | Scotland | ❔ |
+Nothing new this time. The last scan that found something was **Thu 10 Dec, 03:16** (1: Finance 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Thursday 10 December
+
+<sub>Nothing new at: 04:15</sub>
 
 <details>
 <summary><b>03:16</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -2419,7 +2417,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 05:14, 04:16</sub>
+<sub>Nothing new at: 05:14</sub>
 
 ## All open roles by CV
 
