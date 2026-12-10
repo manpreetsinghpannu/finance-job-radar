@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T23:16:06.088Z",
+ "generated_at": "2026-12-10T00:27:50.416Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 425,
+   "matching": 415,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 79,
+   "matching": 73,
    "picks": [
     {
      "title": "Wholesale Credit Risk - London - 2027 ReEntry Program",
@@ -90,7 +90,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 26,
+   "matching": 22,
    "picks": [
     {
      "title": "Graduate Equity Research Analyst - 6-Month Programme",
@@ -106,15 +106,14 @@
      "sponsor": true
     },
     {
-     "title": "Equity Research Analyst (Graduate or 1 years' experience buy/sell side)",
-     "company": "Rothschild & Co",
-     "location": "London",
-     "posted": "2026-11-18",
-     "url": "https://rothschildandco.wd3.myworkdayjobs.com/rothschildandco_lateral/job/London/Equity-Research-Analyst--1-years--experience-buy-or-sell-side-_JR016544",
-     "score": 28,
+     "title": "Analyst, Utilities and Renewbles - Equity Research",
+     "company": "Archer",
+     "location": "London, England, United Kingdom",
+     "posted": "2026-12-05",
+     "url": "https://www.linkedin.com/jobs/view/analyst-utilities-and-renewbles-equity-research-at-archer-4498892089",
+     "score": 20,
      "why": [
-      "Equity Research",
-      "Research Analyst"
+      "Equity Research"
      ],
      "sponsor": true
     }
@@ -123,7 +122,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 75,
+   "matching": 71,
    "picks": [
     {
      "title": "2027 Black Heritage M&A Insight Day",
@@ -155,7 +154,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 27,
+   "matching": 26,
    "picks": [
     {
      "title": "Graduate Credit & Strategy Analyst",
@@ -186,7 +185,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 33,
+   "matching": 31,
    "picks": [
     {
      "title": "Investment Analyst - Social Impact - Real Estate",
@@ -219,7 +218,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 16,
+   "matching": 15,
    "picks": [
     {
      "title": "Associate, Fund Accountant",
@@ -1124,11 +1123,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 10
   },
-  "https://www.linkedin.com/jobs/view/assistant-management-accountant-at-accountable-recruitment-limited-4488871991": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
   "https://www.linkedin.com/jobs/view/management-accountant-at-thrive-childcare-and-education-4487168867": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -1718,11 +1712,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 24
-  },
-  "https://www.linkedin.com/jobs/view/allianz-finance-graduate-scheme-2027-at-targetjobs-uk-4489524353": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
   },
   "https://www.linkedin.com/jobs/view/payments-risk-analyst-at-lightspeed-commerce-4480043713": {
    "id": "credit",
@@ -3169,11 +3158,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 13
   },
-  "https://www.linkedin.com/jobs/view/credit-analyst-at-barbara-houghton-associates-limited-4492903269": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 15
-  },
   "https://www.linkedin.com/jobs/view/fund-accountant-at-gen-ii-fund-services-4418775609": {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
@@ -4533,11 +4517,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 12
-  },
-  "https://www.linkedin.com/jobs/view/corporate-finance-energy-renewables-advisory-at-walker-hamill-4482529321": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/assistant-fund-accountant-at-langham-hall-4493007443": {
    "id": "fund",
@@ -7339,11 +7318,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 8
   },
-  "https://www.linkedin.com/jobs/view/investment-banking-analyst-fig-at-liberty-bridge-partners-4497028999": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 15
-  },
   "https://scotjobsnet.co.uk/job/snr-finance-analyst-2/": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -7788,11 +7762,6 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 17
-  },
-  "https://www.linkedin.com/jobs/view/fund-admin-client-services-assistant-investment-management-23013-at-aldrich-co-4497632955": {
-   "id": "fund",
-   "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 11
   },
   "https://www.linkedin.com/jobs/view/finance-analyst-12-month-fixed-term-contract-at-screwfix-4496954110": {
    "id": "finance",
@@ -8809,11 +8778,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 12
   },
-  "https://www.linkedin.com/jobs/view/treasury-operations-analyst-emea-at-dlocal-4498884257": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
-  },
   "https://www.linkedin.com/jobs/view/financial-analyst-at-hult-international-business-school-4481660523": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -8989,31 +8953,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 10
   },
-  "https://www.adzuna.co.uk/jobs/details/5991924364": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 14
-  },
-  "https://www.adzuna.co.uk/jobs/details/5991922577": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 11
-  },
-  "https://www.adzuna.co.uk/jobs/details/5991922584": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 7
-  },
-  "https://www.adzuna.co.uk/jobs/details/5991920628": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 12
-  },
-  "https://www.adzuna.co.uk/jobs/land/ad/5991801514": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 19
-  },
   "https://www.s1jobs.com/job/systems-accountant-127857745": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -9168,61 +9107,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
-  },
-  "https://www.adzuna.co.uk/jobs/details/5992661618": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 12
-  },
-  "https://www.adzuna.co.uk/jobs/details/5992581466": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 15
-  },
-  "https://www.adzuna.co.uk/jobs/details/5992580051": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 6
-  },
-  "https://www.adzuna.co.uk/jobs/details/5992579963": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 12
-  },
-  "https://www.adzuna.co.uk/jobs/details/5992546112": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 15
-  },
-  "https://www.adzuna.co.uk/jobs/details/5992241160": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
-  "https://www.adzuna.co.uk/jobs/details/5992239819": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 6
-  },
-  "https://www.adzuna.co.uk/jobs/details/5992225384": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 10
-  },
-  "https://www.adzuna.co.uk/jobs/details/5992210923": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
-  "https://www.adzuna.co.uk/jobs/details/5992210848": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
-  "https://www.adzuna.co.uk/jobs/details/5992198932": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
   },
   "https://www.linkedin.com/jobs/view/financial-accountant-uk-eu-at-kayali-4499233271": {
    "id": "finance",
@@ -10803,6 +10687,16 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/management-accountant-at-pink-moon-events-4500235946": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.reed.co.uk/jobs/interim-management-accountant-treasury/57660288": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
   }
  }
 }

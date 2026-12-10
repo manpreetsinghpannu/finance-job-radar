@@ -4034,5 +4034,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://scotjobsnet.co.uk/job/investment-operations-analyst/ | via ScotJobsNet | Investment Operations Analyst | Midlothian, Scotland | posted: 2026-12-09 | note: via ScotJobsNet
 - [ ] https://scotjobsnet.co.uk/job/accountant-uk-fuels/ | via ScotJobsNet | Accountant – UK Fuels | Aberdeenshire, Scotland | posted: 2026-12-09 | note: via ScotJobsNet
 - [ ] https://scotjobsnet.co.uk/job/associate-accountant-healthcare-edinburgh-uk-edinburgh-scotland/ | via ScotJobsNet | Associate Accountant – Healthcare – Edinburgh, UK Edinburgh, Scotland | Midlothian, Scotland | posted: 2026-12-09 | note: via ScotJobsNet
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-pink-moon-events-4500235946 | Pink Moon Events | Management Accountant | Tockwith, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/interim-management-accountant-treasury/57660288 | Headstar | Interim Management Accountant- Treasury | Hull, North Humberside | posted: 2026-12-09 | note: via Reed
 
 ## Processed
