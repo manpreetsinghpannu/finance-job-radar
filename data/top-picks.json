@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T02:29:49.787Z",
+ "generated_at": "2026-12-10T03:30:15.051Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 414,
+   "matching": 413,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -4048,11 +4048,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 11
   },
-  "https://www.linkedin.com/jobs/view/analyst-treasury-operations-at-vanquis-4493636317": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
-  },
   "https://www.linkedin.com/jobs/view/distressed-credit-investment-associate-at-metis-search-4492602337": {
    "id": "credit",
    "cv": "Credit CV",
@@ -5207,11 +5202,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
-  },
-  "https://www.linkedin.com/jobs/view/commercial-analyst-at-rise-resourcing-4494651538": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
   },
   "https://www.reed.co.uk/jobs/management-accountant/57612569": {
    "id": "finance",
@@ -10687,6 +10677,11 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 19
+  },
+  "https://www.s1jobs.com/job/assistant-financial-services-accountant-127866588": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   }
  }
 }

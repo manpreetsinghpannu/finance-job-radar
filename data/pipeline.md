@@ -4037,5 +4037,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/management-accountant-at-pink-moon-events-4500235946 | Pink Moon Events | Management Accountant | Tockwith, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/interim-management-accountant-treasury/57660288 | Headstar | Interim Management Accountant- Treasury | Hull, North Humberside | posted: 2026-12-09 | note: via Reed
 - [ ] https://www.linkedin.com/jobs/view/global-credit-trainee-at-targetjobs-uk-4499622921 | targetjobs UK | Global Credit Trainee | London Area, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.s1jobs.com/job/assistant-financial-services-accountant-127866588 | S1Jobs | Assistant Financial Services Accountant | Scotland | note: via S1Jobs
 
 ## Processed
