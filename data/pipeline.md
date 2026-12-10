@@ -4049,4 +4049,25 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-127870642 | PFC Careers Limited | Quantity Surveyor | Falkirk, Scotland | posted: 2026-12-10 | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/assistant-quantity-surveyor-127870641 | S1Jobs | Assistant Quantity Surveyor | Scotland | note: via S1Jobs
 
+- [ ] https://rothschildandco.wd3.myworkdayjobs.com/rothschildandco_lateral/job/London/Denmark-Investment-Banking--Analyst--LDN--Global-Advisory_JR016722 | Rothschild & Co | Denmark Investment Banking, Analyst, LDN, Global Advisory | London | posted: 2026-12-10
+- [ ] https://www.linkedin.com/jobs/view/private-credit-business-investment-analytics-associate-at-attribution-search-4500684574 | Attribution Search | Private Credit Business/Investment Analytics Associate | London Area, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/bloomberg-intelligence-european-autos-research-analyst-at-bloomberg-4498741245 | Bloomberg | Bloomberg Intelligence European Autos Research Analyst | London, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/corporate-finance-exec-m-a-at-austin-rose-associates-4498718281 | Austin Rose Associates | Corporate Finance Exec M&A | London Area, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/junior-fp-a-analyst-at-fin-search-4497986731 | Fin Search | Junior FP&A Analyst | Bradford, England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-sanctuary-4500811161 | Sanctuary | Finance Analyst | Worcester, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-vickerstock-4498727049 | Vickerstock | Management Accountant | Dungannon, Northern Ireland, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/business-unit-management-accountant-peterborough-uk-at-hwm-global-4492054656 | HWM Global | Business Unit Management Accountant - Peterborough, UK | Pitsford, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-graduate-at-harrods-4500672444 | Harrods | Finance Graduate | Hammersmith, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-empower-family-group-4498710642 | Empower Family Group | Assistant Management Accountant | Taunton, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-accountant-at-creative-artists-agency-4458217916 | Creative Artists Agency | Assistant Accountant | London, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/dealership-accountant-at-stellantis-you-uk-4498392876 | Stellantis &You UK | Dealership Accountant | Manchester, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-vanilla-recruitment-4498706722 | Vanilla Recruitment | Financial Analyst | Oakham, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-operations-at-acca-careers-4500801643 | ACCA Careers | Finance Business Partner - Operations | England, United Kingdom | posted: 2026-12-09 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-12-month-fixed-term-contract-at-women-in-data%C2%AE-4498398633 | Women in Data® | Finance Analyst (12 Month Fixed Term Contract) | Yeovil, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-12-month-ftc-telford-at-kraft-heinz-4491857751 | Kraft Heinz | Finance Analyst (12-Month FTC) - Telford | Telford, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/asset-valuation-analyst-at-bnp-paribas-4498720104 | BNP Paribas | Asset Valuation Analyst | Swindon, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/interim-management-accountant/57670077 | Three Bridges Recruitment LTD | Interim Management Accountant | Glasgow, Lanarkshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/junior-fp-a-analyst/57669911 | Fin Search Ltd | Junior FP&A Analyst | Bradford, West Yorkshire | note: via Reed
+- [ ] https://scotjobsnet.co.uk/job/financial-analyst-glasgow/ | via ScotJobsNet | Financial Analyst – Glasgow | Glasgow, Scotland | posted: 2026-12-10 | note: via ScotJobsNet
+
 ## Processed

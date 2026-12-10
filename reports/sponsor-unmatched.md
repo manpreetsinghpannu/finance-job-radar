@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 2018 firms checked, 881 matched, 1137 not found.
+Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 2024 firms checked, 882 matched, 1142 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1137)
+## Not found (1142)
 
 - &Dine
 - 01Health
@@ -346,6 +346,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Elevation Recruitment Group
 - Embat
 - Empirical Search
+- Empower Family Group
 - Entain
 - Equals One
 - Equans
@@ -447,6 +448,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - HOPWOOD HALL COLLEGE
 - HSBC Innovation Banking
 - HW Finance
+- HWM Global
 - Haas F1 Team
 - Hain Daniels
 - Halecroft Recruitment
@@ -1015,6 +1017,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - TheyDo - Journey Management
 - Think Accountancy and Finance
 - ThinkMarkets
+- Three Bridges Recruitment LTD
 - Thrive Childcare and Education
 - Thunes
 - TikTok
@@ -1056,6 +1059,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - VWA Ltd
 - Valeo Foods UK
 - Valuations
+- Vanilla Recruitment
 - Vecta
 - Ventula Consulting
 - Venture Recruitment Partners
@@ -1071,6 +1075,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Vertex Associates - Accountancy and Finance Recruitment
 - VervLife
 - Viatris
+- Vickerstock
 - VisionFR Limited
 - VisionFR Ltd
 - Vistry Group

@@ -2867,6 +2867,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Empower Family Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Eni": {
    "licensed": true,
    "register_name": "ENI UK Limited",
@@ -3732,6 +3737,11 @@
    "register_name": null,
    "match": "none"
   },
+  "HWM Global": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Haas F1 Team": {
    "licensed": false,
    "register_name": null,
@@ -3841,6 +3851,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Harrods": {
+   "licensed": true,
+   "register_name": "Harrods Ltd",
+   "match": "exact"
   },
   "Harrogate and District NHS Foundation Trust": {
    "licensed": true,
@@ -8957,6 +8972,11 @@
    "register_name": "Thought Machine Group Limited",
    "match": "alias"
   },
+  "Three Bridges Recruitment LTD": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Thrive Childcare and Education": {
    "licensed": false,
    "register_name": null,
@@ -9377,6 +9397,11 @@
    "register_name": "VANGUARD BUILDING COMPLIANCE LIMITED",
    "match": "alias"
   },
+  "Vanilla Recruitment": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Vanquis": {
    "licensed": true,
    "register_name": "Vanquis Bank Limited",
@@ -9473,6 +9498,11 @@
    "match": "none"
   },
   "Viatris": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Vickerstock": {
    "licensed": false,
    "register_name": null,
    "match": "none"
