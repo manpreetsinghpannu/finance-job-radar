@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T22:18:11.096Z",
+ "generated_at": "2026-12-11T22:43:37.669Z",
  "order": [
   "finance",
   "credit",
@@ -3469,11 +3469,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 17
   },
-  "https://scotjobsnet.co.uk/job/project-accountant/": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
-  },
   "https://www.linkedin.com/jobs/view/commercial-analyst-at-cazoo-4491955084": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -3993,11 +3988,6 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 12
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-integra-talent-group-4492628115": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
   },
   "https://www.linkedin.com/jobs/view/financial-planning-analyst-at-medlock-partners-4493660229": {
    "id": "finance",
@@ -5938,11 +5928,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 7
-  },
-  "https://scotjobsnet.co.uk/job/financial-analyst-inpost-uk-offices-finance-edinburgh-office/": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
   },
   "https://scotjobsnet.co.uk/job/interim-accountant/": {
    "id": "finance",
@@ -10913,21 +10898,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 13
-  },
-  "https://www.linkedin.com/jobs/view/opportunistic-credit-investment-professional-london-at-confidential-global-4501392019": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 9
-  },
-  "https://www.linkedin.com/jobs/view/client-accountant-leeds-at-knight-frank-4501351321": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
-  },
-  "https://www.linkedin.com/jobs/view/cash-and-reporting-accountant-at-broster-buchanan-4501381072": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 12
   },
   "https://www.linkedin.com/jobs/view/investor-relations-analyst-real-assets-private-equity-at-belmont-search-ltd-4500500463": {
    "id": "investment",
