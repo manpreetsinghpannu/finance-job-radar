@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 2089 firms checked, 903 matched, 1186 not found.
+Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 2092 firms checked, 904 matched, 1188 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1186)
+## Not found (1188)
 
 - &Dine
 - 01Health
@@ -318,6 +318,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Dana Incorporated
 - Data Careers
 - Datalink Recruitment
+- Davies North America
 - Day Lewis Pharmacy
 - Debenhams Group
 - Destination Sport
@@ -727,6 +728,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - NCR Atleos
 - NEXT Wholly Owned Brands
 - NFU
+- NHS Scotland
 - Natixis Corporate & Investment Banking
 - Neal's Yard Remedies
 - Neuberger

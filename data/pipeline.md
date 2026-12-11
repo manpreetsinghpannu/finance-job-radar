@@ -4217,5 +4217,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/treasury-consultant-68de4fb-at-referment-4501350787 | Referment | Treasury Consultant (68DE4FB) | London, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/settlements-treasury-officer-cer-financial/57679322 | eFinancialCareers | Settlements Treasury Officer - CER Financial | London | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/investment-associate-private-equity-secondaries-carnegie-consulting/57679330 | eFinancialCareers | Investment Associate - Private Equity Secondaries - Carnegie Consulting | London | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-specialist-at-nhs-scotland-4500509270 | NHS Scotland | Finance Analyst / Specialist | Edinburgh, Scotland, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quantitative-risk-analyst-12-month-ftc-at-davies-north-america-4501521547 | Davies North America | Quantitative Risk Analyst (12 month FTC) | London, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/opportunistic-credit-investment-professional-london-at-confidential-global-4501392019 | Confidential Global | Opportunistic Credit, Investment Professional - London | London Area, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/client-accountant-leeds-at-knight-frank-4501351321 | Knight Frank | Client Accountant | Leeds | Greater Leeds Area | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/cash-and-reporting-accountant-at-broster-buchanan-4501381072 | Broster Buchanan | Cash and reporting Accountant | Suffolk, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investor-relations-analyst-real-assets-private-equity-at-belmont-search-ltd-4500500463 | Belmont Search Ltd | Investor Relations Analyst - Real Assets Private Equity | London Area, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
 
 ## Processed
