@@ -6392,6 +6392,11 @@
    "register_name": null,
    "match": "none"
   },
+  "OPEN Health": {
+   "licensed": true,
+   "register_name": "Open Health Communications LLP",
+   "match": "prefix"
+  },
   "OSB Group": {
    "licensed": true,
    "register_name": "OneSavings Bank plc",

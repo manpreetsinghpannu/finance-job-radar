@@ -4130,5 +4130,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/business-rates-debt-management-officer-eal13328-127871105 | S1Jobs | Business Rates Debt Management Officer Eal13328 | Scotland | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/canvasser-ayrshire-valuation-joint-board-9-wellington-127871045 | S1Jobs | Canvasser Ayrshire Valuation Joint Board 9 Wellington | Scotland | note: via S1Jobs
 - [ ] https://www.linkedin.com/jobs/view/assistant-financial-accountant-at-bayman-atkinson-smythe-4499796575 | Bayman Atkinson Smythe | Assistant Financial Accountant | St Helens, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-finance-business-partner-at-ipsum-4499105909 | Ipsum | Assistant Finance Business Partner | Stoke-On-Trent, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/research-analyst-at-open-health-4499747960 | OPEN Health | Research Analyst | United Kingdom | posted: 2026-12-10 | note: via LinkedIn
 
 ## Processed

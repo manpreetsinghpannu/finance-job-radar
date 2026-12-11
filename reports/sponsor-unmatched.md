@@ -1,6 +1,6 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 2050 firms checked, 890 matched, 1160 not found.
+Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 2051 firms checked, 891 matched, 1160 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
@@ -1167,7 +1167,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - via ScotJobsNet
 - Şişecam
 
-## Matched automatically by close name; worth a glance (124)
+## Matched automatically by close name; worth a glance (125)
 
 - 3S Money → 3S Money Club Limited (prefix)
 - AVEVA → AVEVA Solutions Ltd (prefix)
@@ -1248,6 +1248,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Nuffield Health → Nuffield Health - Hospitals Division (prefix)
 - OCS → OCS Consulting plc (prefix)
 - OCS Group → OCS Consulting plc (prefix)
+- OPEN Health → Open Health Communications LLP (prefix)
 - Ocado Group → Ocado Retail Limited (prefix)
 - Octopus → Octopus Energy Limited (prefix)
 - Octopus Group → Octopus Energy Limited (prefix)

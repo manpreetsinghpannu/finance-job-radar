@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T06:25:32.105Z",
+ "generated_at": "2026-12-11T07:29:12.214Z",
  "order": [
   "finance",
   "credit",
@@ -90,7 +90,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 21,
+   "matching": 22,
    "picks": [
     {
      "title": "Graduate Equity Research Analyst - 6-Month Programme",
@@ -1162,11 +1162,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 14
   },
-  "https://www.linkedin.com/jobs/view/market-risk-analyst-analytics-at-richard-james-recruitment-specialists-ltd-4489449041": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 13
-  },
   "https://www.reed.co.uk/jobs/associate-credit-risk-consultant/57551993": {
    "id": "credit",
    "cv": "Credit CV",
@@ -2077,11 +2072,6 @@
    "cv": "Equity CV",
    "score": 25
   },
-  "https://www.linkedin.com/jobs/view/management-accountant-gfp-at-frontier-agriculture-4490673365": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
   "https://www.linkedin.com/jobs/view/management-accountant-at-frontier-agriculture-4490670888": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -2581,11 +2571,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 11
-  },
-  "https://www.reed.co.uk/jobs/commercial-finance-analyst/57591276": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 28
   },
   "https://lloyds.wd3.myworkdayjobs.com/lloyds-of-london/job/Lloyds-UK-London/Solvency-Reporting-Accountant_R5345": {
    "id": "finance",
@@ -4213,11 +4198,6 @@
    "score": 15
   },
   "https://www.linkedin.com/jobs/view/assistant-accountant-at-leicestershire-county-council-4492636370": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-private-markets-advisory-at-venture-search-4492646260": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 11
@@ -6537,11 +6517,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 15
   },
-  "https://www.linkedin.com/jobs/view/quantitative-analyst-at-spectrum-it-recruitment-4495933705": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
   "https://www.reed.co.uk/jobs/management-accountant/57625113": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -6571,11 +6546,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
-  },
-  "https://www.s1jobs.com/job/alternatives-fund-accounting-associate-127779423": {
-   "id": "fund",
-   "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 11
   },
   "https://www.s1jobs.com/job/accountant-xero-127819426": {
    "id": "finance",
@@ -6651,11 +6621,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 18
-  },
-  "https://www.linkedin.com/jobs/view/corporate-finance-specialist-at-abacus-careers-4496368170": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 4
   },
   "https://www.linkedin.com/jobs/view/fund-accountant-macro-hedge-fund-at-ocr-alpha-4496381646": {
    "id": "fund",
@@ -8213,11 +8178,6 @@
    "score": 17
   },
   "https://www.linkedin.com/jobs/view/assistant-accountant-at-askrose-ltd-4498547397": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
-  "https://www.linkedin.com/jobs/view/assistant-financial-services-accountant-at-scotrail-4497532302": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10
@@ -10746,6 +10706,16 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/assistant-finance-business-partner-at-ipsum-4499105909": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/research-analyst-at-open-health-4499747960": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 21
   }
  }
 }
