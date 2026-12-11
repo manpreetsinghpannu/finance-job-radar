@@ -4123,4 +4123,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/credit-officer-at-megaport-4501056554 | Megaport | Credit Officer | London Area, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/fp-amp-a-analyst-at-william-grant-sons-4499712762 | William Grant & Sons | FP&amp;A Analyst | Richmond Upon Thames, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
 
+- [ ] https://careers.moodys.com/en/job/london/ratings-associate-structured-finance-group/49841/104452649952 | Moody's | Ratings Associate Structured Finance Group | London, England
+- [ ] https://www.linkedin.com/jobs/view/corporate-financial-analyst-at-the-global-institute-for-health-and-human-rights-4501097079 | The Global Institute for Health and Human Rights | Corporate Financial Analyst | Luton, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/portfolio-management-analyst-graduate-at-swiss-re-4499768622 | Swiss Re | Portfolio Management Analyst - Graduate | London, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-at-cycle-pharmaceuticals-4484665412 | Cycle Pharmaceuticals | Accountant | Cambridge, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+
 ## Processed

@@ -2492,6 +2492,11 @@
    "register_name": "Cushman & Wakefield Debenham Tie Leung Limited",
    "match": "prefix"
   },
+  "Cycle Pharmaceuticals": {
+   "licensed": true,
+   "register_name": "Cycle Pharmaceuticals Limited",
+   "match": "exact"
+  },
   "DCA Design International": {
    "licensed": true,
    "register_name": "DCA Design International",
