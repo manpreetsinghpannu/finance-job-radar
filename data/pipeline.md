@@ -4132,5 +4132,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/assistant-financial-accountant-at-bayman-atkinson-smythe-4499796575 | Bayman Atkinson Smythe | Assistant Financial Accountant | St Helens, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/assistant-finance-business-partner-at-ipsum-4499105909 | Ipsum | Assistant Finance Business Partner | Stoke-On-Trent, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/research-analyst-at-open-health-4499747960 | OPEN Health | Research Analyst | United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-assistant-at-brewdog-4500132104 | BrewDog | Treasury Assistant | Aberdeenshire, Scotland, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/stock-accountant/57676829 | Butler Rose | Stock Accountant | Plymouth, Devon | note: via Reed
 
 ## Processed
