@@ -3047,6 +3047,11 @@
    "register_name": "Essex County Council",
    "match": "exact"
   },
+  "Ethos": {
+   "licensed": true,
+   "register_name": "Ethos-tech ltd",
+   "match": "prefix"
+  },
   "Ethos Talent": {
    "licensed": false,
    "register_name": null,
@@ -4532,6 +4537,11 @@
    "register_name": "Inspiring Vet Care Ltd",
    "match": "exact"
   },
+  "Instant Impact": {
+   "licensed": true,
+   "register_name": "Instant Impact Ltd",
+   "match": "exact"
+  },
   "Integra Talent Group": {
    "licensed": false,
    "register_name": null,
@@ -4921,6 +4931,11 @@
    "licensed": true,
    "register_name": "Kroo Bank Ltd",
    "match": "prefix"
+  },
+  "Kuehne+Nagel": {
+   "licensed": true,
+   "register_name": "Kuehne + Nagel Ltd",
+   "match": "exact"
   },
   "L&Q": {
    "licensed": false,
@@ -6878,6 +6893,11 @@
    "match": "none"
   },
   "Pavilion Recruitment Solutions": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Pavion": {
    "licensed": false,
    "register_name": null,
    "match": "none"

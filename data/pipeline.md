@@ -4200,5 +4200,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/treasury-analyst-at-corient-4499182422 | Corient | Treasury Analyst | London Area, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/assistant-management-accountant/57678943 | Astute Recruitment Ltd | Assistant Management Accountant | Leicester, Leicestershire | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/assistant-accountant-windsor/57679127 | RD Financial Recruitment | Assistant Accountant - Windsor | Windsor, Berkshire | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-pavion-4501375941 | Pavion | Finance Analyst | Hemel Hempstead, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-kuehne%2Bnagel-4501383949 | Kuehne+Nagel | Management Accountant | Bicester, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-ethos-4499180533 | Ethos | Management Accountant | Corby, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-qs-recruitment-4501388850 | QS Recruitment | Management Accountant | Burton Upon Trent, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-executive-at-instant-impact-4499180423 | Instant Impact | Treasury Executive | London Area, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
 
 ## Processed

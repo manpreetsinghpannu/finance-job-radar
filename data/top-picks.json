@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T17:26:50.251Z",
+ "generated_at": "2026-12-11T18:30:08.313Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 406,
+   "matching": 409,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -690,11 +690,6 @@
    "score": 6
   },
   "https://www.reed.co.uk/jobs/management-accountant/57532879": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 7
-  },
-  "https://www.reed.co.uk/jobs/group-management-accountant/57540501": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 7
@@ -5549,11 +5544,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 10
   },
-  "https://www.linkedin.com/jobs/view/credit-associate-leading-global-investment-platform-london-uk-at-per-4486759775": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 6
-  },
   "https://www.linkedin.com/jobs/view/commercial-analyst-profit-protection-18-month-contract-with-possibility-of-extension-at-super-retail-group-4495064771": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5778,11 +5768,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 15
-  },
-  "https://www.reed.co.uk/jobs/interim-finance-business-partner-fp-a-analyst/57621035": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 24
   },
   "https://www.linkedin.com/jobs/view/finance-analyst-at-de-beers-group-4495849162": {
    "id": "finance",
@@ -9449,11 +9434,6 @@
    "cv": "Credit CV",
    "score": 6
   },
-  "https://www.linkedin.com/jobs/view/portfolio-analyst-portfolio-implementation-trade-execution-iad-wealth-management-at-jj-search-limited-4498676893": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 11
-  },
   "https://www.linkedin.com/jobs/view/quant-researcher-multi-strat-at-man-group-4483540151": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -10883,6 +10863,31 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/finance-analyst-at-pavion-4501375941": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/management-accountant-at-kuehne%2Bnagel-4501383949": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 17
+  },
+  "https://www.linkedin.com/jobs/view/management-accountant-at-ethos-4499180533": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 17
+  },
+  "https://www.linkedin.com/jobs/view/management-accountant-at-qs-recruitment-4501388850": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/treasury-executive-at-instant-impact-4499180423": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 16
   }
  }
 }
