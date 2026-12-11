@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Fri 11 Dec, 04:26** (UK time) · **2103 open roles** at 1264 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Fri 11 Dec, 04:50** (UK time) · **2106 open roles** at 1265 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,9 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Fri 11 Dec, 04:14** · hourly scan · checked 202 boards · **0 new roles**
+**Fri 11 Dec, 04:40** · hourly scan · checked 202 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Fri 11 Dec, 03:18** (4: Finance 2 · Credit 1 · Other 1); open it in the scan log below.
+### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-11 | [Portfolio Management Analyst - Graduate](https://www.linkedin.com/jobs/view/portfolio-management-analyst-graduate-at-swiss-re-4499768622) | Swiss Re | London, England, United Kingdom | ✅ |
 
 ## Top picks for each CV
 
@@ -60,6 +64,17 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Friday 11 December
 
 <sub>Nothing new at: 04:14</sub>
+
+<details>
+<summary><b>04:40</b> · hourly scan · <b>1 new</b> → Other 1</summary>
+
+#### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-11 | [Portfolio Management Analyst - Graduate](https://www.linkedin.com/jobs/view/portfolio-management-analyst-graduate-at-swiss-re-4499768622) | Swiss Re | London, England, United Kingdom | ✅ |
+
+</details>
 
 <details>
 <summary><b>03:45</b> · hourly scan · <b>3 new</b> → Finance 2 · Credit 1</summary>
@@ -2332,9 +2347,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1370)](#finance-fpa-cv-1370) · [Credit (200)](#credit-cv-200) · [Equity (62)](#equity-cv-62) · [Investment (183)](#investment-ib--pe-cv-183) · [Consulting (27)](#consulting-cv-27) · [Real Estate (30)](#real-estate-cv-30) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (181)](#other-fits-no-cv-closely-may-still-be-worth-a-look-181)
+Everything matched so far, newest first within each CV: [Finance (1372)](#finance-fpa-cv-1372) · [Credit (200)](#credit-cv-200) · [Equity (62)](#equity-cv-62) · [Investment (184)](#investment-ib--pe-cv-184) · [Consulting (27)](#consulting-cv-27) · [Real Estate (30)](#real-estate-cv-30) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (181)](#other-fits-no-cv-closely-may-still-be-worth-a-look-181)
 
-### Finance (FP&A) CV: 1370
+### Finance (FP&A) CV: 1372
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3598,6 +3613,7 @@ Everything matched so far, newest first within each CV: [Finance (1370)](#financ
 | 2026-11-10 | [Technical Trainer - Mortgages & Financial Planning](https://hyperiongrp.wd3.myworkdayjobs.com/hyperion_external/job/London---Gracechurch-Street/Technical-Trainer---Mortgages---Financial-Planning_R0020042) | Howden | London - Gracechurch Street · Home - UK- England | ✅ |
 | 2026-11-10 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-the-university-of-manchester-4488392694) | The University of Manchester | Manchester, England, United Kingdom | ✅ |
 | — | [Treasury Analyst -](https://www.reed.co.uk/jobs/treasury-analyst/57552700) | Robert Walters | London | ✅ |
+| 2026-11-10 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-sheridan-maine-accounting-audit-tax-recruitment-4487487470) | Sheridan Maine - Accounting, Audit & Tax Recruitment | Greater London, England, United Kingdom | ❔ |
 | — | [Finance Business Partner](https://www.reed.co.uk/jobs/finance-business-partner/57554865) | Blood Cancer UK | London | ❔ |
 | 2026-11-10 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-rushlift-gse-4481217005) | Rushlift GSE | London, England, United Kingdom | ❔ |
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57552383) | Headstar | York, North Yorkshire | ❔ |
@@ -4120,6 +4136,7 @@ Everything matched so far, newest first within each CV: [Finance (1370)](#financ
 | 2026-11-17 | [Corporate Finance Specialist](https://www.linkedin.com/jobs/view/corporate-finance-specialist-at-eden-scott-4490445768) | Eden Scott | Edinburgh, Scotland, United Kingdom | ❔ |
 | 2026-11-16 | [Investment Banking - EMEA Strategic Investors Group (SIG) – Analyst / Associate – London](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210790747) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 | 2026-11-16 | [Analyst/Associate, Investment M&A](https://www.linkedin.com/jobs/view/analyst-associate-investment-m-a-at-brookfield-4490679788) | Brookfield | London, England, United Kingdom | ✅ |
+| 2026-11-16 | [Analyst, Healthcare M&A](https://www.linkedin.com/jobs/view/analyst-healthcare-m-a-at-lincoln-international-4456606508) | Lincoln International | London, England, United Kingdom | ✅ |
 | 2026-11-16 | [Mergers and Acquisitions Analyst](https://www.linkedin.com/jobs/view/mergers-and-acquisitions-analyst-at-mdm-resourcing-4488505883) | MDM Resourcing | Manchester Area, United Kingdom | ❔ |
 | 2026-11-16 | [Fund Accountant - Private Equity](https://aztecgroup.wd103.myworkdayjobs.com/external/job/Southampton/Fund-Accountant---Private-Equity_R1066) | Aztec Group | Southampton | ✅ |
 | 2026-11-15 | [Investment Banking Division - FIG Benelux - Associate -](https://www.linkedin.com/jobs/view/investment-banking-division-fig-benelux-associate-at-morgan-stanley-4437562989) | Morgan Stanley | London, England, United Kingdom | ✅ |
@@ -4480,19 +4497,15 @@ Everything matched so far, newest first within each CV: [Finance (1370)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>483 roles taken off the list because the firm closed the posting</summary>
+<summary>479 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Fri 11 Dec, 04:20 | Interim Corporate Finance Consultant (FP&A FDD) | Stanton House |
-| Fri 11 Dec, 04:17 | FP&A Analyst | ivee |
-| Fri 11 Dec, 04:16 | Graduate Commercial Analyst | BioticNRG |
-| Fri 11 Dec, 04:15 | 2027 Finance Graduate Programme - January 2027 | TUI |
-| Fri 11 Dec, 04:15 | Interim M&A | Finatal |
-| Fri 11 Dec, 04:15 | Debt Advisory Analyst | Alan Mitchell |
-| Fri 11 Dec, 03:20 | Analyst, Healthcare M&A | Lincoln International |
-| Fri 11 Dec, 03:20 | Analyst, Healthcare M&A | Lincoln International |
-| Fri 11 Dec, 03:19 | Management Accountant | Sheridan Maine - Accounting, Audit & Tax Recruitment |
+| Fri 11 Dec, 04:43 | FP&A Analyst | ivee |
+| Fri 11 Dec, 04:42 | Graduate Commercial Analyst | BioticNRG |
+| Fri 11 Dec, 04:41 | 2027 Finance Graduate Programme - January 2027 | TUI |
+| Fri 11 Dec, 04:41 | Interim M&A | Finatal |
+| Fri 11 Dec, 04:41 | Debt Advisory Analyst | Alan Mitchell |
 | Fri 11 Dec, 00:30 | Accountant | MCS Group |
 | Fri 11 Dec, 00:30 | Management Accountant | Next Generation Ltd |
 | Fri 11 Dec, 00:30 | Group Technical Accountant | Parkdean Resorts |

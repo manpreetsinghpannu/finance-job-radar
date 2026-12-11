@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T04:26:24.608Z",
+ "generated_at": "2026-12-11T04:50:52.024Z",
  "order": [
   "finance",
   "credit",
@@ -1197,6 +1197,11 @@
    "cv": "Finance (FP&A) CV",
    "score": 12
   },
+  "https://www.linkedin.com/jobs/view/management-accountant-at-sheridan-maine-accounting-audit-tax-recruitment-4487487470": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 11
+  },
   "https://www.linkedin.com/jobs/view/fp-a-analyst-at-william-grant-sons-4480239637": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -2141,6 +2146,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10
+  },
+  "https://www.linkedin.com/jobs/view/analyst-healthcare-m-a-at-lincoln-international-4456606508": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 18
   },
   "https://www.linkedin.com/jobs/view/allianz-uk-graduate-finance-scheme-2027-at-allianz-uk-4487533028": {
    "id": "other",
@@ -10756,6 +10766,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 11
+  },
+  "https://www.linkedin.com/jobs/view/portfolio-management-analyst-graduate-at-swiss-re-4499768622": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }
