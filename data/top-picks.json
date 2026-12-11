@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T03:59:16.599Z",
+ "generated_at": "2026-12-11T04:26:24.608Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 397,
+   "matching": 396,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -122,7 +122,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 67,
+   "matching": 66,
    "picks": [
     {
      "title": "Denmark Investment Banking, Analyst, LDN, Global Advisory",
@@ -153,7 +153,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 25,
+   "matching": 24,
    "picks": [
     {
      "title": "Graduate Credit & Strategy Analyst",
@@ -1331,11 +1331,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/2027-finance-graduate-programme-january-2027-at-tui-4489941298": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
   },
   "https://job-boards.greenhouse.io/liberis/jobs/8378630": {
    "id": "finance",
@@ -3192,11 +3187,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 7
   },
-  "https://www.linkedin.com/jobs/view/graduate-commercial-analyst-at-bioticnrg-4491919905": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 9
-  },
   "https://www.linkedin.com/jobs/view/assistant-accountant-at-citizens-advice-4491926497": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -4457,11 +4447,6 @@
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
   },
-  "https://www.linkedin.com/jobs/view/interim-m-a-at-finatal-4494141017": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 11
-  },
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210811157": {
    "id": "credit",
    "cv": "Credit CV",
@@ -4886,11 +4871,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 12
-  },
-  "https://www.linkedin.com/jobs/view/debt-advisory-analyst-at-alan-mitchell-4494901764": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 9
   },
   "https://www.linkedin.com/jobs/view/finance-graduate-trainee%E2%80%AF-at-sanctuary-graduates-apprentices-4493417096": {
    "id": "other",
@@ -7517,11 +7497,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 15
   },
-  "https://www.linkedin.com/jobs/view/interim-corporate-finance-consultant-fp-a-fdd-at-stanton-house-4496944204": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
   "https://www.reed.co.uk/jobs/commercial-finance-analyst/57642456": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -7721,11 +7696,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 13
-  },
-  "https://www.linkedin.com/jobs/view/fp-a-analyst-at-ivee-4495474924": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 17
   },
   "https://www.linkedin.com/jobs/view/financial-analyst-at-scg-connected-4498135781": {
    "id": "finance",
