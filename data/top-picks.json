@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T04:50:52.024Z",
+ "generated_at": "2026-12-11T05:30:20.239Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 396,
+   "matching": 397,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -122,7 +122,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 66,
+   "matching": 65,
    "picks": [
     {
      "title": "Denmark Investment Banking, Analyst, LDN, Global Advisory",
@@ -153,7 +153,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 24,
+   "matching": 25,
    "picks": [
     {
      "title": "Graduate Credit & Strategy Analyst",
@@ -1147,11 +1147,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 10
   },
-  "https://www.linkedin.com/jobs/view/credit-officer-at-citi-4489409787": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 8
-  },
   "https://www.reed.co.uk/jobs/accountant/57551619": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -2066,11 +2061,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 27
-  },
-  "https://www.linkedin.com/jobs/view/treasury-analyst-at-pure-search-4490639378": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 9
   },
   "https://www.reed.co.uk/jobs/finance-business-partner/57572729": {
    "id": "finance",
@@ -4502,11 +4492,6 @@
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 11
   },
-  "https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/London-Greater-London/Associate--Private-Markets-Data-Management_R266629": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 9
-  },
   "https://www.linkedin.com/jobs/view/strategic-finance-associate-uk-at-prima-4478502563": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5046,11 +5031,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 5
-  },
-  "https://www.linkedin.com/jobs/view/investment-operations-associate-%E2%80%93-portfolio-management-at-kennedy-pearce-consulting-4493424929": {
-   "id": "fund",
-   "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 12
   },
   "https://www.linkedin.com/jobs/view/reporting-accountant-at-cbre-4494656807": {
    "id": "finance",
@@ -7507,6 +7487,11 @@
    "cv": "Investment (IB / PE) CV",
    "score": 15
   },
+  "https://www.linkedin.com/jobs/view/interim-corporate-finance-consultant-fp-a-fdd-at-stanton-house-4496944204": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
   "https://www.reed.co.uk/jobs/commercial-finance-analyst/57642456": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -7531,11 +7516,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
-  },
-  "https://www.linkedin.com/jobs/view/financial-controller-at-deverellsmith-4495421151": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 5
   },
   "https://www.linkedin.com/jobs/view/accountant-group-energy-at-morrisons-4495188573": {
    "id": "finance",
@@ -7841,11 +7821,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/investment-banking-analyst-london-at-gp-bullhound-4495484885": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 20
   },
   "https://www.reed.co.uk/jobs/assistant-practice-accountant/57647127": {
    "id": "finance",
@@ -10771,6 +10746,16 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
+  },
+  "https://www.s1jobs.com/job/business-rates-debt-management-officer-eal13328-127871105": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 4
+  },
+  "https://www.s1jobs.com/job/canvasser-ayrshire-valuation-joint-board-9-wellington-127871045": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 10
   }
  }
 }
