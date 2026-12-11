@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T09:27:48.592Z",
+ "generated_at": "2026-12-11T10:30:05.921Z",
  "order": [
   "finance",
   "credit",
@@ -90,7 +90,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 22,
+   "matching": 23,
    "picks": [
     {
      "title": "Graduate Equity Research Analyst - 6-Month Programme",
@@ -217,7 +217,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 14,
+   "matching": 13,
    "picks": [
     {
      "title": "Associate, Fund Accountant",
@@ -1121,11 +1121,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/credit-risk-analyst-at-lseg-4487928884": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 19
   },
   "https://www.linkedin.com/jobs/view/management-accountant-at-trainline-4489106536": {
    "id": "finance",
@@ -5712,11 +5707,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 8
   },
-  "https://www.reed.co.uk/jobs/financial-reporting-analyst/57620006": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
-  },
   "https://www.reed.co.uk/jobs/assistant-financial-controller/57619675": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -8532,11 +8522,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 6
   },
-  "https://www.linkedin.com/jobs/view/bookkeeper-trainee-accountant-4498918276": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
-  },
   "https://www.linkedin.com/jobs/view/strategy-consultant-m-f-d-at-altman-solon-4471350417": {
    "id": "consulting",
    "cv": "Consulting CV",
@@ -10676,6 +10661,36 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
+  },
+  "https://www.linkedin.com/jobs/view/financial-accountant-at-nuvo-hiring-4500804625": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/finance-analyst-at-gleeson-recruitment-group-4501335363": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.reed.co.uk/jobs/investment-research-analyst/57676974": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 18
+  },
+  "https://www.reed.co.uk/jobs/fp-a-data-modeller/57677119": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 10
+  },
+  "https://www.reed.co.uk/jobs/management-accountant/57677096": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 10
+  },
+  "https://www.reed.co.uk/jobs/interim-technical-accountant/57677042": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   }
  }
 }

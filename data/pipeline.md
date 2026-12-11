@@ -4134,5 +4134,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/research-analyst-at-open-health-4499747960 | OPEN Health | Research Analyst | United Kingdom | posted: 2026-12-10 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/treasury-assistant-at-brewdog-4500132104 | BrewDog | Treasury Assistant | Aberdeenshire, Scotland, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/stock-accountant/57676829 | Butler Rose | Stock Accountant | Plymouth, Devon | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-nuvo-hiring-4500804625 | Nuvo Hiring | Financial Accountant | Little Eaton, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-gleeson-recruitment-group-4501335363 | Gleeson Recruitment Group | Finance Analyst | Warwickshire, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/investment-research-analyst/57676974 | Agreus Limited | Investment/Research Analyst | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/fp-a-data-modeller/57677119 | HW Finance | FP&A / Data Modeller | Manchester Airport, Cheshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57677096 | RD Financial Recruitment | Management Accountant | Windsor, Berkshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/interim-technical-accountant/57677042 | Grant Thornton | Interim Technical Accountant | London | note: via Reed
 
 ## Processed

@@ -327,6 +327,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Agreus Limited": {
+   "licensed": true,
+   "register_name": "Agreus Limited",
+   "match": "exact"
+  },
   "Aila Recruitment": {
    "licensed": false,
    "register_name": null,
