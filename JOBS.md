@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Fri 11 Dec, 03:30** (UK time) · **2109 open roles** at 1267 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Fri 11 Dec, 03:59** (UK time) · **2110 open roles** at 1267 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Fri 11 Dec, 03:18** · hourly scan · checked 202 boards · **4 new roles**
+**Fri 11 Dec, 03:45** · hourly scan · checked 202 boards · **3 new roles**
 
 ### Finance (FP&A) CV: 2
 
@@ -24,12 +24,6 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | — | [Ratings Associate Structured Finance Group](https://careers.moodys.com/en/job/london/ratings-associate-structured-finance-group/49841/104452649952) | Moody's | London, England | ✅ |
-
-### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-11 | [Portfolio Management Analyst - Graduate](https://www.linkedin.com/jobs/view/portfolio-management-analyst-graduate-at-swiss-re-4499768622) | Swiss Re | London, England, United Kingdom | ✅ |
 
 ## Top picks for each CV
 
@@ -77,7 +71,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Friday 11 December
 
 <details>
-<summary><b>03:18</b> · hourly scan · <b>4 new</b> → Finance 2 · Credit 1 · Other 1</summary>
+<summary><b>03:45</b> · hourly scan · <b>3 new</b> → Finance 2 · Credit 1</summary>
 
 #### Finance (FP&A) CV: 2
 
@@ -91,12 +85,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | — | [Ratings Associate Structured Finance Group](https://careers.moodys.com/en/job/london/ratings-associate-structured-finance-group/49841/104452649952) | Moody's | London, England | ✅ |
-
-#### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-11 | [Portfolio Management Analyst - Graduate](https://www.linkedin.com/jobs/view/portfolio-management-analyst-graduate-at-swiss-re-4499768622) | Swiss Re | London, England, United Kingdom | ✅ |
 
 </details>
 
@@ -2366,9 +2354,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1373)](#finance-fpa-cv-1373) · [Credit (201)](#credit-cv-201) · [Equity (62)](#equity-cv-62) · [Investment (184)](#investment-ib--pe-cv-184) · [Consulting (27)](#consulting-cv-27) · [Real Estate (30)](#real-estate-cv-30) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (182)](#other-fits-no-cv-closely-may-still-be-worth-a-look-182)
+Everything matched so far, newest first within each CV: [Finance (1374)](#finance-fpa-cv-1374) · [Credit (201)](#credit-cv-201) · [Equity (62)](#equity-cv-62) · [Investment (185)](#investment-ib--pe-cv-185) · [Consulting (27)](#consulting-cv-27) · [Real Estate (30)](#real-estate-cv-30) · [Fund (50)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-50) · [Other (181)](#other-fits-no-cv-closely-may-still-be-worth-a-look-181)
 
-### Finance (FP&A) CV: 1373
+### Finance (FP&A) CV: 1374
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -4520,7 +4508,7 @@ Everything matched so far, newest first within each CV: [Finance (1373)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>478 roles taken off the list because the firm closed the posting</summary>
+<summary>475 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
