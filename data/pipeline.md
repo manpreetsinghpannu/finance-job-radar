@@ -4129,5 +4129,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/portfolio-management-analyst-graduate-at-swiss-re-4499768622 | Swiss Re | Portfolio Management Analyst - Graduate | London, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
 - [ ] https://www.s1jobs.com/job/business-rates-debt-management-officer-eal13328-127871105 | S1Jobs | Business Rates Debt Management Officer Eal13328 | Scotland | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/canvasser-ayrshire-valuation-joint-board-9-wellington-127871045 | S1Jobs | Canvasser Ayrshire Valuation Joint Board 9 Wellington | Scotland | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/assistant-financial-accountant-at-bayman-atkinson-smythe-4499796575 | Bayman Atkinson Smythe | Assistant Financial Accountant | St Helens, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
 
 ## Processed

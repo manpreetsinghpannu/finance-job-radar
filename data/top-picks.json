@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T05:30:20.239Z",
+ "generated_at": "2026-12-11T06:25:32.105Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 397,
+   "matching": 396,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -4967,11 +4967,6 @@
    "cv": "Equity CV",
    "score": 13
   },
-  "https://www.linkedin.com/jobs/view/analyst-for-valuations-disputes-bilingual-english-german-at-hays-4494923408": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
   "https://www.reed.co.uk/jobs/analyst-for-valuations-disputes-bilingual-english-german/57612167": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -7837,11 +7832,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 11
   },
-  "https://www.linkedin.com/jobs/view/treasury-assistant-at-oxfam-4497193422": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 13
-  },
   "https://www.linkedin.com/jobs/view/treasury-specialist-12-month-ftc-at-beazley-4471918258": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -7931,11 +7921,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 6
-  },
-  "https://www.reed.co.uk/jobs/quant-analyst/57648001": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
   },
   "https://www.reed.co.uk/jobs/client-accountant-retail/57648050": {
    "id": "finance",
@@ -10756,6 +10741,11 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 10
+  },
+  "https://www.linkedin.com/jobs/view/assistant-financial-accountant-at-bayman-atkinson-smythe-4499796575": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
   }
  }
 }

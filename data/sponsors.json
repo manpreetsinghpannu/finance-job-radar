@@ -1207,6 +1207,11 @@
    "register_name": "Bauer Media Outdoor International Limited",
    "match": "prefix"
   },
+  "Bayman Atkinson Smythe": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Beamery": {
    "licensed": true,
    "register_name": "Beamery Ltd",
