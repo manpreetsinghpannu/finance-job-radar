@@ -4185,5 +4185,14 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://scotjobsnet.co.uk/job/investment-analyst-fund-accounting-12-month-fixed-term-contract/ | via ScotJobsNet | Investment Analyst – Fund Accounting – 12 month Fixed Term Contract | Glasgow, Scotland | posted: 2026-12-11 | note: via ScotJobsNet
 - [ ] https://scotjobsnet.co.uk/job/eg263548-management-accountant/ | via ScotJobsNet | EG263548 – Management Accountant | Aberdeenshire, Scotland | posted: 2026-12-11 | note: via ScotJobsNet
 - [ ] https://jobs.ashbyhq.com/multiverse/442c664c-b377-44d0-b820-1e766466ebc0 | Multiverse | Commercial Finance Analyst  | London · UK · Remote | posted: 2026-12-11 | note: via startup/SME (ashby)
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-scotrail-4500141887 | ScotRail | Finance Business Partner | Glasgow City, Scotland, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-reporting-analysis-analyst-at-gowling-wlg-4501364956 | Gowling WLG | Financial Reporting & Analysis Analyst | Birmingham, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-lhh-4499133918 | LHH | Finance Business Partner | City Of Bristol, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/interim-transactions-accountant-at-grant-thornton-uk-4500117954 | Grant Thornton UK | Interim Transactions Accountant | Bristol, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/operational-accountant-%E2%80%93-asset-management-at-scot-lewis-associates-4501361882 | Scot Lewis Associates | Operational Accountant – Asset Management | London Area, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-accountant-music-entertainment-at-hyered-4501376530 | Hyered | Assistant Accountant | Music & Entertainment | London Area, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-accountant-at-element-creators-of-matrix-4500152806 | Element - creators of Matrix | Assistant Accountant | London, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57678253 | Ethos Talent | Management Accountant | Northampton, Northamptonshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/assistant-accountant/57678754 | Sphere Digital Recruitment | Assistant Accountant | London | note: via Reed
 
 ## Processed

@@ -2917,6 +2917,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Element - creators of Matrix": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Element Materials Technology": {
    "licensed": true,
    "register_name": "ELEMENT MATERIALS TECHNOLOGY SHARED SERVICES LIMITED",
@@ -3031,6 +3036,11 @@
    "licensed": true,
    "register_name": "Essex County Council",
    "match": "exact"
+  },
+  "Ethos Talent": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Euro Car Parts Ltd.": {
    "licensed": false,
