@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 2055 firms checked, 893 matched, 1162 not found.
+Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 2076 firms checked, 896 matched, 1180 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1162)
+## Not found (1180)
 
 - &Dine
 - 01Health
@@ -37,6 +37,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Accountable Recruitment Limited
 - Accountancy Action
 - Accountancy Action - A Factotum Company
+- Acuity Associates
 - Adarga
 - Addington Ball
 - Addington Ball Recruitment Ltd
@@ -130,6 +131,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - BCG Platinion
 - BEAUTY BAY
 - BHP, Chartered Accountants
+- BMC Recruitment Group
 - BMJ
 - BMSI
 - BNP Paribas Personal Finance
@@ -145,6 +147,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Barratt Redrow
 - Barton Marine Equipment Ltd
 - Bayman Atkinson Smythe
+- Beagle HR - Advice - Compliance - Processes
 - Bear Consulting (UK) Ltd
 - Beaumont Select Ltd
 - Believ
@@ -154,6 +157,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Bennett and Game Recruitment LTD
 - Berkeley Croft
 - Bess Broadway
+- Bestway Healthcare UK
 - Better Placed
 - Bield Housing Association
 - BioticNRG
@@ -267,6 +271,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Coinbase
 - Collective.work
 - Collins Aerospace
+- Combined Facilities Management (CFM) Ltd
 - Communicate Recruitment Solutions
 - Company Confidential
 - Computershare
@@ -302,6 +307,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Culina
 - Cumberland Farms UK
 - Cumming Group UK & Europe
+- Cummins Mellor
 - DFDS
 - DFS Group
 - DJH
@@ -326,6 +332,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Dojo
 - Doncaster Racecourse and Exhibition Centre
 - Dot Partners
+- Double Tree by Hilton Newcastle Airport
 - Dove & Hawk
 - Downey Osborne Limited
 - Draken
@@ -339,6 +346,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - EVOLVE IN RECRUITMENT LTD
 - Eaglecliff Recruitment
 - EarnIn
+- Easterseals
 - Eaton Recruitment
 - Eaton Syalon Limited
 - Eaton Syalon Ltd
@@ -423,6 +431,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - GP Fund Solutions
 - GREENE KING BREWING & RETAILING
 - GSR Markets
+- Gallagher
 - Gambit Search
 - Gemini
 - Gen II Fund Services
@@ -452,6 +461,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Growth Drivers
 - Gunvor Group
 - HB Partners Limited
+- HEI
 - HFG Insurance Recruitment
 - HOPWOOD HALL COLLEGE
 - HSBC Innovation Banking
@@ -541,6 +551,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Ipsum
 - Ivy Rock Partners
 - J. Murphy & Sons Ltd
+- JADE RECRUITMENT LIMITED
 - JAS LETTINGS & MANAGEMENT LTD
 - JFD Global
 - JJ SEARCH LIMITED
@@ -728,6 +739,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Noble Legal Limited
 - North
 - North Air
+- North East & North Cumbria ICB
 - NoteMachine UK Ltd
 - Nottinghamshire Police
 - Novuna
@@ -778,6 +790,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Panoramic Associates
 - Paragon Alpha - Hedge Fund Talent Business
 - Paragon Banking Group PLC
+- Parkside
 - Parkside Office Professional
 - Parkside Recruitment
 - Partou Childcare
@@ -831,6 +844,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Qh4 Consulting
 - Quanex
 - Quantum Search Group
+- Quest Search and Selection Ltd
 - Quilter Cheviot
 - RD Financial Recruitment
 - RD Financial Recruitment Limited
@@ -863,6 +877,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Rentokil Initial Careers
 - Resilience Global Capital Partners Ltd.
 - Resourcery Group
+- Resulting IT
 - Retirement Villages Group Ltd
 - Richard James Recruitment Specialists Ltd
 - Right People Recruitment Solutions
@@ -968,6 +983,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Stanford Real Estate Partners
 - Starfish Search Limited
 - Statera Talent
+- Stephenson Executive Search
 - Stoneacre Motor Group
 - Storio group
 - Strand Hill
@@ -1052,6 +1068,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Transaction Recruitment
 - Trexon Packaging
 - Trial Balance Consulting
+- Tribal Tech Limited
 - Trident International Associates
 - Trinity Estates
 - Trostan Dene
@@ -1134,6 +1151,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Workforce Staffing
 - Workplace Futures Group
 - WorldQuant
+- Worth Recruiting
 - XPS Group
 - Xplor
 - YETI Coolers

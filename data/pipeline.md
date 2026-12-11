@@ -4147,4 +4147,43 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/asset-wealth-management-strategy-associate-at-jpmorganchase-4477144181 | JPMorganChase | Asset & Wealth Management Strategy Associate | Greater London, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/part-time-accountant/57677190 | Excelcare Holdings | Part-Time Accountant | Bromley, Kent | note: via Reed
 
+- [ ] https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Canary-Wharf-1-Churchill-Place/Credit-Risk-Strategy-Analyst_JR-0000142598 | Barclays | Credit Risk Strategy Analyst | 2 Locations | posted: 2026-12-11
+- [ ] https://www.adzuna.co.uk/jobs/details/5999823024 | Sodexo | Commercial Finance Assistant | UK | posted: 2026-12-11 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5999736853 | Double Tree by Hilton Newcastle Airport | Financial Controller | Newcastle International Airport, Woolsington | posted: 2026-12-11 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5999568859 | Prime Personnel UK | Junior Treasury Dealer | Farringdon, Central London | posted: 2026-12-11 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5999568540 | Parkside | Financial Accountant | Hayes, London | posted: 2026-12-11 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5999418342 | Aviva | Internal Credit Rating Analyst | London, UK | posted: 2026-12-11 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5999418285 | Morgan Stanley | Financial Reporting Associate | Glasgow, Scotland | posted: 2026-12-11 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5999350847 | Hypervolt | Financial Controller | London, UK | posted: 2026-12-11 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5999349950 | Spire Healthcare | Hospital Accountant FTC | Harpenden, Hertfordshire | posted: 2026-12-11 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5999349826 | Gleeds | Finance Business Partner | Oxford Circus, Central London | posted: 2026-12-11 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5999349207 | Easterseals | Financial Accountant | Stockton-On-Tees, County Durham | posted: 2026-12-11 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5999348098 | North East & North Cumbria ICB | Management Accountant | Castletown, Sunderland | posted: 2026-12-11 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5999333806 | Worth Recruiting | Client Accounts / Service Charge Accountant | Chequers Centre, Maidstone | posted: 2026-12-11 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5999328416 | HEI | Treasury & Accounts Receivable | Basingstoke, Hampshire | posted: 2026-12-11 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5999328119 | Cummins Mellor | Management Accountant | West Bradford, Clitheroe | posted: 2026-12-11 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/5999328107 | Hays | Interim Accountant | Pound Hill, Crawley | posted: 2026-12-11 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/5999324204 | JADE RECRUITMENT LIMITED | Accounts Payable Accountant | Westhumble, Dorking | posted: 2026-12-11 | note: via Adzuna
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-filtronic-4501337987 | Filtronic | Finance Analyst | Sedgefield, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-fp-a-analyst-at-targetjobs-uk-4500152552 | targetjobs UK | Graduate FP&A Analyst | London Area, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/ratings-associate-structured-finance-group-at-moody-s-corporation-4501333868 | Moody's Corporation | Ratings Associate Structured Finance Group | London, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-acuity-associates-4501372025 | Acuity Associates | Management Accountant | Manchester, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-resulting-it-4501372292 | Resulting IT | Management Accountant | Warrington, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/company-accountant-at-combined-facilities-management-cfm-ltd-4501340953 | Combined Facilities Management (CFM) Ltd | Company Accountant | Magherafelt, Northern Ireland, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-stephenson-executive-search-4499156407 | Stephenson Executive Search | Management Accountant | London Area, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/trainee-accountant-part-qualified-at-beagle-hr-advice-compliance-processes-4501353607 | Beagle HR - Advice - Compliance - Processes | Trainee Accountant (Part Qualified) | West Horsley, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-at-seymour-john-4499139105 | Seymour John | Accountant | Harrogate, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-finance-business-partner-at-hays-4500144126 | Hays | Commercial Finance Business Partner | Cannock, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-6-month-ftc-at-bestway-healthcare-uk-4485855042 | Bestway Healthcare UK | Finance Analyst - 6 Month FTC | Stoke-On-Trent, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/risk-analyst-at-bmc-recruitment-group-4501361874 | BMC Recruitment Group | Risk Analyst | Newcastle Upon Tyne, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/system-accountant-autorek-at-gallagher-4501356480 | Gallagher | System Accountant-Autorek | Glasgow, Scotland, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/commercial-trading-analyst/57677804 | Quest Search and Selection Ltd | Commercial Trading Analyst | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/trading-accountant/57678285 | Handpicked Recruitment Limited | Trading Accountant | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57677450 | Tribal Tech Limited | Management Accountant | Borehamwood, Hertfordshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/junior-treasury-dealer/57678219 | eFinancialCareers | Junior Treasury Dealer | London | note: via Reed
+- [ ] https://scotjobsnet.co.uk/job/finance-associate-2/ | via ScotJobsNet | Finance Associate | Midlothian, Scotland | posted: 2026-12-11 | note: via ScotJobsNet
+- [ ] https://scotjobsnet.co.uk/job/investment-analyst-fund-accounting-12-month-fixed-term-contract/ | via ScotJobsNet | Investment Analyst – Fund Accounting – 12 month Fixed Term Contract | Glasgow, Scotland | posted: 2026-12-11 | note: via ScotJobsNet
+- [ ] https://scotjobsnet.co.uk/job/eg263548-management-accountant/ | via ScotJobsNet | EG263548 – Management Accountant | Aberdeenshire, Scotland | posted: 2026-12-11 | note: via ScotJobsNet
+- [ ] https://jobs.ashbyhq.com/multiverse/442c664c-b377-44d0-b820-1e766466ebc0 | Multiverse | Commercial Finance Analyst  | London · UK · Remote | posted: 2026-12-11 | note: via startup/SME (ashby)
+
 ## Processed

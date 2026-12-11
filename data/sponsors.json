@@ -242,6 +242,11 @@
    "register_name": "Acis Group Ltd",
    "match": "exact"
   },
+  "Acuity Associates": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Acumen": {
    "licensed": true,
    "register_name": "Acumen Inc",
@@ -1037,6 +1042,11 @@
    "register_name": null,
    "match": "none"
   },
+  "BMC Recruitment Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "BMJ": {
    "licensed": false,
    "register_name": null,
@@ -1217,6 +1227,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Beagle HR - Advice - Compliance - Processes": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Beamery": {
    "licensed": true,
    "register_name": "Beamery Ltd",
@@ -1288,6 +1303,11 @@
    "match": "alias"
   },
   "Bess Broadway": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Bestway Healthcare UK": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -2267,6 +2287,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Combined Facilities Management (CFM) Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Communicate Recruitment Solutions": {
    "licensed": false,
    "register_name": null,
@@ -2492,6 +2517,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Cummins Mellor": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Currys plc": {
    "licensed": true,
    "register_name": "Currys Group Limited",
@@ -2707,6 +2737,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Double Tree by Hilton Newcastle Airport": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Dove & Hawk": {
    "licensed": false,
    "register_name": null,
@@ -2803,6 +2838,11 @@
    "match": "none"
   },
   "EarnIn": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Easterseals": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -3147,6 +3187,11 @@
    "register_name": "FIL Investment Management Limited",
    "match": "alias"
   },
+  "Filtronic": {
+   "licensed": true,
+   "register_name": "Filtronic plc",
+   "match": "exact"
+  },
   "Fin Search": {
    "licensed": false,
    "register_name": null,
@@ -3482,6 +3527,11 @@
    "register_name": "GXO Logistics UK Limited",
    "match": "exact"
   },
+  "Gallagher": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Galliford Try": {
    "licensed": true,
    "register_name": "Galliford Try Plc",
@@ -3536,6 +3586,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Gleeds": {
+   "licensed": true,
+   "register_name": "Gleeds LLP",
+   "match": "exact"
   },
   "Gleeson Recruitment Group": {
    "licensed": false,
@@ -3756,6 +3811,11 @@
    "licensed": true,
    "register_name": "HDI GLOBAL SE - UK BRANCH",
    "match": "exact"
+  },
+  "HEI": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "HFG Insurance Recruitment": {
    "licensed": false,
@@ -4232,6 +4292,11 @@
    "register_name": "Hymans Robertson LLP",
    "match": "exact"
   },
+  "Hypervolt": {
+   "licensed": true,
+   "register_name": "Hypervolt Limited",
+   "match": "exact"
+  },
   "IAG Transform": {
    "licensed": false,
    "register_name": null,
@@ -4526,6 +4591,11 @@
    "licensed": true,
    "register_name": "JAC Recruitment (UK) Limited",
    "match": "exact"
+  },
+  "JADE RECRUITMENT LIMITED": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "JAS LETTINGS & MANAGEMENT LTD": {
    "licensed": false,
@@ -6292,6 +6362,11 @@
    "register_name": null,
    "match": "none"
   },
+  "North East & North Cumbria ICB": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "North London NHS Foundation Trust": {
    "licensed": true,
    "register_name": "North London NHS Foundation Trust (NLFT)",
@@ -6746,6 +6821,11 @@
    "licensed": true,
    "register_name": "Parkdean Resorts UK Limited",
    "match": "exact"
+  },
+  "Parkside": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Parkside Office Professional": {
    "licensed": false,
@@ -7242,6 +7322,11 @@
    "register_name": "Qube Research & Technologies Limited",
    "match": "alias"
   },
+  "Quest Search and Selection Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Quilter": {
    "licensed": true,
    "register_name": "Quilter Business Services Ltd",
@@ -7448,6 +7533,11 @@
    "match": "none"
   },
   "Resourcery Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Resulting IT": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -8462,6 +8552,11 @@
    "register_name": "Stephens Europe Limited",
    "match": "exact"
   },
+  "Stephenson Executive Search": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Stifel": {
    "licensed": true,
    "register_name": "Stifel Nicolaus Europe Limited",
@@ -9252,6 +9347,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Tribal Tech Limited": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Trident": {
    "licensed": true,
    "register_name": "TRIDENT EUROPE LIMITED",
@@ -10031,6 +10131,11 @@
    "licensed": true,
    "register_name": "WorldWide Clinical Trials",
    "match": "exact"
+  },
+  "Worth Recruiting": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "XPS Group": {
    "licensed": false,
