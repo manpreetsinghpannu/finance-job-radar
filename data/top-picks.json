@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T16:28:08.361Z",
+ "generated_at": "2026-12-11T17:26:50.251Z",
  "order": [
   "finance",
   "credit",
@@ -2228,11 +2228,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 18
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-eaton-syalon-ltd-4491565629": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
   },
   "https://www.linkedin.com/jobs/view/assistant-management-accountant-at-itsu-4491574598": {
    "id": "finance",
@@ -5609,11 +5604,6 @@
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 14
   },
-  "https://www.linkedin.com/jobs/view/financial-analyst-at-pingpong-payments-4495094833": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 18
-  },
   "https://www.linkedin.com/jobs/view/management-accountant-quick-start-required-at-edward-mann-4493888397": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5978,11 +5968,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 5
-  },
-  "https://www.linkedin.com/jobs/view/financial-reporting-accountant-at-hays-4495364507": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 15
   },
   "https://www.linkedin.com/jobs/view/systems-accountant-3e-at-ashurst-perkins-coie-4486242861": {
    "id": "finance",
@@ -9964,11 +9949,6 @@
    "cv": "Credit CV",
    "score": 12
   },
-  "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400089751": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 32
-  },
   "https://www.linkedin.com/jobs/view/portfolio-monitoring-associate-%E2%80%93-private-markets-at-marshall-machado-recruitment-services-ltd-4497985147": {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
@@ -10873,6 +10853,36 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/management-accountant-broadcast-programming-production-at-news-uk-4501375735": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 17
+  },
+  "https://www.linkedin.com/jobs/view/finance-business-partner-at-nec-software-solutions-4500180176": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 17
+  },
+  "https://www.linkedin.com/jobs/view/commercial-analyst-at-sunbelt-rentals-uk-ireland-4499180323": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/treasury-analyst-at-corient-4499182422": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 16
+  },
+  "https://www.reed.co.uk/jobs/assistant-management-accountant/57678943": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.reed.co.uk/jobs/assistant-accountant-windsor/57679127": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   }
  }
 }

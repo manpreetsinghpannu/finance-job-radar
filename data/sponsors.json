@@ -822,6 +822,11 @@
    "register_name": "AstraZeneca UK Limited",
    "match": "alias"
   },
+  "Astute Recruitment Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Atari": {
    "licensed": false,
    "register_name": null,
@@ -2406,6 +2411,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Corient": {
+   "licensed": true,
+   "register_name": "Corient Services Limited",
+   "match": "exact"
   },
   "Cornell Search": {
    "licensed": false,
@@ -6162,6 +6172,11 @@
    "register_name": null,
    "match": "none"
   },
+  "NEC Software Solutions": {
+   "licensed": true,
+   "register_name": "NEC Software Solutions UK Ltd",
+   "match": "exact"
+  },
   "NET-A-PORTER": {
    "licensed": true,
    "register_name": "NET-A-PORTER GROUP Ltd",
@@ -8648,6 +8663,11 @@
    "match": "exact"
   },
   "Summit Energy Europe": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Sunbelt Rentals UK & Ireland": {
    "licensed": false,
    "register_name": null,
    "match": "none"

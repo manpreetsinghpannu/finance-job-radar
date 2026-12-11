@@ -4194,5 +4194,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/assistant-accountant-at-element-creators-of-matrix-4500152806 | Element - creators of Matrix | Assistant Accountant | London, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/management-accountant/57678253 | Ethos Talent | Management Accountant | Northampton, Northamptonshire | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/assistant-accountant/57678754 | Sphere Digital Recruitment | Assistant Accountant | London | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-broadcast-programming-production-at-news-uk-4501375735 | News UK | Management Accountant - Broadcast programming & production | Peterborough, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-nec-software-solutions-4500180176 | NEC Software Solutions | Finance Business Partner | Alderley Edge, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-analyst-at-sunbelt-rentals-uk-ireland-4499180323 | Sunbelt Rentals UK & Ireland | Commercial Analyst | Warrington, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-analyst-at-corient-4499182422 | Corient | Treasury Analyst | London Area, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/assistant-management-accountant/57678943 | Astute Recruitment Ltd | Assistant Management Accountant | Leicester, Leicestershire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/assistant-accountant-windsor/57679127 | RD Financial Recruitment | Assistant Accountant - Windsor | Windsor, Berkshire | note: via Reed
 
 ## Processed
