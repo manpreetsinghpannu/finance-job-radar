@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T18:30:08.313Z",
+ "generated_at": "2026-12-11T21:21:05.560Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 409,
+   "matching": 413,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 75,
+   "matching": 77,
    "picks": [
     {
      "title": "Wholesale Credit Risk - London - 2027 ReEntry Program",
@@ -91,7 +91,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 23,
+   "matching": 24,
    "picks": [
     {
      "title": "Graduate Equity Research Analyst - 6-Month Programme",
@@ -123,7 +123,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 67,
+   "matching": 68,
    "picks": [
     {
      "title": "Denmark Investment Banking, Analyst, LDN, Global Advisory",
@@ -155,7 +155,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 25,
+   "matching": 26,
    "picks": [
     {
      "title": "Graduate Credit & Strategy Analyst",
@@ -186,7 +186,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 28,
+   "matching": 29,
    "picks": [
     {
      "title": "Investment Analyst - Social Impact - Real Estate",
@@ -1269,11 +1269,6 @@
    "cv": "Credit CV",
    "score": 18
   },
-  "https://www.linkedin.com/jobs/view/finance-business-partner-at-jasperrose-4487524025": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
-  },
   "https://www.linkedin.com/jobs/view/commercial-finance-graduate-at-colgate-palmolive-4488699009": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -1723,11 +1718,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 7
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-tower-transit-group-4490591514": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
   },
   "https://www.linkedin.com/jobs/view/treasury-capital-analyst-at-trafigura-4488961130": {
    "id": "finance",
@@ -10349,11 +10339,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 14
   },
-  "https://www.linkedin.com/jobs/view/graduate-responsible-investment-programme-at-targetjobs-uk-4499710210": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
   "https://www.linkedin.com/jobs/view/finance-analyst-at-your-golf-travel-4499707604": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -10888,6 +10873,61 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 16
+  },
+  "https://mlp.eightfold.ai/careers/job/755960293155": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 11
+  },
+  "https://mlp.eightfold.ai/careers/job/755960293156": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/associate-sponsor-financing-and-private-credit-at-standard-chartered-4500191024": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 17
+  },
+  "https://www.linkedin.com/jobs/view/credit-partner-at-clarks-4499510061": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/group-accountant-technical-and-capital-at-ivy-rock-partners-4501501648": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/financial-accountant-at-imperial-college-london-4501368891": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/property-management-accountant-at-arora-group-4500175222": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/accountant-at-the-one-group-ltd-4499182803": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 11
+  },
+  "https://www.linkedin.com/jobs/view/treasury-consultant-68de4fb-at-referment-4501350787": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 9
+  },
+  "https://www.reed.co.uk/jobs/settlements-treasury-officer-cer-financial/57679322": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.reed.co.uk/jobs/investment-associate-private-equity-secondaries-carnegie-consulting/57679330": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 19
   }
  }
 }

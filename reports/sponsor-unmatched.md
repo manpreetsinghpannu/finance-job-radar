@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 2086 firms checked, 901 matched, 1185 not found.
+Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 2089 firms checked, 903 matched, 1186 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1185)
+## Not found (1186)
 
 - &Dine
 - 01Health
@@ -261,6 +261,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - City Harvest London
 - City Recruitment Associates
 - CityGrad
+- Clarks
 - Clarkson Owens Recruitment Limited
 - ClearScore
 - Clearwater People Solutions Ltd
@@ -1192,7 +1193,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - via ScotJobsNet
 - Şişecam
 
-## Matched automatically by close name; worth a glance (126)
+## Matched automatically by close name; worth a glance (127)
 
 - 3S Money → 3S Money Club Limited (prefix)
 - AVEVA → AVEVA Solutions Ltd (prefix)
@@ -1202,6 +1203,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Allianz UK → Allianz Insurance plc (prefix)
 - Amcor → Amcor Europe Group Management (prefix)
 - Aries Global → ARIES GLOBAL SOFTWARE HOLDING LIMITED (prefix)
+- Arora Group → Arora Management Services Limited (prefix)
 - Atomos → Atomos Investments Limited (prefix)
 - Automata → Automata Technologies Limited (prefix)
 - B. Braun Group → B. Braun Medical UK Ltd (prefix)

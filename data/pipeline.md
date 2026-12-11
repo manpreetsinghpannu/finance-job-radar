@@ -4206,4 +4206,16 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/management-accountant-at-qs-recruitment-4501388850 | QS Recruitment | Management Accountant | Burton Upon Trent, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/treasury-executive-at-instant-impact-4499180423 | Instant Impact | Treasury Executive | London Area, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
 
+- [ ] https://mlp.eightfold.ai/careers/job/755960293155 | Millennium | Investment Professional, Credit | posted: 2026-12-11
+- [ ] https://mlp.eightfold.ai/careers/job/755960293156 | Millennium | Investment Professional, Quant (Systematic) | posted: 2026-12-11
+- [ ] https://www.linkedin.com/jobs/view/associate-sponsor-financing-and-private-credit-at-standard-chartered-4500191024 | Standard Chartered | Associate, Sponsor Financing and Private Credit | London, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-partner-at-clarks-4499510061 | Clarks | Credit Partner | Street, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/group-accountant-technical-and-capital-at-ivy-rock-partners-4501501648 | Ivy Rock Partners | Group Accountant Technical and Capital | Chesterfield, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-imperial-college-london-4501368891 | Imperial College London | Financial Accountant | London Area, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/property-management-accountant-at-arora-group-4500175222 | Arora Group | Property Management Accountant | London, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-at-the-one-group-ltd-4499182803 | The ONE Group Ltd | Accountant | Spalding, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-consultant-68de4fb-at-referment-4501350787 | Referment | Treasury Consultant (68DE4FB) | London, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/settlements-treasury-officer-cer-financial/57679322 | eFinancialCareers | Settlements Treasury Officer - CER Financial | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/investment-associate-private-equity-secondaries-carnegie-consulting/57679330 | eFinancialCareers | Investment Associate - Private Equity Secondaries - Carnegie Consulting | London | note: via Reed
+
 ## Processed

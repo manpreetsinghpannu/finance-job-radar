@@ -727,6 +727,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Arora Group": {
+   "licensed": true,
+   "register_name": "Arora Management Services Limited",
+   "match": "prefix"
+  },
   "Arrow Global Group": {
    "licensed": true,
    "register_name": "Arrow Global Limited",
@@ -2183,6 +2188,11 @@
    "match": "none"
   },
   "CityGrad": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Clarks": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -4465,6 +4475,11 @@
   "Impax Asset Management": {
    "licensed": true,
    "register_name": "Impax Asset Management Group plc",
+   "match": "exact"
+  },
+  "Imperial College London": {
+   "licensed": true,
+   "register_name": "Imperial College London (HR)",
    "match": "exact"
   },
   "In2 Consult": {
