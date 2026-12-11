@@ -3027,6 +3027,11 @@
    "register_name": "Everton Football Club Company Limited",
    "match": "exact"
   },
+  "Excelcare Holdings": {
+   "licensed": true,
+   "register_name": "Excelcare Holdings",
+   "match": "exact"
+  },
   "Executive Talent Solutions": {
    "licensed": false,
    "register_name": null,
@@ -4283,6 +4288,11 @@
    "match": "none"
   },
   "IMC Trading": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "IMG": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -7071,6 +7081,11 @@
    "licensed": true,
    "register_name": "Prima International Ltd",
    "match": "exact"
+  },
+  "Prime Personnel": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Prime Personnel UK": {
    "licensed": false,

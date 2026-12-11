@@ -4141,4 +4141,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/management-accountant/57677096 | RD Financial Recruitment | Management Accountant | Windsor, Berkshire | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/interim-technical-accountant/57677042 | Grant Thornton | Interim Technical Accountant | London | note: via Reed
 
+- [ ] https://marex.breezy.hr/p/00f28418fb5501-application-support-analyst-capital-markets | Marex | Application Support Analyst / Capital Markets | London, GB, United Kingdom, Remote | posted: 2026-12-11
+- [ ] https://www.linkedin.com/jobs/view/commercial-finance-executive-at-img-4501071085 | IMG | Commercial Finance Executive | London, England, United Kingdom | posted: 2026-12-10 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/junior-treasury-dealer-at-prime-personnel-4499138277 | Prime Personnel | Junior Treasury Dealer | London Area, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/asset-wealth-management-strategy-associate-at-jpmorganchase-4477144181 | JPMorganChase | Asset & Wealth Management Strategy Associate | Greater London, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/part-time-accountant/57677190 | Excelcare Holdings | Part-Time Accountant | Bromley, Kent | note: via Reed
+
 ## Processed
