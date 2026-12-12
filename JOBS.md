@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sat 12 Dec, 04:23** (UK time) · **2117 open roles** at 1276 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sat 12 Dec, 05:28** (UK time) · **2116 open roles** at 1275 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,14 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sat 12 Dec, 04:10** · hourly scan · checked 202 boards · **2 new roles**
+**Sat 12 Dec, 05:17** · hourly scan · checked 202 boards · **0 new roles**
 
-### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-11 | [Cash and reporting Accountant](https://www.linkedin.com/jobs/view/cash-and-reporting-accountant-at-broster-buchanan-4501381072) | Broster Buchanan | Suffolk, England, United Kingdom | ❔ |
-| 2026-12-11 | [Client Accountant](https://www.linkedin.com/jobs/view/client-accountant-leeds-at-knight-frank-4501351321) | Knight Frank | Leeds | ✅ |
+Nothing new this time. The last scan that found something was **Sat 12 Dec, 04:10** (2: Finance 2); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -63,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Saturday 12 December
+
+<sub>Nothing new at: 05:17</sub>
 
 <details>
 <summary><b>04:10</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
@@ -2258,11 +2255,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 05:15</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1390)](#finance-fpa-cv-1390) · [Credit (201)](#credit-cv-201) · [Equity (61)](#equity-cv-61) · [Investment (184)](#investment-ib--pe-cv-184) · [Consulting (27)](#consulting-cv-27) · [Real Estate (29)](#real-estate-cv-29) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (177)](#other-fits-no-cv-closely-may-still-be-worth-a-look-177)
+Everything matched so far, newest first within each CV: [Finance (1390)](#finance-fpa-cv-1390) · [Credit (201)](#credit-cv-201) · [Equity (61)](#equity-cv-61) · [Investment (183)](#investment-ib--pe-cv-183) · [Consulting (27)](#consulting-cv-27) · [Real Estate (29)](#real-estate-cv-29) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (177)](#other-fits-no-cv-closely-may-still-be-worth-a-look-177)
 
 ### Finance (FP&A) CV: 1390
 
@@ -3931,7 +3926,7 @@ Everything matched so far, newest first within each CV: [Finance (1390)](#financ
 | 2026-10-21 | [Quantitative Research Analyst](https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/London-GBR/Quantitative-Research-Analyst_R107074) | PIMCO | London, GBR | ✅ |
 | 2026-10-19 | [Quantitative Investment Analyst - Investment Data Insights](https://troweprice.wd5.myworkdayjobs.com/trowepriceinternational/job/London-Warwick-Court/Quantitative-Investment-Analyst---Investment-Data-Insights_83998-1) | T. Rowe Price | London, Warwick Court | ✅ |
 
-### Investment (IB / PE) CV: 184
+### Investment (IB / PE) CV: 183
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3973,7 +3968,6 @@ Everything matched so far, newest first within each CV: [Finance (1390)](#financ
 | 2026-12-03 | [Investment Banking Associate - Elite Boutique](https://www.linkedin.com/jobs/view/investment-banking-associate-elite-boutique-at-robertson-wright-4498237679) | Robertson Wright | London Area, United Kingdom | ❔ |
 | 2026-12-03 | [Analyst, Private Capital Markets](https://www.linkedin.com/jobs/view/analyst-private-capital-markets-at-financial-technology-partners-ft-partners-4485854361) | Financial Technology Partners / FT Partners | London Area, United Kingdom | ❔ |
 | 2026-12-03 | [Capital Markets Analyst - Xtrackers/ ETFs](https://www.linkedin.com/jobs/view/capital-markets-analyst-xtrackers-etfs-at-deutsche-bank-4498149393) | Deutsche Bank | London, England, United Kingdom | ❔ |
-| 2026-12-03 | [Corporate Finance Specialist](https://www.linkedin.com/jobs/view/corporate-finance-specialist-at-mj-recruitment-4495451982) | MJ Recruitment | Northamptonshire, England, United Kingdom | ❔ |
 | — | [eFront Expert- Private Markets Funds (Contract)](https://www.reed.co.uk/jobs/efront-expert-private-markets-funds-contract/57645580) | Marks Sattin | London | ❔ |
 | 2026-12-02 | [Investment Banking Analyst 1, Consumer Products & Services](https://www.linkedin.com/jobs/view/investment-banking-analyst-1-consumer-products-services-at-william-blair-4495441317) | William Blair | London, England, United Kingdom | ✅ |
 | 2026-12-02 | [Security GRC Analyst, Mergers & Acquisitions](https://www.linkedin.com/jobs/view/security-grc-analyst-mergers-acquisitions-at-payward-4497618088) | Payward | London, England, United Kingdom | ❔ |
@@ -4424,10 +4418,11 @@ Everything matched so far, newest first within each CV: [Finance (1390)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>484 roles taken off the list because the firm closed the posting</summary>
+<summary>480 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sat 12 Dec, 05:18 | Corporate Finance Specialist | MJ Recruitment |
 | Sat 12 Dec, 04:11 | Finance Analyst | Change Grow Live |
 | Sat 12 Dec, 04:11 | Finance Analyst | Change Grow Live |
 | Sat 12 Dec, 03:29 | Finance Transformation Partner | via ScotJobsNet |
@@ -4907,10 +4902,5 @@ Everything matched so far, newest first within each CV: [Finance (1390)](#financ
 | Sat 5 Dec, 08:21 | Finance Business Partner | Nigel Wright Recruitment |
 | Sat 5 Dec, 08:21 | Finance Business Partner | Metro |
 | Sat 5 Dec, 07:21 | Commercial analyst(m/w/d) | Bodycote |
-| Sat 5 Dec, 05:23 | Credit Analyst | CrossTalent |
-| Sat 5 Dec, 05:19 | Finance Business Partner 4367 | Wade Macdonald |
-| Sat 5 Dec, 05:19 | Finance Business Partner 4367 | Wade Macdonald |
-| Sat 5 Dec, 05:17 | Junior Accounts Assistant (Progression to chartered accountant) | Ernest Gordon Recruitment |
-| Sat 5 Dec, 05:17 | Commercial Finance Business Partner | WINGSTOP UK |
 
 </details>
