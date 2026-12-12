@@ -555,6 +555,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Integra Talent Group
 - Integris
 - Interactive Investor (alias not on current register (interactive investor services ltd))
+- Interlink Talent Solutions
 - Inventum Group
 - Ipsum
 - Ivy Rock Partners
