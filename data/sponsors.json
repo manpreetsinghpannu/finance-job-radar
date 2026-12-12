@@ -2202,6 +2202,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Clear Business": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "ClearBank": {
    "licensed": true,
    "register_name": "ClearBank Group Holdings Limited",
@@ -7406,6 +7411,11 @@
    "licensed": true,
    "register_name": "Qube Research & Technologies Limited",
    "match": "alias"
+  },
+  "Quest Search and Selection": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Quest Search and Selection Ltd": {
    "licensed": false,

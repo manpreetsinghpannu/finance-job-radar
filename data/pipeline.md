@@ -4228,5 +4228,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/postdoctoral-quantitative-researcher/57668761 | University of Oxford | Postdoctoral Quantitative Researcher | Oxford, Oxfordshire | posted: 2026-12-11 | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/project-accountant/57674695 | Leonardo SpA | Project Accountant | Edinburgh, Midlothian | posted: 2026-12-11 | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/investment-banking-associate-1-2-generalist-goodman-masson/57668326 | eFinancialCareers | Investment Banking Associate 1-2 Generalist - Goodman Masson | London | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-eaton-syalon-ltd-4501387219 | Eaton Syalon Ltd | Finance Business Partner | Derbyshire, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/qualified-management-accountant-at-ethos-4500544053 | Ethos | Qualified Management Accountant | Kettering, England, United Kingdom | posted: 2026-12-12 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-risk-and-debt-investigator-at-clear-business-4500544041 | Clear Business | Credit Risk and Debt Investigator | Sale, England, United Kingdom | posted: 2026-12-12 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/retail-commercial-trading-analyst-at-quest-search-and-selection-4501365206 | Quest Search and Selection | Retail Commercial Trading Analyst | London Area, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.s1jobs.com/job/finance-business-partner-127877511 | Rutherford Cross | Finance Business Partner | Scottish Borders, Scotland | posted: 2026-12-11 | note: via S1Jobs
 
 ## Processed
