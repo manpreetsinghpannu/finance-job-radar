@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sat 12 Dec, 07:30** (UK time) · **2109 open roles** at 1272 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sat 12 Dec, 08:27** (UK time) · **2109 open roles** at 1271 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,9 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sat 12 Dec, 07:15** · hourly scan · checked 202 boards · **0 new roles**
+**Sat 12 Dec, 08:15** · hourly scan · checked 202 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Sat 12 Dec, 04:10** (2: Finance 2); open it in the scan log below.
+### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| — | [Managing Quantity Surveyor](https://www.s1jobs.com/job/managing-quantity-surveyor-127880839) | S1Jobs | Scotland | ❔ |
 
 ## Top picks for each CV
 
@@ -58,6 +62,17 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Saturday 12 December
+
+<details>
+<summary><b>08:15</b> · hourly scan · <b>1 new</b> → Other 1</summary>
+
+#### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| — | [Managing Quantity Surveyor](https://www.s1jobs.com/job/managing-quantity-surveyor-127880839) | S1Jobs | Scotland | ❔ |
+
+</details>
 
 <sub>Nothing new at: 07:15, 06:16, 05:17</sub>
 
@@ -2226,22 +2241,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>08:18</b> · hourly scan · <b>1 new</b> → Equity 1</summary>
-
-#### Equity CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-05 | [Analyst, Utilities and Renewbles - Equity Research](https://www.linkedin.com/jobs/view/analyst-utilities-and-renewbles-equity-research-at-archer-4498892089) | Archer | London, England, United Kingdom | ✅ |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1385)](#finance-fpa-cv-1385) · [Credit (201)](#credit-cv-201) · [Equity (61)](#equity-cv-61) · [Investment (182)](#investment-ib--pe-cv-182) · [Consulting (27)](#consulting-cv-27) · [Real Estate (29)](#real-estate-cv-29) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (176)](#other-fits-no-cv-closely-may-still-be-worth-a-look-176)
+Everything matched so far, newest first within each CV: [Finance (1384)](#finance-fpa-cv-1384) · [Credit (201)](#credit-cv-201) · [Equity (61)](#equity-cv-61) · [Investment (182)](#investment-ib--pe-cv-182) · [Consulting (27)](#consulting-cv-27) · [Real Estate (29)](#real-estate-cv-29) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (177)](#other-fits-no-cv-closely-may-still-be-worth-a-look-177)
 
-### Finance (FP&A) CV: 1385
+### Finance (FP&A) CV: 1384
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2901,7 +2905,6 @@ Everything matched so far, newest first within each CV: [Finance (1385)](#financ
 | 2026-11-30 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-zigup-4494551486) | ZIGUP | Darlington, England, United Kingdom | ❔ |
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57626173) | BTG Recruitment | Nottingham, Nottinghamshire | ❔ |
 | 2026-11-30 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-driver-and-vehicle-standards-agency-dvsa-4496509454) | Driver and Vehicle Standards Agency | Newcastle Upon Tyne, England, United Kingdom | ❔ |
-| 2026-11-30 | [Entry-Level Assistant Accountant](https://www.linkedin.com/jobs/view/entry-level-assistant-accountant-at-westminster-commercial-finance-4496339702) | Westminster Commercial Finance | London Area, United Kingdom | ❔ |
 | 2026-11-30 | [Assistant Accountant - PE Backed Retail Group](https://www.linkedin.com/jobs/view/assistant-accountant-pe-backed-retail-group-at-altum-consulting-4496360065) | Altum Consulting | London, England, United Kingdom | ❔ |
 | 2026-11-30 | [Assistant Theatre Accountant](https://www.linkedin.com/jobs/view/assistant-theatre-accountant-at-visionfr-limited-4494545541) | VisionFR Limited | London Area, United Kingdom | ❔ |
 | 2026-11-30 | [Graduate Accountant](https://www.linkedin.com/jobs/view/graduate-accountant-at-citygrad-4496362084) | CityGrad | London Area, United Kingdom | ❔ |
@@ -4209,10 +4212,11 @@ Everything matched so far, newest first within each CV: [Finance (1385)](#financ
 | 2026-11-08 | [Investment Operations Analyst](https://www.linkedin.com/jobs/view/investment-operations-analyst-at-lgps-central-4488771441) | LGPS Central | Wolverhampton, England, United Kingdom | ✅ |
 | 2026-11-03 | [UK Product Team – NAV & Valuation Oversight - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210804341) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 
-### Other (fits no CV closely, may still be worth a look): 176
+### Other (fits no CV closely, may still be worth a look): 177
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| — | [Managing Quantity Surveyor](https://www.s1jobs.com/job/managing-quantity-surveyor-127880839) | S1Jobs | Scotland | ❔ |
 | 2026-12-11 | [Portfolio Management Analyst - Graduate](https://www.linkedin.com/jobs/view/portfolio-management-analyst-graduate-at-swiss-re-4499768622) | Swiss Re | London, England, United Kingdom | ✅ |
 | — | [Commercial Trading Analyst](https://www.reed.co.uk/jobs/commercial-trading-analyst/57677804) | Quest Search and Selection Ltd | London | ❔ |
 | 2026-12-11 | [Investment Professional, Quant (Systematic)](https://mlp.eightfold.ai/careers/job/755960293156) | Millennium |  | ✅ |
@@ -4393,10 +4397,11 @@ Everything matched so far, newest first within each CV: [Finance (1385)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>487 roles taken off the list because the firm closed the posting</summary>
+<summary>486 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sat 12 Dec, 08:16 | Entry-Level Assistant Accountant | Westminster Commercial Finance |
 | Sat 12 Dec, 07:26 | Management Accountant | Pavilion Recruitment Solutions |
 | Sat 12 Dec, 07:18 | Analyst, Healthcare M&A | Lincoln International |
 | Sat 12 Dec, 07:18 | Analyst, Healthcare M&A | Lincoln International |
@@ -4882,7 +4887,5 @@ Everything matched so far, newest first within each CV: [Finance (1385)](#financ
 | Sat 5 Dec, 09:44 | Commercial Finance Analyst | The Consultancy Group |
 | Sat 5 Dec, 09:44 | Fund and Portfolio Monitoring Accountant | Aztec Group |
 | Sat 5 Dec, 08:27 | Part Time Management Accountant | Ashdown Group |
-| Sat 5 Dec, 08:21 | Finance Business Partner | Nigel Wright Recruitment |
-| Sat 5 Dec, 08:21 | Finance Business Partner | Metro |
 
 </details>

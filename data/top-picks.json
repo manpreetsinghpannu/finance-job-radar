@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T07:30:42.382Z",
+ "generated_at": "2026-12-12T08:27:06.657Z",
  "order": [
   "finance",
   "credit",
@@ -6213,11 +6213,6 @@
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
   },
-  "https://www.linkedin.com/jobs/view/entry-level-assistant-accountant-at-westminster-commercial-finance-4496339702": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 9
-  },
   "https://www.linkedin.com/jobs/view/portfolio-services-analyst-asset-management-at-merje-4494516502": {
    "id": "real_estate",
    "cv": "Real Estate CV",
@@ -10792,6 +10787,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 12
+  },
+  "https://www.s1jobs.com/job/managing-quantity-surveyor-127880839": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }

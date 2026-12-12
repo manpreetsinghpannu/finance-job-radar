@@ -4235,5 +4235,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/finance-business-partner-127877511 | Rutherford Cross | Finance Business Partner | Scottish Borders, Scotland | posted: 2026-12-11 | note: via S1Jobs
 - [ ] https://www.linkedin.com/jobs/view/client-accountant-leeds-at-knight-frank-4501351321 | Knight Frank | Client Accountant | Leeds | Greater Leeds Area | posted: 2026-12-11 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/cash-and-reporting-accountant-at-broster-buchanan-4501381072 | Broster Buchanan | Cash and reporting Accountant | Suffolk, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.s1jobs.com/job/managing-quantity-surveyor-127880839 | S1Jobs | Managing Quantity Surveyor | Scotland | note: via S1Jobs
 
 ## Processed
