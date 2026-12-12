@@ -1032,6 +1032,11 @@
    "register_name": null,
    "match": "none"
   },
+  "BDO": {
+   "licensed": true,
+   "register_name": "BDO LLP",
+   "match": "exact"
+  },
   "BDO UK": {
    "licensed": true,
    "register_name": "BDO LLP",
@@ -3202,6 +3207,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Fanatics Commerce": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Fane Valley Cooperative Society Ltd": {
    "licensed": false,
    "register_name": null,
@@ -4123,6 +4133,11 @@
    "match": "none"
   },
   "Hays Specialist Recruitment Limited": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Head4Talent Ltd": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -7227,6 +7242,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Portless": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Portman Finance Group": {
    "licensed": false,
    "register_name": null,
@@ -8767,6 +8787,11 @@
    "register_name": "Sumitomo Electric Wiring Systems (Europe) Ltd",
    "match": "exact"
   },
+  "Summerhill Services Limited": {
+   "licensed": true,
+   "register_name": "Summerhill Services Limited",
+   "match": "exact"
+  },
   "Summit Energy Europe": {
    "licensed": false,
    "register_name": null,
@@ -10263,6 +10288,11 @@
    "match": "exact"
   },
   "Workforce Staffing": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Workforce Staffing Ltd": {
    "licensed": false,
    "register_name": null,
    "match": "none"

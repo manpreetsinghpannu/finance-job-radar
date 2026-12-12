@@ -4248,5 +4248,17 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/investment-banking-london-2027-reentry-program-at-jpmorganchase-4492914362 | JPMorganChase | Investment Banking - London - 2027 ReEntry Program | Greater London, England, United Kingdom | posted: 2026-12-12 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/quantitative-researcher-systematic-commodities-at-carter-wahlberg-4499559047 | Carter Wahlberg | Quantitative Researcher (Systematic Commodities) | London Area, United Kingdom | posted: 2026-12-12 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/finance-analyst/57679786 | Bright Horizons | Finance Analyst | Northampton, Northamptonshire | note: via Reed
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/6001396718 | Head4Talent Ltd | Management Accountant | Grangetown, Cardiff | posted: 2026-12-12 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6001357612 | Portless | Strategic Finance Associate | UK | posted: 2026-12-12 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6001151798 | Cedar | Contracts & Commercial Analyst - Energy | London, UK | posted: 2026-12-12 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/6001006312 | Rolls-Royce | Financial Analyst | UK | posted: 2026-12-12 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/6001004732 | JPMorganChase | EMEA Equity Research – Oil & Gas – Analyst or Associate | London, UK | posted: 2026-12-12 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/6000992116 | Summerhill Services Limited | Assistant Management Accountant | Witton, Birmingham | posted: 2026-12-12 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6000991385 | Knight Frank | Client Accountant | Leeds | UK | posted: 2026-12-12 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6000990462 | BDO | Quantitative Solutions Executive | London, UK | posted: 2026-12-12 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6000990441 | Fanatics Commerce | Management Accountant | Manchester, Greater Manchester | posted: 2026-12-12 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6000762006 | Workforce Staffing Ltd | Bookkeeper & Accounts Preparation Accountant | Balsall Heath, Birmingham | posted: 2026-12-12 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6000478881 | MLC Partners | Management Accountant | London, UK | posted: 2026-12-12 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6000471336 | Rullion | Quantity Surveyor | UK | posted: 2026-12-12 | note: via Adzuna
 
 ## Processed
