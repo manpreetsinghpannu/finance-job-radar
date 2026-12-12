@@ -4246,5 +4246,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/finance-business-partner-supported-housing-at-cih-scotland-4501371574 | CIH Scotland | Finance Business Partner - Supported Housing | London, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/cost-accountant-at-granard-consulting-4500674739 | Granard Consulting | Cost Accountant | London Area, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-banking-london-2027-reentry-program-at-jpmorganchase-4492914362 | JPMorganChase | Investment Banking - London - 2027 ReEntry Program | Greater London, England, United Kingdom | posted: 2026-12-12 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quantitative-researcher-systematic-commodities-at-carter-wahlberg-4499559047 | Carter Wahlberg | Quantitative Researcher (Systematic Commodities) | London Area, United Kingdom | posted: 2026-12-12 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/finance-analyst/57679786 | Bright Horizons | Finance Analyst | Northampton, Northamptonshire | note: via Reed
 
 ## Processed
