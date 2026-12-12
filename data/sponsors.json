@@ -2837,6 +2837,11 @@
    "register_name": "e.l.f. Beauty UK Limited",
    "match": "exact"
   },
+  "E.ON Next": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "EA First": {
    "licensed": false,
    "register_name": null,
@@ -9653,6 +9658,11 @@
    "match": "none"
   },
   "Ultimate Banking": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Underwood Barron LLP": {
    "licensed": false,
    "register_name": null,
    "match": "none"

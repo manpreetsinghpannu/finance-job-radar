@@ -4265,5 +4265,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/finance-services-accountant-at-syngenta-group-4501392583 | Syngenta Group | Finance Services Accountant | Artington, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-wmjobs-4500550299 | WMJobs | Finance Business Partner | Tamworth, England, United Kingdom | posted: 2026-12-12 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-pharmaron-4501536936 | Pharmaron | Financial Accountant | Cramlington, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-specialist-nottingham-at-e-on-next-4501527558 | E.ON Next | Credit Specialist - Nottingham | Nottinghamshire, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-qualified-at-underwood-barron-llp-4501715680 | Underwood Barron LLP | Accountant - Qualified | East Hampshire, England, United Kingdom | posted: 2026-12-12 | note: via LinkedIn
+- [ ] https://scotjobsnet.co.uk/job/graduate-finance-analyst-2/ | via ScotJobsNet | Graduate Finance Analyst | Angus Forfar, Scotland | posted: 2026-12-12 | note: via ScotJobsNet
 
 ## Processed
