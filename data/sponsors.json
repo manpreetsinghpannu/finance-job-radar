@@ -9372,6 +9372,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Toshiba Europe Ltd": {
+   "licensed": true,
+   "register_name": "Toshiba Europe Limited",
+   "match": "exact"
+  },
   "Totum Partners": {
    "licensed": false,
    "register_name": null,

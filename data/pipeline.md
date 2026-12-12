@@ -4237,5 +4237,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/cash-and-reporting-accountant-at-broster-buchanan-4501381072 | Broster Buchanan | Cash and reporting Accountant | Suffolk, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
 - [ ] https://www.s1jobs.com/job/managing-quantity-surveyor-127880839 | S1Jobs | Managing Quantity Surveyor | Scotland | note: via S1Jobs
 - [ ] https://www.reed.co.uk/jobs/assistant-management-accountant/57680029 | JANE GORSE RECRUITMENT LIMITED | Assistant Management Accountant | Manchester, Lancashire | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-toshiba-europe-ltd-4501389710 | Toshiba Europe Ltd | Financial Accountant | Staines-Upon-Thames, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.s1jobs.com/job/business-rates-debt-management-officer-127882820 | S1Jobs | Business Rates Debt Management Officer | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/statutory-accountant-fully-qualified-127882175 | S1Jobs | Statutory Accountant Fully Qualified | Scotland | note: via S1Jobs
 
 ## Processed
