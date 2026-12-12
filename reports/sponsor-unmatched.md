@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2102 firms checked, 906 matched, 1196 not found.
+Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2105 firms checked, 906 matched, 1199 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1196)
+## Not found (1199)
 
 - &Dine
 - 01Health
@@ -207,6 +207,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - CFP Energy - France
 - CHEManager International
 - CIBC
+- CIH Scotland
 - CLARC Recruitment
 - CM Law Recruitment
 - CMA Recruitment Group
@@ -242,7 +243,6 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Carnegie Consulting
 - Carousel Consultancy Ltd
 - Carr Lyons Search & Selection
-- Carter Wahlberg
 - CassonX
 - Castle Employment Group
 - Castrol
@@ -457,6 +457,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Goodlord
 - Grafton Banks Finance Ltd
 - Grainger & Worrall
+- Granard Consulting
 - Graphite Partners
 - Great Places Housing Association
 - Green Folk
@@ -1093,6 +1094,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Twinings
 - UBS
 - UCEA - Family Office Group
+- UK Hydrographic Office
 - UK Regulators' Network
 - UK Staffing Group
 - UKPHARM LIMITED

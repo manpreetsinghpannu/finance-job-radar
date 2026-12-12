@@ -1722,6 +1722,11 @@
    "register_name": "CIBT UK Ltd",
    "match": "exact"
   },
+  "CIH Scotland": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "CITIC Securities International Company Limited": {
    "licensed": true,
    "register_name": "CITIC Securities (UK)",
@@ -1981,11 +1986,6 @@
    "licensed": true,
    "register_name": "Carter Jonas Service Company",
    "match": "prefix"
-  },
-  "Carter Wahlberg": {
-   "licensed": false,
-   "register_name": null,
-   "match": "none"
   },
   "Carwow": {
    "licensed": true,
@@ -3733,6 +3733,11 @@
    "match": "alias"
   },
   "Grainger & Worrall": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Granard Consulting": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -9563,6 +9568,11 @@
    "match": "none"
   },
   "UCEA - Family Office Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "UK Hydrographic Office": {
    "licensed": false,
    "register_name": null,
    "match": "none"

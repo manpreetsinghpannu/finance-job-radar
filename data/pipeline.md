@@ -4242,5 +4242,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/statutory-accountant-fully-qualified-127882175 | S1Jobs | Statutory Accountant Fully Qualified | Scotland | note: via S1Jobs
 - [ ] https://www.linkedin.com/jobs/view/corporate-m-a-associate-at-interlink-talent-solutions-4501371405 | Interlink Talent Solutions | Corporate M&A Associate | Manchester, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-services-accountant-at-syngenta-4501502812 | Syngenta | Finance Services Accountant | Guildford, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-uk-hydrographic-office-4499513356 | UK Hydrographic Office | Management Accountant | Taunton, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-supported-housing-at-cih-scotland-4501371574 | CIH Scotland | Finance Business Partner - Supported Housing | London, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/cost-accountant-at-granard-consulting-4500674739 | Granard Consulting | Cost Accountant | London Area, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-london-2027-reentry-program-at-jpmorganchase-4492914362 | JPMorganChase | Investment Banking - London - 2027 ReEntry Program | Greater London, England, United Kingdom | posted: 2026-12-12 | note: via LinkedIn
 
 ## Processed
