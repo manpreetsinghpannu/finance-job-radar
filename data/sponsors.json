@@ -7157,6 +7157,11 @@
    "register_name": "Pharmacy2U",
    "match": "exact"
   },
+  "Pharmaron": {
+   "licensed": true,
+   "register_name": "Pharmaron UK Limited",
+   "match": "exact"
+  },
   "Pharos Search Partners": {
    "licensed": false,
    "register_name": null,

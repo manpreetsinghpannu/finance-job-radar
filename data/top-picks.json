@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T17:29:15.229Z",
+ "generated_at": "2026-12-12T18:28:29.641Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 385,
+   "matching": 386,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -1326,11 +1326,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/graduate-treasury-trade-solutions-at-hsbc-innovation-banking-4490008019": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 6
   },
   "https://www.linkedin.com/jobs/view/analyst-portfolio-management-at-heitman-4474547522": {
    "id": "other",
@@ -2733,11 +2728,6 @@
    "score": 8
   },
   "https://www.linkedin.com/jobs/view/pricing-analyst-foodbuy-group-at-foodbuy-group-4492469423": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/treasury-cash-management-professional-at-next-ventures-4491618230": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
@@ -10813,6 +10803,16 @@
    "score": 17
   },
   "https://www.linkedin.com/jobs/view/finance-services-accountant-at-syngenta-group-4501392583": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 11
+  },
+  "https://www.linkedin.com/jobs/view/finance-business-partner-at-wmjobs-4500550299": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/financial-accountant-at-pharmaron-4501536936": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 11
