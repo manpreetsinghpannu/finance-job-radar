@@ -4268,5 +4268,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/credit-specialist-nottingham-at-e-on-next-4501527558 | E.ON Next | Credit Specialist - Nottingham | Nottinghamshire, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/accountant-qualified-at-underwood-barron-llp-4501715680 | Underwood Barron LLP | Accountant - Qualified | East Hampshire, England, United Kingdom | posted: 2026-12-12 | note: via LinkedIn
 - [ ] https://scotjobsnet.co.uk/job/graduate-finance-analyst-2/ | via ScotJobsNet | Graduate Finance Analyst | Angus Forfar, Scotland | posted: 2026-12-12 | note: via ScotJobsNet
+- [ ] https://www.linkedin.com/jobs/view/investment-risk-analyst-4499573564 | Barclay Simson | Investment Risk Analyst | London Area, United Kingdom | posted: 2026-12-12 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-4499563945 | Self-employed | Accountant | London Area, United Kingdom | posted: 2026-12-12 | note: via LinkedIn
 
 ## Processed

@@ -1207,6 +1207,11 @@
    "register_name": "Barclay Simpson Solutions",
    "match": "prefix"
   },
+  "Barclay Simson": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Barclays": {
    "licensed": true,
    "register_name": "Barclays Bank PLC",
@@ -8263,6 +8268,11 @@
    "match": "none"
   },
   "Select Tech": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Self-employed": {
    "licensed": false,
    "register_name": null,
    "match": "none"

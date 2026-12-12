@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T20:29:34.360Z",
+ "generated_at": "2026-12-12T22:29:19.893Z",
  "order": [
   "finance",
   "credit",
@@ -3390,11 +3390,6 @@
   "https://www.linkedin.com/jobs/view/debt-management-executive-x-2-at-smartestenergy-business-4459696537": {
    "id": "credit",
    "cv": "Credit CV",
-   "score": 11
-  },
-  "https://www.linkedin.com/jobs/view/finance-business-partner-soundon-mandarin-speaking-at-tiktok-4492825854": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
    "score": 11
   },
   "https://www.linkedin.com/jobs/view/project-accountant-at-imultiply-4491962655": {
@@ -7607,11 +7602,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 8
   },
-  "https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-orso-search-4498260461": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 25
-  },
   "https://www.reed.co.uk/jobs/management-accountant/57647515": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -10816,6 +10806,16 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/investment-risk-analyst-4499573564": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 13
+  },
+  "https://www.linkedin.com/jobs/view/accountant-4499563945": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 9
   }
  }
 }

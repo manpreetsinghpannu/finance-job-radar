@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2119 firms checked, 912 matched, 1207 not found.
+Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2121 firms checked, 912 matched, 1209 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1207)
+## Not found (1209)
 
 - &Dine
 - 01Health
@@ -145,6 +145,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Baker Charles
 - Ballymore
 - Barbara Houghton Associates Limited
+- Barclay Simson
 - Barker Ross Group
 - Barratt Redrow
 - Barton Marine Equipment Ltd
@@ -962,6 +963,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - SeeAbility Careers
 - Selby Jennings
 - Select Tech
+- Self-employed
 - Sellick Partnership
 - Senceive
 - Service Care Solutions
