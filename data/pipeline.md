@@ -4270,5 +4270,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://scotjobsnet.co.uk/job/graduate-finance-analyst-2/ | via ScotJobsNet | Graduate Finance Analyst | Angus Forfar, Scotland | posted: 2026-12-12 | note: via ScotJobsNet
 - [ ] https://www.linkedin.com/jobs/view/investment-risk-analyst-4499573564 | Barclay Simson | Investment Risk Analyst | London Area, United Kingdom | posted: 2026-12-12 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/accountant-4499563945 | Self-employed | Accountant | London Area, United Kingdom | posted: 2026-12-12 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/part-time-management-accountant/57677224 | Hays Specialist Recruitment Limited | Part-Time Management Accountant | Telford, Shropshire | posted: 2026-12-11 | note: via Reed
 
 ## Processed

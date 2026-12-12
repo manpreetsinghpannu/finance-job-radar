@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T22:29:19.893Z",
+ "generated_at": "2026-12-12T23:28:38.980Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 385,
+   "matching": 384,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -122,7 +122,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 63,
+   "matching": 62,
    "picks": [
     {
      "title": "Denmark Investment Banking, Analyst, LDN, Global Advisory",
@@ -1268,11 +1268,6 @@
    "score": 5
   },
   "https://www.reed.co.uk/jobs/fp-a-analyst/57558673": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/finance-analyst-at-safran-4488699806": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
@@ -5766,11 +5761,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 5
-  },
-  "https://www.linkedin.com/jobs/view/corporate-finance-accountant-at-michael-page-4495845224": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 13
   },
   "https://www.linkedin.com/jobs/view/interim-commercial-finance-business-partner-at-investigo-4496044054": {
    "id": "finance",
@@ -10816,6 +10806,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 9
+  },
+  "https://www.reed.co.uk/jobs/part-time-management-accountant/57677224": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
   }
  }
 }
