@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T10:27:37.145Z",
+ "generated_at": "2026-12-12T11:30:45.281Z",
  "order": [
   "finance",
   "credit",
@@ -7883,11 +7883,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 10
   },
-  "https://www.linkedin.com/jobs/view/financial-services-accountant-at-scotrail-4497537018": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 6
-  },
   "https://rbs.wd3.myworkdayjobs.com/rbs/job/Brighton-3-Neptune-Square/Financial-Planning-Specialist_R-00288988-2": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -7967,11 +7962,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 11
-  },
-  "https://visa.wd5.myworkdayjobs.com/visa/job/GB---London-United-Kingdom/Treasury-Analyst_REF090945W": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/credit-risk-partner-at-principality-building-society-4497524921": {
    "id": "credit",
@@ -10777,6 +10767,16 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
+  },
+  "https://www.linkedin.com/jobs/view/quantitative-researcher-systematic-commodities-at-carter-wahlberg-4499559047": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/finance-services-accountant-at-syngenta-4501502812": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 11
   }
  }
 }

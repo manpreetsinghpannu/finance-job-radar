@@ -1982,6 +1982,11 @@
    "register_name": "Carter Jonas Service Company",
    "match": "prefix"
   },
+  "Carter Wahlberg": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Carwow": {
    "licensed": true,
    "register_name": "carwow Ltd.",
@@ -8796,6 +8801,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Syngenta": {
+   "licensed": true,
+   "register_name": "Syngenta Limited",
+   "match": "exact"
   },
   "Synthesia": {
    "licensed": true,

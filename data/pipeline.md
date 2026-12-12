@@ -4240,5 +4240,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-toshiba-europe-ltd-4501389710 | Toshiba Europe Ltd | Financial Accountant | Staines-Upon-Thames, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
 - [ ] https://www.s1jobs.com/job/business-rates-debt-management-officer-127882820 | S1Jobs | Business Rates Debt Management Officer | Scotland | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/statutory-accountant-fully-qualified-127882175 | S1Jobs | Statutory Accountant Fully Qualified | Scotland | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/quantitative-researcher-systematic-commodities-at-carter-wahlberg-4499559047 | Carter Wahlberg | Quantitative Researcher (Systematic Commodities) | London Area, United Kingdom | posted: 2026-12-12 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-services-accountant-at-syngenta-4501502812 | Syngenta | Finance Services Accountant | Guildford, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
 
 ## Processed
