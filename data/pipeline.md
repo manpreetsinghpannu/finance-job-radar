@@ -4260,5 +4260,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.adzuna.co.uk/jobs/details/6000762006 | Workforce Staffing Ltd | Bookkeeper & Accounts Preparation Accountant | Balsall Heath, Birmingham | posted: 2026-12-12 | note: via Adzuna
 - [ ] https://www.adzuna.co.uk/jobs/details/6000478881 | MLC Partners | Management Accountant | London, UK | posted: 2026-12-12 | note: via Adzuna
 - [ ] https://www.adzuna.co.uk/jobs/details/6000471336 | Rullion | Quantity Surveyor | UK | posted: 2026-12-12 | note: via Adzuna
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-rms-at-eddyfi-technologies-4492902597 | Eddyfi Technologies | Finance Business Partner - RMS | Milton Keynes, England, United Kingdom | posted: 2026-12-12 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/regional-finance-business-partner-at-dpd-4499518871 | DPD | Regional Finance Business Partner | Bristol, England, United Kingdom | posted: 2026-12-12 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-services-accountant-at-syngenta-group-4501392583 | Syngenta Group | Finance Services Accountant | Artington, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
 
 ## Processed

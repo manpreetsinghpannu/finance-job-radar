@@ -2617,6 +2617,11 @@
    "register_name": null,
    "match": "none"
   },
+  "DPD": {
+   "licensed": true,
+   "register_name": "D.P.D. Limited",
+   "match": "exact"
+  },
   "DPD UK": {
    "licensed": true,
    "register_name": "D.P.D. Limited",
@@ -2931,6 +2936,11 @@
    "licensed": true,
    "register_name": "Ecotricity Group Limited",
    "match": "exact"
+  },
+  "Eddyfi Technologies": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Edelman": {
    "licensed": false,
@@ -8848,6 +8858,11 @@
    "match": "none"
   },
   "Syngenta": {
+   "licensed": true,
+   "register_name": "Syngenta Limited",
+   "match": "exact"
+  },
+  "Syngenta Group": {
    "licensed": true,
    "register_name": "Syngenta Limited",
    "match": "exact"
