@@ -1,5 +1,5 @@
 {
- "source": "UK Home Office register of licensed sponsors (Skilled Worker), downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv",
+ "source": "UK Home Office register of licensed sponsors (Skilled Worker), downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv",
  "note": "A licence does not mean a given role will sponsor; check the advert.",
  "firms": {
   "&Dine": {
@@ -883,9 +883,9 @@
    "match": "exact"
   },
   "Atrium Workforce Solutions Ltd": {
-   "licensed": true,
-   "register_name": "Atrium Workforce Solutions UK Ltd",
-   "match": "exact"
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Attic Recruitment Limited": {
    "licensed": false,
@@ -3512,6 +3512,11 @@
    "register_name": null,
    "match": "none"
   },
+  "GE Vernova": {
+   "licensed": true,
+   "register_name": "GE Vernova International LLC",
+   "match": "exact"
+  },
   "GH Resourcing limited": {
    "licensed": false,
    "register_name": null,
@@ -4927,11 +4932,6 @@
    "register_name": null,
    "match": "none"
   },
-  "Knight Frank": {
-   "licensed": true,
-   "register_name": "Knight Frank LLP",
-   "match": "exact"
-  },
   "Knights": {
    "licensed": false,
    "register_name": null,
@@ -5153,9 +5153,9 @@
    "match": "none"
   },
   "Leisure Employment Services": {
-   "licensed": true,
-   "register_name": "Leisure Employment Services",
-   "match": "exact"
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Lemonade": {
    "licensed": false,
@@ -5171,6 +5171,11 @@
    "licensed": true,
    "register_name": "Leonardo UK Ltd",
    "match": "exact"
+  },
+  "Leonardo SpA": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Leverton Search": {
    "licensed": false,
@@ -6240,6 +6245,11 @@
   "NHS Ayrshire & Arran": {
    "licensed": true,
    "register_name": "NHS Ayrshire and Arran",
+   "match": "exact"
+  },
+  "NHS National Services Scotland": {
+   "licensed": true,
+   "register_name": "NHS National Services Scotland",
    "match": "exact"
   },
   "NHS Scotland": {
@@ -8533,9 +8543,9 @@
    "match": "alias"
   },
   "St Austell Brewery": {
-   "licensed": true,
-   "register_name": "ST AUSTELL BREWERY COMPANY LIMITED",
-   "match": "exact"
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "St Barnabas and Chestnut House Hospices": {
    "licensed": false,
@@ -9620,6 +9630,11 @@
   "University of Cambridge": {
    "licensed": true,
    "register_name": "The University of Cambridge",
+   "match": "exact"
+  },
+  "University of Oxford": {
+   "licensed": true,
+   "register_name": "University of Oxford",
    "match": "exact"
   },
   "University of Strathclyde": {

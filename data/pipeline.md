@@ -4220,5 +4220,13 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/finance-analyst-specialist-at-nhs-scotland-4500509270 | NHS Scotland | Finance Analyst / Specialist | Edinburgh, Scotland, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/quantitative-risk-analyst-12-month-ftc-at-davies-north-america-4501521547 | Davies North America | Quantitative Risk Analyst (12 month FTC) | London, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investor-relations-analyst-real-assets-private-equity-at-belmont-search-ltd-4500500463 | Belmont Search Ltd | Investor Relations Analyst - Real Assets Private Equity | London Area, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-analyst-at-global-payments-inc-4501528767 | Global Payments Inc. | Credit Analyst | London, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-analyst-%E2%80%93-emerging-market-credit-at-confidential-global-4501385302 | Confidential Global | Investment Analyst – Emerging Market Credit | London Area, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/opportunistic-credit-investment-professional-london-at-confidential-global-4501392019 | Confidential Global | Opportunistic Credit, Investment Professional - London | London Area, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/business-development-m-a-associate-at-ge-vernova-4500179541 | GE Vernova | Business Development/M&A Associate | London, England, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-specialist-at-nhs-national-services-scotland-4501560092 | NHS National Services Scotland | Finance Analyst / Specialist | Edinburgh, Scotland, United Kingdom | posted: 2026-12-11 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/postdoctoral-quantitative-researcher/57668761 | University of Oxford | Postdoctoral Quantitative Researcher | Oxford, Oxfordshire | posted: 2026-12-11 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/project-accountant/57674695 | Leonardo SpA | Project Accountant | Edinburgh, Midlothian | posted: 2026-12-11 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/investment-banking-associate-1-2-generalist-goodman-masson/57668326 | eFinancialCareers | Investment Banking Associate 1-2 Generalist - Goodman Masson | London | note: via Reed
 
 ## Processed

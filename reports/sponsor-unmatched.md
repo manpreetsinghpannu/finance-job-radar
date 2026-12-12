@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-05 from https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv. 2091 firms checked, 903 matched, 1188 not found.
+Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2095 firms checked, 903 matched, 1192 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1188)
+## Not found (1192)
 
 - &Dine
 - 01Health
@@ -115,6 +115,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Atom Bank
 - Atomic Practice Recruitment
 - Atomic Recruitment
+- Atrium Workforce Solutions Ltd
 - Attic Recruitment Limited
 - Attribution Search
 - Augean
@@ -609,7 +610,9 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Latymer Search
 - Legends Global
 - Leisure
+- Leisure Employment Services
 - Lemonade
+- Leonardo SpA
 - Leverton Search
 - Liberty Bridge Partners
 - Liddle & Anderson LLP
@@ -982,6 +985,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Spinwell Global
 - Spirax Group
 - SportPursuit
+- St Austell Brewery
 - St Barnabas and Chestnut House Hospices
 - St Peter s Hospice
 - St. Helens and Knowsley Teaching Hospitals NHS Trust
