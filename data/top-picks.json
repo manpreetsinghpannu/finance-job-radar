@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T03:30:00.114Z",
+ "generated_at": "2026-12-12T04:23:34.065Z",
  "order": [
   "finance",
   "credit",
@@ -9428,11 +9428,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 15
   },
-  "https://www.linkedin.com/jobs/view/finance-analyst-at-change-grow-live-4497443646": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 19
-  },
   "https://www.linkedin.com/jobs/view/risk-analyst-at-ice-4500048345": {
    "id": "credit",
    "cv": "Credit CV",
@@ -10827,6 +10822,16 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/client-accountant-leeds-at-knight-frank-4501351321": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 11
+  },
+  "https://www.linkedin.com/jobs/view/cash-and-reporting-accountant-at-broster-buchanan-4501381072": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
   }
  }
 }

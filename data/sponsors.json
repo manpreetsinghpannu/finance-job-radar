@@ -4937,6 +4937,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Knight Frank": {
+   "licensed": true,
+   "register_name": "Knight Frank LLP",
+   "match": "exact"
+  },
   "Knights": {
    "licensed": false,
    "register_name": null,
