@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T18:05:06.197Z",
+ "generated_at": "2026-12-13T18:32:20.373Z",
  "order": [
   "finance",
   "credit",
@@ -10868,6 +10868,11 @@
    "score": 14
   },
   "https://www.linkedin.com/jobs/view/financial-accountant-at-halliday-marx-4499904863": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/financial-accountant-at-baker-charles-4494643706": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 9
