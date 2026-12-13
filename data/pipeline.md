@@ -4313,5 +4313,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/self-employed-paraplanner-financial-planning-professional-4501773799 | CYA Ltd | Self-Employed Paraplanner / Financial Planning Professional | United Kingdom | posted: 2026-12-13 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-halliday-marx-4499904863 | Halliday Marx | Financial Accountant | London Area, United Kingdom | posted: 2026-12-13 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-baker-charles-4494643706 | Baker Charles | Financial Accountant | London Area, United Kingdom | posted: 2026-12-13 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-controller-ac15fc6-at-referment-4501781889 | Referment | Financial Controller (AC15FC6) | Grimsby, England, United Kingdom | posted: 2026-12-13 | note: via LinkedIn
 
 ## Processed

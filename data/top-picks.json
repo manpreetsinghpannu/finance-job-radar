@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T18:57:44.415Z",
+ "generated_at": "2026-12-13T19:28:50.810Z",
  "order": [
   "finance",
   "credit",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 64,
+   "matching": 63,
    "picks": [
     {
      "title": "Wholesale Credit Risk - London - 2027 ReEntry Program",
@@ -154,20 +154,8 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 20,
+   "matching": 19,
    "picks": [
-    {
-     "title": "Graduate Credit & Strategy Analyst",
-     "company": "Teya",
-     "location": "London · United Kingdom · Remote",
-     "posted": "2026-12-08",
-     "url": "https://jobs.ashbyhq.com/teya/a57fcdc6-6d8a-4e24-a329-13299fbffd24",
-     "score": 20,
-     "why": [
-      "Strategy Analyst"
-     ],
-     "sponsor": true
-    },
     {
      "title": "Credit Strategy Analyst",
      "company": "iwoca",
@@ -175,6 +163,18 @@
      "posted": "2026-11-25",
      "url": "https://www.linkedin.com/jobs/view/credit-strategy-analyst-at-iwoca-4494618453",
      "score": 18,
+     "why": [
+      "Strategy Analyst"
+     ],
+     "sponsor": true
+    },
+    {
+     "title": "Strategy Analyst",
+     "company": "ABB",
+     "location": "Stonehouse, England, United Kingdom",
+     "posted": "2026-11-24",
+     "url": "https://www.linkedin.com/jobs/view/strategy-analyst-at-abb-4494164283",
+     "score": 17,
      "why": [
       "Strategy Analyst"
      ],
@@ -8892,11 +8892,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 12
   },
-  "https://jobs.ashbyhq.com/teya/a57fcdc6-6d8a-4e24-a329-13299fbffd24": {
-   "id": "consulting",
-   "cv": "Consulting CV",
-   "score": 20
-  },
   "https://www.linkedin.com/jobs/view/management-accountant-at-millenium-site-services-uk-4499489584": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -10871,6 +10866,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/financial-controller-ac15fc6-at-referment-4501781889": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   }
  }
 }
