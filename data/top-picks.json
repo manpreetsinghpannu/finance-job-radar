@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T07:30:11.669Z",
+ "generated_at": "2026-12-13T08:29:48.502Z",
  "order": [
   "finance",
   "credit",
@@ -3891,11 +3891,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
-  },
-  "https://www.linkedin.com/jobs/view/excellence-reporting-accountant-at-the-travel-corporation-4492625480": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
   },
   "https://www.linkedin.com/jobs/view/finance-business-partner-at-camino-search-4492633043": {
    "id": "finance",
@@ -10813,6 +10808,11 @@
    "score": 0
   },
   "https://www.linkedin.com/jobs/view/inventory-accountant-airbus-belfast-ltd-at-airbus-4501750547": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 11
+  },
+  "https://www.linkedin.com/jobs/view/financial-accountant-at-the-travel-corporation-4500595904": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 11
