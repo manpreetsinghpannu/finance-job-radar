@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T18:32:20.373Z",
+ "generated_at": "2026-12-13T18:57:44.415Z",
  "order": [
   "finance",
   "credit",
@@ -122,7 +122,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 59,
+   "matching": 58,
    "picks": [
     {
      "title": "Analyst, Leveraged Finance Capital Markets",
@@ -185,7 +185,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 26,
+   "matching": 25,
    "picks": [
     {
      "title": "Investment Analyst - Social Impact - Real Estate",
@@ -9701,11 +9701,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 16
-  },
-  "https://www.linkedin.com/jobs/view/asset-valuation-analyst-at-bnp-paribas-4498720104": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 19
   },
   "https://www.reed.co.uk/jobs/interim-management-accountant/57670077": {
    "id": "finance",
