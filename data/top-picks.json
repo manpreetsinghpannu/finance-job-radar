@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T16:29:57.039Z",
+ "generated_at": "2026-12-13T17:30:07.768Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 378,
+   "matching": 381,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 63,
+   "matching": 64,
    "picks": [
     {
      "title": "Wholesale Credit Risk - London - 2027 ReEntry Program",
@@ -75,10 +75,10 @@
     },
     {
      "title": "Credit Analyst",
-     "company": "Global Payments Inc.",
-     "location": "London, England, United Kingdom",
-     "posted": "2026-12-11",
-     "url": "https://www.linkedin.com/jobs/view/credit-analyst-at-global-payments-inc-4501528767",
+     "company": "Global Payment Holding Company",
+     "location": "London, UK",
+     "posted": "2026-12-13",
+     "url": "https://www.adzuna.co.uk/jobs/details/6002335946",
      "score": 22,
      "why": [
       "Credit Analyst"
@@ -1292,11 +1292,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 14
   },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-stanford-real-estate-partners-4488218129": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 7
-  },
   "https://www.reed.co.uk/jobs/service-charge-accountant-property/57559835": {
    "id": "real_estate",
    "cv": "Real Estate CV",
@@ -1357,11 +1352,6 @@
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 8
   },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-alfa-ai-4489096950": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
   "https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Glasgow-Campus/Specialist-Investment-Operations_JR-0000096434": {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
@@ -1412,11 +1402,6 @@
    "cv": "Credit CV",
    "score": 13
   },
-  "https://www.linkedin.com/jobs/view/risk-analyst-at-scottishpower-4490346173": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 8
-  },
   "https://www.linkedin.com/jobs/view/accountant-convenience-ambient-at-morrisons-4479432493": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -1451,11 +1436,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 5
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-manpowergroup-talent-solutions-4489246878": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 7
   },
   "https://www.linkedin.com/jobs/view/management-accountant-at-fox-s-burton-s-companies-fbc-uk-4454765293": {
    "id": "finance",
@@ -10816,6 +10796,76 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
+  },
+  "https://www.adzuna.co.uk/jobs/details/6002667429": {
+   "id": "fund",
+   "cv": "Fund CV (written for India; tweak the header for UK roles)",
+   "score": 15
+  },
+  "https://www.adzuna.co.uk/jobs/details/6002667317": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 18
+  },
+  "https://www.adzuna.co.uk/jobs/details/6002574055": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 28
+  },
+  "https://www.adzuna.co.uk/jobs/details/6002353270": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 13
+  },
+  "https://www.adzuna.co.uk/jobs/land/ad/6002341564": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 21
+  },
+  "https://www.adzuna.co.uk/jobs/details/6002335999": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 17
+  },
+  "https://www.adzuna.co.uk/jobs/details/6002335946": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 22
+  },
+  "https://www.adzuna.co.uk/jobs/details/6002329137": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.adzuna.co.uk/jobs/details/6002206598": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 19
+  },
+  "https://www.adzuna.co.uk/jobs/details/6001968035": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 10
+  },
+  "https://www.adzuna.co.uk/jobs/details/6001527312": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.adzuna.co.uk/jobs/details/6001477835": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 11
+  },
+  "https://www.adzuna.co.uk/jobs/details/6001477404": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/self-employed-paraplanner-financial-planning-professional-4501773799": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
   }
  }
 }

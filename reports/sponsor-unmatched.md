@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2131 firms checked, 915 matched, 1216 not found.
+Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2142 firms checked, 917 matched, 1225 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1216)
+## Not found (1225)
 
 - &Dine
 - 01Health
@@ -121,6 +121,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Augean
 - Auricoe
 - Austin Rose Associates
+- Authentic Brands Group
 - Autumnal Partners
 - Aviary Consulting
 - Avove Utilities
@@ -227,6 +228,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - CV SCREEN LTD.
 - CV-BRIDGE LTD
 - CVC Marathon
+- CYA Ltd
 - Calastone
 - Camden Recruitment Partners
 - Cameron Clarke Associates
@@ -458,6 +460,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Gleeson Recruitment Group
 - Global Accounting Network
 - Global Corporate Investment Bank
+- Global Executive Talent
 - Global University Systems
 - Global investment bank
 - Go Off Road Powersports
@@ -565,6 +568,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Integris
 - Interactive Investor (alias not on current register (interactive investor services ltd))
 - Interlink Talent Solutions
+- Internal & External Website
 - Inventum Group
 - Ipsum
 - Ivy Rock Partners
@@ -628,6 +632,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Lemonade
 - Leonardo SpA
 - Leverton Search
+- Lewis Hunt
 - Liberty Bridge Partners
 - Liddle & Anderson LLP
 - Lightsource bp
@@ -729,6 +734,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Mint Velvet
 - Mitchell Adam
 - Mitchell Maguire Recruitment Ltd
+- Mitek Systems
 - Mollie
 - Molson Coors Beverage Company
 - Mondrian Delta
@@ -1016,6 +1022,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Statera Talent
 - Stephenson Executive Search
 - Stoneacre Motor Group
+- Stonehage Fleming
 - Storio group
 - Strand Hill
 - Succeed Recruitment Solutions
@@ -1144,6 +1151,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Vero Recruitment
 - Vertex Associates - Accountancy and Finance Recruitment
 - VervLife
+- Vestwell
 - Viatris
 - Vickerstock
 - VisionFR Limited
@@ -1167,6 +1175,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - WPR
 - WPS
 - WTW
+- WVC
 - Wade Macdonald
 - Walker Dendle Financial Recruitment
 - Warner Recruitment Limited

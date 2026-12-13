@@ -4297,5 +4297,19 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/client-accountant-at-bidwell-accountancy-limited-4500927126 | Bidwell Accountancy Limited | Client Accountant | Milton Keynes, England, United Kingdom | posted: 2026-12-13 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/graduate-trainee-accountant-aca-aca-cta-september-2027-start-at-targetjobs-uk-4500916526 | targetjobs UK | Graduate Trainee Accountant - ACA & ACA/CTA - September 2027 Start | Bristol, England, United Kingdom | posted: 2026-12-13 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-at-mitchell-maguire-recruitment-ltd-4499562624 | Mitchell Maguire Recruitment Ltd | Quantity Surveyor | London Area, United Kingdom | posted: 2026-12-12 | note: via LinkedIn
+- [ ] https://www.adzuna.co.uk/jobs/details/6002667429 | Vestwell | Associate, Investment Operations | UK | posted: 2026-12-13 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6002667317 | Authentic Brands Group | Analyst, Mergers & Acquisitions | UK | posted: 2026-12-13 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6002574055 | Global Executive Talent | Investment Banking Analyst, EMEA Leveraged Finance (German-Speaking) – London | Cambridgeshire, Eastern England | posted: 2026-12-13 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6002353270 | Stonehage Fleming | Treasury Analyst | London, UK | posted: 2026-12-13 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/6002341564 | Bright Horizons Family Solutions | Finance Analyst | Cliftonville, Northampton | posted: 2026-12-13 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6002335999 | Riverside | Strategic Finance Business Partner | Liverpool, Merseyside | posted: 2026-12-13 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6002335946 | Global Payment Holding Company | Credit Analyst | London, UK | posted: 2026-12-13 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6002329137 | Mitek Systems | Accountant (6 Month Fixed Term Contract) | UK | posted: 2026-12-13 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6002206598 | Insight Recruitment Solutions Ltd | FInance Analyst / Business Partner | Farringdon, Central London | posted: 2026-12-13 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6001968035 | Lewis Hunt | Banking & Finance Associate 1-4PQE *Magic Circle Firm* | London, UK | posted: 2026-12-13 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6001527312 | WVC | Management Accountant | Staines, Surrey | posted: 2026-12-12 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6001477835 | Kent County Council | Treasury Administration and Quality Assurance Officer | UK | posted: 2026-12-12 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6001477404 | Internal & External Website | Finance Transformation Systems Analyst | UK | posted: 2026-12-12 | note: via Adzuna
+- [ ] https://www.linkedin.com/jobs/view/self-employed-paraplanner-financial-planning-professional-4501773799 | CYA Ltd | Self-Employed Paraplanner / Financial Planning Professional | United Kingdom | posted: 2026-12-13 | note: via LinkedIn
 
 ## Processed

@@ -917,6 +917,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Authentic Brands Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Auto Trader": {
    "licensed": true,
    "register_name": "Autotrader Limited",
@@ -1532,6 +1537,11 @@
    "register_name": "UK Bright Horizons Limited",
    "match": "exact"
   },
+  "Bright Horizons Family Solutions": {
+   "licensed": true,
+   "register_name": "Bright Horizons Family Solutions",
+   "match": "exact"
+  },
   "BrightPath HR": {
    "licensed": false,
    "register_name": null,
@@ -1858,6 +1868,11 @@
    "match": "none"
   },
   "CVC Marathon": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "CYA Ltd": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -3727,6 +3742,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Global Executive Talent": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Global Payment Holding Company": {
    "licensed": true,
    "register_name": "Global Payments UK Ltd",
@@ -4672,6 +4692,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Internal & External Website": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Interpath Advisory": {
    "licensed": true,
    "register_name": "Interpath Limited",
@@ -4987,6 +5012,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Kent County Council": {
+   "licensed": true,
+   "register_name": "Kent County Council",
+   "match": "exact"
+  },
   "Kenton Black Finance": {
    "licensed": false,
    "register_name": null,
@@ -5281,6 +5311,11 @@
    "licensed": true,
    "register_name": "LEVY + PARTNERS LIMITED",
    "match": "prefix"
+  },
+  "Lewis Hunt": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Liberis": {
    "licensed": true,
@@ -6138,6 +6173,11 @@
    "match": "none"
   },
   "Mitchell Maguire Recruitment Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Mitek Systems": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -8787,6 +8827,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Stonehage Fleming": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Stonewater": {
    "licensed": true,
    "register_name": "Stonewater Limited",
@@ -10007,6 +10052,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Vestwell": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Viatris": {
    "licensed": false,
    "register_name": null,
@@ -10168,6 +10218,11 @@
    "match": "none"
   },
   "WTW": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "WVC": {
    "licensed": false,
    "register_name": null,
    "match": "none"
