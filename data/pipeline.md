@@ -4288,5 +4288,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-the-travel-corporation-4500595904 | The Travel Corporation | Financial Accountant | Glasgow, Scotland, United Kingdom | posted: 2026-12-13 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/commercial-accountant-at-bruin-4499905113 | Bruin | Commercial Accountant | Salford, England, United Kingdom | posted: 2026-12-13 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/credit-portfolio-group-xva-pricing-capital-solutions-emea-associate-at-jpmorganchase-4477860979 | JPMorganChase | Credit Portfolio Group - XVA Pricing & Capital Solutions EMEA - Associate | Greater London, England, United Kingdom | posted: 2026-12-13 | note: via LinkedIn
+- [ ] https://www.s1jobs.com/job/treasury-assistant-127886423 | S1Jobs | Treasury Assistant | Scotland | note: via S1Jobs
 
 ## Processed

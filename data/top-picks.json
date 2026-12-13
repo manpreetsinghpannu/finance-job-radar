@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T10:28:57.866Z",
+ "generated_at": "2026-12-13T11:29:08.354Z",
  "order": [
   "finance",
   "credit",
@@ -1422,11 +1422,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 7
   },
-  "https://citi.wd5.myworkdayjobs.com/2/job/Belfast--United-Kingdom/Operations-Intermediate-Analyst---Cash-Management-Treasury-Operations_26988317": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
-  },
   "https://www.linkedin.com/jobs/view/credit-assurance-analyst-at-macquarie-group-4480018912": {
    "id": "credit",
    "cv": "Credit CV",
@@ -2491,11 +2486,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/London-United-Kingdom/Securities-Lending-Trader--Specialist_183958-2": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 8
   },
   "https://www.linkedin.com/jobs/view/investment-associate-at-aries-global-4486385283": {
    "id": "investment",
@@ -10816,6 +10806,11 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 20
+  },
+  "https://www.s1jobs.com/job/treasury-assistant-127886423": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   }
  }
 }
