@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T23:28:38.980Z",
+ "generated_at": "2026-12-13T02:28:59.963Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 384,
+   "matching": 378,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 70,
+   "matching": 65,
    "picks": [
     {
      "title": "Wholesale Credit Risk - London - 2027 ReEntry Program",
@@ -122,7 +122,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 62,
+   "matching": 60,
    "picks": [
     {
      "title": "Denmark Investment Banking, Analyst, LDN, Global Advisory",
@@ -154,7 +154,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 21,
+   "matching": 20,
    "picks": [
     {
      "title": "Graduate Credit & Strategy Analyst",
@@ -217,7 +217,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 13,
+   "matching": 12,
    "picks": [
     {
      "title": "Investment Operations Analyst",
@@ -9317,46 +9317,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 14
   },
-  "https://www.adzuna.co.uk/jobs/land/ad/5995782255": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
-  "https://www.adzuna.co.uk/jobs/details/5995712863": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 19
-  },
-  "https://www.adzuna.co.uk/jobs/details/5995404259": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
-  "https://www.adzuna.co.uk/jobs/details/5995404343": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
-  "https://www.adzuna.co.uk/jobs/details/5995393603": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 7
-  },
-  "https://www.adzuna.co.uk/jobs/details/5995393605": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 8
-  },
-  "https://www.adzuna.co.uk/jobs/details/5995294841": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
-  "https://www.adzuna.co.uk/jobs/land/ad/5995058578": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 19
-  },
   "https://www.linkedin.com/jobs/view/investment-analyst-opportunistic-credit-at-pearse-partners-4499331527": {
    "id": "credit",
    "cv": "Credit CV",
@@ -10808,6 +10768,66 @@
    "score": 9
   },
   "https://www.reed.co.uk/jobs/part-time-management-accountant/57677224": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/qualified-accountant-%E2%80%93-cima-acca-aca-at-ethos-4500545003": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 11
+  },
+  "https://www.reed.co.uk/jobs/project-accountant/57674760": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 7
+  },
+  "https://www.reed.co.uk/jobs/interim-management-accountant/57670580": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 10
+  },
+  "https://www.reed.co.uk/jobs/finance-royalties-accountant/57671156": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 4
+  },
+  "https://www.reed.co.uk/jobs/interim-accountant-assistant/57670892": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.reed.co.uk/jobs/company-accountant-secretary/57669128": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 4
+  },
+  "https://www.reed.co.uk/jobs/interim-insurance-financial-accountant/57676968": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 11
+  },
+  "https://www.reed.co.uk/jobs/interim-transactions-accountant/57677006": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.reed.co.uk/jobs/temporary-general-practice-accountant/57676861": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.reed.co.uk/jobs/interim-financial-accountant/57671429": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 7
+  },
+  "https://www.reed.co.uk/jobs/finance-business-partner/57677376": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 17
+  },
+  "https://www.reed.co.uk/jobs/finance-business-partner/57678748": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14

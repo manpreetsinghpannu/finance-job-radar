@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2121 firms checked, 912 matched, 1209 not found.
+Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2126 firms checked, 913 matched, 1213 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1209)
+## Not found (1213)
 
 - &Dine
 - 01Health
@@ -220,6 +220,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - COREcruitment Ltd
 - CORPORATE TRAVEL MANAGEMENT NORTH AMERICA
 - CPS Group Limited
+- CRA Consulting
 - CREATE Fertility
 - CSL Plasma
 - CV SCREEN LTD.
@@ -645,6 +646,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Lord Accounting & Finance
 - Lord Search & Selection
 - Lorien
+- Lorus Partners LTD
 - Lottie
 - Lucy Developments
 - Lucy Group
@@ -887,6 +889,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Randstad Delivery
 - Randstad Finance
 - Raymond James, Thorpe Park Leeds
+- Reading Industrial Pertemps
 - Reckitt
 - Record Currency Management
 - Recruiit
@@ -1032,6 +1035,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - TIME Appointments Ltd
 - TMR Group Ltd
 - TMRG
+- TPF Recruitment
 - TRP Recruitment ltd
 - TUI
 - TVF Media

@@ -4271,5 +4271,17 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/investment-risk-analyst-4499573564 | Barclay Simson | Investment Risk Analyst | London Area, United Kingdom | posted: 2026-12-12 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/accountant-4499563945 | Self-employed | Accountant | London Area, United Kingdom | posted: 2026-12-12 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/part-time-management-accountant/57677224 | Hays Specialist Recruitment Limited | Part-Time Management Accountant | Telford, Shropshire | posted: 2026-12-11 | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/qualified-accountant-%E2%80%93-cima-acca-aca-at-ethos-4500545003 | Ethos | Qualified Accountant – CIMA ACCA ACA | Kettering, England, United Kingdom | posted: 2026-12-12 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/project-accountant/57674760 | Telespazio | Project Accountant | Edinburgh, Midlothian | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/interim-management-accountant/57670580 | Michael Page Finance | Interim Management Accountant | Tunbridge Wells, Kent | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/finance-royalties-accountant/57671156 | Reading Industrial Pertemps | Finance & Royalties Accountant | Reading, Berkshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/interim-accountant-assistant/57670892 | Global Accounting Network | Interim Accountant Assistant | Borehamwood, Hertfordshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/company-accountant-secretary/57669128 | CRA Consulting | Company Accountant & Secretary | Sheffield, South Yorkshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/interim-insurance-financial-accountant/57676968 | Grant Thornton | Interim Insurance Financial Accountant | United Kingdom | posted: 2026-12-12 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/interim-transactions-accountant/57677006 | Grant Thornton | Interim Transactions Accountant | London | posted: 2026-12-12 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/temporary-general-practice-accountant/57676861 | TPF Recruitment | Temporary General Practice Accountant | Lingfield, Surrey | posted: 2026-12-12 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/interim-financial-accountant/57671429 | Robert Half | Interim Financial Accountant | Berkshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/finance-business-partner/57677376 | LHH Recruitment Solutions | Finance Business Partner | Bristol, Avon | posted: 2026-12-12 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/finance-business-partner/57678748 | Lorus Partners LTD | Finance Business Partner | Slough, Berkshire | posted: 2026-12-12 | note: via Reed
 
 ## Processed

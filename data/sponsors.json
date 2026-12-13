@@ -1812,6 +1812,11 @@
    "register_name": null,
    "match": "none"
   },
+  "CRA Consulting": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "CREATE Fertility": {
    "licensed": false,
    "register_name": null,
@@ -5452,6 +5457,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Lorus Partners LTD": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Lottie": {
    "licensed": false,
    "register_name": null,
@@ -7627,6 +7637,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Reading Industrial Pertemps": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Reckitt": {
    "licensed": false,
    "register_name": null,
@@ -9007,6 +9022,11 @@
    "register_name": "TP ICAP GROUP SERVICES LIMITED",
    "match": "exact"
   },
+  "TPF Recruitment": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "TPG Ltd": {
    "licensed": true,
    "register_name": "TPG EUROPE, LLP",
@@ -9120,6 +9140,11 @@
   "Telent Technology Services Ltd": {
    "licensed": true,
    "register_name": "Telent Technology Services Limited",
+   "match": "exact"
+  },
+  "Telespazio": {
+   "licensed": true,
+   "register_name": "Telespazio UK Ltd",
    "match": "exact"
   },
   "Tempest Vane Partners": {
