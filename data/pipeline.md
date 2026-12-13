@@ -4315,5 +4315,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-baker-charles-4494643706 | Baker Charles | Financial Accountant | London Area, United Kingdom | posted: 2026-12-13 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-controller-ac15fc6-at-referment-4501781889 | Referment | Financial Controller (AC15FC6) | Grimsby, England, United Kingdom | posted: 2026-12-13 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/financial-accountant/57680926 | Impact Food Group | Financial Accountant | Woking, Surrey | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-1-year-contract-part-time-full-time-at-s1jobs-4501903316 | s1jobs | Management Accountant - 1 year contract ( Part Time / Full Time ) | Westhill, Scotland, United Kingdom | posted: 2026-12-13 | note: via LinkedIn
 
 ## Processed

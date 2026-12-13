@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T22:29:58.363Z",
+ "generated_at": "2026-12-13T23:29:21.075Z",
  "order": [
   "finance",
   "credit",
@@ -1452,11 +1452,6 @@
    "cv": "Credit CV",
    "score": 13
   },
-  "https://www.linkedin.com/jobs/view/vodafonethree-commercial-finance-analyst-at-vodafonethree-4488528588": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 21
-  },
   "https://www.reed.co.uk/jobs/commercial-finance-analyst/57564013": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -1756,11 +1751,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 7
-  },
-  "https://www.linkedin.com/jobs/view/assistant-finance-business-partner-at-ocs-4491099863": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 17
   },
   "https://www.linkedin.com/jobs/view/investment-associate-at-7im-4489887655": {
    "id": "investment",
@@ -10866,6 +10856,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
+  },
+  "https://www.linkedin.com/jobs/view/management-accountant-1-year-contract-part-time-full-time-at-s1jobs-4501903316": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
   }
  }
 }
