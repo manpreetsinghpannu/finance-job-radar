@@ -4286,5 +4286,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-wales-at-breedon-group-plc-4449463946 | Breedon Group plc | Quantity Surveyor - Wales | Wrexham, Wales, United Kingdom | posted: 2026-12-12 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/inventory-accountant-airbus-belfast-ltd-at-airbus-4501750547 | Airbus | Inventory Accountant - Airbus Belfast Ltd | Belfast, Northern Ireland, United Kingdom | posted: 2026-12-13 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-the-travel-corporation-4500595904 | The Travel Corporation | Financial Accountant | Glasgow, Scotland, United Kingdom | posted: 2026-12-13 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-accountant-at-bruin-4499905113 | Bruin | Commercial Accountant | Salford, England, United Kingdom | posted: 2026-12-13 | note: via LinkedIn
 
 ## Processed

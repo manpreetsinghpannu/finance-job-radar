@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T08:29:48.502Z",
+ "generated_at": "2026-12-13T09:27:21.209Z",
  "order": [
   "finance",
   "credit",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 65,
+   "matching": 64,
    "picks": [
     {
      "title": "Wholesale Credit Risk - London - 2027 ReEntry Program",
@@ -1611,11 +1611,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-vitae-financial-recruitment-4488945632": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
   },
   "https://www.reed.co.uk/jobs/management-accountant/57567164": {
    "id": "finance",
@@ -10017,11 +10012,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 8
   },
-  "https://www.linkedin.com/jobs/view/credit-officer-at-megaport-4501056554": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 12
-  },
   "https://www.linkedin.com/jobs/view/fp-amp-a-analyst-at-william-grant-sons-4499712762": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -10816,6 +10806,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 11
+  },
+  "https://www.linkedin.com/jobs/view/commercial-accountant-at-bruin-4499905113": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   }
  }
 }
