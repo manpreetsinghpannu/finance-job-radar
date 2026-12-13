@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sun 13 Dec, 17:30** (UK time) · **2124 open roles** at 1291 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sun 13 Dec, 18:05** (UK time) · **2125 open roles** at 1291 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,41 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sun 13 Dec, 17:14** · hourly scan · checked 202 boards · **14 new roles**
+**Sun 13 Dec, 17:52** · hourly scan · checked 202 boards · **1 new role**
 
-### Finance (FP&A) CV: 10
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-13 | [Finance Analyst](https://www.adzuna.co.uk/jobs/land/ad/6002341564) | Bright Horizons Family Solutions | Cliftonville, Northampton | ✅ |
-| 2026-12-13 | [FInance Analyst / Business Partner](https://www.adzuna.co.uk/jobs/details/6002206598) | Insight Recruitment Solutions Ltd | Farringdon, Central London | ❔ |
-| 2026-12-13 | [Strategic Finance Business Partner](https://www.adzuna.co.uk/jobs/details/6002335999) | Riverside | Liverpool, Merseyside | ✅ |
-| 2026-12-12 | [Management Accountant](https://www.adzuna.co.uk/jobs/details/6001527312) | WVC | Staines, Surrey | ❔ |
-| 2026-12-13 | [Self-Employed Paraplanner / Financial Planning Professional](https://www.linkedin.com/jobs/view/self-employed-paraplanner-financial-planning-professional-4501773799) | CYA Ltd | United Kingdom | ❔ |
-| 2026-12-13 | [Treasury Analyst](https://www.adzuna.co.uk/jobs/details/6002353270) | Stonehage Fleming | London, UK | ❔ |
-| 2026-12-12 | [Finance Transformation Systems Analyst](https://www.adzuna.co.uk/jobs/details/6001477404) | Internal & External Website | UK | ❔ |
-| 2026-12-12 | [Treasury Administration and Quality Assurance Officer](https://www.adzuna.co.uk/jobs/details/6001477835) | Kent County Council | UK | ✅ |
-| 2026-12-13 | [Banking & Finance Associate 1-4PQE *Magic Circle Firm*](https://www.adzuna.co.uk/jobs/details/6001968035) | Lewis Hunt | London, UK | ❔ |
-| 2026-12-13 | [Accountant (6 Month Fixed Term Contract)](https://www.adzuna.co.uk/jobs/details/6002329137) | Mitek Systems | UK | ❔ |
-
-### Credit CV: 1
+### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-13 | [Credit Analyst](https://www.adzuna.co.uk/jobs/details/6002335946) | Global Payment Holding Company | London, UK | ✅ |
-
-### Investment (IB / PE) CV: 2
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-13 | [Investment Banking Analyst, EMEA Leveraged Finance (German-Speaking) – London](https://www.adzuna.co.uk/jobs/details/6002574055) | Global Executive Talent | Cambridgeshire, Eastern England | ❔ |
-| 2026-12-13 | [Analyst, Mergers & Acquisitions](https://www.adzuna.co.uk/jobs/details/6002667317) | Authentic Brands Group | UK | ❔ |
-
-### Fund CV (written for India; tweak the header for UK roles): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-13 | [Associate, Investment Operations](https://www.adzuna.co.uk/jobs/details/6002667429) | Vestwell | UK | ❔ |
+| 2026-12-13 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-halliday-marx-4499904863) | Halliday Marx | London Area, United Kingdom | ❔ |
 
 ## Top picks for each CV
 
@@ -90,6 +62,17 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Sunday 13 December
+
+<details>
+<summary><b>17:52</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-13 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-halliday-marx-4499904863) | Halliday Marx | London Area, United Kingdom | ❔ |
+
+</details>
 
 <details>
 <summary><b>17:14</b> · hourly scan · <b>14 new</b> → Finance 10 · Credit 1 · Investment 2 · Fund 1</summary>
@@ -2280,35 +2263,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 18:15</sub>
 
-<details>
-<summary><b>17:43</b> · hourly scan · <b>4 new</b> → Finance 2 · Credit 1 · Other 1</summary>
-
-#### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-06 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-vero-recruitment-4497787925) | Vero Recruitment | Aberdeen, Scotland, United Kingdom | ❔ |
-| 2026-12-06 | [Group Financial Controller](https://www.linkedin.com/jobs/view/group-financial-controller-at-kennedy-pearce-consulting-4496410588) | Kennedy Pearce Consulting | London, England, United Kingdom | ❔ |
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-06 | [Opportunistic Credit Investment Analyst to Associate](https://www.linkedin.com/jobs/view/opportunistic-credit-investment-analyst-to-associate-at-metis-search-4492602337) | Metis Search | London Area, United Kingdom | ❔ |
-
-#### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-06 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-farrans-construction-4473353655) | Farrans Construction | Antrim, Northern Ireland, United Kingdom | ❔ |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1401)](#finance-fpa-cv-1401) · [Credit (194)](#credit-cv-194) · [Equity (62)](#equity-cv-62) · [Investment (183)](#investment-ib--pe-cv-183) · [Consulting (28)](#consulting-cv-28) · [Real Estate (29)](#real-estate-cv-29) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (180)](#other-fits-no-cv-closely-may-still-be-worth-a-look-180)
+Everything matched so far, newest first within each CV: [Finance (1402)](#finance-fpa-cv-1402) · [Credit (194)](#credit-cv-194) · [Equity (62)](#equity-cv-62) · [Investment (183)](#investment-ib--pe-cv-183) · [Consulting (28)](#consulting-cv-28) · [Real Estate (29)](#real-estate-cv-29) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (180)](#other-fits-no-cv-closely-may-still-be-worth-a-look-180)
 
-### Finance (FP&A) CV: 1401
+### Finance (FP&A) CV: 1402
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2324,6 +2283,7 @@ Everything matched so far, newest first within each CV: [Finance (1401)](#financ
 | 2026-12-13 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-the-travel-corporation-4500595904) | The Travel Corporation | Glasgow, Scotland, United Kingdom | ✅ |
 | — | [Interim Management Accountant](https://www.reed.co.uk/jobs/interim-management-accountant/57670580) | Michael Page Finance | Tunbridge Wells, Kent | ❔ |
 | 2026-12-13 | [Banking & Finance Associate 1-4PQE *Magic Circle Firm*](https://www.adzuna.co.uk/jobs/details/6001968035) | Lewis Hunt | London, UK | ❔ |
+| 2026-12-13 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-halliday-marx-4499904863) | Halliday Marx | London Area, United Kingdom | ❔ |
 | — | [Interim Accountant Assistant](https://www.reed.co.uk/jobs/interim-accountant-assistant/57670892) | Global Accounting Network | Borehamwood, Hertfordshire | ❔ |
 | 2026-12-13 | [Commercial Accountant](https://www.linkedin.com/jobs/view/commercial-accountant-at-bruin-4499905113) | Bruin | Salford, England, United Kingdom | ❔ |
 | — | [Treasury Assistant](https://www.s1jobs.com/job/treasury-assistant-127886423) | S1Jobs | Scotland | ❔ |
