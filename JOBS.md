@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sun 13 Dec, 14:27** (UK time) · **2109 open roles** at 1277 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sun 13 Dec, 16:29** (UK time) · **2114 open roles** at 1281 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,27 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sun 13 Dec, 14:15** · hourly scan · checked 202 boards · **1 new role**
+**Sun 13 Dec, 16:15** · hourly scan · checked 202 boards · **5 new roles**
+
+### Finance (FP&A) CV: 3
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-13 | [Assistant Accountant](https://www.linkedin.com/jobs/view/assistant-accountant-4501778476) | Jane Gorse Recruitment Limited | Denton, England, United Kingdom | ❔ |
+| 2026-12-13 | [Graduate Trainee Accountant - ACA & ACA/CTA - September 2027 Start](https://www.linkedin.com/jobs/view/graduate-trainee-accountant-aca-aca-cta-september-2027-start-at-targetjobs-uk-4500916526) | targetjobs UK | Bristol, England, United Kingdom | ❔ |
+| 2026-12-13 | [Client Accountant](https://www.linkedin.com/jobs/view/client-accountant-at-bidwell-accountancy-limited-4500927126) | Bidwell Accountancy Limited | Milton Keynes, England, United Kingdom | ❔ |
+
+### Consulting CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-12 | [Strategy Analyst, Governance and Experience - TikTok Shop](https://www.linkedin.com/jobs/view/strategy-analyst-governance-and-experience-tiktok-shop-at-tiktok-4500598034) | TikTok | London, England, United Kingdom | ❔ |
 
 ### Other (fits no CV closely, may still be worth a look): 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-13 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-walker-sime-4497068126) | Walker Sime | North West, England, United Kingdom | ✅ |
+| 2026-12-12 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-mitchell-maguire-recruitment-ltd-4499562624) | Mitchell Maguire Recruitment Ltd | London Area, United Kingdom | ❔ |
 
 ## Top picks for each CV
 
@@ -62,6 +76,31 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Sunday 13 December
+
+<details>
+<summary><b>16:15</b> · hourly scan · <b>5 new</b> → Finance 3 · Consulting 1 · Other 1</summary>
+
+#### Finance (FP&A) CV: 3
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-13 | [Assistant Accountant](https://www.linkedin.com/jobs/view/assistant-accountant-4501778476) | Jane Gorse Recruitment Limited | Denton, England, United Kingdom | ❔ |
+| 2026-12-13 | [Graduate Trainee Accountant - ACA & ACA/CTA - September 2027 Start](https://www.linkedin.com/jobs/view/graduate-trainee-accountant-aca-aca-cta-september-2027-start-at-targetjobs-uk-4500916526) | targetjobs UK | Bristol, England, United Kingdom | ❔ |
+| 2026-12-13 | [Client Accountant](https://www.linkedin.com/jobs/view/client-accountant-at-bidwell-accountancy-limited-4500927126) | Bidwell Accountancy Limited | Milton Keynes, England, United Kingdom | ❔ |
+
+#### Consulting CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-12 | [Strategy Analyst, Governance and Experience - TikTok Shop](https://www.linkedin.com/jobs/view/strategy-analyst-governance-and-experience-tiktok-shop-at-tiktok-4500598034) | TikTok | London, England, United Kingdom | ❔ |
+
+#### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-12 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-mitchell-maguire-recruitment-ltd-4499562624) | Mitchell Maguire Recruitment Ltd | London Area, United Kingdom | ❔ |
+
+</details>
 
 <details>
 <summary><b>14:15</b> · hourly scan · <b>1 new</b> → Other 1</summary>
@@ -2212,41 +2251,24 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>16:16</b> · hourly scan · <b>3 new</b> → Credit 1 · Other 2</summary>
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-06 | [Operations Associate - Private Credit](https://www.linkedin.com/jobs/view/operations-associate-private-credit-at-hayfin-capital-management-llp-4498987018) | Hayfin Capital Management LLP | London, England, United Kingdom | ✅ |
-
-#### Other (fits no CV closely, may still be worth a look): 2
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-06 | [Finance - Shell Graduate Programme 2027](https://www.linkedin.com/jobs/view/finance-shell-graduate-programme-2027-at-targetjobs-uk-4498007153) | targetjobs UK | London Area, United Kingdom | ❔ |
-| 2026-12-06 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-fortiva-4497785957) | Fortiva | Sutton In Ashfield, England, United Kingdom | ❔ |
-
-</details>
-
-<sub>Nothing new at: 15:15</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1391)](#finance-fpa-cv-1391) · [Credit (194)](#credit-cv-194) · [Equity (62)](#equity-cv-62) · [Investment (181)](#investment-ib--pe-cv-181) · [Consulting (27)](#consulting-cv-27) · [Real Estate (29)](#real-estate-cv-29) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (179)](#other-fits-no-cv-closely-may-still-be-worth-a-look-179)
+Everything matched so far, newest first within each CV: [Finance (1394)](#finance-fpa-cv-1394) · [Credit (194)](#credit-cv-194) · [Equity (62)](#equity-cv-62) · [Investment (181)](#investment-ib--pe-cv-181) · [Consulting (28)](#consulting-cv-28) · [Real Estate (29)](#real-estate-cv-29) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (180)](#other-fits-no-cv-closely-may-still-be-worth-a-look-180)
 
-### Finance (FP&A) CV: 1391
+### Finance (FP&A) CV: 1394
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-12-13 | [Commercial Analyst](https://www.linkedin.com/jobs/view/commercial-analyst-at-bruin-4499905113) | Bruin | Salford, England, United Kingdom | ❔ |
+| 2026-12-13 | [Assistant Accountant](https://www.linkedin.com/jobs/view/assistant-accountant-4501778476) | Jane Gorse Recruitment Limited | Denton, England, United Kingdom | ❔ |
+| 2026-12-13 | [Graduate Trainee Accountant - ACA & ACA/CTA - September 2027 Start](https://www.linkedin.com/jobs/view/graduate-trainee-accountant-aca-aca-cta-september-2027-start-at-targetjobs-uk-4500916526) | targetjobs UK | Bristol, England, United Kingdom | ❔ |
 | 2026-12-13 | [Inventory Accountant - Airbus Belfast Ltd](https://www.linkedin.com/jobs/view/inventory-accountant-airbus-belfast-ltd-at-airbus-4501750547) | Airbus | Belfast, Northern Ireland, United Kingdom | ✅ |
 | 2026-12-13 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-the-travel-corporation-4500595904) | The Travel Corporation | Glasgow, Scotland, United Kingdom | ✅ |
 | — | [Interim Management Accountant](https://www.reed.co.uk/jobs/interim-management-accountant/57670580) | Michael Page Finance | Tunbridge Wells, Kent | ❔ |
 | — | [Interim Accountant Assistant](https://www.reed.co.uk/jobs/interim-accountant-assistant/57670892) | Global Accounting Network | Borehamwood, Hertfordshire | ❔ |
 | 2026-12-13 | [Commercial Accountant](https://www.linkedin.com/jobs/view/commercial-accountant-at-bruin-4499905113) | Bruin | Salford, England, United Kingdom | ❔ |
 | — | [Treasury Assistant](https://www.s1jobs.com/job/treasury-assistant-127886423) | S1Jobs | Scotland | ❔ |
+| 2026-12-13 | [Client Accountant](https://www.linkedin.com/jobs/view/client-accountant-at-bidwell-accountancy-limited-4500927126) | Bidwell Accountancy Limited | Milton Keynes, England, United Kingdom | ❔ |
 | — | [Project Accountant](https://www.reed.co.uk/jobs/project-accountant/57674760) | Telespazio | Edinburgh, Midlothian | ✅ |
 | — | [Interim Financial Accountant](https://www.reed.co.uk/jobs/interim-financial-accountant/57671429) | Robert Half | Berkshire | ✅ |
 | — | [Finance & Royalties Accountant](https://www.reed.co.uk/jobs/finance-royalties-accountant/57671156) | Reading Industrial Pertemps | Reading, Berkshire | ❔ |
@@ -4084,10 +4106,11 @@ Everything matched so far, newest first within each CV: [Finance (1391)](#financ
 | 2026-10-21 | [Associate - Corporate Finance (Business Services M&A)](https://hl.wd1.myworkdayjobs.com/lateral/job/London-UK/Associate---Corporate-Finance--Business-Services-M-A-_R3635) | Houlihan Lokey | London, UK | ✅ |
 | 2026-10-20 | [Investment Banking – France & Benelux Corp DCM - Analyst - London](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210801986) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 
-### Consulting CV: 27
+### Consulting CV: 28
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| 2026-12-12 | [Strategy Analyst, Governance and Experience - TikTok Shop](https://www.linkedin.com/jobs/view/strategy-analyst-governance-and-experience-tiktok-shop-at-tiktok-4500598034) | TikTok | London, England, United Kingdom | ❔ |
 | 2026-12-11 | [Asset & Wealth Management Strategy Associate](https://www.linkedin.com/jobs/view/asset-wealth-management-strategy-associate-at-jpmorganchase-4477144181) | JPMorganChase | Greater London, England, United Kingdom | ❔ |
 | 2026-12-09 | [FIS Quantum Consultant](https://www.linkedin.com/jobs/view/fis-quantum-consultant-at-michael-page-4500452894) | Michael Page | Nottingham, England, United Kingdom | ✅ |
 | 2026-12-08 | [Graduate Credit & Strategy Analyst](https://jobs.ashbyhq.com/teya/a57fcdc6-6d8a-4e24-a329-13299fbffd24) | Teya · startup/SME | London · United Kingdom · Remote | ✅ |
@@ -4201,7 +4224,7 @@ Everything matched so far, newest first within each CV: [Finance (1391)](#financ
 | 2026-11-08 | [Investment Operations Analyst](https://www.linkedin.com/jobs/view/investment-operations-analyst-at-lgps-central-4488771441) | LGPS Central | Wolverhampton, England, United Kingdom | ✅ |
 | 2026-11-03 | [UK Product Team – NAV & Valuation Oversight - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210804341) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 
-### Other (fits no CV closely, may still be worth a look): 179
+### Other (fits no CV closely, may still be worth a look): 180
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -4211,6 +4234,7 @@ Everything matched so far, newest first within each CV: [Finance (1391)](#financ
 | 2026-12-12 | [Quantitative Solutions Executive](https://www.adzuna.co.uk/jobs/details/6000990462) | BDO | London, UK | ✅ |
 | 2026-12-12 | [Quantity Surveyor](https://www.adzuna.co.uk/jobs/details/6000471336) | Rullion | UK | ✅ |
 | 2026-12-12 | [Quantity Surveyor - Wales](https://www.linkedin.com/jobs/view/quantity-surveyor-wales-at-breedon-group-plc-4449463946) | Breedon Group plc | Wrexham, Wales, United Kingdom | ✅ |
+| 2026-12-12 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-mitchell-maguire-recruitment-ltd-4499562624) | Mitchell Maguire Recruitment Ltd | London Area, United Kingdom | ❔ |
 | 2026-12-11 | [Portfolio Management Analyst - Graduate](https://www.linkedin.com/jobs/view/portfolio-management-analyst-graduate-at-swiss-re-4499768622) | Swiss Re | London, England, United Kingdom | ✅ |
 | — | [Commercial Trading Analyst](https://www.reed.co.uk/jobs/commercial-trading-analyst/57677804) | Quest Search and Selection Ltd | London | ❔ |
 | 2026-12-11 | [Investment Professional, Quant (Systematic)](https://mlp.eightfold.ai/careers/job/755960293156) | Millennium |  | ✅ |
@@ -4388,7 +4412,7 @@ Everything matched so far, newest first within each CV: [Finance (1391)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>487 roles taken off the list because the firm closed the posting</summary>
+<summary>483 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -4875,9 +4899,5 @@ Everything matched so far, newest first within each CV: [Finance (1391)](#financ
 | Sun 6 Dec, 23:44 | Graduate Finance Programme - Data, Digital & AI | targetjobs UK |
 | Sun 6 Dec, 23:44 | Graduate - Relationship Banking | HSBC Innovation Banking |
 | Sun 6 Dec, 21:18 | Finance Analyst | STEP Fusion |
-| Sun 6 Dec, 15:21 | Research Analyst (ACA/ACCA Qualified or Metals & Mining experience required) | CHEManager International |
-| Sun 6 Dec, 15:19 | Group Accountant | Bath & North East Somerset Council |
-| Sun 6 Dec, 15:17 | Management Accountant | Randstad UK |
-| Sun 6 Dec, 15:17 | FP&A Advisor, Board | Castrol |
 
 </details>

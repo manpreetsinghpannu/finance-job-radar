@@ -1352,6 +1352,11 @@
    "register_name": "Bidvest Noonan",
    "match": "exact"
   },
+  "Bidwell Accountancy Limited": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Bield Housing Association": {
    "licensed": false,
    "register_name": null,
@@ -4817,6 +4822,11 @@
    "register_name": "James Fisher and Sons plc",
    "match": "exact"
   },
+  "Jane Gorse Recruitment Limited": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Jane Street": {
    "licensed": true,
    "register_name": "Jane Street Europe Limited",
@@ -6123,6 +6133,11 @@
    "match": "exact"
   },
   "Mitchell Adam": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Mitchell Maguire Recruitment Ltd": {
    "licensed": false,
    "register_name": null,
    "match": "none"

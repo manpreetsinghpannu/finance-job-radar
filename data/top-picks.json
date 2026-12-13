@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T14:27:26.373Z",
+ "generated_at": "2026-12-13T16:29:57.039Z",
  "order": [
   "finance",
   "credit",
@@ -10788,6 +10788,31 @@
    "score": 4
   },
   "https://www.linkedin.com/jobs/view/quantity-surveyor-at-walker-sime-4497068126": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/strategy-analyst-governance-and-experience-tiktok-shop-at-tiktok-4500598034": {
+   "id": "consulting",
+   "cv": "Consulting CV",
+   "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/assistant-accountant-4501778476": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/client-accountant-at-bidwell-accountancy-limited-4500927126": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/graduate-trainee-accountant-aca-aca-cta-september-2027-start-at-targetjobs-uk-4500916526": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/quantity-surveyor-at-mitchell-maguire-recruitment-ltd-4499562624": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0

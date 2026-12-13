@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2128 firms checked, 915 matched, 1213 not found.
+Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2131 firms checked, 915 matched, 1216 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1213)
+## Not found (1216)
 
 - &Dine
 - 01Health
@@ -162,6 +162,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Bess Broadway
 - Bestway Healthcare UK
 - Better Placed
+- Bidwell Accountancy Limited
 - Bield Housing Association
 - BioticNRG
 - Bis Henderson
@@ -580,6 +581,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Jacob Grey
 - Jagex: The RuneScape Company
 - James D Bilsland Ltd
+- Jane Gorse Recruitment Limited
 - Janus Henderson Investors
 - JasperRose
 - Jazz FM
@@ -726,6 +728,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Milton Keynes Preparatory School
 - Mint Velvet
 - Mitchell Adam
+- Mitchell Maguire Recruitment Ltd
 - Mollie
 - Molson Coors Beverage Company
 - Mondrian Delta

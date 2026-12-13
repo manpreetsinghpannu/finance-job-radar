@@ -4292,5 +4292,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/commercial-analyst-at-bruin-4499905113 | Bruin | Commercial Analyst | Salford, England, United Kingdom | posted: 2026-12-13 | note: via LinkedIn
 - [ ] https://www.s1jobs.com/job/project-accountant-127890005 | S1Jobs | Project Accountant | Scotland | note: via S1Jobs
 - [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-at-walker-sime-4497068126 | Walker Sime | Quantity Surveyor | North West, England, United Kingdom | posted: 2026-12-13 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/strategy-analyst-governance-and-experience-tiktok-shop-at-tiktok-4500598034 | TikTok | Strategy Analyst, Governance and Experience - TikTok Shop | London, England, United Kingdom | posted: 2026-12-12 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-accountant-4501778476 | Jane Gorse Recruitment Limited | Assistant Accountant | Denton, England, United Kingdom | posted: 2026-12-13 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/client-accountant-at-bidwell-accountancy-limited-4500927126 | Bidwell Accountancy Limited | Client Accountant | Milton Keynes, England, United Kingdom | posted: 2026-12-13 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-trainee-accountant-aca-aca-cta-september-2027-start-at-targetjobs-uk-4500916526 | targetjobs UK | Graduate Trainee Accountant - ACA & ACA/CTA - September 2027 Start | Bristol, England, United Kingdom | posted: 2026-12-13 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-at-mitchell-maguire-recruitment-ltd-4499562624 | Mitchell Maguire Recruitment Ltd | Quantity Surveyor | London Area, United Kingdom | posted: 2026-12-12 | note: via LinkedIn
 
 ## Processed
