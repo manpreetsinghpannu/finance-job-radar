@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sun 13 Dec, 03:22** (UK time) · **2115 open roles** at 1280 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sun 13 Dec, 04:29** (UK time) · **2114 open roles** at 1280 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sun 13 Dec, 03:09** · hourly scan · checked 202 boards · **1 new role**
+**Sun 13 Dec, 04:18** · hourly scan · checked 202 boards · **0 new roles**
 
-### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-12 | [Quantity Surveyor - Wales](https://www.linkedin.com/jobs/view/quantity-surveyor-wales-at-breedon-group-plc-4449463946) | Breedon Group plc | Wrexham, Wales, United Kingdom | ✅ |
+Nothing new this time. The last scan that found something was **Sun 13 Dec, 03:09** (1: Other 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Sunday 13 December
+
+<sub>Nothing new at: 04:18</sub>
 
 <details>
 <summary><b>03:09</b> · hourly scan · <b>1 new</b> → Other 1</summary>
@@ -2227,24 +2225,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 06:17, 05:15</sub>
 
-<details>
-<summary><b>04:17</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-06 | [Junior Accountant](https://www.linkedin.com/jobs/view/junior-accountant-at-jas-lettings-management-ltd-4498934777) | JAS LETTINGS & MANAGEMENT LTD | Leicester, England, United Kingdom | ❔ |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1394)](#finance-fpa-cv-1394) · [Credit (196)](#credit-cv-196) · [Equity (62)](#equity-cv-62) · [Investment (182)](#investment-ib--pe-cv-182) · [Consulting (27)](#consulting-cv-27) · [Real Estate (29)](#real-estate-cv-29) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (179)](#other-fits-no-cv-closely-may-still-be-worth-a-look-179)
+Everything matched so far, newest first within each CV: [Finance (1393)](#finance-fpa-cv-1393) · [Credit (196)](#credit-cv-196) · [Equity (62)](#equity-cv-62) · [Investment (182)](#investment-ib--pe-cv-182) · [Consulting (27)](#consulting-cv-27) · [Real Estate (29)](#real-estate-cv-29) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (179)](#other-fits-no-cv-closely-may-still-be-worth-a-look-179)
 
-### Finance (FP&A) CV: 1394
+### Finance (FP&A) CV: 1393
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2987,7 +2972,6 @@ Everything matched so far, newest first within each CV: [Finance (1394)](#financ
 | 2026-11-27 | [Assistant Management Accountant](https://www.linkedin.com/jobs/view/assistant-management-accountant-at-nfu-national-farmers-%E2%80%8B-union-4495098462) | NFU | Kenilworth, England, United Kingdom | ❔ |
 | 2026-11-27 | [Assistant Management Accountant](https://www.linkedin.com/jobs/view/assistant-management-accountant-at-sf-search-partners-4493893435) | SF Search Partners | Leicester, England, United Kingdom | ❔ |
 | 2026-11-27 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-agratas-%E2%80%93-a-tata-enterprise-4479840446) | Agratas – A Tata Enterprise | Bridgwater, England, United Kingdom | ❔ |
-| — | [Finance Analyst - Development](https://www.reed.co.uk/jobs/finance-analyst-development/57621209) | SNG | Basingstoke, Hampshire | ❔ |
 | 2026-11-27 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-acca-careers-4496022637) | ACCA Careers | East Sussex, England, United Kingdom | ❔ |
 | 2026-11-27 | [Commercial Finance Broker](https://job-boards.greenhouse.io/tide/jobs/8218239003) | Tide | United Kingdom | ✅ |
 | 2026-11-27 | [Commercial Finance Job Site Solutions, Milwaukee- EMEA](https://www.linkedin.com/jobs/view/commercial-finance-job-site-solutions-milwaukee-emea-at-techtronic-industries-emea-4471465387) | Techtronic Industries EMEA | Maidenhead, England, United Kingdom | ✅ |
@@ -4402,10 +4386,11 @@ Everything matched so far, newest first within each CV: [Finance (1394)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>485 roles taken off the list because the firm closed the posting</summary>
+<summary>483 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sun 13 Dec, 04:29 | Finance Analyst - Development | SNG |
 | Sun 13 Dec, 03:13 | Graduate Credit Risk Analyst | Radius |
 | Sun 13 Dec, 03:12 | Management Accountant | Chromatography Direct Ltd |
 | Sun 13 Dec, 03:11 | Associate, Structured Finance | Lightsource bp |
@@ -4888,8 +4873,5 @@ Everything matched so far, newest first within each CV: [Finance (1394)](#financ
 | Sun 6 Dec, 07:18 | Finance Business Partner | Hawthorn One |
 | Sun 6 Dec, 05:17 | 2027 Quantitative Analytics Associate Graduate Programme London | Barclays |
 | Sun 6 Dec, 05:16 | Financial Analyst EMEA - A&F Co. | Abercrombie & Fitch Co. |
-| Sun 6 Dec, 04:18 | Graduate - Responsible Investment Programme - London - 2027 | Legal & General |
-| Sun 6 Dec, 03:28 | Finance Business Partner | Reed |
-| Sun 6 Dec, 03:27 | Dealer Finance Operations Graduate | Connect Recruitment Consultants Ltd. |
 
 </details>
