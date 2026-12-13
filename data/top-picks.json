@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T19:28:50.810Z",
+ "generated_at": "2026-12-13T22:29:58.363Z",
  "order": [
   "finance",
   "credit",
@@ -1707,11 +1707,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 7
   },
-  "https://www.linkedin.com/jobs/view/junior-finance-business-partner-at-totum-partners-4490755248": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 15
-  },
   "https://www.linkedin.com/jobs/view/commodities-trading-analyst-programme-rolling-application-for-0-3-years-experience-at-castleton-commodities-international-4488996040": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -2571,11 +2566,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10
-  },
-  "https://www.linkedin.com/jobs/view/finance-analyst-costing-supply-chain-finance-at-atlas-copco-group-4492139692": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 17
   },
   "https://www.linkedin.com/jobs/view/portfolio-finance-analyst-at-anglian-water-services-4491628705": {
    "id": "finance",
@@ -10871,6 +10861,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
+  },
+  "https://www.reed.co.uk/jobs/financial-accountant/57680926": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 4
   }
  }
 }
