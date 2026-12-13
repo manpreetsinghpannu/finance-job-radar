@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sun 13 Dec, 05:27** (UK time) · **2114 open roles** at 1280 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sun 13 Dec, 07:30** (UK time) · **2114 open roles** at 1280 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sun 13 Dec, 05:16** · hourly scan · checked 202 boards · **1 new role**
+**Sun 13 Dec, 07:15** · hourly scan · checked 202 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-13 | [Inventory Accountant - Airbus Belfast Ltd](https://www.linkedin.com/jobs/view/inventory-accountant-airbus-belfast-ltd-at-airbus-4501750547) | Airbus | Belfast, Northern Ireland, United Kingdom | ✅ |
+Nothing new this time. The last scan that found something was **Sun 13 Dec, 05:16** (1: Finance 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Sunday 13 December
+
+<sub>Nothing new at: 07:15</sub>
 
 <details>
 <summary><b>05:16</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -2226,20 +2224,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 07:44</sub>
 
-<details>
-<summary><b>07:16</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
-
-#### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| — | [Marine Commercial Analyst](https://www.s1jobs.com/job/marine-commercial-analyst-127857488) | S1Jobs | Scotland | ❔ |
-| — | [Systems Accountant](https://www.s1jobs.com/job/systems-accountant-127857745) | S1Jobs | Scotland | ❔ |
-
-</details>
-
-<sub>Nothing new at: 06:17</sub>
-
 ## All open roles by CV
 
 Everything matched so far, newest first within each CV: [Finance (1393)](#finance-fpa-cv-1393) · [Credit (196)](#credit-cv-196) · [Equity (62)](#equity-cv-62) · [Investment (182)](#investment-ib--pe-cv-182) · [Consulting (27)](#consulting-cv-27) · [Real Estate (29)](#real-estate-cv-29) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (179)](#other-fits-no-cv-closely-may-still-be-worth-a-look-179)
@@ -4401,7 +4385,7 @@ Everything matched so far, newest first within each CV: [Finance (1393)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>482 roles taken off the list because the firm closed the posting</summary>
+<summary>480 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -4885,7 +4869,5 @@ Everything matched so far, newest first within each CV: [Finance (1393)](#financ
 | Sun 6 Dec, 07:54 | Management Accountant | The American School in London |
 | Sun 6 Dec, 07:53 | Management Accountant (Fixed Term Contract) | Lightfoot |
 | Sun 6 Dec, 07:47 | Investment Associate - Sustainable Agriculture | Resilience Global Capital Partners Ltd. |
-| Sun 6 Dec, 07:25 | Credit Operations Support Graduate | Connect Recruitment Consultants Ltd. |
-| Sun 6 Dec, 07:18 | Finance Business Partner | Hawthorn One |
 
 </details>
