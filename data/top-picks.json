@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T13:24:46.604Z",
+ "generated_at": "2026-12-13T14:27:26.373Z",
  "order": [
   "finance",
   "credit",
@@ -122,7 +122,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 60,
+   "matching": 59,
    "picks": [
     {
      "title": "Analyst, Leveraged Finance Capital Markets",
@@ -3797,11 +3797,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 10
   },
-  "https://www.linkedin.com/jobs/view/european-graduate-programme-finance-united-kingdom-at-boc-uk-ireland-4486119283": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
   "https://www.linkedin.com/jobs/view/assistant-accountant-at-harmony-fire-4492608368": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -4823,11 +4818,6 @@
    "score": 11
   },
   "https://www.linkedin.com/jobs/view/restructuring-and-insolvency-graduate-programme-leeds-at-alvarez-marsal-4478719121": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 11
-  },
-  "https://nasdaq.wd1.myworkdayjobs.com/global_external_site/job/CA-Toronto-York-St-2425/Capital-Markets-Analyst_R0027362": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 11
@@ -7731,11 +7721,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/financial-services-accountant-at-scotrail-4497537018": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
   },
   "https://rbs.wd3.myworkdayjobs.com/rbs/job/Brighton-3-Neptune-Square/Financial-Planning-Specialist_R-00288988-2": {
    "id": "finance",
@@ -10801,6 +10786,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
+  },
+  "https://www.linkedin.com/jobs/view/quantity-surveyor-at-walker-sime-4497068126": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }

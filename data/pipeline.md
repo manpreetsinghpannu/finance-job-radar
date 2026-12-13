@@ -4291,5 +4291,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/treasury-assistant-127886423 | S1Jobs | Treasury Assistant | Scotland | note: via S1Jobs
 - [ ] https://www.linkedin.com/jobs/view/commercial-analyst-at-bruin-4499905113 | Bruin | Commercial Analyst | Salford, England, United Kingdom | posted: 2026-12-13 | note: via LinkedIn
 - [ ] https://www.s1jobs.com/job/project-accountant-127890005 | S1Jobs | Project Accountant | Scotland | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-at-walker-sime-4497068126 | Walker Sime | Quantity Surveyor | North West, England, United Kingdom | posted: 2026-12-13 | note: via LinkedIn
 
 ## Processed

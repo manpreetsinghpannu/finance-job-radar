@@ -10172,6 +10172,11 @@
    "register_name": "Walker Hamill Limited",
    "match": "exact"
   },
+  "Walker Sime": {
+   "licensed": true,
+   "register_name": "Walker Sime",
+   "match": "exact"
+  },
   "Warner Recruitment Limited": {
    "licensed": false,
    "register_name": null,
