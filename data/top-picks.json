@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T09:27:21.209Z",
+ "generated_at": "2026-12-13T10:28:57.866Z",
  "order": [
   "finance",
   "credit",
@@ -10811,6 +10811,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/credit-portfolio-group-xva-pricing-capital-solutions-emea-associate-at-jpmorganchase-4477860979": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 20
   }
  }
 }
