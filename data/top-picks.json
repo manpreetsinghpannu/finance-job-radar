@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T02:28:59.963Z",
+ "generated_at": "2026-12-13T03:22:21.484Z",
  "order": [
   "finance",
   "credit",
@@ -1437,11 +1437,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 18
   },
-  "https://www.linkedin.com/jobs/view/associate-structured-finance-at-lightsource-bp-4489252061": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 6
-  },
   "https://www.linkedin.com/jobs/view/corporate-graduate-etf-capital-markets-product-at-janus-henderson-investors-4488511884": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -1476,11 +1471,6 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 12
-  },
-  "https://www.linkedin.com/jobs/view/graduate-credit-risk-analyst-at-radius-4490370202": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 21
   },
   "https://www.reed.co.uk/jobs/private-credit-operations-associate/57563640": {
    "id": "credit",
@@ -8542,11 +8532,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 16
   },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-chromatography-direct-ltd-4499245189": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 12
-  },
   "https://www.linkedin.com/jobs/view/operational-management-accountant-at-all-about-food-ltd-4496470419": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -10831,6 +10816,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/quantity-surveyor-wales-at-breedon-group-plc-4449463946": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }

@@ -4283,5 +4283,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/interim-financial-accountant/57671429 | Robert Half | Interim Financial Accountant | Berkshire | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/finance-business-partner/57677376 | LHH Recruitment Solutions | Finance Business Partner | Bristol, Avon | posted: 2026-12-12 | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/finance-business-partner/57678748 | Lorus Partners LTD | Finance Business Partner | Slough, Berkshire | posted: 2026-12-12 | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-wales-at-breedon-group-plc-4449463946 | Breedon Group plc | Quantity Surveyor - Wales | Wrexham, Wales, United Kingdom | posted: 2026-12-12 | note: via LinkedIn
 
 ## Processed
