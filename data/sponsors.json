@@ -342,6 +342,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Airbus": {
+   "licensed": true,
+   "register_name": "Airbus Operations Limited",
+   "match": "prefix"
+  },
   "Airwallex": {
    "licensed": true,
    "register_name": "Airwallex (UK) Limited",
