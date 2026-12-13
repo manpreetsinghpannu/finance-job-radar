@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T12:27:55.090Z",
+ "generated_at": "2026-12-13T13:24:46.604Z",
  "order": [
   "finance",
   "credit",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 64,
+   "matching": 63,
    "picks": [
     {
      "title": "Wholesale Credit Risk - London - 2027 ReEntry Program",
@@ -4296,11 +4296,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 4
-  },
-  "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Manchester-United-Kingdom/Technology-Risk-Analyst_184040-3": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 11
   },
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210810854": {
    "id": "investment",
@@ -10801,6 +10796,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 12
+  },
+  "https://www.s1jobs.com/job/project-accountant-127890005": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 4
   }
  }
 }
