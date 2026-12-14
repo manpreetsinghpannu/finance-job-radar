@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T03:28:48.815Z",
+ "generated_at": "2026-12-14T04:28:15.618Z",
  "order": [
   "finance",
   "credit",
@@ -1686,11 +1686,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 18
-  },
-  "https://www.linkedin.com/jobs/view/m-a-associate-specialty-finance-at-stephens-4447063358": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 15
   },
   "https://www.linkedin.com/jobs/view/experienced-associate-%E2%80%93-investment-banking-technology-services-london-at-guggenheim-securities-4447093008": {
    "id": "investment",
@@ -10826,6 +10821,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
+  },
+  "https://www.s1jobs.com/job/gaelic-evaluation-information-officer-stornoway-11352-fixed-127891318": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }
