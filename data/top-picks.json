@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T01:25:24.820Z",
+ "generated_at": "2026-12-14T02:29:05.945Z",
  "order": [
   "finance",
   "credit",
@@ -2876,11 +2876,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/assistant-business-unit-accountant-at-university-hospitals-of-derby-and-burton-nhs-foundation-trust-4492929365": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
   },
   "https://www.linkedin.com/jobs/view/commercial-analyst-at-sowena-group-4492023589": {
    "id": "finance",

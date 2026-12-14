@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Mon 14 Dec, 01:25** (UK time) · **2118 open roles** at 1285 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Mon 14 Dec, 02:29** (UK time) · **2117 open roles** at 1284 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Mon 14 Dec, 01:14** · hourly scan · checked 202 boards · **0 new roles**
+**Mon 14 Dec, 02:15** · hourly scan · checked 202 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Mon 14 Dec, 00:15** (1: Finance 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Monday 14 December
 
-<sub>Nothing new at: 01:14</sub>
+<sub>Nothing new at: 02:15, 01:14</sub>
 
 <details>
 <summary><b>00:15</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -2255,13 +2255,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 02:16</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1399)](#finance-fpa-cv-1399) · [Credit (194)](#credit-cv-194) · [Equity (62)](#equity-cv-62) · [Investment (180)](#investment-ib--pe-cv-180) · [Consulting (27)](#consulting-cv-27) · [Real Estate (29)](#real-estate-cv-29) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (180)](#other-fits-no-cv-closely-may-still-be-worth-a-look-180)
+Everything matched so far, newest first within each CV: [Finance (1398)](#finance-fpa-cv-1398) · [Credit (194)](#credit-cv-194) · [Equity (62)](#equity-cv-62) · [Investment (180)](#investment-ib--pe-cv-180) · [Consulting (27)](#consulting-cv-27) · [Real Estate (29)](#real-estate-cv-29) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (180)](#other-fits-no-cv-closely-may-still-be-worth-a-look-180)
 
-### Finance (FP&A) CV: 1399
+### Finance (FP&A) CV: 1398
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3342,7 +3340,6 @@ Everything matched so far, newest first within each CV: [Finance (1399)](#financ
 | 2026-11-20 | [Finance Business Partner - Wellness & Projects](https://www.linkedin.com/jobs/view/finance-business-partner-wellness-projects-at-holland-barrett-4492949313) | Holland & Barrett | Nuneaton, England, United Kingdom | ✅ |
 | 2026-11-20 | [Product Control Analyst](https://www.linkedin.com/jobs/view/product-control-analyst-at-smartestenergy-4492915975) | SmartestEnergy | London, England, United Kingdom | ✅ |
 | — | [Assistant Accountant](https://www.reed.co.uk/jobs/assistant-accountant/57595279) | Robert Half | Addlestone, Surrey | ✅ |
-| 2026-11-20 | [Assistant Business Unit Accountant](https://www.linkedin.com/jobs/view/assistant-business-unit-accountant-at-university-hospitals-of-derby-and-burton-nhs-foundation-trust-4492929365) | University Hospitals of Derby and Burton NHS Foundation Trust | Derby, England, United Kingdom | ✅ |
 | 2026-11-20 | [Assistant Accountant](https://www.linkedin.com/jobs/view/assistant-accountant-at-citizens-advice-4491926497) | Citizens Advice | England, United Kingdom | ✅ |
 | 2026-11-20 | [Treasury Accountant](https://www.linkedin.com/jobs/view/treasury-accountant-at-goodman-masson-4492811196) | Goodman Masson | Surrey, England, United Kingdom | ✅ |
 | 2026-11-20 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-01health-4492964094) | 01Health | London Area, United Kingdom | ❔ |
@@ -4426,6 +4423,7 @@ Everything matched so far, newest first within each CV: [Finance (1399)](#financ
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Mon 14 Dec, 02:18 | Assistant Business Unit Accountant | University Hospitals of Derby and Burton NHS Foundation Trust |
 | Mon 14 Dec, 01:22 | Treasury Capital Analyst | Trafigura |
 | Mon 14 Dec, 00:26 | Financial Accountant | Reed |
 | Mon 14 Dec, 00:23 | Industrials Investment Banking - Associate (M&A) - Tier 1 US Investment Bank | Linear Partners |
@@ -4901,6 +4899,5 @@ Everything matched so far, newest first within each CV: [Finance (1399)](#financ
 | Mon 7 Dec, 03:27 | Investment Analyst | Reed |
 | Mon 7 Dec, 03:27 | Credit Analyst | Reed |
 | Mon 7 Dec, 03:16 | Finance Business Partner - 12 month FTC | Next |
-| Mon 7 Dec, 02:17 | Management Accountant | Echo |
 
 </details>
