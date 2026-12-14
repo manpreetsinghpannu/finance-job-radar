@@ -1612,6 +1612,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Brunel University of London": {
+   "licensed": true,
+   "register_name": "Brunel University London",
+   "match": "similar (0.94)"
+  },
   "Bruntwood": {
    "licensed": true,
    "register_name": "Bruntwood Group Limited",
