@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2162 firms checked, 923 matched, 1239 not found.
+Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2185 firms checked, 927 matched, 1258 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1239)
+## Not found (1258)
 
 - &Dine
 - 01Health
@@ -29,6 +29,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - ASDA
 - ATG
 - AUSTIN MATLEY
+- AWE
 - Abacus Careers
 - Abacus Consulting
 - Abercrombie & Fitch Co.
@@ -82,6 +83,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Anonymous
 - Anonymous Company Profile
 - Anson McCade
+- Anson Mccade
 - Apointe
 - Apollo Global Management, Inc.
 - Appcast Enterprise
@@ -197,6 +199,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Brock & Decker
 - Broster Buchanan
 - Bruin
+- Brunel Law School
 - Bruntwood SciTech
 - Buckinghamshire Council
 - Buckley Prichard
@@ -257,6 +260,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Castrol
 - Cathedral Appointments
 - Cazoo
+- Celnor Group
 - Centene
 - Centralis Group
 - Centrica Energy
@@ -323,6 +327,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Cumberland Farms UK
 - Cumming Group UK & Europe
 - Cummins Mellor
+- Curtis Recruitment Limited
 - DFDS
 - DFS Group
 - DJH
@@ -334,6 +339,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Davies North America
 - Day Lewis Pharmacy
 - Debenhams Group
+- Deckers Brands
 - Defence Infrastructure Organisation
 - Destination Sport
 - Deutsche Asset Management
@@ -489,6 +495,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - HFG Insurance Recruitment
 - HOPWOOD HALL COLLEGE
 - HSBC Innovation Banking
+- HULL COLLEGE GROUP
 - HW Finance
 - HWM Global
 - Haas F1 Team
@@ -553,6 +560,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - IGA Talent Solutions
 - IMC Trading
 - IMG
+- IN2
 - IN2 Consult
 - IPOE Consulting
 - IPS Finance
@@ -602,6 +610,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Johnsons Workwear Ltd
 - Journey recruitment
 - Jumpstart
+- K3 Advisory Group
 - KAYALI
 - KBRA
 - KBS Corporate
@@ -885,6 +894,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Qh4 Consulting
 - Quanex
 - Quantum Search Group
+- Quantuma
 - Quest Search and Selection
 - Quest Search and Selection Ltd
 - Quilter Cheviot
@@ -918,6 +928,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Regal Brooke Limited
 - Rehyn
 - Rendall & Rittner
+- Renfrewshire Leisure Limited T/A OneRen
 - Rentokil Initial Careers
 - Resilience Global Capital Partners Ltd.
 - Resourcery Group
@@ -936,6 +947,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Rothstein Recruitment
 - Royal Caribbean Group
 - Royal College Of Physicians & Surgeons Of Glasgow
+- Royal College of Paediatrics and Child Health
 - Rubicon Recruitment Agency
 - Rushlift GSE
 - Rutherford Briant
@@ -988,6 +1000,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Self-employed
 - Sellick Partnership
 - Senceive
+- Sensibal Recruitment
 - Service Care Solutions
 - Service Service
 - Seven Investment Management
@@ -1005,6 +1018,8 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Singular Recruitment
 - SitusAMC
 - SitusAMC Europe
+- Skillfinder International
+- Skills Federation
 - Small Batch Standard
 - Smurfit Westrock
 - Social Care Locums
@@ -1055,6 +1070,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - TIME Appointments Ltd
 - TMR Group Ltd
 - TMRG
+- TN Recruits
 - TPF Recruitment
 - TRP Recruitment ltd
 - TUI
@@ -1075,6 +1091,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - The Automobile Association
 - The British Psychological Society
 - The Business Connection Group
+- The Electric Car Scheme
 - The Emerald Group Ltd, Search and Selection
 - The Employment Network
 - The FA
@@ -1101,6 +1118,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - TheyDo - Journey Management
 - Think Accountancy and Finance
 - ThinkMarkets
+- Thomson LRC
 - Three Bridges Recruitment LTD
 - Thrive Childcare and Education
 - Thunes
@@ -1191,6 +1209,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Wade Macdonald
 - Walker Dendle Financial Recruitment
 - Warner Recruitment Limited
+- Warwick Employment Group
 - Wasabi Sushi & Bento
 - Waterhouse-Kern Associates
 - Watson & Colhoun

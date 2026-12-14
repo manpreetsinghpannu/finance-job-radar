@@ -4371,4 +4371,55 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/associate-quantity-surveyor-127894500 | S1Jobs | Associate Quantity Surveyor | Scotland | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/finance-business-partner-127894498 | S1Jobs | Finance Business Partner | Scotland | note: via S1Jobs
 
+- [ ] https://marex.breezy.hr/p/0de43d1c955c01-solutions-product-controller-vn3250 | Marex | Solutions Product Controller (VN3250) | London, GB, United Kingdom | posted: 2026-12-14
+- [ ] https://careers.nomura.com/Nomura/job/London-Strategist-%28Quant-dev%29-STRC-Platform-&-AI-Lond-EC4R-3AB/1375202900/ | Nomura | Strategist (Quant dev) - STRC Platform & AI | London
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/6004076829 | HireIQ | Financial Accountant | Belfast, Northern Ireland | posted: 2026-12-14 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6003992795 | Hays | Treasury Risk Control Officer - Hays | London, UK | posted: 2026-12-14 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6003986089 | Anson Mccade | Junior Quantitative Researcher | London, UK | posted: 2026-12-14 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6003922650 | Sanctuary Group | Finance Analyst | UK | posted: 2026-12-14 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6003863096 | Renfrewshire Leisure Limited T/A OneRen | Accountant | UK | posted: 2026-12-14 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6003838453 | Lincoln International | Associate, Capital Advisory | UK | posted: 2026-12-14 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6003771653 | HULL COLLEGE GROUP | Financial Accountant (Interim) | Garden Village, Hull | posted: 2026-12-14 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6003746586 | Vortexa | Group Financial Controller- Saas (Interim & Permanent) | London, UK | posted: 2026-12-14 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6003669058 | Thomson LRC | Associate- Restructuring | UK | posted: 2026-12-14 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6003453043 | Marks Sattin | Financial Controller | UK | posted: 2026-12-14 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6003142801 | Hackajob Ltd | Finance Accountant | Belgrave, Leicester | posted: 2026-12-14 | note: via Adzuna
+- [ ] https://www.linkedin.com/jobs/view/group-fp-a-analyst-at-marks-sattin-4500308460 | Marks Sattin | Group FP&A Analyst | London Area, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-at-fin-search-4499979953 | Fin Search | FP&A Analyst | Bradford, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-royal-college-of-paediatrics-and-child-health-rcpch-4502202645 | Royal College of Paediatrics and Child Health (RCPCH) | Finance Analyst | London, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-awe-4502209445 | AWE | Finance Business Partner | Reading, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/high-yield-credit-sector-specialist-at-citi-4501259255 | Citi | High Yield Credit Sector Specialist | London, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-analyst-12-month-ftc-maternity-at-deckers-brands-4500309942 | Deckers Brands | Credit Analyst 12 Month FTC (Maternity) | London, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-%E2%80%93-commercial-real-estate-loan-asset-management-at-auricoe-4500325570 | Auricoe | Associate – Commercial Real Estate Loan Asset Management | London Area, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-risk-control-officer-at-hays-4501240462 | Hays | Treasury Risk Control Officer | City Of London, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-associate-fig-fintech-at-liberty-bridge-partners-4501970462 | Liberty Bridge Partners | Investment Banking Associate - FIG/Fintech | London Area, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/operational-accountant-seo-perm-liverpool-newport-at-acca-careers-4500976906 | ACCA Careers | Operational Accountant, SEO, Perm, Liverpool/Newport | Bootle, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-k3-advisory-group-4501972847 | K3 Advisory Group | Management Accountant | Bolton, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/technical-accountant-at-skillfinder-international-4501984933 | Skillfinder International | Technical Accountant | London Area, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-warwick-employment-group-weg-4501969665 | Warwick Employment Group (WEG) | Management Accountant | Coventry, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-quantuma-4501238278 | Quantuma | Management Accountant | Bolton, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-15063-at-brunel-law-school-4501258121 | Brunel Law School | Management Accountant - 15063 | Uxbridge, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-kdr-resin-systems-4500692304 | KDR Resin Systems | Management Accountant | Stourbridge, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-financial-accountant-at-goodman-masson-4501236919 | Goodman Masson | Assistant Financial Accountant | London Area, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-accountant-at-the-electric-car-scheme-4502204657 | The Electric Car Scheme | Assistant Accountant | London Area, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-accountant-at-skills-federation-4500303756 | Skills Federation | Assistant Accountant | Edinburgh, Scotland, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-sensibal-recruitment-4499985920 | Sensibal Recruitment | Management Accountant | London Area, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/production-accountant-international-luxury-brand-south-east-london-at-harmonic-finance%E2%84%A2-certified-b-corp-4501232822 | Harmonic Finance™ | Certified B Corp | Production Accountant | International Luxury Brand | South East London | London Area, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/statutory-reporting-accountant-at-apleona-uk-4501250618 | Apleona UK | Statutory Reporting Accountant | Motherwell, Scotland, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/location-accountant-jockey-club-experiences-at-levy-4502203063 | Levy | Location Accountant- Jockey Club Experiences | Liverpool, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-at-curtis-recruitment-limited-4501968997 | Curtis Recruitment Limited | Accountant | Wokingham, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/group-accountant-at-celnor-group-4501251262 | Celnor Group | Group Accountant | London, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/project-accountant-at-in2-4483425296 | IN2 | Project Accountant | London Area, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-mackie-myers-4501982004 | Mackie Myers | Financial Analyst | London Area, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/graduate-investment-management-associate/57682857 | Regal Brooke Limited | Graduate Investment Management Associate | Manchester, Lancashire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57683800 | TN Recruits | Management Accountant | Tunbridge Wells, Kent | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/graduate-commercial-finance-consultant/57682823 | Regal Brooke Limited | Graduate Commercial Finance Consultant | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/entry-level-assistant-accountant/57682858 | Regal Brooke Limited | Entry-Level Assistant Accountant | Manchester, Lancashire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/group-accountant/57684124 | Cedar | Group Accountant | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/finance-business-partner/57682837 | Vitae Financial Recruitment Limited | Finance Business Partner | Letchworth Garden City, Hertfordshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/treasury-risk-control-officer/57683601 | Hays Specialist Recruitment Limited | Treasury Risk Control Officer | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/treasury-risk-control-officer-hays/57684195 | eFinancialCareers | Treasury Risk Control Officer - Hays | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/portfolio-analyst/57684043 | Appcastenterprise | Portfolio Analyst | London | note: via Reed
+- [ ] https://www.s1jobs.com/job/assistant-management-accountant-127894544 | Conrad Consulting | Assistant Management Accountant | Glasgow Area, Scotland | posted: 2026-12-14 | note: via S1Jobs
+
 ## Processed

@@ -172,6 +172,11 @@
    "register_name": "AVEVA Solutions Ltd",
    "match": "prefix"
   },
+  "AWE": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "AXA UK": {
    "licensed": true,
    "register_name": "AXA UK Plc",
@@ -602,9 +607,19 @@
    "register_name": null,
    "match": "none"
   },
+  "Anson Mccade": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Aon": {
    "licensed": true,
    "register_name": "Aon UK  Limited",
+   "match": "exact"
+  },
+  "Apleona UK": {
+   "licensed": true,
+   "register_name": "Apleona UK Limited",
    "match": "exact"
   },
   "Apointe": {
@@ -1627,6 +1642,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Brunel Law School": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Brunel University of London": {
    "licensed": true,
    "register_name": "Brunel University London",
@@ -2106,6 +2126,11 @@
    "licensed": true,
    "register_name": "Cedar Capital Partners Ltd",
    "match": "prefix"
+  },
+  "Celnor Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Centalion": {
    "licensed": true,
@@ -2637,6 +2662,11 @@
    "register_name": "Currys Group Limited",
    "match": "exact"
   },
+  "Curtis Recruitment Limited": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Cushman & Wakefield": {
    "licensed": true,
    "register_name": "Cushman & Wakefield Debenham Tie Leung Limited",
@@ -2761,6 +2791,11 @@
    "licensed": true,
    "register_name": "Dechra Limited",
    "match": "exact"
+  },
+  "Deckers Brands": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Defence Infrastructure Organisation": {
    "licensed": false,
@@ -4017,6 +4052,11 @@
    "register_name": "HSL COMPLIANCE LTD",
    "match": "exact"
   },
+  "HULL COLLEGE GROUP": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "HW Finance": {
    "licensed": false,
    "register_name": null,
@@ -4542,6 +4582,11 @@
    "register_name": null,
    "match": "none"
   },
+  "IN2": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "IN2 Consult": {
    "licensed": false,
    "register_name": null,
@@ -4982,6 +5027,11 @@
    "register_name": "Just Global UK Ltd",
    "match": "prefix"
   },
+  "K3 Advisory Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "KAYALI": {
    "licensed": false,
    "register_name": null,
@@ -5001,6 +5051,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "KDR Resin Systems": {
+   "licensed": true,
+   "register_name": "KDR RESIN SYSTEMS LIMITED",
+   "match": "exact"
   },
   "KDR Talent Solutions": {
    "licensed": false,
@@ -7612,6 +7667,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Quantuma": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Qube Research & Technologies": {
    "licensed": true,
    "register_name": "Qube Research & Technologies Limited",
@@ -7827,6 +7887,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Renfrewshire Leisure Limited T/A OneRen": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Rentokil Initial Careers": {
    "licensed": false,
    "register_name": null,
@@ -8003,6 +8068,11 @@
    "match": "none"
   },
   "Royal College Of Physicians & Surgeons Of Glasgow": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Royal College of Paediatrics and Child Health": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -8277,6 +8347,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Sanctuary Group": {
+   "licensed": true,
+   "register_name": "Sanctuary Ltd",
+   "match": "exact"
+  },
   "Santander": {
    "licensed": true,
    "register_name": "Santander UK PLC",
@@ -8423,6 +8498,11 @@
    "match": "none"
   },
   "Senceive": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Sensibal Recruitment": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -8576,6 +8656,16 @@
    "licensed": true,
    "register_name": "Sixth Street Europe LLP",
    "match": "exact"
+  },
+  "Skillfinder International": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Skills Federation": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Skipton Building Society": {
    "licensed": true,
@@ -9142,6 +9232,11 @@
    "register_name": null,
    "match": "none"
   },
+  "TN Recruits": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "TP ICAP": {
    "licensed": true,
    "register_name": "TP ICAP GROUP SERVICES LIMITED",
@@ -9362,6 +9457,11 @@
    "register_name": "Dune Advisors Limited",
    "match": "prefix"
   },
+  "The Electric Car Scheme": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "The Emerald Group Ltd, Search and Selection": {
    "licensed": false,
    "register_name": null,
@@ -9553,6 +9653,11 @@
    "match": "none"
   },
   "ThinkMarkets": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Thomson LRC": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -10247,6 +10352,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Vortexa": {
+   "licensed": true,
+   "register_name": "Vortexa",
+   "match": "exact"
+  },
   "W Talent": {
    "licensed": false,
    "register_name": null,
@@ -10338,6 +10448,11 @@
    "match": "exact"
   },
   "Warner Recruitment Limited": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Warwick Employment Group": {
    "licensed": false,
    "register_name": null,
    "match": "none"
