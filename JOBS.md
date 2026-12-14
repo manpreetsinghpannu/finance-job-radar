@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Mon 14 Dec, 00:27** (UK time) · **2119 open roles** at 1286 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Mon 14 Dec, 01:25** (UK time) · **2118 open roles** at 1285 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Mon 14 Dec, 00:15** · hourly scan · checked 202 boards · **1 new role**
+**Mon 14 Dec, 01:14** · hourly scan · checked 202 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| — | [Accountant](https://www.reed.co.uk/jobs/accountant/57677240) | Michael Page Finance | Horsham, West Sussex | ❔ |
+Nothing new this time. The last scan that found something was **Mon 14 Dec, 00:15** (1: Finance 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Monday 14 December
+
+<sub>Nothing new at: 01:14</sub>
 
 <details>
 <summary><b>00:15</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -2257,13 +2255,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 02:16, 01:18</sub>
+<sub>Nothing new at: 02:16</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1400)](#finance-fpa-cv-1400) · [Credit (194)](#credit-cv-194) · [Equity (62)](#equity-cv-62) · [Investment (180)](#investment-ib--pe-cv-180) · [Consulting (27)](#consulting-cv-27) · [Real Estate (29)](#real-estate-cv-29) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (180)](#other-fits-no-cv-closely-may-still-be-worth-a-look-180)
+Everything matched so far, newest first within each CV: [Finance (1399)](#finance-fpa-cv-1399) · [Credit (194)](#credit-cv-194) · [Equity (62)](#equity-cv-62) · [Investment (180)](#investment-ib--pe-cv-180) · [Consulting (27)](#consulting-cv-27) · [Real Estate (29)](#real-estate-cv-29) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (180)](#other-fits-no-cv-closely-may-still-be-worth-a-look-180)
 
-### Finance (FP&A) CV: 1400
+### Finance (FP&A) CV: 1399
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3522,7 +3520,6 @@ Everything matched so far, newest first within each CV: [Finance (1400)](#financ
 | — | [Finance Analyst](https://www.reed.co.uk/jobs/finance-analyst/57565536) | Atkinson Moss | Norwich, Norfolk | ❔ |
 | 2026-11-13 | [Assistant Management Accountant](https://www.linkedin.com/jobs/view/assistant-management-accountant-at-doncaster-racecourse-and-exhibition-centre-4488940724) | Doncaster Racecourse and Exhibition Centre | Doncaster, England, United Kingdom | ❔ |
 | 2026-11-13 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-hologic-inc-4481381921) | Hologic, Inc. | Manchester, England, United Kingdom | ✅ |
-| 2026-11-13 | [Treasury Capital Analyst](https://www.linkedin.com/jobs/view/treasury-capital-analyst-at-trafigura-4488961130) | Trafigura | London, England, United Kingdom | ✅ |
 | 2026-11-13 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-keepmoat-4489548992) | Keepmoat | Birmingham, England, United Kingdom | ❔ |
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57567164) | Vitae Financial Recruitment Limited | Hemel Hempstead, Hertfordshire | ❔ |
 | 2026-11-13 | [Commercial Analyst](https://www.reed.co.uk/jobs/commercial-analyst/57566232) | Michael Page Finance | Woking, Surrey | ❔ |
@@ -4425,10 +4422,11 @@ Everything matched so far, newest first within each CV: [Finance (1400)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>478 roles taken off the list because the firm closed the posting</summary>
+<summary>476 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Mon 14 Dec, 01:22 | Treasury Capital Analyst | Trafigura |
 | Mon 14 Dec, 00:26 | Financial Accountant | Reed |
 | Mon 14 Dec, 00:23 | Industrials Investment Banking - Associate (M&A) - Tier 1 US Investment Bank | Linear Partners |
 | Mon 14 Dec, 00:16 | Investment Associate | 7IM |
@@ -4904,8 +4902,5 @@ Everything matched so far, newest first within each CV: [Finance (1400)](#financ
 | Mon 7 Dec, 03:27 | Credit Analyst | Reed |
 | Mon 7 Dec, 03:16 | Finance Business Partner - 12 month FTC | Next |
 | Mon 7 Dec, 02:17 | Management Accountant | Echo |
-| Mon 7 Dec, 01:21 | Management Accountant | Spectrum Brands (UK) Limited |
-| Mon 7 Dec, 01:20 | Front Office Quantitative Analyst - Equity Derivatives | Citi |
-| Mon 7 Dec, 01:20 | Systematic Credit Trader | Citi |
 
 </details>
