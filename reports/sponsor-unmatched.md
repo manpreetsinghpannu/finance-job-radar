@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2146 firms checked, 918 matched, 1228 not found.
+Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2147 firms checked, 918 matched, 1229 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1228)
+## Not found (1229)
 
 - &Dine
 - 01Health
@@ -543,6 +543,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Hyerhub
 - Hygen Energy
 - IAG Transform
+- IBV International Vaults
 - ICAEW
 - IDA Recruitment Ltd
 - IFS
@@ -1072,6 +1073,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - The Employment Network
 - The FA
 - The Fidelis Partnership
+- The Fragrance Shop
 - The Global Institute for Health and Human Rights
 - The Hain Celestial Group
 - The Honourable Society of the Middle Temple

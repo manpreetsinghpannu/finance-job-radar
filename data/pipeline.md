@@ -4333,5 +4333,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-dfs-group-4500965571 | DFS Group | Commercial Finance Analyst | Adwick Le Street, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-at-core-highways-4499953497 | Core Highways | Quantity Surveyor | Newport, Wales, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/management-accountant/57681490 | Recruitment Solutions (North West) Ltd | Management Accountant | Manchester, Lancashire | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-dfs-group-4500965571 | DFS Group | Commercial Finance Analyst | Adwick Le Street, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-aila-recruitment-b-corp%E2%84%A2-4501944139 | Aila Recruitment | B Corp™ | Finance Business Partner | Towcester, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/group-financial-controller-at-the-fragrance-shop-4501929560 | The Fragrance Shop | Group Financial Controller | Manchester Area, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-ibv-international-vaults-4500980075 | IBV International Vaults | Financial Accountant | London, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
 
 ## Processed

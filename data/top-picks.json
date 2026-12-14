@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T09:03:30.606Z",
+ "generated_at": "2026-12-14T09:25:38.214Z",
  "order": [
   "finance",
   "credit",
@@ -10861,6 +10861,21 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 13
+  },
+  "https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-dfs-group-4500965571": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 28
+  },
+  "https://www.linkedin.com/jobs/view/group-financial-controller-at-the-fragrance-shop-4501929560": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/financial-accountant-at-ibv-international-vaults-4500980075": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 9
   }
  }
 }

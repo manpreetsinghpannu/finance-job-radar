@@ -4457,6 +4457,11 @@
    "register_name": null,
    "match": "none"
   },
+  "IBV International Vaults": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "ICAEW": {
    "licensed": false,
    "register_name": null,
@@ -9338,6 +9343,11 @@
    "match": "exact"
   },
   "The Fidelis Partnership": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "The Fragrance Shop": {
    "licensed": false,
    "register_name": null,
    "match": "none"
