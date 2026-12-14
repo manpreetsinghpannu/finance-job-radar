@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Mon 14 Dec, 02:29** (UK time) · **2117 open roles** at 1284 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Mon 14 Dec, 03:28** (UK time) · **2116 open roles** at 1284 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Mon 14 Dec, 02:15** · hourly scan · checked 202 boards · **0 new roles**
+**Mon 14 Dec, 03:16** · hourly scan · checked 202 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Mon 14 Dec, 00:15** (1: Finance 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Monday 14 December
 
-<sub>Nothing new at: 02:15, 01:14</sub>
+<sub>Nothing new at: 03:16, 02:15, 01:14</sub>
 
 <details>
 <summary><b>00:15</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -967,14 +967,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <details>
-<summary><b>19:16</b> · hourly scan · <b>7 new</b> → Finance 5 · Consulting 1 · Other 1</summary>
+<summary><b>19:16</b> · hourly scan · <b>6 new</b> → Finance 4 · Consulting 1 · Other 1</summary>
 
-#### Finance (FP&A) CV: 5
+#### Finance (FP&A) CV: 4
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-12-10 | [Interim Management Accountant](https://scotjobsnet.co.uk/job/interim-management-accountant/) | via ScotJobsNet | Lanarkshire, Scotland | ❔ |
-| 2026-12-10 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-kennedy-pearce-consulting-4498754907) | Kennedy Pearce Consulting | Slough, England, United Kingdom | ❔ |
 | 2026-12-10 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-ontic-4500868081) | Ontic | Staverton, England, United Kingdom | ❔ |
 | 2026-12-10 | [Regional Accountant (Americas)](https://www.linkedin.com/jobs/view/regional-accountant-americas-at-aramark-global-energy-4500864076) | Aramark Global Energy | Aberdeen, Scotland, United Kingdom | ❔ |
 | — | [Group Financial Controller](https://www.reed.co.uk/jobs/group-financial-controller/57675887) | Harper May Ltd | Settlement of Edinburgh, St. Helena, Tristan da Cu | ❔ |
@@ -990,6 +989,8 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-12-10 | [ESG Quantitative Analyst](https://www.linkedin.com/jobs/view/esg-quantitative-analyst-at-mason-blake-4499712533) | Mason Blake | London Area, United Kingdom | ❔ |
+
+<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -2242,24 +2243,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 05:16, 04:15</sub>
 
-<details>
-<summary><b>03:16</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-07 | [Trainee Accountant](https://www.linkedin.com/jobs/view/trainee-accountant-at-djh-4496411938) | DJH | Stoke-On-Trent, England, United Kingdom | ❔ |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1398)](#finance-fpa-cv-1398) · [Credit (194)](#credit-cv-194) · [Equity (62)](#equity-cv-62) · [Investment (180)](#investment-ib--pe-cv-180) · [Consulting (27)](#consulting-cv-27) · [Real Estate (29)](#real-estate-cv-29) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (180)](#other-fits-no-cv-closely-may-still-be-worth-a-look-180)
+Everything matched so far, newest first within each CV: [Finance (1397)](#finance-fpa-cv-1397) · [Credit (194)](#credit-cv-194) · [Equity (62)](#equity-cv-62) · [Investment (180)](#investment-ib--pe-cv-180) · [Consulting (27)](#consulting-cv-27) · [Real Estate (29)](#real-estate-cv-29) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (180)](#other-fits-no-cv-closely-may-still-be-worth-a-look-180)
 
-### Finance (FP&A) CV: 1398
+### Finance (FP&A) CV: 1397
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2446,7 +2434,6 @@ Everything matched so far, newest first within each CV: [Finance (1398)](#financ
 | 2026-12-10 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-murphy-4500667011) | Murphy | Hemel Hempstead, England, United Kingdom | ❔ |
 | 2026-12-10 | [Practice Accountant](https://www.linkedin.com/jobs/view/practice-accountant-at-fin-search-4498706311) | Fin Search | Leeds, England, United Kingdom | ❔ |
 | 2026-12-10 | [Accountant](https://www.s1jobs.com/job/accountant-127870683) | P&L Recruitment Ltd | Glasgow Area, Scotland | ❔ |
-| 2026-12-10 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-kennedy-pearce-consulting-4498754907) | Kennedy Pearce Consulting | Slough, England, United Kingdom | ❔ |
 | 2026-12-10 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-ontic-4500868081) | Ontic | Staverton, England, United Kingdom | ❔ |
 | 2026-12-10 | [Regional Accountant (Americas)](https://www.linkedin.com/jobs/view/regional-accountant-americas-at-aramark-global-energy-4500864076) | Aramark Global Energy | Aberdeen, Scotland, United Kingdom | ❔ |
 | 2026-12-10 | [Treasury & Accounts Receivable](https://www.linkedin.com/jobs/view/treasury-accounts-receivable-at-hawk-eye-innovations-4501048643) | Hawk-Eye Innovations | Basingstoke, England, United Kingdom | ❔ |
@@ -4419,10 +4406,11 @@ Everything matched so far, newest first within each CV: [Finance (1398)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>476 roles taken off the list because the firm closed the posting</summary>
+<summary>474 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Mon 14 Dec, 03:18 | Financial Accountant | Kennedy Pearce Consulting |
 | Mon 14 Dec, 02:18 | Assistant Business Unit Accountant | University Hospitals of Derby and Burton NHS Foundation Trust |
 | Mon 14 Dec, 01:22 | Treasury Capital Analyst | Trafigura |
 | Mon 14 Dec, 00:26 | Financial Accountant | Reed |
@@ -4896,8 +4884,5 @@ Everything matched so far, newest first within each CV: [Finance (1398)](#financ
 | Mon 7 Dec, 06:18 | Private Credit Investment Operations | Macquarie Group |
 | Mon 7 Dec, 06:18 | Financial Analyst | Novuna |
 | Mon 7 Dec, 06:17 | Commercial Finance Analyst | Futures |
-| Mon 7 Dec, 03:27 | Investment Analyst | Reed |
-| Mon 7 Dec, 03:27 | Credit Analyst | Reed |
-| Mon 7 Dec, 03:16 | Finance Business Partner - 12 month FTC | Next |
 
 </details>

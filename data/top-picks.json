@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T02:29:05.945Z",
+ "generated_at": "2026-12-14T03:28:48.815Z",
  "order": [
   "finance",
   "credit",
@@ -9821,11 +9821,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/financial-accountant-at-kennedy-pearce-consulting-4498754907": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 6
   },
   "https://www.linkedin.com/jobs/view/financial-accountant-at-ontic-4500868081": {
    "id": "finance",
