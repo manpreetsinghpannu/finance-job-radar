@@ -7727,6 +7727,11 @@
    "register_name": null,
    "match": "none"
   },
+  "RES": {
+   "licensed": true,
+   "register_name": "RES Ltd",
+   "match": "exact"
+  },
   "RG Consultancy": {
    "licensed": false,
    "register_name": null,
