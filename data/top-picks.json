@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T07:29:57.453Z",
+ "generated_at": "2026-12-14T08:16:14.515Z",
  "order": [
   "finance",
   "credit",
@@ -10821,6 +10821,11 @@
    "id": "real_estate",
    "cv": "Real Estate CV",
    "score": 4
+  },
+  "https://www.linkedin.com/jobs/view/technology-m-a-consultant-it-due-diligence-at-accenture-4499961111": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 15
   }
  }
 }
