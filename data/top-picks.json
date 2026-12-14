@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T21:27:34.498Z",
+ "generated_at": "2026-12-14T22:26:28.247Z",
  "order": [
   "finance",
   "credit",
@@ -1602,11 +1602,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/investment-analyst-2-5-years-special-situations-at-mondrian-alpha-4488941043": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 12
   },
   "https://www.reed.co.uk/jobs/management-accountant/57568505": {
    "id": "finance",
@@ -7252,11 +7247,6 @@
    "id": "real_estate",
    "cv": "Real Estate CV",
    "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/associate-private-credit-direct-lending-nordic-speaker-credit-investor-at-flynn-and-chase-4498172440": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 20
   },
   "https://www.linkedin.com/jobs/view/management-accountant-at-corona-energy-4498189404": {
    "id": "finance",
