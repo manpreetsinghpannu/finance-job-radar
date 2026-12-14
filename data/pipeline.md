@@ -4337,5 +4337,15 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-aila-recruitment-b-corp%E2%84%A2-4501944139 | Aila Recruitment | B Corp™ | Finance Business Partner | Towcester, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/group-financial-controller-at-the-fragrance-shop-4501929560 | The Fragrance Shop | Group Financial Controller | Manchester Area, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-ibv-international-vaults-4500980075 | IBV International Vaults | Financial Accountant | London, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-sage-4500982172 | Sage | Finance Business Partner | London, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/first-line-risk-and-controls-capital-markets-at-mw-recruitment-limited-4499952935 | MW Recruitment Limited | First Line Risk and Controls - Capital Markets | London Area, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-corporate-finance-at-lord-search-selection-4499974042 | Lord Search & Selection | Associate, Corporate Finance | Birmingham, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-greenwellgleeson-ltd-4501946189 | greenwellgleeson Ltd | Management Accountant | Oldbury, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/project-accountant-support-at-nuvia-4501930741 | NUVIA | Project Accountant Support | Warrington, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/part-qualified-accountant-qualifie-at-arro-group-ltd-4501945346 | Arro Group Ltd | Part Qualified Accountant / Qualifie | Belfast Metropolitan Area | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/trainee-investment-analyst/57681746 | Regal Brooke Limited | Trainee Investment Analyst | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/finance-business-partner/57681934 | Robert Walters | Finance Business Partner | Birmingham, West Midlands (County) | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/junior-management-accountant-14-month-ftc/57681858 | Robert Walters | Junior Management Accountant (14-Month FTC) | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/investment-banking-entry-level-opportunity/57681742 | Regal Brooke Limited | Investment Banking Entry-Level Opportunity | London | note: via Reed
 
 ## Processed

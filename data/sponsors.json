@@ -742,6 +742,11 @@
    "register_name": "Arora Management Services Limited",
    "match": "prefix"
   },
+  "Arro Group Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Arrow Global Group": {
    "licensed": true,
    "register_name": "Arrow Global Limited",
@@ -5742,6 +5747,11 @@
    "register_name": "MUFG Bank, Ltd.",
    "match": "alias"
   },
+  "MW Recruitment Limited": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "MacGregor Black": {
    "licensed": false,
    "register_name": null,
@@ -6426,6 +6436,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "NUVIA": {
+   "licensed": true,
+   "register_name": "Nuvia Ltd",
+   "match": "exact"
   },
   "NWG": {
    "licensed": true,
@@ -7773,6 +7788,11 @@
    "match": "none"
   },
   "Refresco": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Regal Brooke Limited": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -10668,6 +10688,11 @@
    "match": "none"
   },
   "euNetworks": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "greenwellgleeson Ltd": {
    "licensed": false,
    "register_name": null,
    "match": "none"

@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2147 firms checked, 918 matched, 1229 not found.
+Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2153 firms checked, 919 matched, 1234 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1229)
+## Not found (1234)
 
 - &Dine
 - 01Health
@@ -96,6 +96,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Arkesden Partners
 - Arlington Resource Management
 - Armstrong Watson
+- Arro Group Ltd
 - Artemis Human Capital
 - Artscapy
 - Arup
@@ -682,6 +683,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - MONTPELLIER RESOURCING ASSOCIATES LIMITED
 - MTrec Ltd
 - MTrec Recruitment
+- MW Recruitment Limited
 - MacGregor Black
 - Maceo Search Limited
 - Macildowie Recruitment and Retention
@@ -911,6 +913,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Reed
 - Referment
 - Refresco
+- Regal Brooke Limited
 - Rehyn
 - Rendall & Rittner
 - Rentokil Initial Careers
@@ -1226,6 +1229,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - easyJet
 - entanet
 - euNetworks
+- greenwellgleeson Ltd
 - hireful.
 - iMultiply
 - ivee
