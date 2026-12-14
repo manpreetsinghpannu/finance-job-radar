@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T20:29:43.778Z",
+ "generated_at": "2026-12-14T21:27:34.498Z",
  "order": [
   "finance",
   "credit",
@@ -1393,11 +1393,6 @@
    "cv": "Credit CV",
    "score": 13
   },
-  "https://www.linkedin.com/jobs/view/accountant-convenience-ambient-at-morrisons-4479432493": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
-  },
   "https://www.linkedin.com/jobs/view/investment-banking-analyst-tech-services-at-baird-4445401702": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -1587,11 +1582,6 @@
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 17
-  },
-  "https://www.linkedin.com/jobs/view/junior-financial-analyst-at-the-citco-group-limited-4488970190": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 15
   },
   "https://scotjobsnet.co.uk/job/risk-analyst/": {
    "id": "credit",
@@ -1877,11 +1867,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.s1jobs.com/job/systems-accountant-elite-3e-127761944": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 7
   },
   "https://www.linkedin.com/jobs/view/finance-graduate-at-murphy-4490689907": {
    "id": "other",
@@ -2767,11 +2752,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 13
-  },
-  "https://www.reed.co.uk/jobs/fp-a-analyst/57595881": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/analyst-financial-planning-analysis-at-e-l-f-beauty-4466533411": {
    "id": "finance",
@@ -11202,6 +11182,21 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/treasury-risk-officer-at-selby-jennings-4502203620": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/management-accountant-at-kick-4501994216": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/commercial-analyst-6-month-ftc-at-msa-talent-4501987124": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
   }
  }
 }

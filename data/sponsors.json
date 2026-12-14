@@ -5132,6 +5132,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Kick": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Kier Group": {
    "licensed": true,
    "register_name": "Kier Group plc",
@@ -5796,6 +5801,11 @@
    "licensed": true,
    "register_name": "MS Amlin Corporate Services Limited",
    "match": "alias"
+  },
+  "MSA Talent": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "MSCI": {
    "licensed": true,

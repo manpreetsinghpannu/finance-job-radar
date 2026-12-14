@@ -4421,5 +4421,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/treasury-risk-control-officer-hays/57684195 | eFinancialCareers | Treasury Risk Control Officer - Hays | London | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/portfolio-analyst/57684043 | Appcastenterprise | Portfolio Analyst | London | note: via Reed
 - [ ] https://www.s1jobs.com/job/assistant-management-accountant-127894544 | Conrad Consulting | Assistant Management Accountant | Glasgow Area, Scotland | posted: 2026-12-14 | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/treasury-risk-officer-at-selby-jennings-4502203620 | Selby Jennings | Treasury Risk Officer | City Of London, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-kick-4501994216 | Kick | Management Accountant | Greater Glasgow Area | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-analyst-6-month-ftc-at-msa-talent-4501987124 | MSA Talent | Commercial Analyst - 6 month FTC | Leicestershire, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
 
 ## Processed
