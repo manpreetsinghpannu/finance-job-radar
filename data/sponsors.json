@@ -2477,6 +2477,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Core Highways": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Core3": {
    "licensed": false,
    "register_name": null,

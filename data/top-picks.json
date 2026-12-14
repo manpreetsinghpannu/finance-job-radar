@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T08:37:50.860Z",
+ "generated_at": "2026-12-14T09:03:30.606Z",
  "order": [
   "finance",
   "credit",
@@ -1691,11 +1691,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 7
-  },
-  "https://www.linkedin.com/jobs/view/commercial-accountant-at-samworth-brothers-4482461883": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
   },
   "https://www.linkedin.com/jobs/view/fp-a-analyst-maternity-cover-at-circana-4480694747": {
    "id": "finance",
@@ -4066,11 +4061,6 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 5
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-university-hospitals-tees-4494148194": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
   },
   "https://www.linkedin.com/jobs/view/corporate-accountant-at-torfaen-county-borough-council-4494110706": {
    "id": "finance",
@@ -10841,6 +10831,31 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/group-financial-accountant-at-abg-a-b-graphic-international-4501924729": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/investment-associate-at-moonwalk-recruitment-solutions-4501929592": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 10
+  },
+  "https://www.linkedin.com/jobs/view/finance-business-partnering-analyst-at-granard-consulting-4501942208": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-dfs-group-4500965571": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 28
+  },
+  "https://www.linkedin.com/jobs/view/quantity-surveyor-at-core-highways-4499953497": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   },
   "https://www.reed.co.uk/jobs/management-accountant/57681490": {
    "id": "finance",

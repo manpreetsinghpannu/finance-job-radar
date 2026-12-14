@@ -4326,6 +4326,12 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/finance-business-partnering-analyst-at-granard-consulting-4501942208 | Granard Consulting | Finance Business Partnering Analyst | London Area, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-associate-at-moonwalk-recruitment-solutions-4501929592 | Moonwalk Recruitment Solutions | Investment Associate | London Area, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/technology-m-a-consultant-it-due-diligence-at-accenture-4499961111 | Accenture | Technology M&A Consultant (IT due diligence) | London Area, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/group-financial-accountant-at-abg-a-b-graphic-international-4501924729 | ABG - A B Graphic International | Group Financial Accountant | East Riding Of Yorkshire, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-aila-recruitment-b-corp%E2%84%A2-4501944139 | Aila Recruitment | B Corp™ | Finance Business Partner | Towcester, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-associate-at-moonwalk-recruitment-solutions-4501929592 | Moonwalk Recruitment Solutions | Investment Associate | London Area, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partnering-analyst-at-granard-consulting-4501942208 | Granard Consulting | Finance Business Partnering Analyst | London Area, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-dfs-group-4500965571 | DFS Group | Commercial Finance Analyst | Adwick Le Street, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-at-core-highways-4499953497 | Core Highways | Quantity Surveyor | Newport, Wales, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/management-accountant/57681490 | Recruitment Solutions (North West) Ltd | Management Accountant | Manchester, Lancashire | note: via Reed
 
 ## Processed
