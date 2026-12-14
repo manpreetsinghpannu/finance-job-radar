@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T10:28:46.145Z",
+ "generated_at": "2026-12-14T11:28:16.045Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 378,
+   "matching": 382,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -90,7 +90,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 22,
+   "matching": 23,
    "picks": [
     {
      "title": "Graduate Equity Research Analyst - 6-Month Programme",
@@ -122,7 +122,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 58,
+   "matching": 59,
    "picks": [
     {
      "title": "Analyst, Leveraged Finance Capital Markets",
@@ -185,7 +185,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 25,
+   "matching": 26,
    "picks": [
     {
      "title": "Investment Analyst - Social Impact - Real Estate",
@@ -217,8 +217,20 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 12,
+   "matching": 13,
    "picks": [
+    {
+     "title": "Pension Fund Accountant",
+     "company": "Michael Page",
+     "location": "City Of London, England, United Kingdom",
+     "posted": "2026-12-14",
+     "url": "https://www.linkedin.com/jobs/view/pension-fund-accountant-at-michael-page-4501937749",
+     "score": 18,
+     "why": [
+      "Fund Accountant"
+     ],
+     "sponsor": true
+    },
     {
      "title": "Investment Operations Analyst",
      "company": "London LGPS CIV Limited",
@@ -228,18 +240,6 @@
      "score": 18,
      "why": [
       "Investment Operations"
-     ],
-     "sponsor": true
-    },
-    {
-     "title": "Assistant Fund Accountant",
-     "company": "Langham Hall",
-     "location": "London Area, United Kingdom",
-     "posted": "2026-11-24",
-     "url": "https://www.linkedin.com/jobs/view/assistant-fund-accountant-at-langham-hall-4493007443",
-     "score": 18,
-     "why": [
-      "Fund Accountant"
      ],
      "sponsor": true
     }
@@ -1791,11 +1791,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.s1jobs.com/job/quantity-surveyor-127761895": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
   },
   "https://aztecgroup.wd103.myworkdayjobs.com/external/job/Southampton/Fund-Accountant---Private-Equity_R1066": {
    "id": "investment",
@@ -10362,11 +10357,6 @@
    "cv": "Credit CV",
    "score": 18
   },
-  "https://www.s1jobs.com/job/finance-business-partner-127877511": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
   "https://www.linkedin.com/jobs/view/client-accountant-leeds-at-knight-frank-4501351321": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -10901,6 +10891,66 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/management-accountant-at-uk-startup-jobs-4500983258": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/finance-graduate-scheme-at-uk-ministry-of-defence-4500979464": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/investment-analyst-at-columbia-lake-partners-4496732192": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 16
+  },
+  "https://www.linkedin.com/jobs/view/healthcare-investment-banking-at-robertson-wright-4501951297": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/pension-fund-accountant-at-michael-page-4501937749": {
+   "id": "fund",
+   "cv": "Fund CV (written for India; tweak the header for UK roles)",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/strategy-analyst-at-consumer-brands-startup-%C2%A335-45k-at-jumpstart-4501941894": {
+   "id": "consulting",
+   "cv": "Consulting CV",
+   "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/investor-relations-analyst-%E2%80%93-private-markets-at-the-green-recruitment-company-4500986256": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 16
+  },
+  "https://www.linkedin.com/jobs/view/commercial-analyst-at-vertice-4500981360": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 16
+  },
+  "https://www.linkedin.com/jobs/view/treasury-operations-officer-at-cameron-kennedy-4499975256": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.reed.co.uk/jobs/pension-fund-accountant/57682001": {
+   "id": "fund",
+   "cv": "Fund CV (written for India; tweak the header for UK roles)",
+   "score": 11
+  },
+  "https://www.reed.co.uk/jobs/financial-controller/57682020": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 4
+  },
+  "https://www.reed.co.uk/jobs/treasury-assistant/57681998": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 11
   }
  }
 }

@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2153 firms checked, 919 matched, 1234 not found.
+Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2159 firms checked, 923 matched, 1236 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1234)
+## Not found (1236)
 
 - &Dine
 - 01Health
@@ -12,6 +12,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - 93 MGMT
 - AAA Global
 - ABG - A B Graphic International
+- ABPM Recruitment Ltd
 - ACCA Careers
 - ACL Partners
 - ACS Recruitment Solutions Ltd
@@ -1127,6 +1128,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - UK Hydrographic Office
 - UK Regulators' Network
 - UK Staffing Group
+- UK Startup Jobs
 - UKPHARM LIMITED
 - USAA
 - Ultimate Banking
@@ -1241,7 +1243,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - via ScotJobsNet
 - Şişecam
 
-## Matched automatically by close name; worth a glance (129)
+## Matched automatically by close name; worth a glance (132)
 
 - 3S Money → 3S Money Club Limited (prefix)
 - AVEVA → AVEVA Solutions Ltd (prefix)
@@ -1273,6 +1275,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Chevron → Chevron Energy Limited (prefix)
 - Citizens Advice → Citizens Advice 1066 (prefix)
 - Cobalt → Cobalt Labs UK Limited (prefix)
+- Columbia Lake Partners → Columbia Lake Partners Manager, LLP (prefix)
 - Compass Group UK & Ireland Ltd → Compass Group UK & Ireland Limited Registered Office (prefix)
 - Cushman & Wakefield → Cushman & Wakefield Debenham Tie Leung Limited (prefix)
 - DS Smith → DS Smith Business Services Limited (prefix)
@@ -1360,12 +1363,14 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Tokio Marine Kiln → Tokio Marine Kiln Insurance Services Ltd (prefix)
 - Triple Point → Triple Point Servco Limited (prefix)
 - U.S. Bank → U.S. Bank Europe DAC (prefix)
+- UK Ministry of Defence → Ministry of Defence; Defence Business Services (prefix)
 - United Infrastructure Ltd → United Infrastructure Management Limited (prefix)
 - Universal Music Group → Universal Music Operations Ltd (prefix)
 - Universal Music Group UK → Universal Music Operations Ltd (prefix)
 - VE3 → VE3 Global Ltd (prefix)
 - Vanquis → Vanquis Bank Limited (prefix)
 - Venn Group → Venn Partners LLP (prefix)
+- Vertice → Vertice Technology Ltd (prefix)
 - Vitality → VITALITY TRADING LIMITED (prefix)
 - WHEATLEY GROUP → Wheatley Software Solutions Limited (prefix)
 - We Do Group → WE DO CARE (LONDON) LTD (prefix)

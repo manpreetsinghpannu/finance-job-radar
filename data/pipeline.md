@@ -4347,5 +4347,18 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/finance-business-partner/57681934 | Robert Walters | Finance Business Partner | Birmingham, West Midlands (County) | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/junior-management-accountant-14-month-ftc/57681858 | Robert Walters | Junior Management Accountant (14-Month FTC) | London | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/investment-banking-entry-level-opportunity/57681742 | Regal Brooke Limited | Investment Banking Entry-Level Opportunity | London | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-uk-startup-jobs-4500983258 | UK Startup Jobs | Management accountant | London, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-graduate-scheme-at-uk-ministry-of-defence-4500979464 | UK Ministry of Defence | Finance Graduate Scheme | Bristol, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-analyst-at-columbia-lake-partners-4496732192 | Columbia Lake Partners | Investment Analyst | London Area, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/healthcare-investment-banking-at-robertson-wright-4501951297 | Robertson Wright | Healthcare Investment Banking | London Area, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/pension-fund-accountant-at-michael-page-4501937749 | Michael Page | Pension Fund Accountant | City Of London, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-controller-at-trace-expert-accountancy-finance-recruitment-4499972036 | Trace | Expert Accountancy & Finance Recruitment | Financial Controller | London Area, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/strategy-analyst-at-consumer-brands-startup-%C2%A335-45k-at-jumpstart-4501941894 | Jumpstart | Strategy Analyst at Consumer Brands startup (£35-45k) | London Area, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investor-relations-analyst-%E2%80%93-private-markets-at-the-green-recruitment-company-4500986256 | The Green Recruitment Company | Investor Relations Analyst – Private Markets | London Area, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-analyst-at-vertice-4500981360 | Vertice | Commercial Analyst | London, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-operations-officer-at-cameron-kennedy-4499975256 | Cameron Kennedy | Treasury Operations Officer | London Area, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/pension-fund-accountant/57682001 | Michael Page Finance | Pension Fund Accountant | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/financial-controller/57682020 | ABPM Recruitment Ltd | Financial Controller | Sheffield, South Yorkshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/treasury-assistant/57681998 | Nigel Wright Group | Treasury Assistant | Durham, County Durham | note: via Reed
 
 ## Processed
