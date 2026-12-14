@@ -57,6 +57,11 @@
    "register_name": "ABB Limited",
    "match": "exact"
   },
+  "ABG - A B Graphic International": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "ACCA Careers": {
    "licensed": false,
    "register_name": null,
@@ -6281,6 +6286,11 @@
    "licensed": true,
    "register_name": "MoonPay (UK) Limited",
    "match": "exact"
+  },
+  "Moonwalk Recruitment Solutions": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Moore Walker Partners": {
    "licensed": false,

@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Mon 14 Dec, 08:16** (UK time) · **2116 open roles** at 1282 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Mon 14 Dec, 08:37** (UK time) · **2120 open roles** at 1284 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,19 +10,33 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Mon 14 Dec, 08:07** · hourly scan · checked 202 boards · **1 new role**
+**Mon 14 Dec, 08:29** · hourly scan · checked 202 boards · **5 new roles**
 
-### Investment (IB / PE) CV: 1
+### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57681490) | Recruitment Solutions (North West) Ltd | Manchester, Lancashire | ✅ |
+| 2026-12-14 | [Group Financial Accountant](https://www.linkedin.com/jobs/view/group-financial-accountant-at-abg-a-b-graphic-international-4501924729) | ABG - A B Graphic International | East Riding Of Yorkshire, England, United Kingdom | ❔ |
+
+### Investment (IB / PE) CV: 2
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-12-14 | [Technology M&A Consultant (IT due diligence)](https://www.linkedin.com/jobs/view/technology-m-a-consultant-it-due-diligence-at-accenture-4499961111) | Accenture | London Area, United Kingdom | ❔ |
+| 2026-12-14 | [Investment Associate](https://www.linkedin.com/jobs/view/investment-associate-at-moonwalk-recruitment-solutions-4501929592) | Moonwalk Recruitment Solutions | London Area, United Kingdom | ❔ |
+
+### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-14 | [Finance Business Partnering Analyst](https://www.linkedin.com/jobs/view/finance-business-partnering-analyst-at-granard-consulting-4501942208) | Granard Consulting | London Area, United Kingdom | ❔ |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days at firms with a sponsor licence, ranked on title fit, junior level, how recent, London and sponsor licence. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (374 matching)
+**Finance (FP&A) CV** (375 matching)
 
 1. [Financial Analyst II (FP&A & Commercial Finance)](https://www.linkedin.com/jobs/view/financial-analyst-ii-fp-a-commercial-finance-at-zebra-technologies-4495402547) · Zebra Technologies · Bourne End, England, United Kingdom · posted 2026-12-02 · ✅
 2. [Commercial Finance Analyst](https://jobs.ashbyhq.com/multiverse/442c664c-b377-44d0-b820-1e766466ebc0) · Multiverse · London · UK · Remote · posted 2026-12-11 · ✅
@@ -64,13 +78,27 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Monday 14 December
 
 <details>
-<summary><b>08:07</b> · hourly scan · <b>1 new</b> → Investment 1</summary>
+<summary><b>08:29</b> · hourly scan · <b>5 new</b> → Finance 2 · Investment 2 · Other 1</summary>
 
-#### Investment (IB / PE) CV: 1
+#### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57681490) | Recruitment Solutions (North West) Ltd | Manchester, Lancashire | ✅ |
+| 2026-12-14 | [Group Financial Accountant](https://www.linkedin.com/jobs/view/group-financial-accountant-at-abg-a-b-graphic-international-4501924729) | ABG - A B Graphic International | East Riding Of Yorkshire, England, United Kingdom | ❔ |
+
+#### Investment (IB / PE) CV: 2
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-12-14 | [Technology M&A Consultant (IT due diligence)](https://www.linkedin.com/jobs/view/technology-m-a-consultant-it-due-diligence-at-accenture-4499961111) | Accenture | London Area, United Kingdom | ❔ |
+| 2026-12-14 | [Investment Associate](https://www.linkedin.com/jobs/view/investment-associate-at-moonwalk-recruitment-solutions-4501929592) | Moonwalk Recruitment Solutions | London Area, United Kingdom | ❔ |
+
+#### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-14 | [Finance Business Partnering Analyst](https://www.linkedin.com/jobs/view/finance-business-partnering-analyst-at-granard-consulting-4501942208) | Granard Consulting | London Area, United Kingdom | ❔ |
 
 </details>
 
@@ -2257,15 +2285,17 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1399)](#finance-fpa-cv-1399) · [Credit (193)](#credit-cv-193) · [Equity (62)](#equity-cv-62) · [Investment (180)](#investment-ib--pe-cv-180) · [Consulting (27)](#consulting-cv-27) · [Real Estate (30)](#real-estate-cv-30) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (179)](#other-fits-no-cv-closely-may-still-be-worth-a-look-179)
+Everything matched so far, newest first within each CV: [Finance (1401)](#finance-fpa-cv-1401) · [Credit (193)](#credit-cv-193) · [Equity (62)](#equity-cv-62) · [Investment (181)](#investment-ib--pe-cv-181) · [Consulting (27)](#consulting-cv-27) · [Real Estate (30)](#real-estate-cv-30) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (180)](#other-fits-no-cv-closely-may-still-be-worth-a-look-180)
 
-### Finance (FP&A) CV: 1399
+### Finance (FP&A) CV: 1401
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-12-14 | [Treasury Assistant](https://www.linkedin.com/jobs/view/treasury-assistant-at-bae-systems-4501934054) | BAE Systems | Frimley, England, United Kingdom | ✅ |
+| — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57681490) | Recruitment Solutions (North West) Ltd | Manchester, Lancashire | ✅ |
 | 2026-12-14 | [Managment Accountant - 15063](https://www.linkedin.com/jobs/view/managment-accountant-15063-at-brunel-university-of-london-4500959143) | Brunel University of London | Uxbridge, England, United Kingdom | ✅ |
 | 2026-12-14 | [Tariff Accountant - Modeler](https://www.linkedin.com/jobs/view/tariff-accountant-modeler-at-south-west-water-4500950539) | South West Water | Exeter, England, United Kingdom | ❔ |
+| 2026-12-14 | [Group Financial Accountant](https://www.linkedin.com/jobs/view/group-financial-accountant-at-abg-a-b-graphic-international-4501924729) | ABG - A B Graphic International | East Riding Of Yorkshire, England, United Kingdom | ❔ |
 | — | [Accountant](https://www.reed.co.uk/jobs/accountant/57677240) | Michael Page Finance | Horsham, West Sussex | ❔ |
 | 2026-12-13 | [Finance Analyst](https://www.adzuna.co.uk/jobs/land/ad/6002341564) | Bright Horizons Family Solutions | Cliftonville, Northampton | ✅ |
 | 2026-12-13 | [FInance Analyst / Business Partner](https://www.adzuna.co.uk/jobs/details/6002206598) | Insight Recruitment Solutions Ltd | Farringdon, Central London | ❔ |
@@ -3928,11 +3958,12 @@ Everything matched so far, newest first within each CV: [Finance (1399)](#financ
 | 2026-10-21 | [Quantitative Research Analyst](https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/London-GBR/Quantitative-Research-Analyst_R107074) | PIMCO | London, GBR | ✅ |
 | 2026-10-19 | [Quantitative Investment Analyst - Investment Data Insights](https://troweprice.wd5.myworkdayjobs.com/trowepriceinternational/job/London-Warwick-Court/Quantitative-Investment-Analyst---Investment-Data-Insights_83998-1) | T. Rowe Price | London, Warwick Court | ✅ |
 
-### Investment (IB / PE) CV: 180
+### Investment (IB / PE) CV: 181
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-12-14 | [Technology M&A Consultant (IT due diligence)](https://www.linkedin.com/jobs/view/technology-m-a-consultant-it-due-diligence-at-accenture-4499961111) | Accenture | London Area, United Kingdom | ❔ |
+| 2026-12-14 | [Investment Associate](https://www.linkedin.com/jobs/view/investment-associate-at-moonwalk-recruitment-solutions-4501929592) | Moonwalk Recruitment Solutions | London Area, United Kingdom | ❔ |
 | 2026-12-13 | [Investment Banking Analyst, EMEA Leveraged Finance (German-Speaking) – London](https://www.adzuna.co.uk/jobs/details/6002574055) | Global Executive Talent | Cambridgeshire, Eastern England | ❔ |
 | 2026-12-13 | [Analyst, Mergers & Acquisitions](https://www.adzuna.co.uk/jobs/details/6002667317) | Authentic Brands Group | UK | ❔ |
 | 2026-12-12 | [Investment Banking - London - 2027 ReEntry Program](https://www.linkedin.com/jobs/view/investment-banking-london-2027-reentry-program-at-jpmorganchase-4492914362) | JPMorganChase | Greater London, England, United Kingdom | ❔ |
@@ -4231,10 +4262,11 @@ Everything matched so far, newest first within each CV: [Finance (1399)](#financ
 | 2026-11-08 | [Investment Operations Analyst](https://www.linkedin.com/jobs/view/investment-operations-analyst-at-lgps-central-4488771441) | LGPS Central | Wolverhampton, England, United Kingdom | ✅ |
 | 2026-11-03 | [UK Product Team – NAV & Valuation Oversight - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210804341) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 
-### Other (fits no CV closely, may still be worth a look): 179
+### Other (fits no CV closely, may still be worth a look): 180
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| 2026-12-14 | [Finance Business Partnering Analyst](https://www.linkedin.com/jobs/view/finance-business-partnering-analyst-at-granard-consulting-4501942208) | Granard Consulting | London Area, United Kingdom | ❔ |
 | 2026-12-13 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-walker-sime-4497068126) | Walker Sime | North West, England, United Kingdom | ✅ |
 | — | [Managing Quantity Surveyor](https://www.s1jobs.com/job/managing-quantity-surveyor-127880839) | S1Jobs | Scotland | ❔ |
 | 2026-12-12 | [Quantitative Researcher (Systematic Commodities)](https://www.linkedin.com/jobs/view/quantitative-researcher-systematic-commodities-at-carter-wahlberg-4499559047) | Carter Wahlberg | London Area, United Kingdom | ❔ |
@@ -4418,7 +4450,7 @@ Everything matched so far, newest first within each CV: [Finance (1399)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>477 roles taken off the list because the firm closed the posting</summary>
+<summary>476 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -4898,6 +4930,5 @@ Everything matched so far, newest first within each CV: [Finance (1399)](#financ
 | Mon 7 Dec, 10:18 | Corporate Management Accountant | University Hospitals Tees |
 | Mon 7 Dec, 09:28 | Business Services Accountant | Ashurst Perkins Coie |
 | Mon 7 Dec, 09:19 | Management Accountant | BrewDog |
-| Mon 7 Dec, 08:19 | H T 6079 G3 Quantity Surveyor 605033 | S1Jobs |
 
 </details>

@@ -4322,6 +4322,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/managment-accountant-15063-at-brunel-university-of-london-4500959143 | Brunel University of London | Managment Accountant - 15063 | Uxbridge, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/treasury-assistant-at-bae-systems-4501934054 | BAE Systems | Treasury Assistant | Frimley, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
 - [ ] https://www.s1jobs.com/job/asset-management-surveyor-ern06695-127893726 | S1Jobs | Asset Management Surveyor Ern06695 | Scotland | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/group-financial-accountant-at-abg-a-b-graphic-international-4501924729 | ABG - A B Graphic International | Group Financial Accountant | East Riding Of Yorkshire, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partnering-analyst-at-granard-consulting-4501942208 | Granard Consulting | Finance Business Partnering Analyst | London Area, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-associate-at-moonwalk-recruitment-solutions-4501929592 | Moonwalk Recruitment Solutions | Investment Associate | London Area, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/technology-m-a-consultant-it-due-diligence-at-accenture-4499961111 | Accenture | Technology M&A Consultant (IT due diligence) | London Area, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57681490 | Recruitment Solutions (North West) Ltd | Management Accountant | Manchester, Lancashire | note: via Reed
 
 ## Processed
