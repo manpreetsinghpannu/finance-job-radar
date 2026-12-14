@@ -2762,6 +2762,11 @@
    "register_name": "Dechra Limited",
    "match": "exact"
   },
+  "Defence Infrastructure Organisation": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Deliveroo": {
    "licensed": true,
    "register_name": "Roofoods Ltd t/a Deliveroo",
@@ -8322,6 +8327,11 @@
    "register_name": "Schroder Investment Management Limited",
    "match": "alias"
   },
+  "Sciensus": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Scot Lewis Associates": {
    "licensed": false,
    "register_name": null,
@@ -10756,6 +10766,11 @@
    "licensed": true,
    "register_name": "iwoca Limited",
    "match": "exact"
+  },
+  "jobs24.co.uk": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "lloydbarnes": {
    "licensed": false,

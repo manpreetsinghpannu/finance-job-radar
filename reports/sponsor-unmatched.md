@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2159 firms checked, 923 matched, 1236 not found.
+Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2162 firms checked, 923 matched, 1239 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1236)
+## Not found (1239)
 
 - &Dine
 - 01Health
@@ -334,6 +334,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Davies North America
 - Day Lewis Pharmacy
 - Debenhams Group
+- Defence Infrastructure Organisation
 - Destination Sport
 - Deutsche Asset Management
 - Deutsche Bank
@@ -970,6 +971,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Satispay
 - Saxton Leigh
 - Scanlans Property Management
+- Sciensus
 - Scot Lewis Associates
 - ScotRail
 - Scottish Friendly
@@ -1235,6 +1237,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - hireful.
 - iMultiply
 - ivee
+- jobs24.co.uk
 - lloydbarnes
 - mcl finance
 - s1jobs

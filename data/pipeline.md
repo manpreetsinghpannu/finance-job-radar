@@ -4360,5 +4360,15 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/pension-fund-accountant/57682001 | Michael Page Finance | Pension Fund Accountant | London | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/financial-controller/57682020 | ABPM Recruitment Ltd | Financial Controller | Sheffield, South Yorkshire | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/treasury-assistant/57681998 | Nigel Wright Group | Treasury Assistant | Durham, County Durham | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-15063-at-brunel-university-of-london-4500959143 | Brunel University of London | Management Accountant - 15063 | Uxbridge, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-sciensus-4499981188 | Sciensus | Finance Business Partner | Burton Upon Trent, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-analyst-international-catalogue-management-business-music-london-hybrid-at-harmonic-finance%E2%84%A2-certified-b-corp-4501200027 | Harmonic Finance™ | Certified B Corp | Investment Analyst | International Catalogue Management Business (Music) | London / Hybrid | London Area, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-graduate-scheme-at-defence-infrastructure-organisation-dio-4501947740 | Defence Infrastructure Organisation (DIO) | Finance Graduate Scheme | Bristol, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-royalties-accountant-at-jobs24-co-uk-4501944837 | jobs24.co.uk | Finance & Royalties Accountant | Reading, England, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/trainee-equity-research-analyst-tier-one-global-bank-london-at-greenwich-partners-4501951452 | Greenwich Partners | Trainee Equity Research Analyst - Tier One Global Bank - London | London Area, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-analyst-at-sf-partners-4499962568 | SF Partners | Financial Planning Analyst | London Area, United Kingdom | posted: 2026-12-14 | note: via LinkedIn
+- [ ] https://www.s1jobs.com/job/assistant-quantity-surveyor-127894507 | S1Jobs | Assistant Quantity Surveyor | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/associate-quantity-surveyor-127894500 | S1Jobs | Associate Quantity Surveyor | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/finance-business-partner-127894498 | S1Jobs | Finance Business Partner | Scotland | note: via S1Jobs
 
 ## Processed
