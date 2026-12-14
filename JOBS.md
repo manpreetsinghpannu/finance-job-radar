@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Mon 14 Dec, 04:28** (UK time) · **2116 open roles** at 1283 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Mon 14 Dec, 05:26** (UK time) · **2111 open roles** at 1281 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Mon 14 Dec, 04:17** · hourly scan · checked 202 boards · **1 new role**
+**Mon 14 Dec, 05:15** · hourly scan · checked 202 boards · **0 new roles**
 
-### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| — | [Gaelic Evaluation Information Officer Stornoway 11352 Fixed](https://www.s1jobs.com/job/gaelic-evaluation-information-officer-stornoway-11352-fixed-127891318) | S1Jobs | Scotland | ❔ |
+Nothing new this time. The last scan that found something was **Mon 14 Dec, 00:15** (1: Finance 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -63,18 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Monday 14 December
 
-<details>
-<summary><b>04:17</b> · hourly scan · <b>1 new</b> → Other 1</summary>
-
-#### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| — | [Gaelic Evaluation Information Officer Stornoway 11352 Fixed](https://www.s1jobs.com/job/gaelic-evaluation-information-officer-stornoway-11352-fixed-127891318) | S1Jobs | Scotland | ❔ |
-
-</details>
-
-<sub>Nothing new at: 03:16, 02:15, 01:14</sub>
+<sub>Nothing new at: 05:15, 04:17, 03:16, 02:15, 01:14</sub>
 
 <details>
 <summary><b>00:15</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -546,7 +531,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <details>
-<summary><b>03:16</b> · hourly scan · <b>5 new</b> → Finance 3 · Credit 1 · Other 1</summary>
+<summary><b>03:16</b> · hourly scan · <b>4 new</b> → Finance 3 · Credit 1</summary>
 
 #### Finance (FP&A) CV: 3
 
@@ -562,11 +547,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 |---|---|---|---|---|
 | 2026-12-12 | [Credit Risk and Debt Investigator](https://www.linkedin.com/jobs/view/credit-risk-and-debt-investigator-at-clear-business-4500544041) | Clear Business | Sale, England, United Kingdom | ❔ |
 
-#### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-11 | [Retail Commercial Trading Analyst](https://www.linkedin.com/jobs/view/retail-commercial-trading-analyst-at-quest-search-and-selection-4501365206) | Quest Search and Selection | London Area, United Kingdom | ❔ |
+<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -2256,13 +2237,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 05:16</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1397)](#finance-fpa-cv-1397) · [Credit (194)](#credit-cv-194) · [Equity (62)](#equity-cv-62) · [Investment (179)](#investment-ib--pe-cv-179) · [Consulting (27)](#consulting-cv-27) · [Real Estate (29)](#real-estate-cv-29) · [Fund (47)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-47) · [Other (181)](#other-fits-no-cv-closely-may-still-be-worth-a-look-181)
+Everything matched so far, newest first within each CV: [Finance (1396)](#finance-fpa-cv-1396) · [Credit (193)](#credit-cv-193) · [Equity (62)](#equity-cv-62) · [Investment (179)](#investment-ib--pe-cv-179) · [Consulting (27)](#consulting-cv-27) · [Real Estate (29)](#real-estate-cv-29) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (179)](#other-fits-no-cv-closely-may-still-be-worth-a-look-179)
 
-### Finance (FP&A) CV: 1397
+### Finance (FP&A) CV: 1396
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3504,7 +3483,6 @@ Everything matched so far, newest first within each CV: [Finance (1397)](#financ
 | 2026-11-14 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-lego-digital-play-4491028985) | LEGO Digital Play | London, England, United Kingdom | ✅ |
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57568505) | Sheridan Maine | London | ❔ |
 | 2026-11-14 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-circle-4463907834) | Circle | London Area, United Kingdom | ✅ |
-| 2026-11-14 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-genius-sports-4473375202) | Genius Sports | London, England, United Kingdom | ✅ |
 | 2026-11-14 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-frontier-economics-4481942310) | Frontier Economics | London Area, United Kingdom | ✅ |
 | 2026-11-14 | [Accountant - Dairy & Meal Solutions](https://www.linkedin.com/jobs/view/accountant-dairy-meal-solutions-at-morrisons-4488987860) | Morrisons | Bradford, England, United Kingdom | ✅ |
 | 2026-11-14 | [Client Accountant](https://www.linkedin.com/jobs/view/client-accountant-at-tpg-ltd-4472547979) | TPG Ltd | Reading, England, United Kingdom | ✅ |
@@ -3664,7 +3642,7 @@ Everything matched so far, newest first within each CV: [Finance (1397)](#financ
 | — | [Production Accountant - TV/Film](https://www.reed.co.uk/jobs/production-accountant-tv-film/57658610) | Handle Recruitment | London | ✅ |
 | — | [assistant accountant](https://www.reed.co.uk/jobs/assistant-accountant/57658233) | Page Group | Cambridge, Cambridgeshire | ❔ |
 
-### Credit CV: 194
+### Credit CV: 193
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3836,7 +3814,6 @@ Everything matched so far, newest first within each CV: [Finance (1397)](#financ
 | 2026-11-12 | [Market Risk Analyst (Analytics)](https://www.linkedin.com/jobs/view/market-risk-analyst-analytics-at-eni-4470928662) | Eni | London Area, United Kingdom | ✅ |
 | 2026-11-12 | [Market Risk Analyst - FX](https://marex.breezy.hr/p/a67cebffd88801-market-risk-analyst-fx) | Marex | London, GB, United Kingdom, Remote | ✅ |
 | — | [Private Credit - Operations Associate](https://www.reed.co.uk/jobs/private-credit-operations-associate/57563640) | Robert Walters | South West London, London | ✅ |
-| 2026-11-12 | [Credit Assurance Analyst](https://www.linkedin.com/jobs/view/credit-assurance-analyst-at-macquarie-group-4480018912) | Macquarie Group | London, England, United Kingdom | ❔ |
 | 2026-11-12 | [Risk Associate, Non-Financial Risk Management](https://www.linkedin.com/jobs/view/risk-associate-non-financial-risk-management-at-tp-icap-4479437724) | TP ICAP | Belfast, Northern Ireland, United Kingdom | ✅ |
 | 2026-11-12 | [International Credit Analysis & Reporting](https://www.linkedin.com/jobs/view/international-credit-analysis-reporting-at-cameron-kennedy-4485820654) | Cameron Kennedy | London Area, United Kingdom | ✅ |
 | 2026-11-12 | [Associate - Non-Core & Loan Servicing, CIB Debt Products](https://lbg.wd3.myworkdayjobs.com/lbg_careers/job/Edinburgh/Associate---Non-Core---Loan-Servicing--CIB-Debt-Products_165877-2) | Lloyds Banking Group | Edinburgh | ✅ |
@@ -4180,7 +4157,7 @@ Everything matched so far, newest first within each CV: [Finance (1397)](#financ
 | 2026-11-09 | [Associate, Commercial Real Estate Debt (London)](https://www.linkedin.com/jobs/view/associate-commercial-real-estate-debt-london-at-cvc-marathon-4409579927) | CVC Marathon | London, England, United Kingdom | ❔ |
 | — | [Analyst, Real Estate Asset Management](https://aresmgmt.wd1.myworkdayjobs.com/external/job/London-UK/Analyst--Real-Estate-Asset-Management_R7979-1) | Ares Management | London, UK | ✅ |
 
-### Fund CV (written for India; tweak the header for UK roles): 47
+### Fund CV (written for India; tweak the header for UK roles): 46
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -4224,7 +4201,6 @@ Everything matched so far, newest first within each CV: [Finance (1397)](#financ
 | 2026-11-18 | [Alternatives Fund Accounting, Associate](https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/Edinburgh-Scotland/Alternatives-Fund-Accounting--Associate_R267202) | BlackRock | Edinburgh, Scotland | ✅ |
 | 2026-11-16 | [Pension Fund Accountant](https://www.linkedin.com/jobs/view/pension-fund-accountant-at-xps-group-4490686616) | XPS Group | Reading, England, United Kingdom | ❔ |
 | — | [Investment Operations Analyst](https://www.reed.co.uk/jobs/investment-operations-analyst/57567722) | AJ Bell | Salford, Lancashire | ✅ |
-| 2026-11-13 | [Fund Accountant](https://www.linkedin.com/jobs/view/fund-accountant-at-apollo-global-management-inc-4427775237) | Apollo Global Management, Inc. | London, England, United Kingdom | ❔ |
 | 2026-11-12 | [Fund Accountant](https://www.linkedin.com/jobs/view/fund-accountant-at-strand-hill-4489207033) | Strand Hill | London Area, United Kingdom | ❔ |
 | 2026-11-12 | [Specialist Investment Operations](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Glasgow-Campus/Specialist-Investment-Operations_JR-0000096434) | Barclays | Glasgow Campus | ✅ |
 | 2026-11-10 | [Investment Operations Technical Analyst](https://fa-enor-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21003) | Phoenix Group | Edinburgh, Scotland, United Kingdom · Hybrid | ✅ |
@@ -4232,11 +4208,10 @@ Everything matched so far, newest first within each CV: [Finance (1397)](#financ
 | 2026-11-08 | [Investment Operations Analyst](https://www.linkedin.com/jobs/view/investment-operations-analyst-at-lgps-central-4488771441) | LGPS Central | Wolverhampton, England, United Kingdom | ✅ |
 | 2026-11-03 | [UK Product Team – NAV & Valuation Oversight - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210804341) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 
-### Other (fits no CV closely, may still be worth a look): 181
+### Other (fits no CV closely, may still be worth a look): 179
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| — | [Gaelic Evaluation Information Officer Stornoway 11352 Fixed](https://www.s1jobs.com/job/gaelic-evaluation-information-officer-stornoway-11352-fixed-127891318) | S1Jobs | Scotland | ❔ |
 | 2026-12-13 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-walker-sime-4497068126) | Walker Sime | North West, England, United Kingdom | ✅ |
 | — | [Managing Quantity Surveyor](https://www.s1jobs.com/job/managing-quantity-surveyor-127880839) | S1Jobs | Scotland | ❔ |
 | 2026-12-12 | [Quantitative Researcher (Systematic Commodities)](https://www.linkedin.com/jobs/view/quantitative-researcher-systematic-commodities-at-carter-wahlberg-4499559047) | Carter Wahlberg | London Area, United Kingdom | ❔ |
@@ -4248,7 +4223,6 @@ Everything matched so far, newest first within each CV: [Finance (1397)](#financ
 | — | [Commercial Trading Analyst](https://www.reed.co.uk/jobs/commercial-trading-analyst/57677804) | Quest Search and Selection Ltd | London | ❔ |
 | 2026-12-11 | [Investment Professional, Quant (Systematic)](https://mlp.eightfold.ai/careers/job/755960293156) | Millennium |  | ✅ |
 | 2026-12-11 | [Postdoctoral Quantitative Researcher](https://www.reed.co.uk/jobs/postdoctoral-quantitative-researcher/57668761) | University of Oxford | Oxford, Oxfordshire | ✅ |
-| 2026-12-11 | [Retail Commercial Trading Analyst](https://www.linkedin.com/jobs/view/retail-commercial-trading-analyst-at-quest-search-and-selection-4501365206) | Quest Search and Selection | London Area, United Kingdom | ❔ |
 | 2026-12-10 | [Quantity Surveyor](https://www.s1jobs.com/job/quantity-surveyor-127870642) | PFC Careers Limited | Falkirk, Scotland | ❔ |
 | — | [Assistant Quantity Surveyor](https://www.s1jobs.com/job/assistant-quantity-surveyor-127870641) | S1Jobs | Scotland | ❔ |
 | 2026-12-10 | [Finance Graduate](https://www.linkedin.com/jobs/view/finance-graduate-at-harrods-4500672444) | Harrods | Hammersmith, England, United Kingdom | ✅ |
@@ -4421,10 +4395,15 @@ Everything matched so far, newest first within each CV: [Finance (1397)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>475 roles taken off the list because the firm closed the posting</summary>
+<summary>480 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Mon 14 Dec, 05:22 | Retail Commercial Trading Analyst | Quest Search and Selection |
+| Mon 14 Dec, 05:22 | Financial Accountant | Genius Sports |
+| Mon 14 Dec, 05:19 | Gaelic Evaluation Information Officer Stornoway 11352 Fixed | S1Jobs |
+| Mon 14 Dec, 05:18 | Fund Accountant | Apollo Global Management, Inc. |
+| Mon 14 Dec, 05:16 | Credit Assurance Analyst | Macquarie Group |
 | Mon 14 Dec, 04:21 | M&A Associate - Specialty Finance | Stephens |
 | Mon 14 Dec, 03:18 | Financial Accountant | Kennedy Pearce Consulting |
 | Mon 14 Dec, 02:18 | Assistant Business Unit Accountant | University Hospitals of Derby and Burton NHS Foundation Trust |
