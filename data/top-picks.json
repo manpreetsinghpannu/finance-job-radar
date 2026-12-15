@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T08:29:15.884Z",
+ "generated_at": "2026-12-15T10:30:50.215Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 369,
+   "matching": 374,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 57,
+   "matching": 58,
    "picks": [
     {
      "title": "Wholesale Credit Risk - London - 2027 ReEntry Program",
@@ -74,14 +74,14 @@
      "sponsor": true
     },
     {
-     "title": "Credit Analyst",
-     "company": "Global Payment Holding Company",
-     "location": "London, UK",
-     "posted": "2026-12-13",
-     "url": "https://www.adzuna.co.uk/jobs/details/6002335946",
+     "title": "2027 Banking, Lending & Trading (within Wealth Management) Graduate Programme",
+     "company": "Schroders",
+     "location": "London, United Kingdom",
+     "posted": "2026-12-15",
+     "url": "https://ekbq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2669",
      "score": 22,
      "why": [
-      "Credit Analyst"
+      "Lending"
      ],
      "sponsor": true
     }
@@ -90,7 +90,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 21,
+   "matching": 22,
    "picks": [
     {
      "title": "Graduate Equity Research Analyst - 6-Month Programme",
@@ -185,7 +185,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 24,
+   "matching": 26,
    "picks": [
     {
      "title": "Investment Analyst - Social Impact - Real Estate",
@@ -218,8 +218,20 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 13,
+   "matching": 14,
    "picks": [
+    {
+     "title": "Finance Analyst – Portfolio Monitoring & Valuations",
+     "company": "Goodman Masson",
+     "location": "London Area, United Kingdom",
+     "posted": "2026-12-15",
+     "url": "https://www.linkedin.com/jobs/view/finance-analyst-%E2%80%93-portfolio-monitoring-valuations-at-goodman-masson-4501457680",
+     "score": 22,
+     "why": [
+      "Portfolio Monitoring"
+     ],
+     "sponsor": true
+    },
     {
      "title": "Pension Fund Accountant",
      "company": "Michael Page",
@@ -229,18 +241,6 @@
      "score": 18,
      "why": [
       "Fund Accountant"
-     ],
-     "sponsor": true
-    },
-    {
-     "title": "Investment Operations Analyst",
-     "company": "London LGPS CIV Limited",
-     "location": "London, England, United Kingdom",
-     "posted": "2026-11-27",
-     "url": "https://www.linkedin.com/jobs/view/investment-operations-analyst-at-london-lgps-civ-limited-4495330963",
-     "score": 18,
-     "why": [
-      "Investment Operations"
      ],
      "sponsor": true
     }
@@ -9303,11 +9303,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 19
   },
-  "https://www.reed.co.uk/jobs/financial-analyst/57667959": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 15
-  },
   "https://www.linkedin.com/jobs/view/management-accountant-at-smartestenergy-4491711945": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -10014,11 +10009,6 @@
    "score": 16
   },
   "https://www.linkedin.com/jobs/view/management-accountant-at-kuehne%2Bnagel-4501383949": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-ethos-4499180533": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 15
@@ -11117,6 +11107,66 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 32
+  },
+  "https://jobs.ashbyhq.com/allica-bank/a1d32b7a-9b62-4c37-b2c4-08e2c4365bc1": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 16
+  },
+  "https://ekbq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2669": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 22
+  },
+  "https://www.linkedin.com/jobs/view/commercial-insights-finance-analyst-at-universal-music-group-uk-4502629831": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 22
+  },
+  "https://www.linkedin.com/jobs/view/commercial-insights-finance-analyst-at-universal-music-group-4502643173": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 22
+  },
+  "https://www.linkedin.com/jobs/view/financial-analyst-at-social-care-locums-4502636513": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/finance-analyst-%E2%80%93-portfolio-monitoring-valuations-at-goodman-masson-4501457680": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 22
+  },
+  "https://www.linkedin.com/jobs/view/finance-analyst-at-brook-green-supply-4491301486": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 22
+  },
+  "https://www.linkedin.com/jobs/view/investment-associate-at-medaccess-4502633638": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 10
+  },
+  "https://www.linkedin.com/jobs/view/assistant-management-accountant-at-in2-consult-4500391734": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/financial-accountant-part-qualified-at-goodman-masson-4501461404": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/treasury-reconciliation-finance-operations-%E2%80%94-e-money-payments-experience-at-juuli-4502638106": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 9
+  },
+  "https://www.reed.co.uk/jobs/investment-analyst-music-rights-london-hybrid/57685787": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 12
   }
  }
 }

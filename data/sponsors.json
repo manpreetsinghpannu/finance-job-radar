@@ -5032,6 +5032,11 @@
    "register_name": "Just Global UK Ltd",
    "match": "prefix"
   },
+  "Juuli": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "K3 Advisory Group": {
    "licensed": false,
    "register_name": null,
@@ -6096,6 +6101,11 @@
    "licensed": true,
    "register_name": "Mears Group PLC",
    "match": "exact"
+  },
+  "MedAccess": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Media Geeks Recruitment": {
    "licensed": false,

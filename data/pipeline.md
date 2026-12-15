@@ -4440,4 +4440,17 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://diageo.wd3.myworkdayjobs.com/diageo_careers/job/London-England/Junior-Commercial-Finance-Business-Partner-SBH_JR1131384-1 | Diageo | Junior Commercial Finance Business Partner SBH | London, England | posted: 2026-12-15
 - [ ] https://www.reed.co.uk/jobs/production-accountant--luxury-brand--south-east-london/57683531 | Harmonic Group Ltd | Production Accountant | Luxury Brand | South East London | London | posted: 2026-12-14 | note: via Reed
 
+- [ ] https://jobs.ashbyhq.com/allica-bank/a1d32b7a-9b62-4c37-b2c4-08e2c4365bc1 | Allica Bank | Treasury Operations Analyst | London Office · London · United Kingdom | posted: 2026-12-15
+- [ ] https://ekbq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2669 | Schroders | 2027 Banking, Lending & Trading (within Wealth Management) Graduate Programme | London, United Kingdom | posted: 2026-12-15
+- [ ] https://www.linkedin.com/jobs/view/commercial-insights-finance-analyst-at-universal-music-group-uk-4502629831 | Universal Music Group UK | Commercial Insights & Finance Analyst | London, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-insights-finance-analyst-at-universal-music-group-4502643173 | Universal Music Group | Commercial Insights & Finance Analyst | London, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-social-care-locums-4502636513 | Social Care Locums | Financial Analyst | London Area, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-%E2%80%93-portfolio-monitoring-valuations-at-goodman-masson-4501457680 | Goodman Masson | Finance Analyst – Portfolio Monitoring & Valuations | London Area, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-brook-green-supply-4491301486 | Brook Green Supply | Finance Analyst | London Area, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-associate-at-medaccess-4502633638 | MedAccess | Investment Associate | London Area, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-in2-consult-4500391734 | IN2 Consult | Assistant Management Accountant | High Wycombe, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-part-qualified-at-goodman-masson-4501461404 | Goodman Masson | Financial Accountant (Part-Qualified) | London Area, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-reconciliation-finance-operations-%E2%80%94-e-money-payments-experience-at-juuli-4502638106 | Juuli | Treasury, Reconciliation & Finance Operations — E-Money & Payments Experience | London Area, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/investment-analyst-music-rights-london-hybrid/57685787 | Harmonic Group Ltd | Investment Analyst, Music Rights, London/Hybrid | London | note: via Reed
+
 ## Processed
