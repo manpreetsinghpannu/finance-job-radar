@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T17:30:00.524Z",
+ "generated_at": "2026-12-15T18:30:57.821Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 388,
+   "matching": 391,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -90,7 +90,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 23,
+   "matching": 24,
    "picks": [
     {
      "title": "Graduate Equity Research Analyst - 6-Month Programme",
@@ -106,12 +106,12 @@
      "sponsor": true
     },
     {
-     "title": "Bloomberg Intelligence European Autos Research Analyst",
-     "company": "Bloomberg",
-     "location": "London, England, United Kingdom",
-     "posted": "2026-12-10",
-     "url": "https://www.linkedin.com/jobs/view/bloomberg-intelligence-european-autos-research-analyst-at-bloomberg-4498741245",
-     "score": 20,
+     "title": "Investment/Research Analyst – Single Family Office",
+     "company": "Agreus",
+     "location": "London Area, United Kingdom",
+     "posted": "2026-12-15",
+     "url": "https://www.linkedin.com/jobs/view/investment-research-analyst-%E2%80%93-single-family-office-at-agreus-4500751378",
+     "score": 22,
      "why": [
       "Research Analyst"
      ],
@@ -218,7 +218,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 14,
+   "matching": 15,
    "picks": [
     {
      "title": "Finance Analyst – Portfolio Monitoring & Valuations",
@@ -233,12 +233,12 @@
      "sponsor": true
     },
     {
-     "title": "Pension Fund Accountant",
-     "company": "Michael Page",
-     "location": "City Of London, England, United Kingdom",
-     "posted": "2026-12-14",
-     "url": "https://www.linkedin.com/jobs/view/pension-fund-accountant-at-michael-page-4501937749",
-     "score": 18,
+     "title": "Trainee Fund Accountant",
+     "company": "Aztec Group",
+     "location": "Southampton",
+     "posted": "2026-12-15",
+     "url": "https://aztecgroup.wd103.myworkdayjobs.com/external/job/Southampton/Trainee-Fund-Accountant_R1146",
+     "score": 21,
      "why": [
       "Fund Accountant"
      ],
@@ -5303,11 +5303,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 17
   },
-  "https://www.linkedin.com/jobs/view/corporate-credit-analyst-banking-at-market-talent-ltd-4495836714": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 15
-  },
   "https://www.linkedin.com/jobs/view/finance-analyst-at-de-beers-group-4495849162": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -6337,11 +6332,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-ascent-recruitment-limited-4497052878": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 24
   },
   "https://www.reed.co.uk/jobs/management-accountant/57632883": {
    "id": "finance",
@@ -11322,6 +11312,61 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 18
+  },
+  "https://aztecgroup.wd103.myworkdayjobs.com/external/job/Southampton/Trainee-Fund-Accountant_R1146": {
+   "id": "fund",
+   "cv": "Fund CV (written for India; tweak the header for UK roles)",
+   "score": 21
+  },
+  "https://www.linkedin.com/jobs/view/real-estate-debt-asset-management-at-nuveen-a-tiaa-company-4501497668": {
+   "id": "real_estate",
+   "cv": "Real Estate CV",
+   "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/investment-research-analyst-%E2%80%93-single-family-office-at-agreus-4500751378": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 22
+  },
+  "https://www.linkedin.com/jobs/view/financial-analyst-at-howden-4502726326": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 21
+  },
+  "https://www.linkedin.com/jobs/view/management-accountant-at-flightstory-4493423186": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/pricing-analyst-at-tmf-group-4502662571": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/mandarin-treasury-risk-control-officer-at-abl-recruitment-4502711770": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/investment-analyst-real-estate-at-metis-search-4500743782": {
+   "id": "real_estate",
+   "cv": "Real Estate CV",
+   "score": 23
+  },
+  "https://www.linkedin.com/jobs/view/investment-associate-early-stage-investments-venture-capital-private-family-office-big-four-corporate-finance-ts-advisors-considered-at-greenwich-partners-4502645245": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 20
+  },
+  "https://www.reed.co.uk/jobs/quant-researcher-alt-data-selby-jennings/57688092": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.s1jobs.com/job/accountant-127896437": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   }
  }
 }

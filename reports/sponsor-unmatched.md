@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2203 firms checked, 934 matched, 1269 not found.
+Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2206 firms checked, 936 matched, 1270 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1269)
+## Not found (1270)
 
 - &Dine
 - 01Health
@@ -12,6 +12,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - 93 MGMT
 - AAA Global
 - ABG - A B Graphic International
+- ABL Recruitment
 - ABPM Recruitment Ltd
 - ACCA Careers
 - ACL Partners
@@ -1276,7 +1277,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - via ScotJobsNet
 - Şişecam
 
-## Matched automatically by close name; worth a glance (132)
+## Matched automatically by close name; worth a glance (133)
 
 - 3S Money → 3S Money Club Limited (prefix)
 - AVEVA → AVEVA Solutions Ltd (prefix)
@@ -1389,6 +1390,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - SumUp → SumUp Payments Limited (prefix)
 - Sumitomo Electric → Sumitomo Electric Finance UK plc (prefix)
 - TALA → Tala Energy Ltd (prefix)
+- TMF Group → TMF Global Services (UK) Limited (prefix)
 - Tarmac → Tarmac Trading Limited (prefix)
 - The Dune Group → Dune Advisors Limited (prefix)
 - The Hyde Group → Hyde Global Ltd (prefix)

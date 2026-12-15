@@ -4510,4 +4510,17 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/finance-analyst-treasury-at-heathrow-4500737967 | Heathrow | Finance Analyst, Treasury | London, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/research-analyst/57687550 | Harris Federation | Research Analyst | London | note: via Reed
 
+- [ ] https://aztecgroup.wd103.myworkdayjobs.com/external/job/Southampton/Trainee-Fund-Accountant_R1146 | Aztec Group | Trainee Fund Accountant | Southampton | posted: 2026-12-15
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-v-a-funds-at-knight-frank-4502717605 | Knight Frank | Financial Analyst | V&A - Funds | London, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/real-estate-debt-asset-management-at-nuveen-a-tiaa-company-4501497668 | Nuveen, a TIAA company | Real Estate Debt Asset Management | Greater London, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-research-analyst-%E2%80%93-single-family-office-at-agreus-4500751378 | Agreus | Investment/Research Analyst – Single Family Office | London Area, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-howden-4502726326 | Howden | Financial Analyst | United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-flightstory-4493423186 | FLIGHTSTORY | Management Accountant | Greater London, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/pricing-analyst-at-tmf-group-4502662571 | TMF Group | Pricing Analyst | United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/mandarin-treasury-risk-control-officer-at-abl-recruitment-4502711770 | ABL Recruitment | Mandarin Treasury Risk Control Officer | London Area, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-analyst-real-estate-at-metis-search-4500743782 | Metis Search | Investment Analyst - Real Estate | London Area, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-associate-early-stage-investments-venture-capital-private-family-office-big-four-corporate-finance-ts-advisors-considered-at-greenwich-partners-4502645245 | Greenwich Partners | Investment Associate, Early stage investments, Venture Capital/ Private Family Office - Big Four Corporate Finance / TS advisors considered | Greater London, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/quant-researcher-alt-data-selby-jennings/57688092 | eFinancialCareers | Quant Researcher - Alt Data - Selby Jennings | London | note: via Reed
+- [ ] https://www.s1jobs.com/job/accountant-127896437 | Oliver Smith Recruitment | Accountant | Glasgow Area, Scotland | posted: 2026-12-15 | note: via S1Jobs
+
 ## Processed

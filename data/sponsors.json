@@ -62,6 +62,11 @@
    "register_name": null,
    "match": "none"
   },
+  "ABL Recruitment": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "ABPM Recruitment Ltd": {
    "licensed": false,
    "register_name": null,
@@ -346,6 +351,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Agreus": {
+   "licensed": true,
+   "register_name": "Agreus Limited",
+   "match": "exact"
   },
   "Agreus Limited": {
    "licensed": true,
@@ -9301,6 +9311,11 @@
    "licensed": true,
    "register_name": "TM Group (UK) Ltd",
    "match": "exact"
+  },
+  "TMF Group": {
+   "licensed": true,
+   "register_name": "TMF Global Services (UK) Limited",
+   "match": "prefix"
   },
   "TMR Group Ltd": {
    "licensed": false,
