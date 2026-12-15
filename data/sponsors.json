@@ -772,6 +772,11 @@
    "register_name": "Arora Management Services Limited",
    "match": "prefix"
   },
+  "Arora Group Head Office": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Arro Group Ltd": {
    "licensed": false,
    "register_name": null,
@@ -808,6 +813,11 @@
    "match": "none"
   },
   "Ascent Recruitment Limited": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Ascent Recruitment Ltd": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -1081,6 +1091,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "BCI": {
+   "licensed": true,
+   "register_name": "BCI Management Services Limited",
+   "match": "prefix"
   },
   "BDO": {
    "licensed": true,
@@ -2191,6 +2206,11 @@
    "licensed": true,
    "register_name": "Change Grow Live",
    "match": "exact"
+  },
+  "Charity Commission for England and Wales": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Charles Hurst Group Ltd": {
    "licensed": true,
@@ -3376,6 +3396,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Fasanara": {
+   "licensed": true,
+   "register_name": "Fasanara Capital Ltd",
+   "match": "prefix"
   },
   "Fauna & Flora": {
    "licensed": true,
@@ -7052,6 +7077,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Optimus E2E": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Orbit Group": {
    "licensed": true,
    "register_name": "Orbit Partners Limited",
@@ -8213,6 +8243,11 @@
    "match": "prefix"
   },
   "Rutherford Briant": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Rutherford Briant Recruitment": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -9857,6 +9892,11 @@
    "register_name": "Toshiba Europe Limited",
    "match": "exact"
   },
+  "Totalis Solutions": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Totum Partners": {
    "licensed": false,
    "register_name": null,
@@ -9937,6 +9977,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Tri Mach Group Inc": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Trial Balance Consulting": {
    "licensed": false,
    "register_name": null,
@@ -9991,6 +10036,11 @@
    "licensed": true,
    "register_name": "TrueLayer Limited",
    "match": "alias"
+  },
+  "Truist": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Trusted Growth Partners": {
    "licensed": false,

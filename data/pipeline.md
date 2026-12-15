@@ -4530,5 +4530,24 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/accountant-bookkeeper-at-collate-form-4502717633 | Collate Form | Accountant Bookkeeper | London Area, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/commercial-pricing-analyst-at-whitaker-smith-recruitment-4500774273 | Whitaker Smith Recruitment | Commercial Pricing Analyst | Manchester Area, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/strategy-consultant-b2b-tech-at-tarka-talent-4500727822 | Tarka Talent | Strategy Consultant - B2B Tech | London Area, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/6005405003 | Atkinson Moss | Assistant Operations Finance Business Partner | West Pottergate, Norwich | posted: 2026-12-15 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/6005404826 | Ascent Recruitment Ltd | Commercial Finance Analyst | Newton Heath, Manchester | posted: 2026-12-15 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/6005404815 | Veolia | Management Accountant | Hampshire, South East England | posted: 2026-12-15 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/6005386394 | Totalis Solutions | Assistant Accountant | Belfast, Northern Ireland | posted: 2026-12-15 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6005385064 | RG Consultancy | Management Accountant - Flexible | Bradford, West Yorkshire | posted: 2026-12-15 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6005304584 | Arora Group Head Office | Junior MD365 F&O Systems Accountant | London, UK | posted: 2026-12-15 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6005285993 | Network Plus | Commercial Financial Controller | UK | posted: 2026-12-15 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6005244919 | Fasanara | Quantitative Trader | London, UK | posted: 2026-12-15 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/6005241353 | Accountable Recruitment | Finance Business Partner | Low Hill, Liverpool | posted: 2026-12-15 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6005190052 | Optimus E2E | Investment Analyst | London, UK | posted: 2026-12-15 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6005190019 | Citi | High Yield Credit Sector Specialist - Citi | London, UK | posted: 2026-12-15 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6005181991 | BCI | Analyst, Private Debt | UK | posted: 2026-12-15 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6005181958 | Tri Mach Group Inc | Financial Analyst | UK | posted: 2026-12-15 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6005181764 | Truist | Associate / Senior Associate - Middle Market Credit Delivery | UK | posted: 2026-12-15 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/6005129973 | Arora Group | Junior MD365 F&O Systems Accountant | Hounslow, London | posted: 2026-12-15 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/6005116956 | VANRATH | Company Accountant | Magherafelt, Northern Ireland | posted: 2026-12-15 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/6005116929 | HireIQ | Company Accountant | Magherafelt, Northern Ireland | posted: 2026-12-15 | note: via Adzuna
+- [ ] https://www.linkedin.com/jobs/view/operational-accountant-seo-perm-liverpool-newport-at-charity-commission-for-england-and-wales-4502666669 | Charity Commission for England and Wales | Operational Accountant, SEO, Perm, Liverpool/Newport | Liverpool, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-rutherford-briant-recruitment-4502717168 | Rutherford Briant Recruitment | Management Accountant | Basildon, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
 
 ## Processed

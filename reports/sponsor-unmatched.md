@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2212 firms checked, 938 matched, 1274 not found.
+Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2222 firms checked, 940 matched, 1282 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1274)
+## Not found (1282)
 
 - &Dine
 - 01Health
@@ -100,12 +100,14 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Arkesden Partners
 - Arlington Resource Management
 - Armstrong Watson
+- Arora Group Head Office
 - Arro Group Ltd
 - Artemis Human Capital
 - Artscapy
 - Arup
 - Arval BNP Paribas Group
 - Ascent Recruitment Limited
+- Ascent Recruitment Ltd
 - Ashbury
 - Ashdown Group
 - Ashe Consulting
@@ -267,6 +269,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Centrica Energy
 - Chalk Hill Group
 - Chambers and Partners
+- Charity Commission for England and Wales
 - Chattertons Recruitment
 - Checkatrade
 - Checkout.com
@@ -827,6 +830,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Onmo
 - Ontic
 - Optimum Recruitment Group Limited
+- Optimus E2E
 - Orla Rose Associates
 - Ornua Co-operative Limited
 - Orso Search
@@ -964,6 +968,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Rubicon Recruitment Agency
 - Rushlift GSE
 - Rutherford Briant
+- Rutherford Briant Recruitment
 - Rutherford Cross
 - S1Jobs
 - SAMWORTH BROTHERS LIMITED T/A Bradgate Bakery
@@ -1143,6 +1148,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Tomra
 - Top investment banking franchise
 - Torfaen County Borough Council
+- Totalis Solutions
 - Totum Partners
 - Tower Transit Group
 - Trafalgar House Pensions Administration
@@ -1150,11 +1156,13 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - TransUnion
 - Transaction Recruitment
 - Trexon Packaging
+- Tri Mach Group Inc
 - Trial Balance Consulting
 - Tribal Tech Limited
 - Trident International Associates
 - Trinity Estates
 - Trostan Dene
+- Truist
 - Trusted Growth Partners
 - Twinings
 - UBS
@@ -1281,7 +1289,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - via ScotJobsNet
 - Şişecam
 
-## Matched automatically by close name; worth a glance (134)
+## Matched automatically by close name; worth a glance (136)
 
 - 3S Money → 3S Money Club Limited (prefix)
 - AVEVA → AVEVA Solutions Ltd (prefix)
@@ -1296,6 +1304,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Atomos → Atomos Investments Limited (prefix)
 - Automata → Automata Technologies Limited (prefix)
 - B. Braun Group → B. Braun Medical UK Ltd (prefix)
+- BCI → BCI Management Services Limited (prefix)
 - BNP Paribas Real Estate → BNP Paribas real Estate Advisory & Property Management UK Limited (prefix)
 - Balfour Beatty plc → Balfour Beatty Group Employment Limited (prefix)
 - Bank of America → Bank of America, N.A. (prefix)
@@ -1322,6 +1331,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Element Materials Technology → ELEMENT MATERIALS TECHNOLOGY SHARED SERVICES LIMITED (prefix)
 - Equiteq → Equiteq Advisors Ltd (prefix)
 - Ethos → Ethos-tech ltd (prefix)
+- Fasanara → Fasanara Capital Ltd (prefix)
 - Finalto → Finalto Financial Services Ltd (prefix)
 - Form3 → Form3 Technology Limited (prefix)
 - GP Bullhound → GP Bullhound Corporate Finance Ltd (prefix)
