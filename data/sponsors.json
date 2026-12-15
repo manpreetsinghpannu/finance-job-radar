@@ -3287,6 +3287,11 @@
    "register_name": null,
    "match": "none"
   },
+  "FLIGHTSTORY": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "FM": {
    "licensed": true,
    "register_name": "FM London LTD",
@@ -6067,6 +6072,11 @@
    "register_name": "Matillion Limited",
    "match": "exact"
   },
+  "Mature Accountants ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Maven Securities": {
    "licensed": true,
    "register_name": "Maven Securities Holding Limited.",
@@ -6606,6 +6616,11 @@
    "licensed": true,
    "register_name": "GB News Limited",
    "match": "exact"
+  },
+  "Newstaff Employment": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Nexans": {
    "licensed": false,
@@ -7830,6 +7845,11 @@
   "Randstad UK": {
    "licensed": true,
    "register_name": "Randstad UK Holding Ltd",
+   "match": "exact"
+  },
+  "Rathbones": {
+   "licensed": true,
+   "register_name": "Rathbones Group Plc",
    "match": "exact"
   },
   "Raylo": {
@@ -10286,6 +10306,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Via": {
+   "licensed": true,
+   "register_name": "Via Inc Ltd",
+   "match": "exact"
   },
   "Viatris": {
    "licensed": false,

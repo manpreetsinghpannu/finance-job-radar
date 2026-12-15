@@ -4458,5 +4458,16 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-127896369 | Clarkson Owens Recruitment Limited | Quantity Surveyor | Glasgow Area, Scotland | posted: 2026-12-15 | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/financial-accountant-127896388 | Clarkson Owens Recruitment Limited | Financial Accountant | City of Edinburgh, Scotland | posted: 2026-12-15 | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/graduate-quantity-surveyor-assistant-quantity-surveyor-127896366 | S1Jobs | Graduate Quantity Surveyor Assistant Quantity Surveyor | Scotland | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-revenue-growth-at-flightstory-4489756803 | FLIGHTSTORY | Finance Business Partner - Revenue & Growth | Greater London, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/wealth-trainee-portfolio-management-at-rathbones-4500703939 | Rathbones | Wealth Trainee- Portfolio Management | Bournemouth, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-at-the-green-recruitment-company-4501480167 | The Green Recruitment Company | FP&A Analyst | London Area, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-via-4502648547 | Via | Management Accountant | Uxbridge, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-cooper-parry-finance-recruitment-4502653521 | Cooper Parry Finance Recruitment | Assistant Management Accountant | Blairgowrie, Scotland, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-flightstory-4493423186 | FLIGHTSTORY | Financial Accountant | Greater London, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-sgn-4501469615 | SGN | Finance Analyst | Glasgow, Scotland, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/trainee-graduate-esg-investment-adviser/57686422 | Regal Brooke Limited | Trainee / Graduate ESG Investment Adviser | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/investment-accountant/57686156 | The Curve Group | Investment Accountant | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57686299 | Mature Accountants ltd | Management Accountant | Epsom, Surrey | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/finance-assistant-accountant-part-qualified/57686407 | Newstaff Employment | Finance Assistant Accountant - Part Qualified | London Colney, Hertfordshire | note: via Reed
 
 ## Processed
