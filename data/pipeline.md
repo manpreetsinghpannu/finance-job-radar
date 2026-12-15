@@ -4503,5 +4503,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/systems-accountant-3e-127896429 | Ashurst Perkins Coie | Systems Accountant 3e | Glasgow Area, Scotland | posted: 2026-12-15 | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/interim-management-accountant-127896423 | Rutherford Cross | Interim Management Accountant | Glasgow Area, Scotland | posted: 2026-12-15 | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-power-sector-127896384 | Clarkson Owens Recruitment Limited | Quantity Surveyor - Power Sector | Glasgow Area, Scotland | posted: 2026-12-15 | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/junior-commercial-management-accountant-at-mitsubishi-heavy-industries-air-conditioning-europe-4502706590 | Mitsubishi Heavy Industries Air-Conditioning Europe | Junior Commercial Management Accountant | Uxbridge, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-research-analyst-investment-grade-at-mason-blake-4501493763 | Mason Blake | Credit Research Analyst, Investment Grade | London Area, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quant-researcher-alt-data-at-selby-jennings-4502681552 | Selby Jennings | Quant Researcher - Alt Data | City Of London, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-client-accountant-at-savills-4501814092 | Savills | Assistant Client Accountant | Birmingham, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-treasury-at-heathrow-4500737967 | Heathrow | Finance Analyst, Treasury | London, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/research-analyst/57687550 | Harris Federation | Research Analyst | London | note: via Reed
 
 ## Processed

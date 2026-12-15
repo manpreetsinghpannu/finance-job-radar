@@ -4187,6 +4187,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Harris Federation": {
+   "licensed": true,
+   "register_name": "Harris Federation",
+   "match": "exact"
+  },
   "Harrods": {
    "licensed": true,
    "register_name": "Harrods Ltd",
@@ -6331,6 +6336,11 @@
    "licensed": true,
    "register_name": "Mitie Group Plc",
    "match": "exact"
+  },
+  "Mitsubishi Heavy Industries Air-Conditioning Europe": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Mizuho": {
    "licensed": true,
