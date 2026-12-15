@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Tue 15 Dec, 07:25** (UK time) · **2177 open roles** at 1309 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Tue 15 Dec, 08:29** (UK time) · **2174 open roles** at 1309 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Tue 15 Dec, 07:16** · hourly scan · checked 202 boards · **0 new roles**
+**Tue 15 Dec, 08:16** · hourly scan · checked 202 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Tue 15 Dec, 06:42** (1: Finance 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Tuesday 15 December
 
-<sub>Nothing new at: 07:16</sub>
+<sub>Nothing new at: 08:16, 07:16</sub>
 
 <details>
 <summary><b>06:42</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -2301,9 +2301,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1434)](#finance-fpa-cv-1434) · [Credit (193)](#credit-cv-193) · [Equity (65)](#equity-cv-65) · [Investment (190)](#investment-ib--pe-cv-190) · [Consulting (28)](#consulting-cv-28) · [Real Estate (31)](#real-estate-cv-31) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (188)](#other-fits-no-cv-closely-may-still-be-worth-a-look-188)
+Everything matched so far, newest first within each CV: [Finance (1431)](#finance-fpa-cv-1431) · [Credit (193)](#credit-cv-193) · [Equity (65)](#equity-cv-65) · [Investment (190)](#investment-ib--pe-cv-190) · [Consulting (28)](#consulting-cv-28) · [Real Estate (31)](#real-estate-cv-31) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (188)](#other-fits-no-cv-closely-may-still-be-worth-a-look-188)
 
-### Finance (FP&A) CV: 1434
+### Finance (FP&A) CV: 1431
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3073,7 +3073,6 @@ Everything matched so far, newest first within each CV: [Finance (1434)](#financ
 | — | [Branch Accountant](https://www.reed.co.uk/jobs/branch-accountant/57624938) | Venn Group | London | ✅ |
 | — | [Assistant Accountant](https://www.reed.co.uk/jobs/assistant-accountant/57625515) | Wade Macdonald | Wokingham, Berkshire | ❔ |
 | 2026-11-30 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-investigo-4496368648) | Investigo | London Area, United Kingdom | ✅ |
-| — | [Assistant Accountant](https://www.reed.co.uk/jobs/assistant-accountant/57625751) | RG Consultancy Ltd | Halifax, West Yorkshire | ❔ |
 | 2026-11-30 | [Commercial Analyst](https://www.linkedin.com/jobs/view/commercial-analyst-at-booker-4496209349) | Booker | Wellingborough, England, United Kingdom | ❔ |
 | 2026-11-30 | [Assistant Portfolio Accountant](https://www.linkedin.com/jobs/view/assistant-portfolio-accountant-at-rendall-rittner-4496389028) | Rendall & Rittner | England, United Kingdom | ❔ |
 | 2026-11-30 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-marks-sattin-4490440404) | Marks Sattin | London Area, United Kingdom | ❔ |
@@ -3174,7 +3173,6 @@ Everything matched so far, newest first within each CV: [Finance (1434)](#financ
 | 2026-11-26 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-anglian-water-services-4493845189) | Anglian Water Services | Huntingdon, England, United Kingdom | ✅ |
 | 2026-11-26 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-hsl-compliance-4495061100) | HSL Compliance | Chorley, England, United Kingdom | ✅ |
 | 2026-11-26 | [Finance Controller FP&A](https://www.linkedin.com/jobs/view/finance-controller-fp-a-at-group-lotus-4495062009) | Group Lotus | Norwich, England, United Kingdom | ✅ |
-| 2026-11-26 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-baker-charles-4495283455) | Baker Charles | London Area, United Kingdom | ❔ |
 | 2026-11-26 | [FP&A Business Partner](https://www.linkedin.com/jobs/view/fp-a-business-partner-at-mckesson-4487509596) | McKesson | London Area, United Kingdom | ❔ |
 | 2026-11-26 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-jss-4493829313) | JSS | London Area, United Kingdom | ❔ |
 | 2026-11-26 | [Assistant Accountant](https://www.linkedin.com/jobs/view/assistant-accountant-at-productlife-group-4495509455) | ProductLife Group | No Man's Heath, England, United Kingdom | ✅ |
@@ -3575,7 +3573,6 @@ Everything matched so far, newest first within each CV: [Finance (1434)](#financ
 | 2026-11-16 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-macgregor-black-4489734559) | MacGregor Black | Newcastle Upon Tyne, England, United Kingdom | ❔ |
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57571916) | Kenton Black Finance | Preston, Lancashire | ❔ |
 | 2026-11-16 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-frontier-agriculture-4490670888) | Frontier Agriculture | Witham St Hughs, England, United Kingdom | ❔ |
-| — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57580223) | Axon Moore Group Ltd | Preston, Lancashire | ❔ |
 | 2026-11-16 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-arup-4489748521) | Arup | London, England, United Kingdom | ❔ |
 | 2026-11-16 | [Graduate Accountant](https://www.linkedin.com/jobs/view/graduate-accountant-at-aria-finance-4490120785) | Aria Finance | Watford, England, United Kingdom | ❔ |
 | 2026-11-16 | [Shipping Accountant](https://www.linkedin.com/jobs/view/shipping-accountant-at-richard-james-recruitment-specialists-ltd-4491293805) | Richard James Recruitment Specialists Ltd | London Area, United Kingdom | ❔ |
@@ -4523,10 +4520,13 @@ Everything matched so far, newest first within each CV: [Finance (1434)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>462 roles taken off the list because the firm closed the posting</summary>
+<summary>465 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Tue 15 Dec, 08:28 | Assistant Accountant | RG Consultancy Ltd |
+| Tue 15 Dec, 08:27 | Management Accountant | Axon Moore Group Ltd |
+| Tue 15 Dec, 08:19 | Management Accountant | Baker Charles |
 | Tue 15 Dec, 07:25 | Interim Financial Accountant | Absolute Recruit |
 | Tue 15 Dec, 07:24 | Management Accountant | Broadstone Resourcing |
 | Tue 15 Dec, 07:24 | Management Accountant | Talent Guardian |

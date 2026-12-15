@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T07:25:27.972Z",
+ "generated_at": "2026-12-15T08:29:15.884Z",
  "order": [
   "finance",
   "credit",
@@ -1847,11 +1847,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.reed.co.uk/jobs/management-accountant/57580223": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
   },
   "https://www.linkedin.com/jobs/view/allianz-uk-graduate-finance-scheme-2027-at-allianz-uk-4487533028": {
    "id": "other",
@@ -4773,11 +4768,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 18
   },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-baker-charles-4495283455": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
-  },
   "https://www.linkedin.com/jobs/view/commercial-management-accountant-at-alexander-daniels-finance-recruitment-4495292284": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5992,11 +5982,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 9
-  },
-  "https://www.reed.co.uk/jobs/assistant-accountant/57625751": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
   },
   "https://www.reed.co.uk/jobs/assistant-accountant/57625754": {
    "id": "finance",
