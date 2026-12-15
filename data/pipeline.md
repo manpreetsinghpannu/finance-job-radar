@@ -4469,5 +4469,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/investment-accountant/57686156 | The Curve Group | Investment Accountant | London | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/management-accountant/57686299 | Mature Accountants ltd | Management Accountant | Epsom, Surrey | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/finance-assistant-accountant-part-qualified/57686407 | Newstaff Employment | Finance Assistant Accountant - Part Qualified | London Colney, Hertfordshire | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/automated-profiling-risk-analyst-at-entain-4502657588 | Entain | Automated Profiling Risk Analyst | London, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-private-equity-technology-at-partners-group-4502679065 | Partners Group | Associate, Private Equity, Technology | London, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/graduate-treasury-settlement-officer-energy-sector/57686550 | People First | Graduate Treasury Settlement Officer (Energy Sector) | London | note: via Reed
+- [ ] https://www.s1jobs.com/job/assistant-management-accountant-127896401 | S1Jobs | Assistant Management Accountant | Scotland | note: via S1Jobs
 
 ## Processed
