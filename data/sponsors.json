@@ -8757,6 +8757,11 @@
    "register_name": "Sodexo UK Limited",
    "match": "exact"
   },
+  "Softcat": {
+   "licensed": true,
+   "register_name": "Softcat plc",
+   "match": "exact"
+  },
   "Soho House & Co": {
    "licensed": false,
    "register_name": null,

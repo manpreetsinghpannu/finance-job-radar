@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T10:30:50.215Z",
+ "generated_at": "2026-12-15T11:30:54.222Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 374,
+   "matching": 375,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -1998,11 +1998,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 15
   },
-  "https://www.reed.co.uk/jobs/management-accountant/57584184": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
   "https://www.reed.co.uk/jobs/graduate-finance-assistant/57584419": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -2317,11 +2312,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10
-  },
-  "https://www.linkedin.com/jobs/view/commercial-and-investment-banking-treasury-analyst-mena-at-jpmorganchase-4492419368": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 15
   },
   "https://www.reed.co.uk/jobs/m-a-analyst/57591863": {
    "id": "investment",
@@ -6063,11 +6053,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 15
   },
-  "https://www.reed.co.uk/jobs/finance-analyst/57626426": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 17
-  },
   "https://www.linkedin.com/jobs/view/management-accountant-at-driver-and-vehicle-standards-agency-dvsa-4496509454": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -6232,11 +6217,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.s1jobs.com/job/financial-accountant-127821318": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
   },
   "https://www.linkedin.com/jobs/view/risk-analyst-at-diversejobsmatter-4496754283": {
    "id": "credit",
@@ -11167,6 +11147,36 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/financial-planning-analysis-analyst-at-softcat-4501466446": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 21
+  },
+  "https://www.linkedin.com/jobs/view/m-a-healthcare-at-cmc-consulting-ltd-4500705405": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/management-accountant-at-the-aa-4500707112": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 17
+  },
+  "https://www.s1jobs.com/job/quantity-surveyor-127896369": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.s1jobs.com/job/financial-accountant-127896388": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.s1jobs.com/job/graduate-quantity-surveyor-assistant-quantity-surveyor-127896366": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }

@@ -4452,5 +4452,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-accountant-part-qualified-at-goodman-masson-4501461404 | Goodman Masson | Financial Accountant (Part-Qualified) | London Area, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/treasury-reconciliation-finance-operations-%E2%80%94-e-money-payments-experience-at-juuli-4502638106 | Juuli | Treasury, Reconciliation & Finance Operations — E-Money & Payments Experience | London Area, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/investment-analyst-music-rights-london-hybrid/57685787 | Harmonic Group Ltd | Investment Analyst, Music Rights, London/Hybrid | London | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-analysis-analyst-at-softcat-4501466446 | Softcat | Financial Planning & Analysis Analyst | Marlow, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/m-a-healthcare-at-cmc-consulting-ltd-4500705405 | CMC Consulting Ltd | M&A Healthcare | London Area, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-the-aa-4500707112 | The AA | Management Accountant | Basingstoke, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.s1jobs.com/job/quantity-surveyor-127896369 | Clarkson Owens Recruitment Limited | Quantity Surveyor | Glasgow Area, Scotland | posted: 2026-12-15 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/financial-accountant-127896388 | Clarkson Owens Recruitment Limited | Financial Accountant | City of Edinburgh, Scotland | posted: 2026-12-15 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/graduate-quantity-surveyor-assistant-quantity-surveyor-127896366 | S1Jobs | Graduate Quantity Surveyor Assistant Quantity Surveyor | Scotland | note: via S1Jobs
 
 ## Processed
