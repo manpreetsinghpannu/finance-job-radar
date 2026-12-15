@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Tue 15 Dec, 06:56** (UK time) · **2180 open roles** at 1312 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Tue 15 Dec, 07:25** (UK time) · **2177 open roles** at 1309 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Tue 15 Dec, 06:42** · hourly scan · checked 202 boards · **1 new role**
+**Tue 15 Dec, 07:16** · hourly scan · checked 202 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-15 | [Junior Commercial Finance Business Partner SBH](https://diageo.wd3.myworkdayjobs.com/diageo_careers/job/London-England/Junior-Commercial-Finance-Business-Partner-SBH_JR1131384-1) | Diageo | London, England | ✅ |
+Nothing new this time. The last scan that found something was **Tue 15 Dec, 06:42** (1: Finance 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Tuesday 15 December
+
+<sub>Nothing new at: 07:16</sub>
 
 <details>
 <summary><b>06:42</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -2301,13 +2299,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 07:16</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1437)](#finance-fpa-cv-1437) · [Credit (193)](#credit-cv-193) · [Equity (65)](#equity-cv-65) · [Investment (190)](#investment-ib--pe-cv-190) · [Consulting (28)](#consulting-cv-28) · [Real Estate (31)](#real-estate-cv-31) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (188)](#other-fits-no-cv-closely-may-still-be-worth-a-look-188)
+Everything matched so far, newest first within each CV: [Finance (1434)](#finance-fpa-cv-1434) · [Credit (193)](#credit-cv-193) · [Equity (65)](#equity-cv-65) · [Investment (190)](#investment-ib--pe-cv-190) · [Consulting (28)](#consulting-cv-28) · [Real Estate (31)](#real-estate-cv-31) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (188)](#other-fits-no-cv-closely-may-still-be-worth-a-look-188)
 
-### Finance (FP&A) CV: 1437
+### Finance (FP&A) CV: 1434
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3080,7 +3076,6 @@ Everything matched so far, newest first within each CV: [Finance (1437)](#financ
 | — | [Assistant Accountant](https://www.reed.co.uk/jobs/assistant-accountant/57625751) | RG Consultancy Ltd | Halifax, West Yorkshire | ❔ |
 | 2026-11-30 | [Commercial Analyst](https://www.linkedin.com/jobs/view/commercial-analyst-at-booker-4496209349) | Booker | Wellingborough, England, United Kingdom | ❔ |
 | 2026-11-30 | [Assistant Portfolio Accountant](https://www.linkedin.com/jobs/view/assistant-portfolio-accountant-at-rendall-rittner-4496389028) | Rendall & Rittner | England, United Kingdom | ❔ |
-| — | [Interim Financial Accountant](https://www.reed.co.uk/jobs/interim-financial-accountant/57619678) | Absolute Recruit | London | ❔ |
 | 2026-11-30 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-marks-sattin-4490440404) | Marks Sattin | London Area, United Kingdom | ❔ |
 | 2026-11-30 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-lutyens-advisory-4496393718) | Lutyens Advisory | London Area, United Kingdom | ❔ |
 | 2026-11-30 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-greentree-advisory-services-pvt-ltd-4494518163) | GreenTree Advisory Services Pvt Ltd | Suffolk, England, United Kingdom | ❔ |
@@ -3575,10 +3570,8 @@ Everything matched so far, newest first within each CV: [Finance (1437)](#financ
 | 2026-11-16 | [Pricing Analyst, Container Shipping, Asia Europe Trade](https://www.reed.co.uk/jobs/pricing-analyst-container-shipping-asia-europe-trade/57579945) | Ocean Network Express (Europe) Ltd | London | ✅ |
 | 2026-11-16 | [Assistant Accountant](https://www.linkedin.com/jobs/view/assistant-accountant-at-investigo-4490294395) | Investigo | Hertfordshire, England, United Kingdom | ✅ |
 | — | [Finance Business Partner](https://www.reed.co.uk/jobs/finance-business-partner/57572729) | Morgan Law | London | ❔ |
-| — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57575957) | Broadstone Resourcing | London | ❔ |
 | 2026-11-16 | [Group Management Accountant](https://www.reed.co.uk/jobs/group-management-accountant/57579996) | Hays Specialist Recruitment Limited | London | ❔ |
 | — | [Finance Business Partner](https://www.reed.co.uk/jobs/finance-business-partner/57567575) | Vermelo RPO | Salford, Lancashire | ❔ |
-| — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57571031) | Talent Guardian | Guildford, Surrey | ❔ |
 | 2026-11-16 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-macgregor-black-4489734559) | MacGregor Black | Newcastle Upon Tyne, England, United Kingdom | ❔ |
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57571916) | Kenton Black Finance | Preston, Lancashire | ❔ |
 | 2026-11-16 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-frontier-agriculture-4490670888) | Frontier Agriculture | Witham St Hughs, England, United Kingdom | ❔ |
@@ -4534,6 +4527,9 @@ Everything matched so far, newest first within each CV: [Finance (1437)](#financ
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Tue 15 Dec, 07:25 | Interim Financial Accountant | Absolute Recruit |
+| Tue 15 Dec, 07:24 | Management Accountant | Broadstone Resourcing |
+| Tue 15 Dec, 07:24 | Management Accountant | Talent Guardian |
 | Tue 15 Dec, 06:55 | Finance Analyst | Atkinson Moss |
 | Tue 15 Dec, 06:46 | Investment Operations Analyst | Pontoon Solutions |
 | Tue 15 Dec, 05:57 | Commercial Finance Assistant | Sodexo |
@@ -4993,8 +4989,5 @@ Everything matched so far, newest first within each CV: [Finance (1437)](#financ
 | Tue 8 Dec, 11:17 | Equity & Credit Research Expert (Remote) | Crewlia |
 | Tue 8 Dec, 11:14 | Assistant Management Accountant | B. Braun Group |
 | Tue 8 Dec, 10:16 | Associate, Primary Capital Advisory | Houlihan Lokey |
-| Tue 8 Dec, 07:20 | Debt Recovery Officer Non Domestic Rates Nay18168 | S1Jobs |
-| Tue 8 Dec, 07:19 | Management Accountant | Work.Life |
-| Tue 8 Dec, 07:17 | Financial Analyst | Kennedy Pearce Consulting |
 
 </details>

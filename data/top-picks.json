@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T06:56:55.468Z",
+ "generated_at": "2026-12-15T07:25:27.972Z",
  "order": [
   "finance",
   "credit",
@@ -1733,11 +1733,6 @@
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
   },
-  "https://www.reed.co.uk/jobs/management-accountant/57571031": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
   "https://careers.ey.com/ey/job/Enterprise-Risk-AssociateSenior-Associate%2C-Risk-Consulting-048583/697394801/": {
    "id": "credit",
    "cv": "Credit CV",
@@ -1817,11 +1812,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10
-  },
-  "https://www.reed.co.uk/jobs/management-accountant/57575957": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
   },
   "https://www.reed.co.uk/jobs/assistant-management-accountant/57576092": {
    "id": "finance",
@@ -5702,11 +5692,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 11
-  },
-  "https://www.reed.co.uk/jobs/interim-financial-accountant/57619678": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 5
   },
   "https://careers.ey.com/ey/job/Valencia-Abogadoa-Corporate-M&A-%28Valencia%29-46023/1402220733/": {
    "id": "investment",
