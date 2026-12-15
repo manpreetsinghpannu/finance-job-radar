@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T21:24:40.731Z",
+ "generated_at": "2026-12-15T22:18:51.462Z",
  "order": [
   "finance",
   "credit",
@@ -1862,11 +1862,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 2
-  },
-  "https://www.linkedin.com/jobs/view/fp-a-analyst-revenue-cogs-at-mediakind-4479984422": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 17
   },
   "https://www.reed.co.uk/jobs/junior-investment-associate/57581186": {
    "id": "investment",
@@ -4423,11 +4418,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 12
   },
-  "https://www.linkedin.com/jobs/view/investment-analyst-long-biased-equity-hedge-fund-at-edgworth-partners-4494657050": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 13
-  },
   "https://www.reed.co.uk/jobs/analyst-for-valuations-disputes-bilingual-english-german/57612167": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -6967,11 +6957,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/cass-reconciliations-treasury-operations-officer-cass-6-7-banking-at-rothstein-recruitment-4497187629": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 5
   },
   "https://www.linkedin.com/jobs/view/treasury-assistant-at-parkside-recruitment-4498158851": {
    "id": "finance",
