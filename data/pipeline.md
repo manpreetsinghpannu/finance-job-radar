@@ -4474,4 +4474,34 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/graduate-treasury-settlement-officer-energy-sector/57686550 | People First | Graduate Treasury Settlement Officer (Energy Sector) | London | note: via Reed
 - [ ] https://www.s1jobs.com/job/assistant-management-accountant-127896401 | S1Jobs | Assistant Management Accountant | Scotland | note: via S1Jobs
 
+- [ ] https://job-boards.greenhouse.io/tandemmoneylimited/jobs/8986594002 | Tandem Bank | Assistant Management Accountant | Blackpool, United Kingdom; London, United Kingdom | posted: 2026-12-15
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-lockheed-martin-4500719827 | Lockheed Martin | Financial Analyst | Havant, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-analyst-at-investigo-4502670601 | Investigo | Commercial Analyst | Leicester, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-mayflex-4500732736 | Mayflex | Finance Business Partner | Birmingham, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-kenny-recruit-4500728399 | Kenny Recruit | Finance Business Partner | Liverpool, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-the-hillingdon-hospitals-nhs-foundation-trust-4502674138 | The Hillingdon Hospitals NHS Foundation Trust | Management Accountant | Matlock, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-poole-partners-ltd-4500733210 | Poole & Partners Ltd | Management Accountant | London Area, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/structured-credit-associate-at-just-group-plc-4502676752 | Just Group plc | Structured Credit Associate | Greater London, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/private-wealth-management-apex-financial-analyst-analyst-associate-london-at-goldman-sachs-4501473586 | Goldman Sachs | Private Wealth Management, Apex, Financial Analyst, Analyst/Associate , London | London, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/restructuring-analyst-investment-banking-at-eaton-recruitment-4500725786 | Eaton Recruitment | Restructuring Analyst - Investment Banking | London Area, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-associate-leading-european-small-cap-private-equity-fund-aca-strategy-consultant-wanted-at-greenwich-partners-4502687409 | Greenwich Partners | Investment Associate, Leading European Small Cap Private Equity Fund - ACA/ Strategy consultant wanted | Greater London, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-associate-%E2%80%93-financial-sponsors-financial-strategic-investors-group-at-citi-4501493514 | Citi | Investment Banking Associate – Financial Sponsors (Financial & Strategic Investors Group) | London, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/global-banking-markets-investment-banking-classic-tmt-associate-london-at-goldman-sachs-4494337580 | Goldman Sachs | Global Banking & Markets, Investment Banking, Classic, TMT, Associate, London | London, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/equity-financial-accountant-at-jss-4500726885 | JSS | Equity Financial Accountant | London Area, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-cma-recruitment-group-4500728370 | CMA Recruitment Group | Management Accountant | Fareham, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-veolia-uk-4501498399 | Veolia | UK | Management Accountant | Hampshire, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/aca-2nd-3rd-mover-commercial-accountant-at-hays-4501800060 | Hays | ACA 2nd/3rd Mover- Commercial Accountant | West Berkshire, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-accountant-at-counted-4502671030 | Counted | Commercial Accountant | Coleshill, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-assistant-assistant-accountant-at-hays-4501482605 | Hays | Finance Assistant/Assistant Accountant | St Albans, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/ifrs-9-hedge-accountant-at-brewer-morris-4499991965 | Brewer Morris | IFRS 9 Hedge Accountant | Surrey, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-valuations-at-cobalt-recruitment-4500746164 | Cobalt Recruitment | Commercial Valuations | London Area, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/high-yield-credit-sector-specialist-citi/57687086 | eFinancialCareers | High Yield Credit Sector Specialist - Citi | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/interim-financial-controller/57686904 | Michael Page Finance | Interim Financial Controller | Bristol, Avon | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/trading-assistant-poultry/57686923 | ASDA | Trading Assistant - Poultry | Leeds, West Yorkshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/finance-assistant-assistant-accountant/57686888 | Hays Specialist Recruitment Limited | Finance Assistant/Assistant Accountant | St. Albans, Hertfordshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/an-opening-for-a-proactive-team-assistant-in-private-equity/57687242 | Angela Mortimer | An Opening for a Proactive Team Assistant in Private Equity | London | note: via Reed
+- [ ] https://www.s1jobs.com/job/systems-accountant-3e-127896429 | Ashurst Perkins Coie | Systems Accountant 3e | Glasgow Area, Scotland | posted: 2026-12-15 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/interim-management-accountant-127896423 | Rutherford Cross | Interim Management Accountant | Glasgow Area, Scotland | posted: 2026-12-15 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/quantity-surveyor-power-sector-127896384 | Clarkson Owens Recruitment Limited | Quantity Surveyor - Power Sector | Glasgow Area, Scotland | posted: 2026-12-15 | note: via S1Jobs
+
 ## Processed

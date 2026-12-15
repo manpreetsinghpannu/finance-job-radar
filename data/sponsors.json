@@ -5122,6 +5122,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Kenny Recruit": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Kent County Council": {
    "licensed": true,
    "register_name": "Kent County Council",
@@ -6086,6 +6091,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Mayflex": {
+   "licensed": true,
+   "register_name": "Mayflex UK Ltd",
+   "match": "exact"
   },
   "McBride": {
    "licensed": false,
@@ -7478,6 +7488,11 @@
    "match": "none"
   },
   "Pontoon Solutions": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Poole & Partners Ltd": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -9576,6 +9591,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "The Hillingdon Hospitals NHS Foundation Trust": {
+   "licensed": true,
+   "register_name": "The Hillingdon Hospitals NHS Foundation Trust",
+   "match": "exact"
   },
   "The Honourable Society of the Middle Temple": {
    "licensed": false,
