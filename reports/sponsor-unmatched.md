@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2209 firms checked, 938 matched, 1271 not found.
+Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2212 firms checked, 938 matched, 1274 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1271)
+## Not found (1274)
 
 - &Dine
 - 01Health
@@ -288,6 +288,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Cobb & Jones Recruitment Limited
 - Cognitive Credit
 - Coinbase
+- Collate Form
 - Collective.work
 - Collins Aerospace
 - Combined Facilities Management (CFM) Ltd
@@ -1094,6 +1095,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Talentedge
 - Talk Staff
 - Tandem Search
+- Tarka Talent
 - TaskVerse
 - Tate Milton Keynes
 - Tate Recruitment
@@ -1231,6 +1233,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Wesco
 - West of England Mayoral Combined Authority
 - Westminster Commercial Finance
+- Whitaker Smith Recruitment
 - White Horse Employment
 - White Swan Data
 - Whitetree

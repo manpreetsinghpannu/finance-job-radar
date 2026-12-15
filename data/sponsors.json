@@ -2402,6 +2402,11 @@
    "register_name": "Colgate-Palmolive (UK) Ltd",
    "match": "exact"
   },
+  "Collate Form": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Collective.work": {
    "licensed": false,
    "register_name": null,
@@ -9427,6 +9432,11 @@
    "register_name": "Taptap Send UK Ltd.",
    "match": "exact"
   },
+  "Tarka Talent": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Tarmac": {
    "licensed": true,
    "register_name": "Tarmac Trading Limited",
@@ -10666,6 +10676,11 @@
    "licensed": true,
    "register_name": "Westmorland & Furness Council",
    "match": "exact"
+  },
+  "Whitaker Smith Recruitment": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "White Horse Employment": {
    "licensed": false,

@@ -4526,5 +4526,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/investment-banking-associate-i-chemicals-at-raymond-james-4502703454 | Raymond James | Investment Banking Associate I - Chemicals | London Area, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/assistant-financial-control-accountant-at-kingfisher-plc-4502731260 | Kingfisher plc | Assistant Financial Control Accountant | Southampton, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/pricing-analyst-at-ocs-4502738216 | OCS | Pricing Analyst | Ipswich, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/newly-qualified-financial-accountant-at-kainos-4494174877 | Kainos | Newly Qualified Financial Accountant | Belfast, Northern Ireland, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-bookkeeper-at-collate-form-4502717633 | Collate Form | Accountant Bookkeeper | London Area, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-pricing-analyst-at-whitaker-smith-recruitment-4500774273 | Whitaker Smith Recruitment | Commercial Pricing Analyst | Manchester Area, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/strategy-consultant-b2b-tech-at-tarka-talent-4500727822 | Tarka Talent | Strategy Consultant - B2B Tech | London Area, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
 
 ## Processed

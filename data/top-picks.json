@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T19:30:40.809Z",
+ "generated_at": "2026-12-15T20:27:03.863Z",
  "order": [
   "finance",
   "credit",
@@ -4877,11 +4877,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 9
-  },
-  "https://www.linkedin.com/jobs/view/rtr-accountant-at-burberry-4495500853": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 7
   },
   "https://www.linkedin.com/jobs/view/assistant-accountant-at-productlife-group-4495509455": {
    "id": "finance",
@@ -11361,6 +11356,26 @@
   "https://www.linkedin.com/jobs/view/pricing-analyst-at-ocs-4502738216": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
+   "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/newly-qualified-financial-accountant-at-kainos-4494174877": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 11
+  },
+  "https://www.linkedin.com/jobs/view/accountant-bookkeeper-at-collate-form-4502717633": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/commercial-pricing-analyst-at-whitaker-smith-recruitment-4500774273": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/strategy-consultant-b2b-tech-at-tarka-talent-4500727822": {
+   "id": "consulting",
+   "cv": "Consulting CV",
    "score": 15
   }
  }
