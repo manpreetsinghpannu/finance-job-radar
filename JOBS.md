@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Tue 15 Dec, 05:28** (UK time) · **2180 open roles** at 1312 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Tue 15 Dec, 05:57** (UK time) · **2181 open roles** at 1312 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Tue 15 Dec, 05:15** · hourly scan · checked 202 boards · **8 new roles**
+**Tue 15 Dec, 05:42** · hourly scan · checked 202 boards · **8 new roles**
 
 ### Finance (FP&A) CV: 4
 
@@ -91,7 +91,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Tuesday 15 December
 
 <details>
-<summary><b>05:15</b> · hourly scan · <b>8 new</b> → Finance 4 · Credit 1 · Investment 1 · Fund 1 · Other 1</summary>
+<summary><b>05:42</b> · hourly scan · <b>8 new</b> → Finance 4 · Credit 1 · Investment 1 · Fund 1 · Other 1</summary>
 
 #### Finance (FP&A) CV: 4
 
@@ -2333,7 +2333,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1437)](#finance-fpa-cv-1437) · [Credit (193)](#credit-cv-193) · [Equity (65)](#equity-cv-65) · [Investment (190)](#investment-ib--pe-cv-190) · [Consulting (28)](#consulting-cv-28) · [Real Estate (31)](#real-estate-cv-31) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (188)](#other-fits-no-cv-closely-may-still-be-worth-a-look-188)
+Everything matched so far, newest first within each CV: [Finance (1437)](#finance-fpa-cv-1437) · [Credit (193)](#credit-cv-193) · [Equity (65)](#equity-cv-65) · [Investment (190)](#investment-ib--pe-cv-190) · [Consulting (28)](#consulting-cv-28) · [Real Estate (31)](#real-estate-cv-31) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (188)](#other-fits-no-cv-closely-may-still-be-worth-a-look-188)
 
 ### Finance (FP&A) CV: 1437
 
@@ -4309,7 +4309,7 @@ Everything matched so far, newest first within each CV: [Finance (1437)](#financ
 | 2026-11-09 | [Associate, Commercial Real Estate Debt (London)](https://www.linkedin.com/jobs/view/associate-commercial-real-estate-debt-london-at-cvc-marathon-4409579927) | CVC Marathon | London, England, United Kingdom | ❔ |
 | — | [Analyst, Real Estate Asset Management](https://aresmgmt.wd1.myworkdayjobs.com/external/job/London-UK/Analyst--Real-Estate-Asset-Management_R7979-1) | Ares Management | London, UK | ✅ |
 
-### Fund CV (written for India; tweak the header for UK roles): 48
+### Fund CV (written for India; tweak the header for UK roles): 49
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -4558,27 +4558,26 @@ Everything matched so far, newest first within each CV: [Finance (1437)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>461 roles taken off the list because the firm closed the posting</summary>
+<summary>460 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Tue 15 Dec, 05:28 | Commercial Finance Assistant | Sodexo |
-| Tue 15 Dec, 05:28 | Financial Controller | Double Tree by Hilton Newcastle Airport |
-| Tue 15 Dec, 05:28 | Junior Treasury Dealer | Prime Personnel UK |
-| Tue 15 Dec, 05:28 | Financial Accountant | Parkside |
-| Tue 15 Dec, 05:28 | Internal Credit Rating Analyst | Aviva |
-| Tue 15 Dec, 05:28 | Financial Reporting Associate | Morgan Stanley |
-| Tue 15 Dec, 05:28 | Financial Controller | Hypervolt |
-| Tue 15 Dec, 05:28 | Hospital Accountant FTC | Spire Healthcare |
-| Tue 15 Dec, 05:28 | Finance Business Partner | Gleeds |
-| Tue 15 Dec, 05:28 | Financial Accountant | Easterseals |
-| Tue 15 Dec, 05:28 | Management Accountant | North East & North Cumbria ICB |
-| Tue 15 Dec, 05:28 | Client Accounts / Service Charge Accountant | Worth Recruiting |
-| Tue 15 Dec, 05:28 | Treasury & Accounts Receivable | HEI |
-| Tue 15 Dec, 05:28 | Management Accountant | Cummins Mellor |
-| Tue 15 Dec, 05:28 | Interim Accountant | Hays |
-| Tue 15 Dec, 05:28 | Accounts Payable Accountant | JADE RECRUITMENT LIMITED |
-| Tue 15 Dec, 05:19 | Fund Accountant | W Talent |
+| Tue 15 Dec, 05:57 | Commercial Finance Assistant | Sodexo |
+| Tue 15 Dec, 05:57 | Financial Controller | Double Tree by Hilton Newcastle Airport |
+| Tue 15 Dec, 05:57 | Junior Treasury Dealer | Prime Personnel UK |
+| Tue 15 Dec, 05:57 | Financial Accountant | Parkside |
+| Tue 15 Dec, 05:57 | Internal Credit Rating Analyst | Aviva |
+| Tue 15 Dec, 05:57 | Financial Reporting Associate | Morgan Stanley |
+| Tue 15 Dec, 05:57 | Financial Controller | Hypervolt |
+| Tue 15 Dec, 05:57 | Hospital Accountant FTC | Spire Healthcare |
+| Tue 15 Dec, 05:57 | Finance Business Partner | Gleeds |
+| Tue 15 Dec, 05:57 | Financial Accountant | Easterseals |
+| Tue 15 Dec, 05:57 | Management Accountant | North East & North Cumbria ICB |
+| Tue 15 Dec, 05:57 | Client Accounts / Service Charge Accountant | Worth Recruiting |
+| Tue 15 Dec, 05:57 | Treasury & Accounts Receivable | HEI |
+| Tue 15 Dec, 05:57 | Management Accountant | Cummins Mellor |
+| Tue 15 Dec, 05:57 | Interim Accountant | Hays |
+| Tue 15 Dec, 05:57 | Accounts Payable Accountant | JADE RECRUITMENT LIMITED |
 | Mon 14 Dec, 23:26 | Management Accountant | Capital Outsourcing Group Ltd |
 | Mon 14 Dec, 23:15 | Finance Analyst | Gleeson Recruitment Group |
 | Mon 14 Dec, 22:18 | Associate - Private Credit / Direct Lending (Nordic Speaker) - Credit Investor | Flynn and Chase |

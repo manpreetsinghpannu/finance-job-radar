@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T05:28:31.162Z",
+ "generated_at": "2026-12-15T05:57:08.280Z",
  "order": [
   "finance",
   "credit",
@@ -11118,11 +11118,6 @@
    "cv": "Credit CV",
    "score": 19
   },
-  "https://www.linkedin.com/jobs/view/investment-banking-associate-sports-media-entertainment-at-william-blair-4500360184": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 19
-  },
   "https://www.linkedin.com/jobs/view/future-finance-graduate-programme-at-targetjobs-uk-4501426065": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -11132,6 +11127,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 13
+  },
+  "https://www.linkedin.com/jobs/view/investment-banking-associate-sports-media-entertainment-at-william-blair-4500360184": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 19
   },
   "https://www.linkedin.com/jobs/view/investment-operations-analyst-at-jpmorganchase-4502620114": {
    "id": "fund",
