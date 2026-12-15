@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2206 firms checked, 936 matched, 1270 not found.
+Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2209 firms checked, 938 matched, 1271 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1270)
+## Not found (1271)
 
 - &Dine
 - 01Health
@@ -1179,6 +1179,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Valuations
 - Vanilla Recruitment
 - Vecta
+- Vela Software
 - Vennbridge
 - Ventula Consulting
 - Venture Recruitment Partners
@@ -1277,7 +1278,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - via ScotJobsNet
 - Şişecam
 
-## Matched automatically by close name; worth a glance (133)
+## Matched automatically by close name; worth a glance (134)
 
 - 3S Money → 3S Money Club Limited (prefix)
 - AVEVA → AVEVA Solutions Ltd (prefix)
@@ -1380,6 +1381,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Plum → Plum Fintech (prefix)
 - Quantum → Quantum Services Management Ltd (prefix)
 - Radius → Radius Systems Limited (prefix)
+- Raymond James → Raymond James Financial International Ltd (prefix)
 - Rider Levett Bucknall RLB → Rider Levett Bucknall UK Limited (similar (0.92))
 - Russell Investments → Russell Investments Systems Limited (prefix)
 - SEI → SEI Investments (Europe) Ltd (prefix)

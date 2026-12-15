@@ -5177,6 +5177,11 @@
    "register_name": "Kier Group plc",
    "match": "exact"
   },
+  "Kingfisher plc": {
+   "licensed": true,
+   "register_name": "Kingfisher (Eu) Ltd",
+   "match": "exact"
+  },
   "Klarna": {
    "licensed": false,
    "register_name": null,
@@ -7892,6 +7897,11 @@
    "register_name": "Raylo Group Limited",
    "match": "exact"
   },
+  "Raymond James": {
+   "licensed": true,
+   "register_name": "Raymond James Financial International Ltd",
+   "match": "prefix"
+  },
   "Raymond James, Thorpe Park Leeds": {
    "licensed": false,
    "register_name": null,
@@ -10243,6 +10253,11 @@
    "match": "prefix"
   },
   "Vecta": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Vela Software": {
    "licensed": false,
    "register_name": null,
    "match": "none"

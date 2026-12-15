@@ -4522,5 +4522,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/investment-associate-early-stage-investments-venture-capital-private-family-office-big-four-corporate-finance-ts-advisors-considered-at-greenwich-partners-4502645245 | Greenwich Partners | Investment Associate, Early stage investments, Venture Capital/ Private Family Office - Big Four Corporate Finance / TS advisors considered | Greater London, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/quant-researcher-alt-data-selby-jennings/57688092 | eFinancialCareers | Quant Researcher - Alt Data - Selby Jennings | London | note: via Reed
 - [ ] https://www.s1jobs.com/job/accountant-127896437 | Oliver Smith Recruitment | Accountant | Glasgow Area, Scotland | posted: 2026-12-15 | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/m-a-ai-analyst-recent-graduates-at-vela-software-4502748084 | Vela Software | M&A AI Analyst (Recent Graduates) | City Of Bristol, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-associate-i-chemicals-at-raymond-james-4502703454 | Raymond James | Investment Banking Associate I - Chemicals | London Area, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-financial-control-accountant-at-kingfisher-plc-4502731260 | Kingfisher plc | Assistant Financial Control Accountant | Southampton, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/pricing-analyst-at-ocs-4502738216 | OCS | Pricing Analyst | Ipswich, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
 
 ## Processed
