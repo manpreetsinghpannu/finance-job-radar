@@ -4437,4 +4437,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/interim-management-accountant--independent-creative-agency/57683798 | Harmonic Group Ltd | Interim Management Accountant | Independent Creative Agency | London | posted: 2026-12-14 | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/stock-accountant/57682860 | Greenwell Gleeson | Stock Accountant | Telford, Shropshire | posted: 2026-12-14 | note: via Reed
 
+- [ ] https://diageo.wd3.myworkdayjobs.com/diageo_careers/job/London-England/Junior-Commercial-Finance-Business-Partner-SBH_JR1131384-1 | Diageo | Junior Commercial Finance Business Partner SBH | London, England | posted: 2026-12-15
+- [ ] https://www.reed.co.uk/jobs/production-accountant--luxury-brand--south-east-london/57683531 | Harmonic Group Ltd | Production Accountant | Luxury Brand | South East London | London | posted: 2026-12-14 | note: via Reed
+
 ## Processed
