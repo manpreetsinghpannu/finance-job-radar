@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2188 firms checked, 928 matched, 1260 not found.
+Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2189 firms checked, 928 matched, 1261 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1260)
+## Not found (1261)
 
 - &Dine
 - 01Health
@@ -486,6 +486,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - GreenTree Advisory Services Pvt Ltd
 - Greencore
 - Greenhill
+- Greenwell Gleeson
 - Greenwich Partners
 - Gresham Hunt
 - Growth Drivers
