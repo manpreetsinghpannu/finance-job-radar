@@ -2462,6 +2462,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Compass Group": {
+   "licensed": true,
+   "register_name": "Compass Group Plc",
+   "match": "exact"
+  },
   "Compass Group UK & Ireland Ltd": {
    "licensed": true,
    "register_name": "Compass Group UK & Ireland Limited Registered Office",
@@ -2768,6 +2773,11 @@
    "match": "prefix"
   },
   "DV8fashion": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Dalcour Maclaren": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -3743,6 +3753,11 @@
    "match": "prefix"
   },
   "GP Fund Solutions": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "GPN Recruitment Ltd": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -11103,6 +11118,11 @@
    "match": "none"
   },
   "mdg": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "one2one Recruitment": {
    "licensed": false,
    "register_name": null,
    "match": "none"

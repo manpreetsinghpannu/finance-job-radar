@@ -4578,4 +4578,13 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/part-time-management-accountant-127901368 | S1Jobs | Part Time Management Accountant | Scotland | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-127901614 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
 
+- [ ] https://job-boards.greenhouse.io/wpp/jobs/8986449002 | WPP | Treasury FX Dealer | London, United Kingdom | posted: 2026-12-16
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-part-qualified-birmingham-at-compass-group-4494442145 | Compass Group | Assistant Management Accountant (Part qualified) - Birmingham | Birmingham, England, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-graduate-trainee-birmingham-september-2027-at-targetjobs-uk-4501861608 | targetjobs UK | Financial Planning Graduate Trainee - Birmingham - September 2027 | Birmingham, England, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/client-accountant-assistant-at-dalcour-maclaren-4503078328 | Dalcour Maclaren | Client Accountant Assistant | Bicester, England, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-priory-4503079746 | Priory | Assistant Management Accountant | Darlington, England, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57690578 | GPN Recruitment Ltd | Management Accountant | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/group-financial-accountant/57690960 | one2one Recruitment | Group Financial Accountant | Northampton, Northamptonshire | note: via Reed
+- [ ] https://www.s1jobs.com/job/quantity-surveyor-127898187 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
+
 ## Processed

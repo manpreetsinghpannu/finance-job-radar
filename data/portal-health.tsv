@@ -193435,3 +193435,205 @@ timestamp	company	status
 2026-12-16T14:03:21.785Z	EY	reachable
 2026-12-16T14:03:21.785Z	Wipro	reachable
 2026-12-16T14:03:21.785Z	Capgemini	reachable
+2026-12-16T16:04:27.634Z	Barclays	unknown
+2026-12-16T16:04:27.634Z	Lloyds Banking Group	unknown
+2026-12-16T16:04:27.634Z	Lloyds Banking Group (Graduates)	unknown
+2026-12-16T16:04:27.634Z	NatWest Group	unknown
+2026-12-16T16:04:27.634Z	Santander	unknown
+2026-12-16T16:04:27.634Z	Skipton Building Society	unknown
+2026-12-16T16:04:27.634Z	JPMorgan Chase	reachable
+2026-12-16T16:04:27.634Z	RBC	unknown
+2026-12-16T16:04:27.634Z	RBC (Early Talent)	unknown
+2026-12-16T16:04:27.634Z	BMO	unknown
+2026-12-16T16:04:27.634Z	MUFG	unknown
+2026-12-16T16:04:27.634Z	Julius Baer	reachable
+2026-12-16T16:04:27.634Z	Lombard Odier	unknown
+2026-12-16T16:04:27.634Z	Rothschild & Co	unknown
+2026-12-16T16:04:27.634Z	Moelis	unknown
+2026-12-16T16:04:27.634Z	Moelis (University)	unknown
+2026-12-16T16:04:27.634Z	PJT Partners	unknown
+2026-12-16T16:04:27.634Z	BlackRock	unknown
+2026-12-16T16:04:27.634Z	abrdn	reachable
+2026-12-16T16:04:27.634Z	Fidelity International	unknown
+2026-12-16T16:04:27.634Z	Invesco	unknown
+2026-12-16T16:04:27.634Z	Invesco (Early Careers)	unknown
+2026-12-16T16:04:27.634Z	Baillie Gifford	unknown
+2026-12-16T16:04:27.634Z	Baillie Gifford (Early Careers)	empty
+2026-12-16T16:04:27.634Z	Aviva Investors	unknown
+2026-12-16T16:04:27.634Z	Vanguard	unknown
+2026-12-16T16:04:27.634Z	Franklin Templeton	unknown
+2026-12-16T16:04:27.634Z	T. Rowe Price	unknown
+2026-12-16T16:04:27.634Z	Wellington Management	unknown
+2026-12-16T16:04:27.634Z	Wellington Management (Campus)	unknown
+2026-12-16T16:04:27.634Z	PIMCO	unknown
+2026-12-16T16:04:27.634Z	MFS	unknown
+2026-12-16T16:04:27.634Z	Dimensional Fund Advisors	unknown
+2026-12-16T16:04:27.634Z	Hargreaves Lansdown	unknown
+2026-12-16T16:04:27.634Z	Blackstone	unknown
+2026-12-16T16:04:27.634Z	Blackstone (Campus)	unknown
+2026-12-16T16:04:27.634Z	ICG	unknown
+2026-12-16T16:04:27.634Z	Ares Management	unknown
+2026-12-16T16:04:27.634Z	Ardian	unknown
+2026-12-16T16:04:27.634Z	Bain Capital	unknown
+2026-12-16T16:04:27.634Z	Man Group	auth
+2026-12-16T16:04:27.634Z	Brevan Howard	unknown
+2026-12-16T16:04:27.634Z	GSA Capital	unknown
+2026-12-16T16:04:27.634Z	Squarepoint Capital	unknown
+2026-12-16T16:04:27.634Z	Point72	unknown
+2026-12-16T16:04:27.634Z	Winton	unknown
+2026-12-16T16:04:27.634Z	Graham Capital	unknown
+2026-12-16T16:04:27.634Z	Quadrature Capital	unknown
+2026-12-16T16:04:27.634Z	Qube Research & Technologies	unknown
+2026-12-16T16:04:27.634Z	WorldQuant	unknown
+2026-12-16T16:04:27.634Z	Blenheim Chalcot	unknown
+2026-12-16T16:04:27.634Z	LSEG	unknown
+2026-12-16T16:04:27.634Z	LSEG (Graduates)	unknown
+2026-12-16T16:04:27.634Z	S&P Global	unknown
+2026-12-16T16:04:27.634Z	Nasdaq	unknown
+2026-12-16T16:04:27.634Z	CME Group	unknown
+2026-12-16T16:04:27.634Z	CMC Markets	unknown
+2026-12-16T16:04:27.634Z	Jane Street	unknown
+2026-12-16T16:04:27.634Z	XTX Markets	unknown
+2026-12-16T16:04:27.634Z	Flow Traders	unknown
+2026-12-16T16:04:27.634Z	IMC Trading	unknown
+2026-12-16T16:04:27.634Z	DRW	unknown
+2026-12-16T16:04:27.634Z	Tower Research Capital	unknown
+2026-12-16T16:04:27.634Z	Jump Trading	unknown
+2026-12-16T16:04:27.634Z	Maven Securities	unknown
+2026-12-16T16:04:27.634Z	iCapital	unknown
+2026-12-16T16:04:27.634Z	Wintermute	reachable
+2026-12-16T16:04:27.634Z	Financial Times	unknown
+2026-12-16T16:04:27.634Z	Aviva	reachable
+2026-12-16T16:04:27.634Z	Hiscox	unknown
+2026-12-16T16:04:27.634Z	Lloyd's of London	unknown
+2026-12-16T16:04:27.634Z	AIG	unknown
+2026-12-16T16:04:27.634Z	Simply Business	unknown
+2026-12-16T16:04:27.634Z	PwC (Experienced)	unknown
+2026-12-16T16:04:27.634Z	PwC (Campus)	unknown
+2026-12-16T16:04:27.634Z	BDO UK	unknown
+2026-12-16T16:04:27.634Z	Accenture	reachable
+2026-12-16T16:04:27.634Z	Marsh McLennan	unknown
+2026-12-16T16:04:27.634Z	Mastercard	unknown
+2026-12-16T16:04:27.634Z	Visa	reachable
+2026-12-16T16:04:27.634Z	PayPal	unknown
+2026-12-16T16:04:27.634Z	Worldpay	unknown
+2026-12-16T16:04:27.634Z	Stripe	unknown
+2026-12-16T16:04:27.634Z	Monzo	unknown
+2026-12-16T16:04:27.634Z	Revolut	empty
+2026-12-16T16:04:27.634Z	GoCardless	unknown
+2026-12-16T16:04:27.634Z	Tide	unknown
+2026-12-16T16:04:27.634Z	Ebury	unknown
+2026-12-16T16:04:27.634Z	ClearScore	unknown
+2026-12-16T16:04:27.634Z	Modulr	unknown
+2026-12-16T16:04:27.634Z	Salary Finance	unknown
+2026-12-16T16:04:27.634Z	Paddle	reachable
+2026-12-16T16:04:27.634Z	Cleo	unknown
+2026-12-16T16:04:27.634Z	Zopa	reachable
+2026-12-16T16:04:27.634Z	Moneybox	empty
+2026-12-16T16:04:27.634Z	Airwallex	reachable
+2026-12-16T16:04:27.634Z	Freetrade	reachable
+2026-12-16T16:04:27.634Z	Funding Circle	reachable
+2026-12-16T16:04:27.634Z	Lendable	slug_gone
+2026-12-16T16:04:27.634Z	ClearBank	reachable
+2026-12-16T16:04:27.634Z	Allica Bank	reachable
+2026-12-16T16:04:27.634Z	Trading 212	reachable
+2026-12-16T16:04:27.634Z	Smarkets	reachable
+2026-12-16T16:04:27.634Z	Pleo	reachable
+2026-12-16T16:04:27.634Z	Primer	reachable
+2026-12-16T16:04:27.634Z	AstraZeneca	unknown
+2026-12-16T16:04:27.634Z	AstraZeneca (Emerging Talent)	unknown
+2026-12-16T16:04:27.634Z	GSK	unknown
+2026-12-16T16:04:27.634Z	Unilever	unknown
+2026-12-16T16:04:27.634Z	Unilever (Early Careers)	unknown
+2026-12-16T16:04:27.634Z	Diageo	unknown
+2026-12-16T16:04:27.634Z	Shell	unknown
+2026-12-16T16:04:27.634Z	Centrica	reachable
+2026-12-16T16:04:27.634Z	Rolls-Royce	unknown
+2026-12-16T16:04:27.634Z	Sky	unknown
+2026-12-16T16:04:27.634Z	Houlihan Lokey (Campus)	unknown
+2026-12-16T16:04:27.634Z	Houlihan Lokey (Lateral)	unknown
+2026-12-16T16:04:27.634Z	BBVA	unknown
+2026-12-16T16:04:27.634Z	Howden (Hyperion)	unknown
+2026-12-16T16:04:27.634Z	MS Amlin	unknown
+2026-12-16T16:04:27.634Z	Capital One UK	reachable
+2026-12-16T16:04:27.634Z	Aztec Group	unknown
+2026-12-16T16:04:27.634Z	Ayvens	unknown
+2026-12-16T16:04:27.634Z	Landsec	unknown
+2026-12-16T16:04:27.634Z	Universal Music UK	unknown
+2026-12-16T16:04:27.634Z	Rothesay (Graduates)	reachable
+2026-12-16T16:04:27.634Z	Liberis	reachable
+2026-12-16T16:04:27.634Z	Octus	reachable
+2026-12-16T16:04:27.634Z	Tandem Bank	reachable
+2026-12-16T16:04:27.634Z	Octopus Energy	reachable
+2026-12-16T16:04:27.634Z	Shawbrook	reachable
+2026-12-16T16:04:27.634Z	Starling Bank	reachable
+2026-12-16T16:04:27.634Z	OakNorth	reachable
+2026-12-16T16:04:27.634Z	Stifel	reachable
+2026-12-16T16:04:27.634Z	Teneo	reachable
+2026-12-16T16:04:27.634Z	Marex	reachable
+2026-12-16T16:04:27.634Z	PKF	reachable
+2026-12-16T16:04:27.634Z	Quilter	reachable
+2026-12-16T16:04:27.634Z	Cinven	reachable
+2026-12-16T16:04:27.634Z	BGF	reachable
+2026-12-16T16:04:27.634Z	Pemberton	reachable
+2026-12-16T16:04:27.634Z	Markel	empty
+2026-12-16T16:04:27.634Z	TrueLayer	slug_gone
+2026-12-16T16:04:27.634Z	Thought Machine	reachable
+2026-12-16T16:04:27.634Z	Marshmallow	reachable
+2026-12-16T16:04:27.634Z	Zilch	reachable
+2026-12-16T16:04:27.634Z	Seccl	reachable
+2026-12-16T16:04:27.634Z	Experian	reachable
+2026-12-16T16:04:27.634Z	WPP	reachable
+2026-12-16T16:04:27.634Z	Morgan Stanley	reachable
+2026-12-16T16:04:27.634Z	Citi	unknown
+2026-12-16T16:04:27.634Z	Mizuho	reachable
+2026-12-16T16:04:27.634Z	State Street	unknown
+2026-12-16T16:04:27.634Z	BNY	reachable
+2026-12-16T16:04:27.634Z	Northern Trust	unknown
+2026-12-16T16:04:27.634Z	ING	reachable
+2026-12-16T16:04:27.634Z	OSB Group	reachable
+2026-12-16T16:04:27.634Z	Lazard	reachable
+2026-12-16T16:04:27.634Z	Perella Weinberg	reachable
+2026-12-16T16:04:27.634Z	Panmure Liberum	reachable
+2026-12-16T16:04:27.634Z	Interpath Advisory	reachable
+2026-12-16T16:04:27.634Z	IG Group	unknown
+2026-12-16T16:04:27.634Z	Boston Consulting Group	reachable
+2026-12-16T16:04:27.634Z	Berkeley Research Group	unknown
+2026-12-16T16:04:27.634Z	Schroders	reachable
+2026-12-16T16:04:27.634Z	M&G	reachable
+2026-12-16T16:04:27.634Z	Evelyn Partners	reachable
+2026-12-16T16:04:27.634Z	Interactive Investor	reachable
+2026-12-16T16:04:27.634Z	MSCI	reachable
+2026-12-16T16:04:27.634Z	Moody's	reachable
+2026-12-16T16:04:27.634Z	EQT	reachable
+2026-12-16T16:04:27.634Z	Coller Capital	reachable
+2026-12-16T16:04:27.634Z	Millennium	reachable
+2026-12-16T16:04:27.634Z	Phoenix Group	reachable
+2026-12-16T16:04:27.634Z	Chubb	reachable
+2026-12-16T16:04:27.634Z	QBE	reachable
+2026-12-16T16:04:27.634Z	Next	reachable
+2026-12-16T16:04:27.634Z	10x Banking	empty
+2026-12-16T16:04:27.634Z	Chip	empty
+2026-12-16T16:04:27.634Z	Moneyfarm	reachable
+2026-12-16T16:04:27.634Z	Calastone	reachable
+2026-12-16T16:04:27.634Z	Sainsbury's	reachable
+2026-12-16T16:04:27.634Z	BP	unknown
+2026-12-16T16:04:27.634Z	BAE Systems	reachable
+2026-12-16T16:04:27.634Z	Rightmove	reachable
+2026-12-16T16:04:27.634Z	Auto Trader	reachable
+2026-12-16T16:04:27.634Z	Marks & Spencer	reachable
+2026-12-16T16:04:27.634Z	Pearson	reachable
+2026-12-16T16:04:27.634Z	Informa	reachable
+2026-12-16T16:04:27.634Z	Talan	reachable
+2026-12-16T16:04:27.634Z	Nomura	reachable
+2026-12-16T16:04:27.634Z	SMBC	reachable
+2026-12-16T16:04:27.634Z	Sopra Steria	reachable
+2026-12-16T16:04:27.634Z	ICF	unknown
+2026-12-16T16:04:27.634Z	Janus Henderson	reachable
+2026-12-16T16:04:27.634Z	Royal London	reachable
+2026-12-16T16:04:27.634Z	AXA UK	empty
+2026-12-16T16:04:27.634Z	BT Group	reachable
+2026-12-16T16:04:27.634Z	Reckitt	reachable
+2026-12-16T16:04:27.634Z	EY	reachable
+2026-12-16T16:04:27.634Z	Wipro	reachable
+2026-12-16T16:04:27.634Z	Capgemini	reachable
