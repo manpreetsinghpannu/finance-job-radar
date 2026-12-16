@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Wed 16 Dec, 01:27** (UK time) · **2216 open roles** at 1324 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Wed 16 Dec, 01:49** (UK time) · **2218 open roles** at 1325 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,9 +10,25 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Wed 16 Dec, 01:13** · hourly scan · checked 202 boards · **0 new roles**
+**Wed 16 Dec, 01:39** · hourly scan · checked 202 boards · **3 new roles**
 
-Nothing new this time. The last scan that found something was **Tue 15 Dec, 21:14** (19: Finance 14 · Credit 3 · Equity 1 · Other 1); open it in the scan log below.
+### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-15 | [Leveraged Finance Analyst - AI Trainer](https://www.linkedin.com/jobs/view/leveraged-finance-analyst-ai-trainer-at-dataannotation-4502775422) | DataAnnotation | United Kingdom | ❔ |
+
+### Credit CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-16 | [Risk Analyst](https://www.linkedin.com/jobs/view/risk-analyst-at-kbr-inc-4503006214) | KBR, Inc. | Leatherhead, England, United Kingdom | ❔ |
+
+### Equity CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-15 | [Equity Research Associate - AI Trainer](https://www.linkedin.com/jobs/view/equity-research-associate-ai-trainer-at-dataannotation-4502761945) | DataAnnotation | United Kingdom | ❔ |
 
 ## Top picks for each CV
 
@@ -59,7 +75,28 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Wednesday 16 December
 
-<sub>Nothing new at: 01:13</sub>
+<details>
+<summary><b>01:39</b> · hourly scan · <b>3 new</b> → Finance 1 · Credit 1 · Equity 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-15 | [Leveraged Finance Analyst - AI Trainer](https://www.linkedin.com/jobs/view/leveraged-finance-analyst-ai-trainer-at-dataannotation-4502775422) | DataAnnotation | United Kingdom | ❔ |
+
+#### Credit CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-16 | [Risk Analyst](https://www.linkedin.com/jobs/view/risk-analyst-at-kbr-inc-4503006214) | KBR, Inc. | Leatherhead, England, United Kingdom | ❔ |
+
+#### Equity CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-15 | [Equity Research Associate - AI Trainer](https://www.linkedin.com/jobs/view/equity-research-associate-ai-trainer-at-dataannotation-4502761945) | DataAnnotation | United Kingdom | ❔ |
+
+</details>
 
 ### Tuesday 15 December
 
@@ -2271,7 +2308,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1453)](#finance-fpa-cv-1453) · [Credit (199)](#credit-cv-199) · [Equity (65)](#equity-cv-65) · [Investment (194)](#investment-ib--pe-cv-194) · [Consulting (29)](#consulting-cv-29) · [Real Estate (33)](#real-estate-cv-33) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (194)](#other-fits-no-cv-closely-may-still-be-worth-a-look-194)
+Everything matched so far, newest first within each CV: [Finance (1453)](#finance-fpa-cv-1453) · [Credit (200)](#credit-cv-200) · [Equity (66)](#equity-cv-66) · [Investment (194)](#investment-ib--pe-cv-194) · [Consulting (29)](#consulting-cv-29) · [Real Estate (33)](#real-estate-cv-33) · [Fund (49)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-49) · [Other (194)](#other-fits-no-cv-closely-may-still-be-worth-a-look-194)
 
 ### Finance (FP&A) CV: 1453
 
@@ -2297,6 +2334,7 @@ Everything matched so far, newest first within each CV: [Finance (1453)](#financ
 | 2026-12-15 | [Junior Commercial Management Accountant](https://www.linkedin.com/jobs/view/junior-commercial-management-accountant-at-mitsubishi-heavy-industries-air-conditioning-europe-4502706590) | Mitsubishi Heavy Industries Air-Conditioning Europe | Uxbridge, England, United Kingdom | ❔ |
 | 2026-12-15 | [Assistant Operations Finance Business Partner](https://www.adzuna.co.uk/jobs/land/ad/6005405003) | Atkinson Moss | West Pottergate, Norwich | ❔ |
 | 2026-12-15 | [Financial Analyst](https://www.adzuna.co.uk/jobs/details/6005181958) | Tri Mach Group Inc | UK | ❔ |
+| 2026-12-15 | [Leveraged Finance Analyst - AI Trainer](https://www.linkedin.com/jobs/view/leveraged-finance-analyst-ai-trainer-at-dataannotation-4502775422) | DataAnnotation | United Kingdom | ❔ |
 | 2026-12-15 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-the-aa-4500707112) | The AA | Basingstoke, England, United Kingdom | ✅ |
 | 2026-12-15 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-via-4502648547) | Via | Uxbridge, England, United Kingdom | ✅ |
 | 2026-12-15 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-mayflex-4500732736) | Mayflex | Birmingham, England, United Kingdom | ✅ |
@@ -3567,7 +3605,6 @@ Everything matched so far, newest first within each CV: [Finance (1453)](#financ
 | 2026-11-16 | [Group Management Accountant](https://www.reed.co.uk/jobs/group-management-accountant/57579996) | Hays Specialist Recruitment Limited | London | ❔ |
 | 2026-11-16 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-macgregor-black-4489734559) | MacGregor Black | Newcastle Upon Tyne, England, United Kingdom | ❔ |
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57571916) | Kenton Black Finance | Preston, Lancashire | ❔ |
-| 2026-11-16 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-frontier-agriculture-4490670888) | Frontier Agriculture | Witham St Hughs, England, United Kingdom | ❔ |
 | 2026-11-16 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-arup-4489748521) | Arup | London, England, United Kingdom | ❔ |
 | 2026-11-16 | [Graduate Accountant](https://www.linkedin.com/jobs/view/graduate-accountant-at-aria-finance-4490120785) | Aria Finance | Watford, England, United Kingdom | ❔ |
 | 2026-11-16 | [Shipping Accountant](https://www.linkedin.com/jobs/view/shipping-accountant-at-richard-james-recruitment-specialists-ltd-4491293805) | Richard James Recruitment Specialists Ltd | London Area, United Kingdom | ❔ |
@@ -3731,10 +3768,11 @@ Everything matched so far, newest first within each CV: [Finance (1453)](#financ
 | — | [Production Accountant - TV/Film](https://www.reed.co.uk/jobs/production-accountant-tv-film/57658610) | Handle Recruitment | London | ✅ |
 | — | [assistant accountant](https://www.reed.co.uk/jobs/assistant-accountant/57658233) | Page Group | Cambridge, Cambridgeshire | ❔ |
 
-### Credit CV: 199
+### Credit CV: 200
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| 2026-12-16 | [Risk Analyst](https://www.linkedin.com/jobs/view/risk-analyst-at-kbr-inc-4503006214) | KBR, Inc. | Leatherhead, England, United Kingdom | ❔ |
 | 2026-12-15 | [2027 Banking, Lending & Trading (within Wealth Management) Graduate Programme](https://ekbq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2669) | Schroders | London, United Kingdom | ✅ |
 | 2026-12-15 | [Deckers Brands Credit Analyst 12 Month FTC (Maternity)](https://www.linkedin.com/jobs/view/deckers-brands-credit-analyst-12-month-ftc-maternity-at-bof-careers-4501409960) | BoF Careers | London, England, United Kingdom | ❔ |
 | 2026-12-15 | [Credit Research Analyst, Investment Grade](https://www.linkedin.com/jobs/view/credit-research-analyst-investment-grade-at-mason-blake-4501493763) | Mason Blake | London Area, United Kingdom | ❔ |
@@ -3940,6 +3978,7 @@ Everything matched so far, newest first within each CV: [Finance (1453)](#financ
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-12-15 | [Investment/Research Analyst – Single Family Office](https://www.linkedin.com/jobs/view/investment-research-analyst-%E2%80%93-single-family-office-at-agreus-4500751378) | Agreus | London Area, United Kingdom | ✅ |
+| 2026-12-15 | [Equity Research Associate - AI Trainer](https://www.linkedin.com/jobs/view/equity-research-associate-ai-trainer-at-dataannotation-4502761945) | DataAnnotation | United Kingdom | ❔ |
 | — | [Research Analyst](https://www.reed.co.uk/jobs/research-analyst/57687550) | Harris Federation | London | ✅ |
 | 2026-12-15 | [Investment Analyst](https://www.adzuna.co.uk/jobs/details/6005190052) | Optimus E2E | London, UK | ❔ |
 | — | [Investment Analyst, Music Rights, London/Hybrid](https://www.reed.co.uk/jobs/investment-analyst-music-rights-london-hybrid/57685787) | Harmonic Group Ltd | London | ✅ |
@@ -4532,26 +4571,27 @@ Everything matched so far, newest first within each CV: [Finance (1453)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>475 roles taken off the list because the firm closed the posting</summary>
+<summary>460 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Wed 16 Dec, 01:27 | Management Accountant | Head4Talent Ltd |
-| Wed 16 Dec, 01:27 | Strategic Finance Associate | Portless |
-| Wed 16 Dec, 01:27 | Contracts & Commercial Analyst - Energy | Cedar |
-| Wed 16 Dec, 01:27 | Financial Analyst | Rolls-Royce |
-| Wed 16 Dec, 01:27 | EMEA Equity Research – Oil & Gas – Analyst or Associate | JPMorganChase |
-| Wed 16 Dec, 01:27 | Assistant Management Accountant | Summerhill Services Limited |
-| Wed 16 Dec, 01:27 | Client Accountant | Knight Frank |
-| Wed 16 Dec, 01:27 | Quantitative Solutions Executive | BDO |
-| Wed 16 Dec, 01:27 | Management Accountant | Fanatics Commerce |
-| Wed 16 Dec, 01:27 | Bookkeeper & Accounts Preparation Accountant | Workforce Staffing Ltd |
-| Wed 16 Dec, 01:27 | Management Accountant | MLC Partners |
-| Wed 16 Dec, 01:27 | Quantity Surveyor | Rullion |
-| Wed 16 Dec, 01:27 | Management Accountant | WVC |
-| Wed 16 Dec, 01:27 | Treasury Administration and Quality Assurance Officer | Kent County Council |
-| Wed 16 Dec, 01:27 | Finance Transformation Systems Analyst | Internal & External Website |
-| Wed 16 Dec, 01:15 | Assistant Finance Business Partner | Broster Buchanan |
+| Wed 16 Dec, 01:49 | Management Accountant | Head4Talent Ltd |
+| Wed 16 Dec, 01:49 | Strategic Finance Associate | Portless |
+| Wed 16 Dec, 01:49 | Contracts & Commercial Analyst - Energy | Cedar |
+| Wed 16 Dec, 01:49 | Financial Analyst | Rolls-Royce |
+| Wed 16 Dec, 01:49 | EMEA Equity Research – Oil & Gas – Analyst or Associate | JPMorganChase |
+| Wed 16 Dec, 01:49 | Assistant Management Accountant | Summerhill Services Limited |
+| Wed 16 Dec, 01:49 | Client Accountant | Knight Frank |
+| Wed 16 Dec, 01:49 | Quantitative Solutions Executive | BDO |
+| Wed 16 Dec, 01:49 | Management Accountant | Fanatics Commerce |
+| Wed 16 Dec, 01:49 | Bookkeeper & Accounts Preparation Accountant | Workforce Staffing Ltd |
+| Wed 16 Dec, 01:49 | Management Accountant | MLC Partners |
+| Wed 16 Dec, 01:49 | Quantity Surveyor | Rullion |
+| Wed 16 Dec, 01:49 | Management Accountant | WVC |
+| Wed 16 Dec, 01:49 | Treasury Administration and Quality Assurance Officer | Kent County Council |
+| Wed 16 Dec, 01:49 | Finance Transformation Systems Analyst | Internal & External Website |
+| Wed 16 Dec, 01:42 | Management Accountant | Frontier Agriculture |
+| Wed 16 Dec, 01:41 | Assistant Finance Business Partner | Broster Buchanan |
 | Tue 15 Dec, 23:16 | Junior Stock Accountant (Victoria's Secret) | NEXT Wholly Owned Brands |
 | Tue 15 Dec, 23:16 | Finance Business Partner | South Tyneside College |
 | Tue 15 Dec, 23:16 | Global Commercial Analyst | LUSH |
@@ -4995,21 +5035,5 @@ Everything matched so far, newest first within each CV: [Finance (1453)](#financ
 | Wed 9 Dec, 02:18 | FP&A ANALYST | Cpl Life Sciences |
 | Wed 9 Dec, 02:16 | Finance (FP&A) Analyst - 12 month fixed-term contract | Capital One UK |
 | Wed 9 Dec, 02:16 | Financial Planning & Analytics (FP&A) Analyst | Capital One UK |
-| Wed 9 Dec, 01:28 | Real Estate Debt Analyst | Nuveen Investments |
-| Wed 9 Dec, 01:28 | Restructuring c.2pqe - NY heavyweight | Noble Legal Limited |
-| Wed 9 Dec, 01:28 | Treasury Assistant | EVOLVE IN RECRUITMENT LTD |
-| Wed 9 Dec, 01:28 | Financial Controller - Brentry, Bristol | St Peter s Hospice |
-| Wed 9 Dec, 01:28 | Financial Risk Analyst | Lloyds Bank plc |
-| Wed 9 Dec, 01:28 | Assistant Financial Accountant | Riverside |
-| Wed 9 Dec, 01:28 | Client - Citi Institutional Credit Management, Full Time Analyst, London, UK 2027 - Citi | Citi |
-| Wed 9 Dec, 01:28 | Markets Treasury & Fixed Income Finance Quant - Citi | Citi |
-| Wed 9 Dec, 01:28 | Finance Business Partner | Farrer Barnes |
-| Wed 9 Dec, 01:28 | Junior Commercial Analyst | Ogilvy UK |
-| Wed 9 Dec, 01:28 | Credit Analyst | First Western |
-| Wed 9 Dec, 01:28 | Deputy Financial Accountant | Mersey and West Lancashire Teaching Hospitals NHS Trust |
-| Wed 9 Dec, 01:28 | Finance Analyst, Portfolio Governance | Heathrow Airport |
-| Wed 9 Dec, 01:28 | Junior Commercial Analyst | Ogilvy |
-| Wed 9 Dec, 01:28 | Group Treasury Assistant | Sumitomo Electric Wiring Systems |
-| Wed 9 Dec, 01:28 | Finance Business Partner | TransUnion |
 
 </details>

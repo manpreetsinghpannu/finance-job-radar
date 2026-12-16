@@ -4549,5 +4549,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.adzuna.co.uk/jobs/land/ad/6005116929 | HireIQ | Company Accountant | Magherafelt, Northern Ireland | posted: 2026-12-15 | note: via Adzuna
 - [ ] https://www.linkedin.com/jobs/view/operational-accountant-seo-perm-liverpool-newport-at-charity-commission-for-england-and-wales-4502666669 | Charity Commission for England and Wales | Operational Accountant, SEO, Perm, Liverpool/Newport | Liverpool, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/management-accountant-at-rutherford-briant-recruitment-4502717168 | Rutherford Briant Recruitment | Management Accountant | Basildon, England, United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/risk-analyst-at-kbr-inc-4503006214 | KBR, Inc. | Risk Analyst | Leatherhead, England, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/equity-research-associate-ai-trainer-at-dataannotation-4502761945 | DataAnnotation | Equity Research Associate - AI Trainer | United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/leveraged-finance-analyst-ai-trainer-at-dataannotation-4502775422 | DataAnnotation | Leveraged Finance Analyst - AI Trainer | United Kingdom | posted: 2026-12-15 | note: via LinkedIn
 
 ## Processed

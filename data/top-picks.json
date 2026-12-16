@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T01:27:11.910Z",
+ "generated_at": "2026-12-16T01:49:19.166Z",
  "order": [
   "finance",
   "credit",
@@ -1776,11 +1776,6 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 25
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-frontier-agriculture-4490670888": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
   },
   "https://www.reed.co.uk/jobs/assistant-management-accountant/57576092": {
    "id": "finance",
@@ -11326,6 +11321,21 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/risk-analyst-at-kbr-inc-4503006214": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/equity-research-associate-ai-trainer-at-dataannotation-4502761945": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/leveraged-finance-analyst-ai-trainer-at-dataannotation-4502775422": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
   }
  }
 }

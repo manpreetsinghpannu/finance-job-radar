@@ -2792,6 +2792,11 @@
    "register_name": null,
    "match": "none"
   },
+  "DataAnnotation": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Datalink Recruitment": {
    "licensed": false,
    "register_name": null,
@@ -5093,6 +5098,11 @@
    "match": "none"
   },
   "KAYALI": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "KBR, Inc.": {
    "licensed": false,
    "register_name": null,
    "match": "none"
