@@ -4586,5 +4586,19 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/management-accountant/57690578 | GPN Recruitment Ltd | Management Accountant | London | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/group-financial-accountant/57690960 | one2one Recruitment | Group Financial Accountant | Northampton, Northamptonshire | note: via Reed
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-127898187 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-spectrum-control-4501146674 | Spectrum Control | Finance Business Partner | Norfolk, England, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-collections-specialist-at-dwf-4501114348 | DWF | Credit & Collections Specialist | Manchester, England, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-fp-a-at-altum-consulting-4503213732 | Altum Consulting | Finance Analyst - FP&A | London, England, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-navantia-uk-4501179500 | Navantia UK | Management Accountant | Belfast, Northern Ireland, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-trafford-leisure-4503085699 | Trafford Leisure | Finance Business Partner | Altrincham, England, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-xyz-reality-4502133289 | XYZ Reality | Management Accountant | London, England, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-at-inspired-thinking-group-itg-4503058802 | Inspired Thinking Group (ITG) | Accountant | Birmingham, England, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/interim-finance-business-partner-capital-treasury-at-g2-recruitment-4503209515 | g2 Recruitment | Interim Finance Business Partner (Capital & Treasury) | England, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-transforamtion-12m-ftc-at-principality-building-society-4502103840 | Principality Building Society | Finance Business Partner - Transforamtion (12m FTC) | Cardiff, Wales, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-at-infleqtion-uk-4503070193 | Infleqtion UK | Accountant | Kidlington, England, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-associate-insolvency-and-restructuring-background-at-stonebridge-executive-search-4501602160 | Stonebridge Executive Search | Investment Associate (Insolvency and Restructuring Background) | London Area, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/accountant-bookkeeper/57691614 | Reed | Accountant Bookkeeper | Leatherhead, Surrey | note: via Reed
+- [ ] https://scotjobsnet.co.uk/job/commercial-finance-assistant/ | via ScotJobsNet | Commercial Finance Assistant | Edinburgh, Scotland | posted: 2026-12-16 | note: via ScotJobsNet
+- [ ] https://scotjobsnet.co.uk/job/group-assistant-accountant-6-months-ftc/ | via ScotJobsNet | Group Assistant Accountant – 6 months FTC | Lanarkshire, Scotland | posted: 2026-12-16 | note: via ScotJobsNet
 
 ## Processed

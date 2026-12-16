@@ -2777,6 +2777,11 @@
    "register_name": null,
    "match": "none"
   },
+  "DWF": {
+   "licensed": true,
+   "register_name": "DWF Group Limited",
+   "match": "exact"
+  },
   "Dalcour Maclaren": {
    "licensed": false,
    "register_name": null,
@@ -4777,6 +4782,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Infleqtion UK": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Informa": {
    "licensed": true,
    "register_name": "Informa UK Limited",
@@ -4816,6 +4826,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Inspired Thinking Group": {
+   "licensed": true,
+   "register_name": "Inspired Thinking Group (ITG) Limited",
+   "match": "exact"
   },
   "Inspiring Vet Care": {
    "licensed": true,
@@ -6675,6 +6690,11 @@
   "Natixis Investment Managers": {
    "licensed": true,
    "register_name": "Natixis Investment Managers UK LImited",
+   "match": "exact"
+  },
+  "Navantia UK": {
+   "licensed": true,
+   "register_name": "Navantia UK Ltd",
    "match": "exact"
   },
   "Neal's Yard Remedies": {
@@ -8982,6 +9002,11 @@
    "register_name": "Spectrum Brands (UK) Limited",
    "match": "exact"
   },
+  "Spectrum Control": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Spectrum IT Recruitment": {
    "licensed": false,
    "register_name": null,
@@ -9148,6 +9173,11 @@
    "match": "exact"
   },
   "Stoneacre Motor Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Stonebridge Executive Search": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -9966,6 +9996,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Trafford Leisure": {
+   "licensed": true,
+   "register_name": "Trafford Leisure CIC",
+   "match": "prefix"
   },
   "Trafigura": {
    "licensed": true,
@@ -10897,6 +10932,11 @@
    "register_name": "XTX Research LLP",
    "match": "alias"
   },
+  "XYZ Reality": {
+   "licensed": true,
+   "register_name": "XYZ Reality Ltd",
+   "match": "exact"
+  },
   "Xeinadin": {
    "licensed": true,
    "register_name": "Xeinadin Group Limited",
@@ -11063,6 +11103,11 @@
    "match": "none"
   },
   "euNetworks": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "g2 Recruitment": {
    "licensed": false,
    "register_name": null,
    "match": "none"

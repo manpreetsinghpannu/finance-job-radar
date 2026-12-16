@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T16:30:32.145Z",
+ "generated_at": "2026-12-16T17:27:08.737Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 372,
+   "matching": 376,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 56,
+   "matching": 57,
    "picks": [
     {
      "title": "2027 Banking, Lending & Trading (within Wealth Management) Graduate Programme",
@@ -1796,11 +1796,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/finance-graduate-at-murphy-4490689907": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
   },
   "https://www.linkedin.com/jobs/view/allianz-uk-graduate-finance-scheme-2027-at-allianz-uk-4487533028": {
    "id": "other",
@@ -8897,11 +8892,6 @@
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
   },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-trostan-dene-4500296181": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 12
-  },
   "https://www.linkedin.com/jobs/view/assistant-management-accountant-at-elevation-recruitment-group-4497984110": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -11421,6 +11411,76 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/finance-business-partner-at-spectrum-control-4501146674": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/credit-collections-specialist-at-dwf-4501114348": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 5
+  },
+  "https://www.linkedin.com/jobs/view/finance-analyst-fp-a-at-altum-consulting-4503213732": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 29
+  },
+  "https://www.linkedin.com/jobs/view/management-accountant-at-navantia-uk-4501179500": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 17
+  },
+  "https://www.linkedin.com/jobs/view/finance-business-partner-at-trafford-leisure-4503085699": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 17
+  },
+  "https://www.linkedin.com/jobs/view/management-accountant-at-xyz-reality-4502133289": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/accountant-at-inspired-thinking-group-itg-4503058802": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 11
+  },
+  "https://www.linkedin.com/jobs/view/interim-finance-business-partner-capital-treasury-at-g2-recruitment-4503209515": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/finance-business-partner-transforamtion-12m-ftc-at-principality-building-society-4502103840": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/accountant-at-infleqtion-uk-4503070193": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/investment-associate-insolvency-and-restructuring-background-at-stonebridge-executive-search-4501602160": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 14
+  },
+  "https://www.reed.co.uk/jobs/accountant-bookkeeper/57691614": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 4
+  },
+  "https://scotjobsnet.co.uk/job/commercial-finance-assistant/": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://scotjobsnet.co.uk/job/group-assistant-accountant-6-months-ftc/": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
   }
  }
 }

@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2231 firms checked, 942 matched, 1289 not found.
+Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2240 firms checked, 947 matched, 1293 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1289)
+## Not found (1293)
 
 - &Dine
 - 01Health
@@ -583,6 +583,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - In2 Consult
 - Independent Office for Police Conduct
 - Infinite Talent
+- Infleqtion UK
 - Infrassocs
 - Insight Recruitment Solutions Limited
 - Insight Recruitment Solutions Ltd
@@ -1054,6 +1055,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Sovereign Network Group
 - Sowena Group
 - Spectacled Bear AI
+- Spectrum Control
 - Spectrum IT Recruitment
 - Spencer Clarke Group
 - Spinwell Global
@@ -1070,6 +1072,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Statera Talent
 - Stephenson Executive Search
 - Stoneacre Motor Group
+- Stonebridge Executive Search
 - Stonehage Fleming
 - Storio group
 - Strand Hill
@@ -1281,6 +1284,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - easyJet
 - entanet
 - euNetworks
+- g2 Recruitment
 - greenwellgleeson Ltd
 - hireful.
 - iMultiply
@@ -1296,7 +1300,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - via ScotJobsNet
 - Şişecam
 
-## Matched automatically by close name; worth a glance (136)
+## Matched automatically by close name; worth a glance (137)
 
 - 3S Money → 3S Money Club Limited (prefix)
 - AVEVA → AVEVA Solutions Ltd (prefix)
@@ -1418,6 +1422,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - The Hyde Group → Hyde Global Ltd (prefix)
 - The ONE Group Ltd → One Retail Group Limited (prefix)
 - Tokio Marine Kiln → Tokio Marine Kiln Insurance Services Ltd (prefix)
+- Trafford Leisure → Trafford Leisure CIC (prefix)
 - Triple Point → Triple Point Servco Limited (prefix)
 - U.S. Bank → U.S. Bank Europe DAC (prefix)
 - UK Ministry of Defence → Ministry of Defence; Defence Business Services (prefix)
