@@ -1197,6 +1197,11 @@
    "register_name": null,
    "match": "none"
   },
+  "BSI": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "BT Group": {
    "licensed": true,
    "register_name": "BT Group",
@@ -1942,10 +1947,20 @@
    "register_name": null,
    "match": "none"
   },
+  "CZ": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Calastone": {
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Cambridge University Press & Assessment": {
+   "licensed": true,
+   "register_name": "Cambridge University Press & Assessment",
+   "match": "exact"
   },
   "Cambridgeshire and Peterborough NHS Foundation Trust": {
    "licensed": true,
@@ -2347,6 +2362,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Clearwater People Solutions": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Clearwater People Solutions Ltd": {
    "licensed": false,
    "register_name": null,
@@ -2442,12 +2462,22 @@
    "register_name": null,
    "match": "none"
   },
+  "Colt Data Centre Services": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Columbia Lake Partners": {
    "licensed": true,
    "register_name": "Columbia Lake Partners Manager, LLP",
    "match": "prefix"
   },
   "Combined Facilities Management (CFM) Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Command Recruitment": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -2716,6 +2746,11 @@
    "licensed": true,
    "register_name": "Cycle Pharmaceuticals Limited",
    "match": "exact"
+  },
+  "DC Advisory": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "DCA Design International": {
    "licensed": true,
@@ -3213,6 +3248,11 @@
    "match": "none"
   },
   "Equans": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Equans UK & Ireland": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -3752,6 +3792,11 @@
    "register_name": null,
    "match": "none"
   },
+  "GMA Consulting": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "GP Bullhound": {
    "licensed": true,
    "register_name": "GP Bullhound Corporate Finance Ltd",
@@ -4087,6 +4132,11 @@
    "register_name": null,
    "match": "none"
   },
+  "HCRG Care Group": {
+   "licensed": true,
+   "register_name": "HCRG Care Limited",
+   "match": "exact"
+  },
   "HDI Global SE": {
    "licensed": true,
    "register_name": "HDI GLOBAL SE - UK BRANCH",
@@ -4146,6 +4196,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Haberdashers' Elstree Schools": {
+   "licensed": true,
+   "register_name": "Haberdashers' Elstree Schools",
+   "match": "exact"
   },
   "Hackajob Ltd": {
    "licensed": true,
@@ -4596,6 +4651,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "IBA Group": {
+   "licensed": true,
+   "register_name": "IBA Group Ltd",
+   "match": "exact"
   },
   "IBV International Vaults": {
    "licensed": false,
@@ -6052,6 +6112,11 @@
    "register_name": null,
    "match": "none"
   },
+  "March Group Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Marex": {
    "licensed": true,
    "register_name": "Marex Group Plc",
@@ -6116,6 +6181,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Marsh": {
+   "licensed": true,
+   "register_name": "Marsh Services Ltd",
+   "match": "exact"
   },
   "Marsh McLennan": {
    "licensed": true,
@@ -6208,6 +6278,11 @@
    "match": "none"
   },
   "McKinlay Law": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "McKinty Associates": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -6640,6 +6715,11 @@
   "NHS Ayrshire & Arran": {
    "licensed": true,
    "register_name": "NHS Ayrshire and Arran",
+   "match": "exact"
+  },
+  "NHS Lothian": {
+   "licensed": true,
+   "register_name": "NHS Lothian",
    "match": "exact"
   },
   "NHS National Services Scotland": {
@@ -8112,6 +8192,11 @@
    "register_name": "REXEL SERVICES LIMITED",
    "match": "exact"
   },
+  "Rezolve Ai": {
+   "licensed": true,
+   "register_name": "Rezolve AI PLC",
+   "match": "exact"
+  },
   "Ricardo": {
    "licensed": true,
    "register_name": "RICARDO LIMITED",
@@ -8663,6 +8748,11 @@
    "match": "none"
   },
   "Selby Jennings": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Selby Jennings London": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -9782,6 +9872,11 @@
    "register_name": "One Retail Group Limited",
    "match": "prefix"
   },
+  "The Opportunity Provider Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "The Portfolio Group": {
    "licensed": false,
    "register_name": null,
@@ -10442,6 +10537,11 @@
    "register_name": "Verastar Limited",
    "match": "exact"
   },
+  "Verelogic Limited": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Verlume": {
    "licensed": true,
    "register_name": "Verlume Ltd",
@@ -10703,6 +10803,11 @@
    "match": "none"
   },
   "Wasabi Sushi & Bento": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Water org": {
    "licensed": false,
    "register_name": null,
    "match": "none"

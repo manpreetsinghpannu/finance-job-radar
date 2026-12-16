@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2240 firms checked, 947 matched, 1293 not found.
+Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2261 firms checked, 954 matched, 1307 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1293)
+## Not found (1307)
 
 - &Dine
 - 01Health
@@ -149,6 +149,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - BOC UK & Ireland
 - BOLDSCIENCE
 - BRD Search Limited
+- BSI
 - BTG Eddisons
 - BTG Recruitment
 - Baker Charles
@@ -238,6 +239,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - CV-BRIDGE LTD
 - CVC Marathon
 - CYA Ltd
+- CZ
 - Calastone
 - Camden Recruitment Partners
 - Cameron Clarke Associates
@@ -284,6 +286,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Clarkson Owens Recruitment Limited
 - Clear Business
 - ClearScore
+- Clearwater People Solutions
 - Clearwater People Solutions Ltd
 - ClickOut Media
 - Client Server
@@ -294,7 +297,9 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Collate Form
 - Collective.work
 - Collins Aerospace
+- Colt Data Centre Services
 - Combined Facilities Management (CFM) Ltd
+- Command Recruitment
 - Communicate Recruitment Solutions
 - Company Confidential
 - Computershare
@@ -333,6 +338,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Cumming Group UK & Europe
 - Cummins Mellor
 - Curtis Recruitment Limited
+- DC Advisory
 - DFDS
 - DFS Group
 - DJH
@@ -398,6 +404,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Entain
 - Equals One
 - Equans
+- Equans UK & Ireland
 - Equifind
 - Equifind Group
 - Equity House
@@ -464,6 +471,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - GH Resourcing limited
 - GIC
 - GLOBAL HIGHLAND LIMITED
+- GMA Consulting
 - GP Fund Solutions
 - GPN Recruitment Ltd
 - GREENE KING BREWING & RETAILING
@@ -724,6 +732,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Maple Tree Accountants
 - Marble Mayne Recruitment
 - Marc Daniels
+- March Group Ltd
 - Market Harborough Building Society
 - Market Talent Ltd
 - Marks Sattin
@@ -742,6 +751,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - McGinnis Loy Associates Ltd
 - McKesson
 - McKinlay Law
+- McKinty Associates
 - MedAccess
 - Media Geeks Recruitment
 - Mediq UK
@@ -1020,6 +1030,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Sectora Group
 - SeeAbility Careers
 - Selby Jennings
+- Selby Jennings London
 - Select Tech
 - Self-employed
 - Sellick Partnership
@@ -1131,6 +1142,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - The List - The Services Business Network
 - The Newt in Somerset
 - The Niche Partnership
+- The Opportunity Provider Ltd
 - The Portfolio Group
 - The RP Research
 - The Roof Gardens
@@ -1207,6 +1219,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Veolia UK
 - Veracious Talent Partners
 - Veracious Talent Partners Ltd
+- Verelogic Limited
 - Vermelo
 - Vermelo RPO
 - Vero Recruitment
@@ -1242,6 +1255,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Warner Recruitment Limited
 - Warwick Employment Group
 - Wasabi Sushi & Bento
+- Water org
 - Waterhouse-Kern Associates
 - Watson & Colhoun
 - Watson-Marlow Fluid Technology Solutions

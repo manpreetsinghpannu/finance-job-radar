@@ -4601,4 +4601,51 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://scotjobsnet.co.uk/job/commercial-finance-assistant/ | via ScotJobsNet | Commercial Finance Assistant | Edinburgh, Scotland | posted: 2026-12-16 | note: via ScotJobsNet
 - [ ] https://scotjobsnet.co.uk/job/group-assistant-accountant-6-months-ftc/ | via ScotJobsNet | Group Assistant Accountant – 6 months FTC | Lanarkshire, Scotland | posted: 2026-12-16 | note: via ScotJobsNet
 
+- [ ] https://umusic.wd5.myworkdayjobs.com/umguk/job/Kings-Cross-London/Commercial-Insights---Finance-Analyst_UMG-28469 | Universal Music UK | Commercial Insights & Finance Analyst | Kings Cross, London | posted: 2026-12-15
+- [ ] https://jobs.ashbyhq.com/marshmallow/a6a7d01a-8e50-4622-8689-cfe3f41a1131 | Marshmallow | Technical Accountant | London · United Kingdom | posted: 2026-12-16
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/6007181707 | Bayman Atkinson Smythe | Interim Management Accountant | Cumbria, North West England | posted: 2026-12-16 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/6007181590 | Command Recruitment | Assistant Management Accountant | Maidstone, Kent | posted: 2026-12-16 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6007130586 | Selby Jennings London | Investment Banking Associate - Healthcare M&A | London, UK | posted: 2026-12-16 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6007106183 | Almac Group | Management Accountant | Craigavon, Northern Ireland | posted: 2026-12-16 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/6007105716 | Verelogic Limited | Financial Planning Assistant | UK | posted: 2026-12-16 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/6007104120 | McKinty Associates | Qualified Accountant Dungannon | UK | posted: 2026-12-16 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6006993951 | Selby Jennings | Emerging Markets Corporate Credit Analyst - Hedge Fund - Selby Jennings | London, UK | posted: 2026-12-16 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/6006906804 | Clearwater People Solutions | Management Accountant | Erith, Kent | posted: 2026-12-16 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6006716376 | DC Advisory | Investment Banking - Generalist/EdTech - Associate | UK | posted: 2026-12-16 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6006715989 | Water org | Revenue Analyst, Grants & Financial Planning | UK | posted: 2026-12-16 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/6006600156 | March Group Ltd | Group Assistant Accountant - 6 months FTC | Glasgow, Scotland | posted: 2026-12-16 | note: via Adzuna
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-and-business-partner-for-surrey-company-at-gma-consulting-4503232635 | GMA Consulting | Finance Analyst and Business Partner for Surrey company | Weybridge, England, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-major-builds-at-colt-data-centre-services-4503221984 | Colt Data Centre Services | Finance Analyst, Major Builds | London Area, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-analysis-at-the-opportunity-provider-ltd-top-4502188682 | The Opportunity Provider Ltd (TOP) | Financial Planning & Analysis | Shoreham-By-Sea, England, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-haberdashers-elstree-schools-4501178630 | Haberdashers' Elstree Schools | Finance Analyst | Elstree, England, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-corporate-fixed-term-contract-at-hcrg-care-group-4503247614 | HCRG Care Group | Finance Business Partner - Corporate (Fixed Term Contract) | Runcorn, England, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-7847-at-cambridge-university-press-assessment-4503230119 | Cambridge University Press & Assessment | Finance Business Partner - 7847 | Cambridge, England, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-equans-uk-ireland-4503264552 | Equans UK & Ireland | Finance Analyst | Islington, England, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-private-credit-strategy-at-pearse-partners-4502185297 | Pearse Partners | Associate, Private Credit Strategy | Greater London, England, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-investment-platform-analyst-2026-programme-at-marsh-4503246195 | Marsh | Graduate Investment Platform Analyst 2026 Programme | London, England, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-analyst-tech-enabled-services-at-william-blair-4501197528 | William Blair | Investment Banking Analyst, Tech Enabled Services | London, England, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-analyst-services-industrials-at-william-blair-4501195603 | William Blair | Investment Banking Analyst, Services & Industrials | London, England, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/aviation-analyst-general-aviation-and-aftermarket-valuations-at-iba-group-4503272280 | IBA Group | Aviation Analyst (General Aviation and Aftermarket Valuations) | Leatherhead, England, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/restructuring-analyst-ai-trainer-at-dataannotation-4502782075 | DataAnnotation | Restructuring Analyst - AI Trainer | United Kingdom | posted: 2026-12-15 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/2676834-lf-assistant-management-accountant-at-nhs-lothian-4503232482 | NHS Lothian | 2676834 (LF) Assistant Management Accountant | Edinburgh, Scotland, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/2676834-lf-assistant-management-accountant-at-nhs-scotland-4502176722 | NHS Scotland | 2676834 (LF) Assistant Management Accountant | Edinburgh, Scotland, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-mcs-group-your-specialist-recruitment-consultancy-4503208362 | MCS Group | Your Specialist Recruitment Consultancy | Management Accountant | Belfast, Northern Ireland, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/group-management-accountant-at-the-one-group-ltd-4501173786 | The ONE Group Ltd | Group Management Accountant | Peterborough, England, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-rezolve-ai-4502159162 | Rezolve Ai | Management Accountant | London Area, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-graduate-grp-2027-at-qinetiq-4502155919 | QinetiQ | Finance Graduate - GRP 2027 | Farnborough, England, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-treasury-analyst-at-halliday-marx-4501609199 | Halliday Marx | Graduate Treasury Analyst | London Area, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-group-reporting-accountant-at-bsi-4502170142 | BSI | Assistant Group Reporting Accountant | Milton Keynes, England, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-corecruitment-ltd-4503237546 | COREcruitment Ltd | Assistant Management Accountant | Greenwich, England, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/structured-trade-finance-graduate-12-month-ftc-at-cz-4502190599 | CZ | Structured Trade Finance Graduate (12 Month FTC) | London, England, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-associate-at-moneybox-4503250837 | Moneybox | Treasury Associate | London Area, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/finance-analyst-reporting-data-analytics/57691930 | Vitae Financial Recruitment Limited | Finance Analyst - Reporting & Data Analytics | Hemel Hempstead, Hertfordshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/treasury-analyst-global-ftse/57691974 | Michael Page Finance | Treasury Analyst - Global FTSE | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/emerging-markets-corporate-credit-analyst-hedge-fund-selby-jennings/57692006 | eFinancialCareers | Emerging Markets Corporate Credit Analyst - Hedge Fund - Selby Jennings | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/treasury-analyst/57692016 | Michael Page Finance | Treasury Analyst | Birmingham, West Midlands (County) | note: via Reed
+- [ ] https://scotjobsnet.co.uk/job/finance-analyst-uki/ | via ScotJobsNet | Finance Analyst – UK&I | Dunbartonshire, Scotland | posted: 2026-12-16 | note: via ScotJobsNet
+- [ ] https://scotjobsnet.co.uk/job/finance-business-partner-group-functions-2/ | via ScotJobsNet | Finance Business Partner – Group Functions | Aberdeenshire, Scotland | posted: 2026-12-16 | note: via ScotJobsNet
+- [ ] https://scotjobsnet.co.uk/job/fpa-analyst/ | via ScotJobsNet | FP&A Analyst | Glasgow, Scotland | posted: 2026-12-16 | note: via ScotJobsNet
+- [ ] https://scotjobsnet.co.uk/job/systems-accountant-3e/ | via ScotJobsNet | Systems Accountant (3E) | Glasgow, Scotland | posted: 2026-12-16 | note: via ScotJobsNet
+- [ ] https://scotjobsnet.co.uk/job/financial-accountant-uk/ | via ScotJobsNet | Financial Accountant – UK | Edinburgh, Scotland | posted: 2026-12-16 | note: via ScotJobsNet
+
 ## Processed
