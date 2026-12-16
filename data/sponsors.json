@@ -4707,6 +4707,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Iconic Resourcing": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Ignition Collective": {
    "licensed": false,
    "register_name": null,
@@ -10902,6 +10907,11 @@
    "register_name": null,
    "match": "none"
   },
+  "YTL Construction UK": {
+   "licensed": true,
+   "register_name": "YTL Construction (UK) Ltd",
+   "match": "exact"
+  },
   "Yolk Recruitment Ltd": {
    "licensed": false,
    "register_name": null,
@@ -11088,6 +11098,11 @@
    "match": "none"
   },
   "mcl finance": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "mdg": {
    "licensed": false,
    "register_name": null,
    "match": "none"

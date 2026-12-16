@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2224 firms checked, 940 matched, 1284 not found.
+Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2227 firms checked, 941 matched, 1286 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1284)
+## Not found (1286)
 
 - &Dine
 - 01Health
@@ -575,6 +575,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - ISS Facility Services UK
 - IVC Evidensia
 - Iberdrola
+- Iconic Resourcing
 - Ignition Collective
 - Impact Food Group
 - In2 Consult
@@ -1285,6 +1286,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - jobs24.co.uk
 - lloydbarnes
 - mcl finance
+- mdg
 - s1jobs
 - targetjobs UK
 - twentyAI

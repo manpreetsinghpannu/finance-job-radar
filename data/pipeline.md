@@ -4553,4 +4553,29 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/equity-research-associate-ai-trainer-at-dataannotation-4502761945 | DataAnnotation | Equity Research Associate - AI Trainer | United Kingdom | posted: 2026-12-15 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/leveraged-finance-analyst-ai-trainer-at-dataannotation-4502775422 | DataAnnotation | Leveraged Finance Analyst - AI Trainer | United Kingdom | posted: 2026-12-15 | note: via LinkedIn
 
+- [ ] https://jobs.lever.co/octoenergy/c803cc80-b869-4382-ba46-bd95fbd31129 | Octopus Energy | Management Accountant (Arbelos Energy) | London (GB) | posted: 2026-12-16
+- [ ] https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/Leveraged-Finance-Underwriting---Analyst_261014908 | Citi | Leveraged Finance Underwriting – Analyst | London United Kingdom | posted: 2026-12-16
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-analyst-at-tailored-search-recruitment-4501147650 | Tailored Search Recruitment | Financial Planning Analyst | London Area, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-decisioning-analyst-at-aldermore-bank-4501164680 | Aldermore Bank | Credit Decisioning Analyst | Manchester, England, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/emerging-markets-corporate-credit-analyst-hedge-fund-at-selby-jennings-4503205194 | Selby Jennings | Emerging Markets Corporate Credit Analyst - Hedge Fund | London, England, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-mdg-4503071031 | mdg | Management Accountant | Glasgow, Scotland, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/part-qualified-accountant-at-gleeson-recruitment-group-4503055439 | Gleeson Recruitment Group | Part Qualified Accountant | Solihull, England, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/part-qualified-accountant-at-meraki-talent-4502139148 | Meraki Talent | Part-Qualified Accountant | Edinburgh, Scotland, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-iconic-resourcing-4503058584 | Iconic Resourcing | Assistant Management Accountant | North Lanarkshire, Scotland, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-accountant-at-ytl-construction-uk-4503059495 | YTL Construction UK | Assistant Accountant | Filton, England, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/interim-fp-a-specialist-with-m-a-at-dartmouth-partners-4502140193 | Dartmouth Partners | Interim FP&A Specialist with M&A | London Area, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-associate-tier-1-growth-private-equity-at-brock-decker-4503206207 | Brock & Decker | Investment Associate - Tier 1 Growth & Private Equity | London Area, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/middle-office-specialist-private-credit-at-attribution-search-4503064072 | Attribution Search | Middle Office Specialist - Private Credit | London Area, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/financial-analyst/57690408 | Wade Macdonald | Financial Analyst | Bracknell, Berkshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/investment-banking-associate-financial-sponsors-financial-strategic-investors-group-citi/57690859 | eFinancialCareers | Investment Banking Associate - Financial Sponsors Financial & Strategic Investors Group - Citi | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/assistant-accountant/57690740 | Accountable Recruitment | Assistant Accountant | Liverpool, Merseyside | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/assistant-accountant-bookkeeper/57690243 | Hays Specialist Recruitment Limited | Assistant Accountant / Bookkeeper | Manchester, Lancashire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/fp-a-group-finance-business-partner/57689727 | Signet Resources | FP&A - Group Finance Business Partner | Hertfordshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/treasury-and-accounts-receivable/57689949 | Michael Page Finance | Treasury and Accounts Receivable | Reading, Berkshire | note: via Reed
+- [ ] https://www.s1jobs.com/job/assistant-accountant-127901663 | Wilkinson and Associates | Assistant Accountant | City of Edinburgh, Scotland | posted: 2026-12-16 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/trainee-accountant-127901655 | S1Jobs | Trainee Accountant | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/assistant-accountant-127901646 | S1Jobs | Assistant Accountant | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/part-time-management-accountant-127901368 | S1Jobs | Part Time Management Accountant | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/quantity-surveyor-127901614 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
+
 ## Processed
