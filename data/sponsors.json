@@ -2752,6 +2752,11 @@
    "register_name": "Cycle Pharmaceuticals Limited",
    "match": "exact"
   },
+  "Cygnet": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "DC Advisory": {
    "licensed": false,
    "register_name": null,

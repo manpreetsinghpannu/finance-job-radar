@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T09:29:25.101Z",
+ "generated_at": "2026-12-17T10:46:22.043Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 358,
+   "matching": 357,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -1665,11 +1665,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 13
   },
-  "https://www.linkedin.com/jobs/view/quantitative-analyst-at-undisclosed-4489736705": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
   "https://www.reed.co.uk/jobs/management-accountant/57571916": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -1684,11 +1679,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 9
-  },
-  "https://www.linkedin.com/jobs/view/finance-analyst-fp-a-at-element-materials-technology-4489761941": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 27
   },
   "https://www.reed.co.uk/jobs/finance-business-partner/57572729": {
    "id": "finance",
@@ -1739,11 +1729,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/graduate-accountant-at-aria-finance-4490120785": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
   },
   "https://www.reed.co.uk/jobs/group-management-accountant/57579996": {
    "id": "finance",
@@ -5565,11 +5550,6 @@
    "cv": "Real Estate CV",
    "score": 9
   },
-  "https://www.linkedin.com/jobs/view/interim-fp-a-specialist-at-dartmouth-partners-4495950587": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
-  },
   "https://www.linkedin.com/jobs/view/management-accountant-at-eunetworks-4490873861": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -6394,11 +6374,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
-  },
-  "https://www.linkedin.com/jobs/view/group-management-accountant-at-michael-page-4497634369": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 13
   },
   "https://www.linkedin.com/jobs/view/group-financial-analyst-at-vni-finance-4497665508": {
    "id": "finance",
@@ -11534,6 +11509,31 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/group-finance-business-partner-at-m-group-4503210628": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 17
+  },
+  "https://www.linkedin.com/jobs/view/assistant-management-accountant-at-nigel-wright-recruitment-4503468306": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/treasury-specialist-at-halliday-marx-4501661693": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 3
+  },
+  "https://www.linkedin.com/jobs/view/valuation-analyst-at-lorien-4503461124": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 19
+  },
+  "https://www.reed.co.uk/jobs/commercial-finance-analyst/57692894": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 24
   }
  }
 }

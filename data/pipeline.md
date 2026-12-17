@@ -4662,5 +4662,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/fund-financial-controller-fund-ops-6-month-ftc-at-aria-partners-4503065424 | Aria Partners | Fund Financial Controller / Fund Ops - 6 month FTC | London Area, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
 - [ ] https://www.s1jobs.com/job/debt-recovery-assistant-127903354 | S1Jobs | Debt Recovery Assistant | Scotland | note: via S1Jobs
 - [ ] https://www.linkedin.com/jobs/view/commercial-accountant-at-eden-scott-4501164181 | Eden Scott | Commercial Accountant | Uddingston, Scotland, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/group-finance-business-partner-at-m-group-4503210628 | M Group | Group Finance Business Partner | Stevenage, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-nigel-wright-recruitment-4503468306 | Nigel Wright Recruitment | Assistant Management Accountant | Manchester Area, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-specialist-at-halliday-marx-4501661693 | Halliday Marx | Treasury Specialist | London Area, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/valuation-analyst-at-lorien-4503461124 | Lorien | Valuation Analyst | London Area, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/commercial-finance-analyst/57692894 | Cygnet | Commercial Finance Analyst | West Malling, Kent | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/assistant-accountant--part-qualified/57692900 | Michael Page Finance | Assistant Accountant | Part-Qualified | London | note: via Reed
 
 ## Processed
