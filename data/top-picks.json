@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T17:52:25.078Z",
+ "generated_at": "2026-12-17T18:28:58.227Z",
  "order": [
   "finance",
   "credit",
@@ -120,7 +120,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 62,
+   "matching": 63,
    "picks": [
     {
      "title": "Leveraged Finance Underwriting – Analyst",
@@ -5740,11 +5740,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 15
   },
-  "https://www.reed.co.uk/jobs/management-accountant/57628651": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
   "https://www.reed.co.uk/jobs/assistant-theatre-accountant/57628714": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -9580,11 +9575,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 17
   },
-  "https://www.linkedin.com/jobs/view/quantitative-researcher-systematic-commodities-at-carter-wahlberg-4499559047": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
   "https://www.reed.co.uk/jobs/finance-analyst/57679786": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -11585,36 +11575,6 @@
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
   },
-  "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/London-United-Kingdom/Corporate-Strategy-Consultant--Specialist_184674": {
-   "id": "consulting",
-   "cv": "Consulting CV",
-   "score": 12
-  },
-  "https://www.linkedin.com/jobs/view/assistant-finance-business-partner-at-ipsos-in-the-uk-4503716907": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 19
-  },
-  "https://www.linkedin.com/jobs/view/finance-business-partner-at-iag-cargo-4502429963": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/high-yield-credit-analyst-at-blacklock-group-4502009600": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 19
-  },
-  "https://www.linkedin.com/jobs/view/graduate-financial-control-analyst-at-s1jobs-4503720901": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/graduate-controller-finance-at-mobilize-financial-services-4503728572": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
   "https://www.linkedin.com/jobs/view/m-a-analyst-motion-services-europe-or-india-at-abb-4503739085": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -11689,6 +11649,21 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 13
+  },
+  "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/London-United-Kingdom/Corporate-Strategy-Consultant--Specialist_184674": {
+   "id": "consulting",
+   "cv": "Consulting CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/finance-business-partner-at-iag-cargo-4502429963": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/global-banking-markets-private-investment-banking-classic-consumer-retail-london-associate-at-goldman-sachs-4392855825": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 19
   }
  }
 }
