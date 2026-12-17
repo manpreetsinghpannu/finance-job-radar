@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Thu 17 Dec, 08:30** (UK time) · **2259 open roles** at 1339 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Thu 17 Dec, 09:29** (UK time) · **2258 open roles** at 1338 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Thu 17 Dec, 08:16** · hourly scan · checked 202 boards · **1 new role**
+**Thu 17 Dec, 09:15** · hourly scan · checked 202 boards · **1 new role**
 
-### Credit CV: 1
+### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| — | [Debt Recovery Assistant](https://www.s1jobs.com/job/debt-recovery-assistant-127903354) | S1Jobs | Scotland | ❔ |
+| 2026-12-16 | [Commercial Accountant](https://www.linkedin.com/jobs/view/commercial-accountant-at-eden-scott-4501164181) | Eden Scott | Uddingston, Scotland, United Kingdom | ❔ |
 
 ## Top picks for each CV
 
@@ -62,6 +62,17 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Thursday 17 December
+
+<details>
+<summary><b>09:15</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-16 | [Commercial Accountant](https://www.linkedin.com/jobs/view/commercial-accountant-at-eden-scott-4501164181) | Eden Scott | Uddingston, Scotland, United Kingdom | ❔ |
+
+</details>
 
 <details>
 <summary><b>08:16</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
@@ -2096,7 +2107,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1482)](#finance-fpa-cv-1482) · [Credit (207)](#credit-cv-207) · [Equity (63)](#equity-cv-63) · [Investment (202)](#investment-ib--pe-cv-202) · [Consulting (29)](#consulting-cv-29) · [Real Estate (33)](#real-estate-cv-33) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (195)](#other-fits-no-cv-closely-may-still-be-worth-a-look-195)
+Everything matched so far, newest first within each CV: [Finance (1482)](#finance-fpa-cv-1482) · [Credit (207)](#credit-cv-207) · [Equity (62)](#equity-cv-62) · [Investment (202)](#investment-ib--pe-cv-202) · [Consulting (29)](#consulting-cv-29) · [Real Estate (33)](#real-estate-cv-33) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (195)](#other-fits-no-cv-closely-may-still-be-worth-a-look-195)
 
 ### Finance (FP&A) CV: 1482
 
@@ -2173,6 +2184,7 @@ Everything matched so far, newest first within each CV: [Finance (1482)](#financ
 | — | [Treasury Analyst](https://www.reed.co.uk/jobs/treasury-analyst/57692016) | Michael Page Finance | Birmingham, West Midlands (County) | ❔ |
 | 2026-12-16 | [Systems Accountant (3E)](https://scotjobsnet.co.uk/job/systems-accountant-3e/) | via ScotJobsNet | Glasgow, Scotland | ❔ |
 | 2026-12-16 | [Financial Accountant – UK](https://scotjobsnet.co.uk/job/financial-accountant-uk/) | via ScotJobsNet | Edinburgh, Scotland | ❔ |
+| 2026-12-16 | [Commercial Accountant](https://www.linkedin.com/jobs/view/commercial-accountant-at-eden-scott-4501164181) | Eden Scott | Uddingston, Scotland, United Kingdom | ❔ |
 | — | [Treasury and Accounts Receivable](https://www.reed.co.uk/jobs/treasury-and-accounts-receivable/57689949) | Michael Page Finance | Reading, Berkshire | ❔ |
 | — | [Group Financial Accountant](https://www.reed.co.uk/jobs/group-financial-accountant/57690960) | one2one Recruitment | Northampton, Northamptonshire | ❔ |
 | — | [Accountant Bookkeeper](https://www.reed.co.uk/jobs/accountant-bookkeeper/57691614) | Reed | Leatherhead, Surrey | ❔ |
@@ -3529,7 +3541,6 @@ Everything matched so far, newest first within each CV: [Finance (1482)](#financ
 | 2026-11-08 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-brown-brown-4427951209) | Brown & Brown | Basildon, England, United Kingdom | ✅ |
 | 2026-11-08 | [International Business Partner Accountant](https://www.linkedin.com/jobs/view/international-business-partner-accountant-at-flex-4444326963) | Flex | Warrington, England, United Kingdom | ❔ |
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57532854) | Ambition Europe Limited | London | ✅ |
-| — | [Finance Business Partner](https://www.reed.co.uk/jobs/finance-business-partner/57531561) | Sphere Digital Recruitment | London | ✅ |
 | 2026-11-07 | [IT – Finance Analyst](https://www.linkedin.com/jobs/view/it-%E2%80%93-finance-analyst-at-simmons-simmons-4449750880) | Simmons & Simmons | Bristol, England, United Kingdom | ✅ |
 | 2026-11-07 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-lottie-4486294694) | Lottie | London, England, United Kingdom | ❔ |
 | 2026-11-07 | [Revenue Finance Business Partner](https://www.reed.co.uk/jobs/revenue-finance-business-partner/57537707) | Handle Recruitment | London | ✅ |
@@ -3797,7 +3808,7 @@ Everything matched so far, newest first within each CV: [Finance (1482)](#financ
 | 2026-10-27 | [Graduate Credit Policy Analyst](https://ayvens.wd3.myworkdayjobs.com/ayvenscareers/job/Bristol-CEC/Credit-Policy-Analyst_JR_10039776-1) | Ayvens | Bristol CEC | ✅ |
 | 2026-10-09 | [Credit Portfolio Group – XVA Pricing & Capital Solutions EMEA - Analyst or Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210798397) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 
-### Equity CV: 63
+### Equity CV: 62
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3854,7 +3865,6 @@ Everything matched so far, newest first within each CV: [Finance (1482)](#financ
 | 2026-11-16 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-mfs-investment-management-4466316823) | MFS Investment Management | London Area, United Kingdom | ❔ |
 | 2026-11-14 | [EMEA Equity Research - Real Estate - Analyst or Associate](https://www.linkedin.com/jobs/view/emea-equity-research-real-estate-analyst-or-associate-at-jpmorganchase-4483189885) | JPMorganChase | Greater London, England, United Kingdom | ❔ |
 | 2026-11-13 | [Equities Quantitative Researcher](https://www.linkedin.com/jobs/view/equities-quantitative-researcher-at-point-one-hedge-fund-talent-4467720194) | Point One - Hedge Fund Talent | London Area, United Kingdom | ❔ |
-| 2026-11-13 | [Portfolio Analytics Specialist](https://www.linkedin.com/jobs/view/portfolio-analytics-specialist-at-arcana-4489575520) | Arcana | London Area, United Kingdom | ❔ |
 | 2026-11-12 | [Equity Capital Markets, Analyst](https://mufgub.wd3.myworkdayjobs.com/mufg-careers/job/London/Equity-Capital-Markets--Analyst_10079971-WD-1) | MUFG | London | ✅ |
 | 2026-11-10 | [Bloomberg Intelligence European Quantitative Equity Research Strategist](https://www.linkedin.com/jobs/view/bloomberg-intelligence-european-quantitative-equity-research-strategist-at-bloomberg-4487806859) | Bloomberg | London, England, United Kingdom | ✅ |
 | 2026-11-08 | [Buy side investment analyst](https://www.linkedin.com/jobs/view/buy-side-investment-analyst-at-oak-life-science-ltd-4488788086) | OAK LIFE SCIENCE LTD | London, England, United Kingdom | ❔ |
@@ -4400,10 +4410,12 @@ Everything matched so far, newest first within each CV: [Finance (1482)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>419 roles taken off the list because the firm closed the posting</summary>
+<summary>421 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Thu 17 Dec, 09:28 | Finance Business Partner | Sphere Digital Recruitment |
+| Thu 17 Dec, 09:18 | Portfolio Analytics Specialist | Arcana |
 | Thu 17 Dec, 08:22 | Management Accountant | Palatine Talent |
 | Thu 17 Dec, 08:19 | Finance Business Partner - Operations | Michael Page |
 | Thu 17 Dec, 08:18 | Financial Analyst | SEFE Marketing & Trading Ltd |

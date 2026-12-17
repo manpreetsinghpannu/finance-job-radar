@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T08:30:45.669Z",
+ "generated_at": "2026-12-17T09:29:25.101Z",
  "order": [
   "finance",
   "credit",
@@ -745,11 +745,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 11
   },
-  "https://www.reed.co.uk/jobs/finance-business-partner/57531561": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
   "https://www.linkedin.com/jobs/view/it-%E2%80%93-finance-analyst-at-simmons-simmons-4449750880": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -1429,11 +1424,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 18
-  },
-  "https://www.linkedin.com/jobs/view/portfolio-analytics-specialist-at-arcana-4489575520": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": -4
   },
   "https://www.linkedin.com/jobs/view/divisional-accountant-at-charles-hurst-group-ltd-4463037501": {
    "id": "finance",
@@ -11538,6 +11528,11 @@
   "https://www.s1jobs.com/job/debt-recovery-assistant-127903354": {
    "id": "credit",
    "cv": "Credit CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/commercial-accountant-at-eden-scott-4501164181": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
    "score": 8
   }
  }

@@ -4661,5 +4661,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-invenire-group-4503216731 | Invenire Group | Financial Accountant | London Area, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/fund-financial-controller-fund-ops-6-month-ftc-at-aria-partners-4503065424 | Aria Partners | Fund Financial Controller / Fund Ops - 6 month FTC | London Area, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
 - [ ] https://www.s1jobs.com/job/debt-recovery-assistant-127903354 | S1Jobs | Debt Recovery Assistant | Scotland | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/commercial-accountant-at-eden-scott-4501164181 | Eden Scott | Commercial Accountant | Uddingston, Scotland, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
 
 ## Processed
