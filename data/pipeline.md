@@ -4677,4 +4677,13 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/interim-m-a-associate-real-estate-at-cobalt-recruitment-4501682304 | Cobalt Recruitment | Interim M&A Associate (Real Estate) | London Area, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/accountant/57693650 | Curtis Recruitment | Accountant | Maidenhead, Berkshire | note: via Reed
 
+- [ ] https://morganstanley.eightfold.ai/careers?pid=549801836617&domain=morganstanley.com | Morgan Stanley | Finance Associate | Glasgow, United Kingdom | posted: 2026-12-17
+- [ ] https://www.linkedin.com/jobs/view/portfolio-analyst-real-estate-at-psd-group-4503492431 | PSD Group | Portfolio Analyst (Real Estate) | London Area, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-asset-management-at-metis-search-4501691150 | Metis Search | Associate - Asset Management | London Area, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-analyst-at-agincare-4503491613 | Agincare | Commercial Analyst | Poole, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-trace-expert-accountancy-finance-recruitment-4501678985 | Trace | Expert Accountancy & Finance Recruitment | Financial Accountant | London Area, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-finance-at-premier-foods-4503480564 | Premier Foods | Graduate - Finance | St Albans, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.s1jobs.com/job/managing-quantity-surveyor-127907582 | S1Jobs | Managing Quantity Surveyor | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/quantity-surveyor-127907572 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
+
 ## Processed

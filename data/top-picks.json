@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T12:27:17.551Z",
+ "generated_at": "2026-12-17T13:28:14.193Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 358,
+   "matching": 360,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -1625,20 +1625,10 @@
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
   },
-  "https://www.linkedin.com/jobs/view/fp-a-and-adaptive-planning-analyst-at-select-tech-4491507238": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
-  },
   "https://www.linkedin.com/jobs/view/shipping-accountant-at-richard-james-recruitment-specialists-ltd-4491293805": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 2
-  },
-  "https://www.linkedin.com/jobs/view/finance-graduate-at-macgregor-black-4489722710": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
   },
   "https://careers.ey.com/ey/job/Enterprise-Risk-AssociateSenior-Associate%2C-Risk-Consulting-048583/697394801/": {
    "id": "credit",
@@ -2610,11 +2600,6 @@
    "cv": "Equity CV",
    "score": 12
   },
-  "https://www.linkedin.com/jobs/view/associate-%E2%80%93-commercial-real-estate-asset-management-at-auricoe-4491919879": {
-   "id": "real_estate",
-   "cv": "Real Estate CV",
-   "score": 16
-  },
   "https://www.linkedin.com/jobs/view/experienced-analysts-investment-banking-at-financial-technology-partners-ft-partners-4457289463": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -3319,11 +3304,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 6
-  },
-  "https://www.linkedin.com/jobs/view/european-real-estate-research-analyst-at-ubs-4493759656": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 15
   },
   "https://www.reed.co.uk/jobs/assistant-accountant/57601360": {
    "id": "finance",
@@ -11529,6 +11509,41 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
+  },
+  "https://morganstanley.eightfold.ai/careers?pid=549801836617&domain=morganstanley.com": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/portfolio-analyst-real-estate-at-psd-group-4503492431": {
+   "id": "real_estate",
+   "cv": "Real Estate CV",
+   "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/associate-asset-management-at-metis-search-4501691150": {
+   "id": "real_estate",
+   "cv": "Real Estate CV",
+   "score": 10
+  },
+  "https://www.linkedin.com/jobs/view/commercial-analyst-at-agincare-4503491613": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/graduate-finance-at-premier-foods-4503480564": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.s1jobs.com/job/managing-quantity-surveyor-127907582": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.s1jobs.com/job/quantity-surveyor-127907572": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }
