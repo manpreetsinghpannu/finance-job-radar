@@ -4658,5 +4658,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/London-Greater-London/Associate--Capital-Markets-Risk_R267540 | BlackRock | Associate, Capital Markets Risk | London, Greater London | posted: 2026-12-17
 - [ ] https://www.linkedin.com/jobs/view/assistant-accountant-wakefield-at-miller-homes-ltd-4491842415 | Miller Homes Ltd | Assistant Accountant - Wakefield | Wakefield, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-invenire-group-4503216731 | Invenire Group | Financial Accountant | London Area, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fund-financial-controller-fund-ops-6-month-ftc-at-aria-partners-4503065424 | Aria Partners | Fund Financial Controller / Fund Ops - 6 month FTC | London Area, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
 
 ## Processed

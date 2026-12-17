@@ -4957,6 +4957,11 @@
    "register_name": "Interpath Limited",
    "match": "alias"
   },
+  "Invenire Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Inventum Group": {
    "licensed": false,
    "register_name": null,
