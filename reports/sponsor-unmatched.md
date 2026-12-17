@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2276 firms checked, 958 matched, 1318 not found.
+Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2280 firms checked, 960 matched, 1320 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1318)
+## Not found (1320)
 
 - &Dine
 - 01Health
@@ -174,6 +174,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Better Placed
 - Bidwell Accountancy Limited
 - Bield Housing Association
+- Biffa
 - BioticNRG
 - Bis Henderson
 - Blacklock Group
@@ -849,6 +850,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Ogilvy
 - Ogilvy UK
 - Oliver Smith Recruitment
+- Omexom UK
 - OnSite Central Limited
 - One Ten Associates
 - Onmo

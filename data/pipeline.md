@@ -4686,4 +4686,17 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/managing-quantity-surveyor-127907582 | S1Jobs | Managing Quantity Surveyor | Scotland | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-127907572 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
 
+- [ ] https://job-boards.greenhouse.io/monzo/jobs/8487400 | Monzo | Credit Data Commercial Specialist | Cardiff, London or Remote (UK) | posted: 2026-12-17
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-omexom-uk-4503469257 | Omexom UK | Finance Business Partner | Scotland, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-finance-business-partner-at-cityfibre-4503499370 | CityFibre | Commercial Finance Business Partner | Milton Keynes, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/equity-research-analyst-equity-long-short-hedge-fund-london-at-greenwich-partners-4503705176 | Greenwich Partners | Equity Research Analyst, Equity Long / Short Hedge Fund , London | Greater London, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/5050-financial-accountant-fp-a-role-at-altum-consulting-4503474784 | Altum Consulting | 5050 Financial Accountant/FP&A Role | London, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-finance-analayst-at-biffa-4503497916 | Biffa | Graduate Finance Analayst | High Wycombe, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/leveraged-finance-underwriting-analyst-citi/57694152 | eFinancialCareers | Leveraged Finance Underwriting - Analyst - Citi | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/financial-accountant-part-qualified/57694277 | Michael Page Finance | Financial Accountant part qualified | Letchworth Garden City, Hertfordshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/portfolio-analyst-real-estate-psd/57694070 | eFinancialCareers | Portfolio Analyst Real Estate - PSD | London | note: via Reed
+- [ ] https://www.s1jobs.com/job/valuation-surveyor-127907796 | Peace Recruitment | Valuation Surveyor | Glasgow Area, Scotland | posted: 2026-12-17 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/graduate-financial-control-analyst-127907784 | Hampden Bank | Graduate Financial Control Analyst | City of Edinburgh, Scotland | posted: 2026-12-17 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/quantity-surveyor-127907561 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
+
 ## Processed

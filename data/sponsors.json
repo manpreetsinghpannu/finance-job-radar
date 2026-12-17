@@ -1442,6 +1442,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Biffa": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Bio-Techne": {
    "licensed": true,
    "register_name": "Bio-Techne Ltd",
@@ -2346,6 +2351,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "CityFibre": {
+   "licensed": true,
+   "register_name": "Cityfibre Holdings Ltd",
+   "match": "exact"
   },
   "CityGrad": {
    "licensed": false,
@@ -4266,6 +4276,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Hampden Bank": {
+   "licensed": true,
+   "register_name": "Hampden & Co plc (trading as Hampden Bank)",
+   "match": "trading name"
   },
   "Handle Recruitment": {
    "licensed": true,
@@ -7228,6 +7243,11 @@
    "match": "prefix"
   },
   "Oliver Smith Recruitment": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Omexom UK": {
    "licensed": false,
    "register_name": null,
    "match": "none"
