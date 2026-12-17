@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T16:58:10.721Z",
+ "generated_at": "2026-12-17T17:27:27.125Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 362,
+   "matching": 363,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -151,7 +151,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 16,
+   "matching": 17,
    "picks": [
     {
      "title": "Interim Corporate Strategy Associate (12 month FTC)",
@@ -11610,10 +11610,50 @@
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
   },
+  "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/London-United-Kingdom/Corporate-Strategy-Consultant--Specialist_184674": {
+   "id": "consulting",
+   "cv": "Consulting CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/assistant-finance-business-partner-at-ipsos-in-the-uk-4503716907": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/finance-business-partner-at-iag-cargo-4502429963": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/high-yield-credit-analyst-at-blacklock-group-4502009600": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/graduate-financial-control-analyst-at-s1jobs-4503720901": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/graduate-controller-finance-at-mobilize-financial-services-4503728572": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
   "https://www.linkedin.com/jobs/view/m-a-analyst-motion-services-europe-or-india-at-abb-4503739085": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 21
+  },
+  "https://www.reed.co.uk/jobs/financial-accountant-part-qualified/57694997": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 4
+  },
+  "https://www.reed.co.uk/jobs/part-time-management-accountant/57694897": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 13
   }
  }
 }

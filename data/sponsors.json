@@ -4717,6 +4717,11 @@
    "register_name": "Hypervolt Limited",
    "match": "exact"
   },
+  "IAG Cargo": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "IAG Transform": {
    "licensed": false,
    "register_name": null,
@@ -4756,6 +4761,11 @@
    "licensed": true,
    "register_name": "ICG PLC",
    "match": "alias"
+  },
+  "ICONIC RESOURCING LTD": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "IDA Recruitment Ltd": {
    "licensed": false,
@@ -5041,6 +5051,11 @@
    "licensed": true,
    "register_name": "Investigo Limited",
    "match": "exact"
+  },
+  "Ipsos in the UK": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Ipsum": {
    "licensed": false,
@@ -6606,6 +6621,11 @@
    "licensed": true,
    "register_name": "Mizuho Bank, Ltd.",
    "match": "alias"
+  },
+  "Mobilize Financial Services": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Modaxo": {
    "licensed": true,

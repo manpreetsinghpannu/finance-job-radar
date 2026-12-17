@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2285 firms checked, 963 matched, 1322 not found.
+Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2289 firms checked, 963 matched, 1326 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1322)
+## Not found (1326)
 
 - &Dine
 - 01Health
@@ -576,9 +576,11 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Hyered
 - Hyerhub
 - Hygen Energy
+- IAG Cargo
 - IAG Transform
 - IBV International Vaults
 - ICAEW
+- ICONIC RESOURCING LTD
 - IDA Recruitment Ltd
 - IFS
 - IGA Talent Solutions
@@ -612,6 +614,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Internal & External Website
 - Invenire Group
 - Inventum Group
+- Ipsos in the UK
 - Ipsum
 - Ivy Rock Partners
 - J. Murphy & Sons Ltd
@@ -791,6 +794,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Mitchell Maguire Recruitment Ltd
 - Mitek Systems
 - Mitsubishi Heavy Industries Air-Conditioning Europe
+- Mobilize Financial Services
 - Mollie
 - Molson Coors Beverage Company
 - Mondrian Delta
