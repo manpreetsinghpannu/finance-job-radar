@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2270 firms checked, 955 matched, 1315 not found.
+Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2274 firms checked, 957 matched, 1317 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1315)
+## Not found (1317)
 
 - &Dine
 - 01Health
@@ -337,6 +337,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Cumberland Farms UK
 - Cumming Group UK & Europe
 - Cummins Mellor
+- Curtis Recruitment
 - Curtis Recruitment Limited
 - Cygnet
 - DC Advisory
@@ -1122,6 +1123,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - TVF Media
 - TWU-Center for Women Entrepreneurs
 - Tailored Search Recruitment
+- Tait Mackay Ltd.
 - Talan
 - Talent Guardian
 - Talentedge

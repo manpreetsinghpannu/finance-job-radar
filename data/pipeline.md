@@ -4671,5 +4671,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-escode-4503460588 | Escode | Assistant Management Accountant | Manchester Area, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/company-accountant-at-mcs-group-your-specialist-recruitment-consultancy-4503461812 | MCS Group | Your Specialist Recruitment Consultancy | Company Accountant | Magherafelt, Northern Ireland, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/systems-accountant-power-bi/57693464 | ABPM Recruitment Ltd | Systems Accountant (Power BI) | Leicester, Leicestershire | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/assistant-accountant-at-tait-mackay-ltd-4503483103 | Tait Mackay Ltd. | Assistant Accountant | Edinburgh, Scotland, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/ledger-assistant-accountant-at-games-workshop-4503457784 | Games Workshop | Ledger Assistant Accountant | Nottingham, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-accountant-at-bath-college-4503468988 | Bath College | Assistant Accountant | Bath, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/interim-m-a-associate-real-estate-at-cobalt-recruitment-4501682304 | Cobalt Recruitment | Interim M&A Associate (Real Estate) | London Area, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/accountant/57693650 | Curtis Recruitment | Accountant | Maidenhead, Berkshire | note: via Reed
 
 ## Processed

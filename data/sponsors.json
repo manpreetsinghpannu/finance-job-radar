@@ -1312,6 +1312,11 @@
    "register_name": "Bath and North East Somerset Council",
    "match": "exact"
   },
+  "Bath College": {
+   "licensed": true,
+   "register_name": "Bath College",
+   "match": "exact"
+  },
   "Bauer Media Group": {
    "licensed": true,
    "register_name": "Bauer Media Outdoor International Limited",
@@ -2737,6 +2742,11 @@
    "register_name": "Currys Group Limited",
    "match": "exact"
   },
+  "Curtis Recruitment": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Curtis Recruitment Limited": {
    "licensed": false,
    "register_name": null,
@@ -3866,6 +3876,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Games Workshop": {
+   "licensed": true,
+   "register_name": "Games Workshop Ltd",
+   "match": "exact"
   },
   "Gemini": {
    "licensed": false,
@@ -9618,6 +9633,11 @@
    "match": "none"
   },
   "Tailored Search Recruitment": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Tait Mackay Ltd.": {
    "licensed": false,
    "register_name": null,
    "match": "none"
