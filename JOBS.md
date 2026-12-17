@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Thu 17 Dec, 06:28** (UK time) · **2262 open roles** at 1342 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Thu 17 Dec, 07:29** (UK time) · **2261 open roles** at 1341 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,14 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Thu 17 Dec, 06:14** · hourly scan · checked 202 boards · **2 new roles**
+**Thu 17 Dec, 07:15** · hourly scan · checked 202 boards · **0 new roles**
 
-### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-16 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-invenire-group-4503216731) | Invenire Group | London Area, United Kingdom | ❔ |
-| 2026-12-16 | [Fund Financial Controller / Fund Ops - 6 month FTC](https://www.linkedin.com/jobs/view/fund-financial-controller-fund-ops-6-month-ftc-at-aria-partners-4503065424) | Aria Partners | London Area, United Kingdom | ❔ |
+Nothing new this time. The last scan that found something was **Thu 17 Dec, 06:14** (2: Finance 2); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -63,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Thursday 17 December
+
+<sub>Nothing new at: 07:15</sub>
 
 <details>
 <summary><b>06:14</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
@@ -2082,13 +2079,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 07:18</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1486)](#finance-fpa-cv-1486) · [Credit (206)](#credit-cv-206) · [Equity (63)](#equity-cv-63) · [Investment (202)](#investment-ib--pe-cv-202) · [Consulting (29)](#consulting-cv-29) · [Real Estate (33)](#real-estate-cv-33) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (195)](#other-fits-no-cv-closely-may-still-be-worth-a-look-195)
+Everything matched so far, newest first within each CV: [Finance (1485)](#finance-fpa-cv-1485) · [Credit (206)](#credit-cv-206) · [Equity (63)](#equity-cv-63) · [Investment (202)](#investment-ib--pe-cv-202) · [Consulting (29)](#consulting-cv-29) · [Real Estate (33)](#real-estate-cv-33) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (195)](#other-fits-no-cv-closely-may-still-be-worth-a-look-195)
 
-### Finance (FP&A) CV: 1486
+### Finance (FP&A) CV: 1485
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3520,7 +3515,6 @@ Everything matched so far, newest first within each CV: [Finance (1486)](#financ
 | — | [Commercial Management Accountant](https://www.reed.co.uk/jobs/commercial-management-accountant/57534250) | Robert Half | Glasgow, Lanarkshire | ✅ |
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57534282) | Fletcher George Recruitment Ltd | Leatherhead, Surrey | ❔ |
 | 2026-11-08 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-brown-brown-4427951209) | Brown & Brown | Basildon, England, United Kingdom | ✅ |
-| 2026-11-08 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-socotec-uk-ireland-4487664048) | SOCOTEC UK & Ireland | Burton Upon Trent, England, United Kingdom | ❔ |
 | 2026-11-08 | [International Business Partner Accountant](https://www.linkedin.com/jobs/view/international-business-partner-accountant-at-flex-4444326963) | Flex | Warrington, England, United Kingdom | ❔ |
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57532854) | Ambition Europe Limited | London | ✅ |
 | — | [Finance Business Partner](https://www.reed.co.uk/jobs/finance-business-partner/57531561) | Sphere Digital Recruitment | London | ✅ |
@@ -4393,10 +4387,11 @@ Everything matched so far, newest first within each CV: [Finance (1486)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>418 roles taken off the list because the firm closed the posting</summary>
+<summary>416 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Thu 17 Dec, 07:19 | Finance Business Partner | SOCOTEC UK & Ireland |
 | Thu 17 Dec, 06:18 | Management Accountant - 14 Month Contract - Music | Handle Recruitment |
 | Thu 17 Dec, 06:16 | Financial Planning Analyst | Forge Talent |
 | Thu 17 Dec, 06:16 | Quantitative Risk Analyst (12 month FTC) | Davies North America |
@@ -4812,8 +4807,5 @@ Everything matched so far, newest first within each CV: [Finance (1486)](#financ
 | Thu 10 Dec, 09:52 | Controller, Acumen Ventures Debt Partners Limited | Acumen |
 | Thu 10 Dec, 09:50 | Treasury Risk Analyst | Mercuria |
 | Thu 10 Dec, 09:49 | Finance Business Partner | Counted |
-| Thu 10 Dec, 07:28 | Treasury Accountant | Robertson Bell |
-| Thu 10 Dec, 07:21 | Commercial Finance Analyst | Medlock Partners |
-| Thu 10 Dec, 07:20 | Real Estate Investment Analyst/Associate, European Investor, London | Edgworth Partners |
 
 </details>

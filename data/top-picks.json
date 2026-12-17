@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T06:28:59.094Z",
+ "generated_at": "2026-12-17T07:29:27.491Z",
  "order": [
   "finance",
   "credit",
@@ -849,11 +849,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/finance-business-partner-at-socotec-uk-ireland-4487664048": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 7
   },
   "https://www.reed.co.uk/jobs/management-accountant/57539782": {
    "id": "finance",
