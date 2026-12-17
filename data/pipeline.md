@@ -4709,5 +4709,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/management-accountant/57694534 | LHH Recruitment Solutions | Management Accountant | London | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/assistant-accountant/57694576 | Cobb & Jones Recruitment Limited | Assistant Accountant | Tonbridge, Kent | note: via Reed
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-127906996 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/m-a-analyst-motion-services-europe-or-india-at-abb-4503739085 | ABB | M&A Analyst, Motion Services (Europe or India) | Warrington, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
 
 ## Processed

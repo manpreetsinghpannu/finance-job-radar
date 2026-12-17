@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T16:30:01.347Z",
+ "generated_at": "2026-12-17T16:58:10.721Z",
  "order": [
   "finance",
   "credit",
@@ -120,7 +120,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 61,
+   "matching": 62,
    "picks": [
     {
      "title": "Leveraged Finance Underwriting – Analyst",
@@ -1734,11 +1734,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 9
-  },
-  "https://www.linkedin.com/jobs/view/credit-analyst-at-summit-energy-europe-4490409871": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 15
   },
   "https://www.reed.co.uk/jobs/management-accountant/57581424": {
    "id": "finance",
@@ -5739,11 +5734,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 11
-  },
-  "https://www.linkedin.com/jobs/view/financial-planning-analyst-at-venture-recruitment-partners-4496599848": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
   },
   "https://www.reed.co.uk/jobs/qualified-accountant/57628358": {
    "id": "finance",
@@ -11619,6 +11609,11 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/m-a-analyst-motion-services-europe-or-india-at-abb-4503739085": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 21
   }
  }
 }
