@@ -4741,5 +4741,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/treasury-supervisor-at-ocs-4503757479 | OCS | Treasury Supervisor | Ipswich, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/finance-systems-accountant-analyst/57695135 | Michael Page Finance | Finance Systems Accountant/Analyst | Brighton, East Sussex | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/company-accountant/57695136 | Headstar | Company Accountant | Bradford, West Yorkshire | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-ci-at-culina-4502034331 | Culina | Finance Business Partner - CI | Lutterworth, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-onsite-role-at-lucy-group-ltd-4383108480 | Lucy Group Ltd | Financial Accountant - Onsite Role | Dartford, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-evac-group-4502479405 | Evac Group | Management Accountant | Chesterfield, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
 
 ## Processed

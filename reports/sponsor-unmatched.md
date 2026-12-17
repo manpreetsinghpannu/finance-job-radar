@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2294 firms checked, 965 matched, 1329 not found.
+Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2295 firms checked, 965 matched, 1330 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1329)
+## Not found (1330)
 
 - &Dine
 - 01Health
@@ -420,6 +420,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Ethos Talent
 - Euro Car Parts Ltd.
 - Eutopia Search
+- Evac Group
 - Everet Marsh
 - Executive Talent Solutions
 - ExxonMobil
