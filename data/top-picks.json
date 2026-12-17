@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T01:29:18.084Z",
+ "generated_at": "2026-12-17T02:58:24.061Z",
  "order": [
   "finance",
   "credit",
@@ -89,21 +89,8 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 22,
+   "matching": 21,
    "picks": [
-    {
-     "title": "Graduate Equity Research Analyst - 6-Month Programme",
-     "company": "Woozle Research",
-     "location": "London, England, United Kingdom",
-     "posted": "2026-12-08",
-     "url": "https://www.linkedin.com/jobs/view/graduate-equity-research-analyst-6-month-programme-at-woozle-research-4499009103",
-     "score": 28,
-     "why": [
-      "Equity Research",
-      "Research Analyst"
-     ],
-     "sponsor": true
-    },
     {
      "title": "Investment/Research Analyst – Single Family Office",
      "company": "Agreus",
@@ -111,6 +98,18 @@
      "posted": "2026-12-15",
      "url": "https://www.linkedin.com/jobs/view/investment-research-analyst-%E2%80%93-single-family-office-at-agreus-4500751378",
      "score": 22,
+     "why": [
+      "Research Analyst"
+     ],
+     "sponsor": true
+    },
+    {
+     "title": "Bloomberg Intelligence European Autos Research Analyst",
+     "company": "Bloomberg",
+     "location": "London, England, United Kingdom",
+     "posted": "2026-12-10",
+     "url": "https://www.linkedin.com/jobs/view/bloomberg-intelligence-european-autos-research-analyst-at-bloomberg-4498741245",
+     "score": 20,
      "why": [
       "Research Analyst"
      ],
@@ -601,21 +600,6 @@
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
   },
-  "https://www.reed.co.uk/jobs/fp-a-analyst/57531510": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
-  "https://www.reed.co.uk/jobs/fp-a-analyst/57524496": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 15
-  },
-  "https://www.reed.co.uk/jobs/finance-analyst/57524089": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
   "https://www.reed.co.uk/jobs/finance-analyst/57536084": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -625,16 +609,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 15
-  },
-  "https://www.reed.co.uk/jobs/insurance-finance-analyst/57531324": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 15
-  },
-  "https://www.reed.co.uk/jobs/finance-business-partner/57523746": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
   },
   "https://www.reed.co.uk/jobs/financial-accountant/57537297": {
    "id": "finance",
@@ -661,11 +635,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 7
   },
-  "https://www.reed.co.uk/jobs/management-accountant/57531271": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
   "https://www.reed.co.uk/jobs/service-charge-accountant/57533588": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -675,11 +644,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
-  },
-  "https://www.reed.co.uk/jobs/management-accountant/57523485": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
   },
   "https://www.reed.co.uk/jobs/management-accountant/57533298": {
    "id": "finance",
@@ -2210,11 +2174,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 6
-  },
-  "https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-goodman-masson-4492138390": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 28
   },
   "https://www.reed.co.uk/jobs/commercial-finance-analyst/57591514": {
    "id": "finance",
@@ -8386,11 +8345,6 @@
    "cv": "Real Estate CV",
    "score": 16
   },
-  "https://www.linkedin.com/jobs/view/graduate-equity-research-analyst-6-month-programme-at-woozle-research-4499009103": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 28
-  },
   "https://www.linkedin.com/jobs/view/fund-accountant-at-jss-4497436655": {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
@@ -8901,11 +8855,6 @@
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 17
   },
-  "https://www.linkedin.com/jobs/view/assistant-accountant-at-your-recruitment-partner-4499359702": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
   "https://www.linkedin.com/jobs/view/financial-accountant-part-qualified-studying-at-searchlight-cyber-4497986221": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -9250,11 +9199,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 7
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-apointe-4500840556": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 12
   },
   "https://www.linkedin.com/jobs/view/finance-analyst-at-your-golf-travel-4499707604": {
    "id": "finance",
@@ -9670,11 +9614,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/finance-analyst-at-pavion-4501375941": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 16
   },
   "https://www.linkedin.com/jobs/view/management-accountant-at-kuehne%2Bnagel-4501383949": {
    "id": "finance",
