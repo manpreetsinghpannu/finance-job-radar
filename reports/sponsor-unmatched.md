@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2280 firms checked, 960 matched, 1320 not found.
+Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2285 firms checked, 963 matched, 1322 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1320)
+## Not found (1322)
 
 - &Dine
 - 01Health
@@ -30,6 +30,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - ASDA
 - ATG
 - AUSTIN MATLEY
+- AWD online
 - AWE
 - Abacus Careers
 - Abacus Consulting
@@ -1080,6 +1081,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Spectacled Bear AI
 - Spectrum Control
 - Spectrum IT Recruitment
+- Spence & Partners Limited
 - Spencer Clarke Group
 - Spinwell Global
 - Spirax Group
@@ -1327,7 +1329,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - via ScotJobsNet
 - Şişecam
 
-## Matched automatically by close name; worth a glance (137)
+## Matched automatically by close name; worth a glance (138)
 
 - 3S Money → 3S Money Club Limited (prefix)
 - AVEVA → AVEVA Solutions Ltd (prefix)
@@ -1393,6 +1395,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Just → Just Global UK Ltd (prefix)
 - Just Group plc → Just Global UK Ltd (prefix)
 - Kainos → Kainos Software Ltd (prefix)
+- Kingdom Services Group Ltd → Kingdom Energy Limited (prefix)
 - Kroll → Kroll Advisory Ltd (prefix)
 - Kroo → Kroo Bank Ltd (prefix)
 - LHH → LHH Investments Ltd (prefix)

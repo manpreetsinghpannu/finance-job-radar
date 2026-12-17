@@ -4698,5 +4698,16 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/valuation-surveyor-127907796 | Peace Recruitment | Valuation Surveyor | Glasgow Area, Scotland | posted: 2026-12-17 | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/graduate-financial-control-analyst-127907784 | Hampden Bank | Graduate Financial Control Analyst | City of Edinburgh, Scotland | posted: 2026-12-17 | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-127907561 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/investment-associate-at-british-solar-renewables-4502010196 | British Solar Renewables | Investment Associate | Shepton Mallet, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/restructuring-investment-analyst-at-gambit-search-4503715342 | Gambit Search | Restructuring Investment Analyst | London Area, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fund-accountant-at-spence-partners-limited-4503477720 | Spence & Partners Limited | Fund Accountant | United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-kingdom-services-group-ltd-4502421562 | Kingdom Services Group Ltd | Assistant Management Accountant | Newton-Le-Willows, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/junior-treasury-accountant-at-robert-walters-4502436385 | Robert Walters | Junior Treasury Accountant | Uxbridge, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-commodities-trading-at-handpicked-recruitment-4501362667 | Handpicked Recruitment | Accountant - Commodities Trading | London Area, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-associate-at-alexa-capital-4503710445 | Alexa Capital | Investment Banking Associate | London, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/management-accountant-finance-business-partner/57694642 | AWD online | Management Accountant / Finance Business Partner | Leeds, West Yorkshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57694534 | LHH Recruitment Solutions | Management Accountant | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/assistant-accountant/57694576 | Cobb & Jones Recruitment Limited | Assistant Accountant | Tonbridge, Kent | note: via Reed
+- [ ] https://www.s1jobs.com/job/quantity-surveyor-127906996 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
 
 ## Processed

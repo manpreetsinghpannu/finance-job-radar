@@ -177,6 +177,11 @@
    "register_name": "AVEVA Solutions Ltd",
    "match": "prefix"
   },
+  "AWD online": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "AWE": {
    "licensed": false,
    "register_name": null,
@@ -416,6 +421,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Alexa Capital": {
+   "licensed": true,
+   "register_name": "Alexa Capital Services LLP",
+   "match": "exact"
   },
   "Alexander Chapman": {
    "licensed": false,
@@ -1650,6 +1660,11 @@
   "British Red Cross": {
    "licensed": true,
    "register_name": "British Red Cross",
+   "match": "exact"
+  },
+  "British Solar Renewables": {
+   "licensed": true,
+   "register_name": "British Solar Renewables Limited",
    "match": "exact"
   },
   "Broaden": {
@@ -5386,6 +5401,11 @@
    "licensed": true,
    "register_name": "Kier Group plc",
    "match": "exact"
+  },
+  "Kingdom Services Group Ltd": {
+   "licensed": true,
+   "register_name": "Kingdom Energy Limited",
+   "match": "prefix"
   },
   "Kingfisher plc": {
    "licensed": true,
@@ -9196,6 +9216,11 @@
    "licensed": true,
    "register_name": "Speedy Hire PLC",
    "match": "exact"
+  },
+  "Spence & Partners Limited": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Spencer Clarke Group": {
    "licensed": false,
