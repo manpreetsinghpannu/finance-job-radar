@@ -4656,4 +4656,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://hyperiongrp.wd3.myworkdayjobs.com/hyperion_external/job/Home---UK--England/Financial-Analyst_R0020735-1 | Howden (Hyperion) | Financial Analyst | 2 Locations | posted: 2026-12-16
 - [ ] https://www.linkedin.com/jobs/view/assistant-accountant-at-instron-4503299427 | Instron | Assistant Accountant | High Wycombe, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
 
+- [ ] https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/London-Greater-London/Associate--Capital-Markets-Risk_R267540 | BlackRock | Associate, Capital Markets Risk | London, Greater London | posted: 2026-12-17
+- [ ] https://www.linkedin.com/jobs/view/assistant-accountant-wakefield-at-miller-homes-ltd-4491842415 | Miller Homes Ltd | Assistant Accountant - Wakefield | Wakefield, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+
 ## Processed
