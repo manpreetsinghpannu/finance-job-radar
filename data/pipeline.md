@@ -4735,5 +4735,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/financial-accountant-part-qualified/57694997 | ICONIC RESOURCING LTD | Financial Accountant (Part-Qualified) | Glasgow, Lanarkshire | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/part-time-management-accountant/57694897 | Morgan McKinley | Part-time Management Accountant | Bristol, Avon | note: via Reed
 - [ ] https://www.linkedin.com/jobs/view/global-banking-markets-private-investment-banking-classic-consumer-retail-london-associate-at-goldman-sachs-4392855825 | Goldman Sachs | Global Banking & Markets, Private, Investment Banking, Classic, Consumer Retail, London, Associate | London, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-finance-business-partner-at-ipsos-4503745494 | Ipsos | Assistant Finance Business Partner | London, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fund-accounting-associate-at-standish-management-llc-4502449794 | Standish Management, LLC | Fund Accounting Associate | London, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fund-accounting-associate-at-standish-management-uk-4502447970 | Standish Management UK | Fund Accounting Associate | London, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-supervisor-at-ocs-4503757479 | OCS | Treasury Supervisor | Ipswich, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/finance-systems-accountant-analyst/57695135 | Michael Page Finance | Finance Systems Accountant/Analyst | Brighton, East Sussex | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/company-accountant/57695136 | Headstar | Company Accountant | Bradford, West Yorkshire | note: via Reed
 
 ## Processed
