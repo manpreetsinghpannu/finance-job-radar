@@ -1267,6 +1267,11 @@
    "register_name": "Bank of America, N.A.",
    "match": "prefix"
   },
+  "Bank of England": {
+   "licensed": true,
+   "register_name": "BANK OF ENGLAND",
+   "match": "exact"
+  },
   "Barbara Houghton Associates Limited": {
    "licensed": false,
    "register_name": null,
@@ -4482,6 +4487,11 @@
    "register_name": "Herbert Smith Freehills Kramer LLP",
    "match": "exact"
   },
+  "HiJob.work": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "High Finance (UK) Limited T/A HFG": {
    "licensed": false,
    "register_name": null,
@@ -5017,6 +5027,11 @@
    "register_name": "JD.COM International UK Ltd",
    "match": "exact"
   },
+  "JEGI LEONIS": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "JFD Global": {
    "licensed": false,
    "register_name": null,
@@ -5128,6 +5143,11 @@
    "match": "none"
   },
   "Joblet-AI": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Jobssistant": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -8293,6 +8313,11 @@
    "match": "none"
   },
   "Roke": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Rokstone Underwriting": {
    "licensed": false,
    "register_name": null,
    "match": "none"

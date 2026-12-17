@@ -4647,5 +4647,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://scotjobsnet.co.uk/job/fpa-analyst/ | via ScotJobsNet | FP&A Analyst | Glasgow, Scotland | posted: 2026-12-16 | note: via ScotJobsNet
 - [ ] https://scotjobsnet.co.uk/job/systems-accountant-3e/ | via ScotJobsNet | Systems Accountant (3E) | Glasgow, Scotland | posted: 2026-12-16 | note: via ScotJobsNet
 - [ ] https://scotjobsnet.co.uk/job/financial-accountant-uk/ | via ScotJobsNet | Financial Accountant – UK | Edinburgh, Scotland | posted: 2026-12-16 | note: via ScotJobsNet
+- [ ] https://www.linkedin.com/jobs/view/enterprise-risk-analyst-at-rokstone-underwriting-4501181837 | Rokstone Underwriting | Enterprise Risk Analyst | London Area, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/2027-graduate-development-programme-risk-london-at-bank-of-england-4501194356 | Bank of England | 2027 Graduate Development Programme - Risk (London) | London, England, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-analyst-at-jegi-leonis-4502196763 | JEGI LEONIS | Investment Banking Analyst | Greater London, England, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-jobssistant-4501152428 | Jobssistant | Management Accountant | London Area, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-hijob-work-4502158576 | HiJob.work | Financial Analyst | United Kingdom | posted: 2026-12-16 | note: via LinkedIn
 
 ## Processed
