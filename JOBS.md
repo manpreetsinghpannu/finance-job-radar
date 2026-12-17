@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Thu 17 Dec, 07:29** (UK time) · **2261 open roles** at 1341 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Thu 17 Dec, 08:30** (UK time) · **2259 open roles** at 1339 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,15 +10,19 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Thu 17 Dec, 07:15** · hourly scan · checked 202 boards · **0 new roles**
+**Thu 17 Dec, 08:16** · hourly scan · checked 202 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Thu 17 Dec, 06:14** (2: Finance 2); open it in the scan log below.
+### Credit CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| — | [Debt Recovery Assistant](https://www.s1jobs.com/job/debt-recovery-assistant-127903354) | S1Jobs | Scotland | ❔ |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days at firms with a sponsor licence, ranked on title fit, junior level, how recent, London and sponsor licence. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (360 matching)
+**Finance (FP&A) CV** (358 matching)
 
 1. [Financial Analyst II (FP&A & Commercial Finance)](https://www.linkedin.com/jobs/view/financial-analyst-ii-fp-a-commercial-finance-at-zebra-technologies-4495402547) · Zebra Technologies · Bourne End, England, United Kingdom · posted 2026-12-02 · ✅
 2. [Junior Commercial Finance Business Partner SBH](https://diageo.wd3.myworkdayjobs.com/diageo_careers/job/London-England/Junior-Commercial-Finance-Business-Partner-SBH_JR1131384-1) · Diageo · London, England · posted 2026-12-15 · ✅
@@ -58,6 +62,17 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Thursday 17 December
+
+<details>
+<summary><b>08:16</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
+
+#### Credit CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| — | [Debt Recovery Assistant](https://www.s1jobs.com/job/debt-recovery-assistant-127903354) | S1Jobs | Scotland | ❔ |
+
+</details>
 
 <sub>Nothing new at: 07:15</sub>
 
@@ -2081,9 +2096,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1485)](#finance-fpa-cv-1485) · [Credit (206)](#credit-cv-206) · [Equity (63)](#equity-cv-63) · [Investment (202)](#investment-ib--pe-cv-202) · [Consulting (29)](#consulting-cv-29) · [Real Estate (33)](#real-estate-cv-33) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (195)](#other-fits-no-cv-closely-may-still-be-worth-a-look-195)
+Everything matched so far, newest first within each CV: [Finance (1482)](#finance-fpa-cv-1482) · [Credit (207)](#credit-cv-207) · [Equity (63)](#equity-cv-63) · [Investment (202)](#investment-ib--pe-cv-202) · [Consulting (29)](#consulting-cv-29) · [Real Estate (33)](#real-estate-cv-33) · [Fund (48)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-48) · [Other (195)](#other-fits-no-cv-closely-may-still-be-worth-a-look-195)
 
-### Finance (FP&A) CV: 1485
+### Finance (FP&A) CV: 1482
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2474,7 +2489,6 @@ Everything matched so far, newest first within each CV: [Finance (1485)](#financ
 | 2026-12-09 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-protection-group-international-4500420618) | Protection Group International | Bristol, England, United Kingdom | ✅ |
 | 2026-12-09 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-everton-football-club-4497995459) | Everton Football Club | Liverpool, England, United Kingdom | ✅ |
 | 2026-12-09 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-strabag-4500405932) | STRABAG | Manchester, England, United Kingdom | ✅ |
-| 2026-12-09 | [Finance Business Partner - Operations](https://www.linkedin.com/jobs/view/finance-business-partner-operations-at-michael-page-4500465195) | Michael Page | Warrington, England, United Kingdom | ✅ |
 | — | [Finance Analyst](https://www.s1jobs.com/job/finance-analyst-127862399) | S1Jobs | Scotland | ❔ |
 | 2026-12-09 | [Associate – Regulatory Reporting Production Accountant, EMEA](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY/job/84702) | BNY | Manchester, Greater Manchester, United Kingdom | ✅ |
 | — | [Assistant Management Accountant](https://www.reed.co.uk/jobs/assistant-management-accountant/57665643) | RD Financial Recruitment | Windsor, Berkshire | ❔ |
@@ -2510,7 +2524,6 @@ Everything matched so far, newest first within each CV: [Finance (1485)](#financ
 | 2026-12-08 | [Assistant Management Accountant](https://www.linkedin.com/jobs/view/assistant-management-accountant-at-listers-group-4497453018) | Listers Group | Stratford-Upon-Avon, England, United Kingdom | ✅ |
 | 2026-12-08 | [Assistant Management Accountant](https://www.linkedin.com/jobs/view/assistant-management-accountant-at-north-west-ambulance-service-nhs-trust-4499860786) | North West Ambulance Service NHS Trust | Bolton, England, United Kingdom | ✅ |
 | 2026-12-08 | [Assistant Management Accountant](https://www.linkedin.com/jobs/view/assistant-management-accountant-at-michael-page-4500016386) | Michael Page | Manchester, England, United Kingdom | ✅ |
-| 2026-12-08 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-sefe-marketing-trading-ltd-4497495010) | SEFE Marketing & Trading Ltd | Manchester, England, United Kingdom | ✅ |
 | 2026-12-08 | [FP&A Analyst / Business Partner](https://www.linkedin.com/jobs/view/fp-a-analyst-business-partner-at-datapharm-4499043756) | Datapharm | Leatherhead, England, United Kingdom | ✅ |
 | 2026-12-08 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-tether-io-4499832895) | Tether.io | London, England, United Kingdom | ❔ |
 | 2026-12-08 | [Finance Analyst (Newly qualified)](https://www.linkedin.com/jobs/view/finance-analyst-newly-qualified-at-equifind-4499859515) | Equifind | London Area, United Kingdom | ❔ |
@@ -3389,7 +3402,6 @@ Everything matched so far, newest first within each CV: [Finance (1485)](#financ
 | 2026-11-18 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-the-curve-group-4492042127) | The Curve Group | Warrington, England, United Kingdom | ✅ |
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57586637) | FryerMiles | Theale, Reading, Berkshire | ❔ |
 | 2026-11-18 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-corecruitment-ltd-4492002854) | COREcruitment Ltd | Watford, England, United Kingdom | ❔ |
-| 2026-11-18 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-palatine-talent-4491823625) | Palatine Talent | Wilmslow, England, United Kingdom | ❔ |
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57586989) | Heap & Co | Royston, Hertfordshire | ❔ |
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57589654) | Sharp Consultancy | Sheffield, South Yorkshire | ❔ |
 | — | [Finance Business Partner](https://www.reed.co.uk/jobs/finance-business-partner/57589916) | Robertson Bell | Greater Manchester, Lancashire | ❔ |
@@ -3573,10 +3585,11 @@ Everything matched so far, newest first within each CV: [Finance (1485)](#financ
 | — | [Production Accountant - TV/Film](https://www.reed.co.uk/jobs/production-accountant-tv-film/57658610) | Handle Recruitment | London | ✅ |
 | — | [assistant accountant](https://www.reed.co.uk/jobs/assistant-accountant/57658233) | Page Group | Cambridge, Cambridgeshire | ❔ |
 
-### Credit CV: 206
+### Credit CV: 207
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| — | [Debt Recovery Assistant](https://www.s1jobs.com/job/debt-recovery-assistant-127903354) | S1Jobs | Scotland | ❔ |
 | 2026-12-16 | [Emerging Markets Corporate Credit Analyst - Hedge Fund](https://www.linkedin.com/jobs/view/emerging-markets-corporate-credit-analyst-hedge-fund-at-selby-jennings-4503205194) | Selby Jennings | London, England, United Kingdom | ❔ |
 | 2026-12-16 | [Emerging Markets Corporate Credit Analyst - Hedge Fund - Selby Jennings](https://www.adzuna.co.uk/jobs/details/6006993951) | Selby Jennings | London, UK | ❔ |
 | — | [Emerging Markets Corporate Credit Analyst - Hedge Fund - Selby Jennings](https://www.reed.co.uk/jobs/emerging-markets-corporate-credit-analyst-hedge-fund-selby-jennings/57692006) | eFinancialCareers | London | ✅ |
@@ -4387,10 +4400,13 @@ Everything matched so far, newest first within each CV: [Finance (1485)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>416 roles taken off the list because the firm closed the posting</summary>
+<summary>419 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Thu 17 Dec, 08:22 | Management Accountant | Palatine Talent |
+| Thu 17 Dec, 08:19 | Finance Business Partner - Operations | Michael Page |
+| Thu 17 Dec, 08:18 | Financial Analyst | SEFE Marketing & Trading Ltd |
 | Thu 17 Dec, 07:19 | Finance Business Partner | SOCOTEC UK & Ireland |
 | Thu 17 Dec, 06:18 | Management Accountant - 14 Month Contract - Music | Handle Recruitment |
 | Thu 17 Dec, 06:16 | Financial Planning Analyst | Forge Talent |
