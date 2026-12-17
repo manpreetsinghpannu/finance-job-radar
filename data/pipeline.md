@@ -4668,5 +4668,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/valuation-analyst-at-lorien-4503461124 | Lorien | Valuation Analyst | London Area, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/commercial-finance-analyst/57692894 | Cygnet | Commercial Finance Analyst | West Malling, Kent | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/assistant-accountant--part-qualified/57692900 | Michael Page Finance | Assistant Accountant | Part-Qualified | London | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-escode-4503460588 | Escode | Assistant Management Accountant | Manchester Area, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/company-accountant-at-mcs-group-your-specialist-recruitment-consultancy-4503461812 | MCS Group | Your Specialist Recruitment Consultancy | Company Accountant | Magherafelt, Northern Ireland, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/systems-accountant-power-bi/57693464 | ABPM Recruitment Ltd | Systems Accountant (Power BI) | Leicester, Leicestershire | note: via Reed
 
 ## Processed
