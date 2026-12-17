@@ -4710,6 +4710,20 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/assistant-accountant/57694576 | Cobb & Jones Recruitment Limited | Assistant Accountant | Tonbridge, Kent | note: via Reed
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-127906996 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
 - [ ] https://www.linkedin.com/jobs/view/m-a-analyst-motion-services-europe-or-india-at-abb-4503739085 | ABB | M&A Analyst, Motion Services (Europe or India) | Warrington, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-analyst-foodbuy-group-at-foodbuy-group-4503724723 | Foodbuy Group | Commercial Analyst - Foodbuy Group | London, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/high-yield-credit-analyst-at-blacklock-group-4502009600 | Blacklock Group | High Yield Credit Analyst | London Area, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-regulatory-accountant-%E2%80%93-capex-at-anglian-water-services-4502019253 | Anglian Water Services | Assistant Regulatory Accountant – Capex | Huntingdon, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-farnell-global-4503736156 | Farnell Global | Management Accountant | Leeds, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-wilderness-way-4502013529 | WILDERNESS WAY | Management Accountant | Penrith, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-wakefield-at-miller-homes-ltd-4491840476 | Miller Homes Ltd | Accountant - Wakefield | Wakefield, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-financial-control-analyst-at-s1jobs-4503720901 | s1jobs | Graduate Financial Control Analyst | Edinburgh, Scotland, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-controller-finance-at-mobilize-financial-services-4503728572 | Mobilize Financial Services | Graduate Controller - Finance | Maple Cross, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-inspired-education-group-4503735343 | Inspired Education Group | Financial Accountant | London, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-at-febs-4503744242 | FEBS | Accountant | Cambridge, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-finance-business-partner-at-ipsos-in-the-uk-4503716907 | Ipsos in the UK | Assistant Finance Business Partner | London Area, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/valuation-surveyor-at-s1jobs-4503725694 | s1jobs | Valuation Surveyor | Glasgow, Scotland, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/financial-accountant-part-qualified/57694997 | ICONIC RESOURCING LTD | Financial Accountant (Part-Qualified) | Glasgow, Lanarkshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/part-time-management-accountant/57694897 | Morgan McKinley | Part-time Management Accountant | Bristol, Avon | note: via Reed
 
 - [ ] https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/London-United-Kingdom/Corporate-Strategy-Consultant--Specialist_184674 | Vanguard | Corporate Strategy Consultant, Specialist | London, United Kingdom | posted: 2026-12-17
 - [ ] https://www.linkedin.com/jobs/view/assistant-finance-business-partner-at-ipsos-in-the-uk-4503716907 | Ipsos in the UK | Assistant Finance Business Partner | London Area, United Kingdom | posted: 2026-12-17 | note: via LinkedIn

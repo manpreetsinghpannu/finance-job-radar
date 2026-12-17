@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2289 firms checked, 963 matched, 1326 not found.
+Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2290 firms checked, 963 matched, 1327 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1326)
+## Not found (1327)
 
 - &Dine
 - 01Health
@@ -424,6 +424,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Executive Talent Solutions
 - ExxonMobil
 - F5
+- FEBS
 - FERA
 - FINVISE
 - FLIGHTSTORY
@@ -1261,6 +1262,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - W Talent
 - WH Finance Ltd
 - WH Scott
+- WILDERNESS WAY
 - WINGSTOP UK
 - WINGSTOP UK&I
 - WM Morrisons

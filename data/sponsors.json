@@ -3427,6 +3427,11 @@
    "register_name": null,
    "match": "none"
   },
+  "FEBS": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "FERA": {
    "licensed": false,
    "register_name": null,
@@ -10866,6 +10871,11 @@
    "licensed": true,
    "register_name": "Wheatley Software Solutions Limited",
    "match": "prefix"
+  },
+  "WILDERNESS WAY": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "WINGSTOP UK": {
    "licensed": false,
