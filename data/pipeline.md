@@ -4653,4 +4653,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/management-accountant-at-jobssistant-4501152428 | Jobssistant | Management Accountant | London Area, United Kingdom | posted: 2026-12-16 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-hijob-work-4502158576 | HiJob.work | Financial Analyst | United Kingdom | posted: 2026-12-16 | note: via LinkedIn
 
+- [ ] https://hyperiongrp.wd3.myworkdayjobs.com/hyperion_external/job/Home---UK--England/Financial-Analyst_R0020735-1 | Howden (Hyperion) | Financial Analyst | 2 Locations | posted: 2026-12-16
+- [ ] https://www.linkedin.com/jobs/view/assistant-accountant-at-instron-4503299427 | Instron | Assistant Accountant | High Wycombe, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+
 ## Processed
