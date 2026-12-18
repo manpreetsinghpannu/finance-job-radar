@@ -4764,5 +4764,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/assistant-accountant-at-wmjobs-4503926886 | WMJobs | Assistant Accountant | Worcester, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
 - [ ] https://www.s1jobs.com/job/finance-business-partner-127910774 | S1Jobs | Finance Business Partner | Scotland | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/regional-financial-controller-1-year-fixed-term-127909871 | S1Jobs | Regional Financial Controller 1 Year Fixed Term | Scotland | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/graduate-finance-analyst-at-biffa-4503497916 | Biffa | Graduate Finance Analyst | High Wycombe, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/esports-trading-analyst-at-jobgether-4502056380 | Jobgether | Esports Trading Analyst | United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-associate-uk-strategic-advisory-us-elite-boutique-at-dartmouth-partners-4502907849 | Dartmouth Partners | Investment Banking Associate - UK Strategic Advisory | US Elite Boutique. | London Area, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-archer-4502082471 | Archer | Financial Accountant | Belfast, Northern Ireland, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/junior-accountant-mathematician-quant-hedge-fund-london-uk-at-vennbridge-4500839497 | Vennbridge | Junior Accountant/Mathematician - Quant Hedge Fund - London, UK | London Area, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-john-wainwright-co-ltd-4503965424 | John Wainwright & Co Ltd | Finance Business Partner | Shepton Mallet, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
 
 ## Processed
