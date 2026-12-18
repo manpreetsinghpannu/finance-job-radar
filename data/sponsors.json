@@ -7822,6 +7822,11 @@
    "register_name": "Pernod Ricard UK Ltd",
    "match": "exact"
   },
+  "Perrigo Company plc": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Pertemps": {
    "licensed": false,
    "register_name": null,
@@ -10328,6 +10333,11 @@
    "match": "none"
   },
   "Todd Hayes Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Togather": {
    "licensed": false,
    "register_name": null,
    "match": "none"
