@@ -992,6 +992,11 @@
    "register_name": "Autotrader Limited",
    "match": "alias"
   },
+  "Autoglass®": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Automata": {
    "licensed": true,
    "register_name": "Automata Technologies Limited",
@@ -1440,6 +1445,11 @@
   "Beta": {
    "licensed": true,
    "register_name": "BETA UK LIMITED",
+   "match": "exact"
+  },
+  "Betsi Cadwaladr University Health Board": {
+   "licensed": true,
+   "register_name": "The Betsi Cadwaladr University Health Board",
    "match": "exact"
   },
   "Better Placed": {
@@ -3266,6 +3276,11 @@
    "licensed": true,
    "register_name": "Eleven Labs Ltd",
    "match": "exact"
+  },
+  "Elicay Recruitment Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Ellison Institute of Technology Oxford": {
    "licensed": true,
@@ -7427,6 +7442,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Outsized": {
+   "licensed": true,
+   "register_name": "OUTSIZED VENTURES LIMITED",
+   "match": "prefix"
+  },
   "Owens & Minor": {
    "licensed": false,
    "register_name": null,
@@ -8666,6 +8686,11 @@
    "licensed": true,
    "register_name": "Scotia Gas Networks Ltd t/a SGN",
    "match": "trading name"
+  },
+  "SIG Insulation & Dry Lining": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "SJ Group": {
    "licensed": false,

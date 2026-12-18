@@ -4781,5 +4781,15 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/management-accountant-part-time/57696664 | Morgan McKinley | Management Accountant - Part-time | Bristol, Avon | note: via Reed
 - [ ] https://www.s1jobs.com/job/freelance-quantity-surveyor-127911963 | S1Jobs | Freelance Quantity Surveyor | Scotland | note: via S1Jobs
 - [ ] https://scotjobsnet.co.uk/job/financial-reporting-control-analyst-2/ | via ScotJobsNet | Financial Reporting & Control Analyst | Midlothian, Scotland | posted: 2026-12-18 | note: via ScotJobsNet
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-betsi-cadwaladr-university-health-board-4503975602 | Betsi Cadwaladr University Health Board | Financial Analyst | Bangor, Wales, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/operations-finance-business-partner-at-parkdean-resorts-4502919604 | Parkdean Resorts | Operations Finance Business Partner | Newcastle Upon Tyne, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-autoglass%C2%AE-4503978717 | Autoglass® | Finance Business Partner | Bedford, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-sig-insulation-dry-lining-4502098657 | SIG Insulation & Dry Lining | Finance Business Partner | Manchester, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/business-planning-accountant-at-university-of-derby-4502516009 | University of Derby | Business Planning Accountant | Derby, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-analyst-private-markets-at-standard-life-plc-4503979739 | Standard Life plc | Investment Analyst, Private Markets | London, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/cards-payments-credit-risk-consultant-at-outsized-4503995083 | Outsized | Cards & Payments Credit Risk Consultant | England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-%E2%80%93-leasing-at-triple-point-4503957466 | Triple Point | Financial Accountant – Leasing | City Of London, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/trainee-accountant-at-tc-group-4503984267 | TC Group | Trainee Accountant | Portsmouth, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/assistant-accountant/57697110 | Elicay Recruitment Ltd | Assistant Accountant | Swanley, Kent | note: via Reed
 
 ## Processed

@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2308 firms checked, 969 matched, 1339 not found.
+Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2313 firms checked, 971 matched, 1342 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1339)
+## Not found (1342)
 
 - &Dine
 - 01Health
@@ -131,6 +131,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Auricoe
 - Austin Rose Associates
 - Authentic Brands Group
+- Autoglass®
 - Autumnal Partners
 - Aviary Consulting
 - Avove Utilities
@@ -403,6 +404,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Element - creators of Matrix
 - Element Recruitment UK
 - Elevation Recruitment Group
+- Elicay Recruitment Ltd
 - Embat
 - Empirical Search
 - Empower Family Group
@@ -1024,6 +1026,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - SF Partners
 - SF Partners Admin
 - SF Search Partners
+- SIG Insulation & Dry Lining
 - SJ Group
 - SJC Partners
 - SNG
@@ -1346,7 +1349,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - via ScotJobsNet
 - Şişecam
 
-## Matched automatically by close name; worth a glance (139)
+## Matched automatically by close name; worth a glance (140)
 
 - 3S Money → 3S Money Club Limited (prefix)
 - AVEVA → AVEVA Solutions Ltd (prefix)
@@ -1443,6 +1446,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Ohme → Ohme Operations UK Limited (prefix)
 - Oliver James → Oliver James Homes Ltd (prefix)
 - Orbit Group → Orbit Partners Limited (prefix)
+- Outsized → OUTSIZED VENTURES LIMITED (prefix)
 - PEAK International Group → Peak Retail Ltd (prefix)
 - Pantheon → Pantheon Platform UK Limited (prefix)
 - Paxos → Paxos Technology Limited (prefix)
