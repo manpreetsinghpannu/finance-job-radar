@@ -1137,6 +1137,11 @@
    "register_name": null,
    "match": "none"
   },
+  "BEDE GAMING LIMITED": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "BGF": {
    "licensed": true,
    "register_name": "BGF Services Ltd",
@@ -4440,6 +4445,11 @@
   "Harris Federation": {
    "licensed": true,
    "register_name": "Harris Federation",
+   "match": "exact"
+  },
+  "HarrisonParrott Ltd": {
+   "licensed": true,
+   "register_name": "Harrison/Parrott Ltd",
    "match": "exact"
   },
   "Harrods": {

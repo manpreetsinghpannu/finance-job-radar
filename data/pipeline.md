@@ -4807,4 +4807,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/management-accountant-at-head4talent-4504107381 | Head4Talent | Management Accountant | Cardiff, Wales, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/general-ledger-accountant-at-aquila-talent-4502053043 | Aquila Talent | General Ledger Accountant | Newcastle, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
 
+- [ ] https://job-boards.greenhouse.io/drweng/jobs/8497710 | DRW | Risk Analyst - Risk Management | London | posted: 2026-12-18
+- [ ] https://www.linkedin.com/jobs/view/assistant-accountant-at-bede-gaming-limited-4502536760 | BEDE GAMING LIMITED | Assistant Accountant | Newcastle Upon Tyne, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-analyst-12-month-contract-at-distinct-b-corp-4504114265 | Distinct | B Corp | Treasury Analyst - 12 month contract | West Yorkshire, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/qualified-accountant-part-time-temporary/57698182 | HarrisonParrott Ltd | Qualified Accountant - Part time, Temporary | London | note: via Reed
+
 ## Processed
