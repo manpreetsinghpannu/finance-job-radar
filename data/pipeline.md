@@ -4798,4 +4798,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/corporate-development-capital-markets-associate-at-camino-search-4502534198 | Camino Search | Corporate Development & Capital Markets Associate | London Area, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/finance-assistant-accountant/57686407 | Newstaff Employment | Finance Assistant Accountant | London Colney, Hertfordshire | note: via Reed
 
+- [ ] https://ekeq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/77740 | Next | Assistant Finance Analyst - 7 month FTC | Leicester, Leicestershire, United Kingdom | posted: 2026-12-18
+- [ ] https://www.linkedin.com/jobs/view/group-finance-business-partner-project-accountant-at-michael-page-4503969971 | Michael Page | Group Finance Business Partner/Project Accountant | Chorley, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/cost-modelling-analyst-quantity-surveyor-main-works-at-mace-4495529160 | Mace | Cost Modelling Analyst/Quantity Surveyor - Main Works | London, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+
 ## Processed
