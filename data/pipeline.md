@@ -4832,8 +4832,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/festival-finance-business-partner-at-togather-4504127948 | Togather | Festival Finance Business Partner | London, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/real-estate-valuation-at-deutsche-bank-4504136924 | Deutsche Bank | Real Estate Valuation | London, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
 - [ ] https://www.s1jobs.com/job/accountant-hscp-finance-resources-wdn06880-127912990 | S1Jobs | Accountant Hscp Finance Resources Wdn06880 | Scotland | note: via S1Jobs
-- [ ] https://www.linkedin.com/jobs/view/navy-command-assistant-finance-business-partner-at-uk-ministry-of-defence-4502969081 | UK Ministry of Defence | Navy Command - Assistant Finance Business Partner | Faslane Port, Scotland, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-portfolio-valuation-and-fund-advisory-services-structured-products-2027-graduate-london-at-houlihan-lokey-4504170703 | Houlihan Lokey | Financial Analyst, Portfolio Valuation and Fund Advisory Services (Structured Products), 2027 Graduate - London | London, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
-- [ ] https://www.linkedin.com/jobs/view/financial-management-accountant-at-investigo-4503990241 | Investigo | Financial Management Accountant | Stevenage, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
 
 ## Processed

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T23:09:40.222Z",
+ "generated_at": "2026-12-18T23:33:23.904Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 359,
+   "matching": 357,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -2684,11 +2684,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/associate-corporate-banking-at-td-securities-4487506315": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 6
   },
   "https://www.linkedin.com/jobs/view/partnership-accountant-at-ampa-legal-professional-services-4484876306": {
    "id": "finance",
@@ -5379,11 +5374,6 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 11
-  },
-  "https://www.linkedin.com/jobs/view/commercial-finance-associate-at-artscapy-4496598856": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 16
   },
   "https://www.reed.co.uk/jobs/finance-analyst/57628701": {
    "id": "finance",
@@ -8640,11 +8630,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 10
   },
-  "https://www.linkedin.com/jobs/view/assistant-financial-accountant-at-bayman-atkinson-smythe-4499796575": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
   "https://www.linkedin.com/jobs/view/assistant-finance-business-partner-at-ipsum-4499105909": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -11500,20 +11485,10 @@
    "cv": "Finance (FP&A) CV",
    "score": 4
   },
-  "https://www.linkedin.com/jobs/view/navy-command-assistant-finance-business-partner-at-uk-ministry-of-defence-4502969081": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 21
-  },
   "https://www.linkedin.com/jobs/view/financial-analyst-portfolio-valuation-and-fund-advisory-services-structured-products-2027-graduate-london-at-houlihan-lokey-4504170703": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 22
-  },
-  "https://www.linkedin.com/jobs/view/financial-management-accountant-at-investigo-4503990241": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 17
   }
  }
 }
