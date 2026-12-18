@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Fri 18 Dec, 02:19** (UK time) · **2268 open roles** at 1342 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Fri 18 Dec, 04:27** (UK time) · **2268 open roles** at 1342 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,22 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Fri 18 Dec, 02:09** · hourly scan · checked 202 boards · **5 new roles**
+**Fri 18 Dec, 04:14** · hourly scan · checked 202 boards · **0 new roles**
 
-### Finance (FP&A) CV: 4
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-17 | [Commercial Finance Business Partner (FTC)](https://www.linkedin.com/jobs/view/commercial-finance-business-partner-ftc-at-the-economist-4493804846) | The Economist | London, England, United Kingdom | ❔ |
-| 2026-12-17 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-computacenter-4503721230) | Computacenter | Hatfield, England, United Kingdom | ✅ |
-| 2026-12-17 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-le-monde-b%C3%A9ryl-4503733220) | Le Monde Béryl | London Area, United Kingdom | ❔ |
-| 2026-12-17 | [General Ledger Accountant](https://www.linkedin.com/jobs/view/general-ledger-accountant-at-rose-biosolutions-4502011569) | Rose BioSolutions | Keele, England, United Kingdom | ❔ |
-
-### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-18 | [Associate Front Office Quantitative Analyst - Commodities, Capital Markets (London)](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/London-United-Kingdom-of-Great-Britain-and-Northern-Ireland/Associate-Front-Office-Quantitative-Analyst---Commodities--Capital-Markets--London-_R-0000195529-2) | RBC | London, United Kingdom of Great Britain and Northe | ✅ |
+Nothing new this time. The last scan that found something was **Fri 18 Dec, 02:09** (5: Finance 4 · Investment 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -71,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Friday 18 December
+
+<sub>Nothing new at: 04:14</sub>
 
 <details>
 <summary><b>02:09</b> · hourly scan · <b>5 new</b> → Finance 4 · Investment 1</summary>
@@ -2069,24 +2058,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-12-11 | [Portfolio Management Analyst - Graduate](https://www.linkedin.com/jobs/view/portfolio-management-analyst-graduate-at-swiss-re-4499768622) | Swiss Re | London, England, United Kingdom | ✅ |
-
-</details>
-
-<details>
-<summary><b>03:45</b> · hourly scan · <b>3 new</b> → Finance 2 · Credit 1</summary>
-
-#### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-11 | [Corporate Financial Analyst](https://www.linkedin.com/jobs/view/corporate-financial-analyst-at-the-global-institute-for-health-and-human-rights-4501097079) | The Global Institute for Health and Human Rights | Luton, England, United Kingdom | ❔ |
-| 2026-12-10 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-cycle-pharmaceuticals-4484665412) | Cycle Pharmaceuticals | Cambridge, England, United Kingdom | ✅ |
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| — | [Ratings Associate Structured Finance Group](https://careers.moodys.com/en/job/london/ratings-associate-structured-finance-group/49841/104452649952) | Moody's | London, England | ✅ |
 
 </details>
 
