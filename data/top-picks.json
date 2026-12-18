@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T15:16:15.948Z",
+ "generated_at": "2026-12-18T15:44:29.298Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 353,
+   "matching": 354,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -6150,11 +6150,6 @@
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
   },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-copello-global-4495468626": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
   "https://www.linkedin.com/jobs/view/investment-banking-emea-leveraged-finance-mid-cap-analyst-london-at-jpmorganchase-4473546054": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -6229,11 +6224,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 17
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-diversejobsmatter-4498161161": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
   },
   "https://www.linkedin.com/jobs/view/analyst-private-capital-markets-at-financial-technology-partners-ft-partners-4485854361": {
    "id": "investment",
@@ -11510,15 +11500,40 @@
    "cv": "Finance (FP&A) CV",
    "score": 21
   },
+  "https://www.linkedin.com/jobs/view/project-finance-analyst-at-teksystems-4502531649": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
   "https://www.linkedin.com/jobs/view/group-finance-business-partner-project-accountant-at-michael-page-4503969971": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 21
   },
-  "https://www.linkedin.com/jobs/view/cost-modelling-analyst-quantity-surveyor-main-works-at-mace-4495529160": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
+  "https://www.linkedin.com/jobs/view/liquid-credit-investment-associate-global-credit-fund-at-confidential-global-4504115094": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 16
+  },
+  "https://www.linkedin.com/jobs/view/assistant-accountant-at-bede-gaming-4502529746": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/graduate-trainee-accountant-2027-at-old-mill-4502944369": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/management-accountant-at-head4talent-4504107381": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/general-ledger-accountant-at-aquila-talent-4502053043": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   }
  }
 }

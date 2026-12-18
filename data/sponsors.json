@@ -697,6 +697,11 @@
    "register_name": "Aptura AI UK Ltd.",
    "match": "exact"
   },
+  "Aquila Talent": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Aramark": {
    "licensed": true,
    "register_name": "Aramark Ltd",
@@ -1386,6 +1391,11 @@
    "licensed": true,
    "register_name": "Beckett's Foods Limited",
    "match": "exact"
+  },
+  "Bede Gaming": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Believ": {
    "licensed": false,
@@ -4522,6 +4532,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Head4Talent": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Head4Talent Ltd": {
    "licensed": false,
    "register_name": null,
@@ -7367,6 +7382,11 @@
    "register_name": "Ohme Operations UK Limited",
    "match": "prefix"
   },
+  "Old Mill": {
+   "licensed": true,
+   "register_name": "The Old Mill Cafe",
+   "match": "prefix"
+  },
   "Oliver James": {
    "licensed": true,
    "register_name": "Oliver James Homes Ltd",
@@ -9728,6 +9748,11 @@
    "match": "none"
   },
   "TD Securities": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "TEKsystems": {
    "licensed": false,
    "register_name": null,
    "match": "none"

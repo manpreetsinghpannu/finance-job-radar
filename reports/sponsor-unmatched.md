@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2316 firms checked, 972 matched, 1344 not found.
+Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2321 firms checked, 973 matched, 1348 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1344)
+## Not found (1348)
 
 - &Dine
 - 01Health
@@ -92,6 +92,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Appcastenterprise
 - Apply Recruitment
 - Aptic Groupe
+- Aquila Talent
 - Aramark Global Energy
 - Arcade Food Halls
 - Arcana
@@ -166,6 +167,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Beagle HR - Advice - Compliance - Processes
 - Bear Consulting (UK) Ltd
 - Beaumont Select Ltd
+- Bede Gaming
 - Believ
 - Belinda Roberts Ltd
 - Bellwether
@@ -553,6 +555,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Hays Accounts and Finance
 - Hays Senior Finance
 - Hays Specialist Recruitment Limited
+- Head4Talent
 - Head4Talent Ltd
 - Headpoint Advisors
 - Headstar
@@ -1135,6 +1138,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - TCS
 - TD Bank
 - TD Securities
+- TEKsystems
 - TEMPLEWOOD RECRUITMENT LTD
 - THG Ingenuity
 - TIME Appointments Ltd
@@ -1351,7 +1355,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - via ScotJobsNet
 - Şişecam
 
-## Matched automatically by close name; worth a glance (140)
+## Matched automatically by close name; worth a glance (141)
 
 - 3S Money → 3S Money Club Limited (prefix)
 - AVEVA → AVEVA Solutions Ltd (prefix)
@@ -1446,6 +1450,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Octopus → Octopus Energy Limited (prefix)
 - Octopus Group → Octopus Energy Limited (prefix)
 - Ohme → Ohme Operations UK Limited (prefix)
+- Old Mill → The Old Mill Cafe (prefix)
 - Oliver James → Oliver James Homes Ltd (prefix)
 - Orbit Group → Orbit Partners Limited (prefix)
 - Outsized → OUTSIZED VENTURES LIMITED (prefix)
