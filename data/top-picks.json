@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T22:25:04.119Z",
+ "generated_at": "2026-12-18T23:09:40.222Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 356,
+   "matching": 359,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -120,8 +120,20 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 61,
+   "matching": 62,
    "picks": [
+    {
+     "title": "Financial Analyst, Portfolio Valuation and Fund Advisory Services (Structured Products), 2027 Graduate - London",
+     "company": "Houlihan Lokey",
+     "location": "London, England, United Kingdom",
+     "posted": "2026-12-18",
+     "url": "https://www.linkedin.com/jobs/view/financial-analyst-portfolio-valuation-and-fund-advisory-services-structured-products-2027-graduate-london-at-houlihan-lokey-4504170703",
+     "score": 22,
+     "why": [
+      "Valuation"
+     ],
+     "sponsor": true
+    },
     {
      "title": "Leveraged Finance Underwriting – Analyst",
      "company": "Citi",
@@ -133,26 +145,26 @@
       "Leveraged Finance"
      ],
      "sponsor": true
-    },
-    {
-     "title": "Investment Banking Analyst, Tech Enabled Services",
-     "company": "William Blair",
-     "location": "London, England, United Kingdom",
-     "posted": "2026-12-16",
-     "url": "https://www.linkedin.com/jobs/view/investment-banking-analyst-tech-enabled-services-at-william-blair-4501197528",
-     "score": 22,
-     "why": [
-      "Investment Banking"
-     ],
-     "sponsor": true
     }
    ]
   },
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 17,
+   "matching": 18,
    "picks": [
+    {
+     "title": "Financial Analyst, Portfolio Valuation and Fund Advisory Services (Structured Products), 2027 Graduate - London",
+     "company": "Houlihan Lokey",
+     "location": "London, England, United Kingdom",
+     "posted": "2026-12-18",
+     "url": "https://www.linkedin.com/jobs/view/financial-analyst-portfolio-valuation-and-fund-advisory-services-structured-products-2027-graduate-london-at-houlihan-lokey-4504170703",
+     "score": 16,
+     "why": [
+      "Advisory"
+     ],
+     "sponsor": true
+    },
     {
      "title": "Interim Corporate Strategy Associate (12 month FTC)",
      "company": "Jupiter Asset Management",
@@ -164,25 +176,13 @@
       "Strategy Associate"
      ],
      "sponsor": true
-    },
-    {
-     "title": "Strategy Consultant (m/f/d)",
-     "company": "Altman Solon",
-     "location": "London, England, United Kingdom",
-     "posted": "2026-12-05",
-     "url": "https://www.linkedin.com/jobs/view/strategy-consultant-m-f-d-at-altman-solon-4471350417",
-     "score": 14,
-     "why": [
-      "Strategy Consultant"
-     ],
-     "sponsor": true
     }
    ]
   },
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 22,
+   "matching": 23,
    "picks": [
     {
      "title": "Investment Analyst - Social Impact - Real Estate",
@@ -215,7 +215,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 12,
+   "matching": 13,
    "picks": [
     {
      "title": "Finance Analyst – Portfolio Monitoring & Valuations",
@@ -1259,11 +1259,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 5
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-fox-s-burton-s-companies-fbc-uk-4454765293": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
   },
   "https://mufgub.wd3.myworkdayjobs.com/mufg-careers/job/London/Equity-Capital-Markets--Analyst_10079971-WD-1": {
    "id": "equity",
@@ -8050,11 +8045,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 14
   },
-  "https://scotjobsnet.co.uk/job/regional-accountant-americas/": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
-  },
   "https://scotjobsnet.co.uk/job/statutory-reporting-accountant-motherwell-ml1-1ru/": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -8275,26 +8265,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 6
   },
-  "https://scotjobsnet.co.uk/job/associate-accountant-finance-associate/": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 9
-  },
-  "https://scotjobsnet.co.uk/job/group-finance-analyst/": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
-  "https://scotjobsnet.co.uk/job/investment-operations-analyst/": {
-   "id": "fund",
-   "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 14
-  },
-  "https://scotjobsnet.co.uk/job/accountant-uk-fuels/": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
-  },
   "https://scotjobsnet.co.uk/job/associate-accountant-healthcare-edinburgh-uk-edinburgh-scotland/": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -8426,11 +8396,6 @@
    "score": 10
   },
   "https://www.reed.co.uk/jobs/junior-fp-a-analyst/57669911": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
-  "https://scotjobsnet.co.uk/job/financial-analyst-glasgow/": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
@@ -8834,11 +8799,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 12
-  },
-  "https://scotjobsnet.co.uk/job/finance-associate-2/": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 7
   },
   "https://scotjobsnet.co.uk/job/investment-analyst-fund-accounting-12-month-fixed-term-contract/": {
    "id": "fund",
@@ -9614,11 +9574,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/assistant-accountant-at-the-electric-car-scheme-4502204657": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
   },
   "https://www.linkedin.com/jobs/view/assistant-accountant-at-skills-federation-4500303756": {
    "id": "finance",
@@ -11544,6 +11499,21 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
+  },
+  "https://www.linkedin.com/jobs/view/navy-command-assistant-finance-business-partner-at-uk-ministry-of-defence-4502969081": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 21
+  },
+  "https://www.linkedin.com/jobs/view/financial-analyst-portfolio-valuation-and-fund-advisory-services-structured-products-2027-graduate-london-at-houlihan-lokey-4504170703": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 22
+  },
+  "https://www.linkedin.com/jobs/view/financial-management-accountant-at-investigo-4503990241": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 17
   }
  }
 }
