@@ -4760,4 +4760,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/graduate-trainee-aca-accountant--canterbury/57696007 | Hawke Search | Graduate / Trainee ACA Accountant – Canterbury | Canterbury, Kent | note: via Reed
 - [ ] https://www.s1jobs.com/job/accountant-mor12486-127908061 | S1Jobs | Accountant Mor12486 | Scotland | note: via S1Jobs
 
+- [ ] https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400103813 | Sainsbury's | Commercial Finance Analyst - Retail Costs / Shrink | London, London, United Kingdom | posted: 2026-12-18
+- [ ] https://www.linkedin.com/jobs/view/assistant-accountant-at-wmjobs-4503926886 | WMJobs | Assistant Accountant | Worcester, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.s1jobs.com/job/finance-business-partner-127910774 | S1Jobs | Finance Business Partner | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/regional-financial-controller-1-year-fixed-term-127909871 | S1Jobs | Regional Financial Controller 1 Year Fixed Term | Scotland | note: via S1Jobs
+
 ## Processed
