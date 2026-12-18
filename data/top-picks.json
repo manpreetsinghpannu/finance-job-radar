@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T19:46:46.512Z",
+ "generated_at": "2026-12-18T21:24:17.654Z",
  "order": [
   "finance",
   "credit",
@@ -1530,11 +1530,6 @@
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
   },
-  "https://www.linkedin.com/jobs/view/shipping-accountant-at-richard-james-recruitment-specialists-ltd-4491293805": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 2
-  },
   "https://careers.ey.com/ey/job/Enterprise-Risk-AssociateSenior-Associate%2C-Risk-Consulting-048583/697394801/": {
    "id": "credit",
    "cv": "Credit CV",
@@ -1904,11 +1899,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10
-  },
-  "https://www.linkedin.com/jobs/view/research-analyst-credit-investments-group-at-ubs-4491870349": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 15
   },
   "https://www.linkedin.com/jobs/view/investment-banking-associate-healthcare-at-baird-4491887050": {
    "id": "investment",
@@ -2670,11 +2660,6 @@
    "cv": "Credit CV",
    "score": 12
   },
-  "https://www.linkedin.com/jobs/view/finance-business-partner-wellness-projects-at-holland-barrett-4492949313": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 13
-  },
   "https://www.linkedin.com/jobs/view/financial-accountant-at-7im-4492828826": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -3284,11 +3269,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/graduate-financial-analyst-at-citygrad-4493677426": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 15
   },
   "https://www.linkedin.com/jobs/view/assistant-accountant-at-leicestershire-county-council-4492636370": {
    "id": "finance",
