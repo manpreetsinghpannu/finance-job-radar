@@ -2397,6 +2397,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Claranet": {
+   "licensed": true,
+   "register_name": "Claranet Ltd",
+   "match": "exact"
+  },
   "Clarks": {
    "licensed": false,
    "register_name": null,
@@ -3903,6 +3908,11 @@
    "match": "none"
   },
   "GPN Recruitment Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "GRAYCE": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -6888,6 +6898,11 @@
    "match": "prefix"
   },
   "NEXT Wholly Owned Brands": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "NFP People Limited": {
    "licensed": false,
    "register_name": null,
    "match": "none"

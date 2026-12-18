@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2313 firms checked, 971 matched, 1342 not found.
+Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2316 firms checked, 972 matched, 1344 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1342)
+## Not found (1344)
 
 - &Dine
 - 01Health
@@ -484,6 +484,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - GMA Consulting
 - GP Fund Solutions
 - GPN Recruitment Ltd
+- GRAYCE
 - GREENE KING BREWING & RETAILING
 - GSR Markets
 - Gallagher
@@ -824,6 +825,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - NC Associates
 - NCR Atleos
 - NEXT Wholly Owned Brands
+- NFP People Limited
 - NFU
 - NHS Scotland
 - Natixis Corporate & Investment Banking

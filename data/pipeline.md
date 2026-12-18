@@ -4791,5 +4791,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-accountant-%E2%80%93-leasing-at-triple-point-4503957466 | Triple Point | Financial Accountant – Leasing | City Of London, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/trainee-accountant-at-tc-group-4503984267 | TC Group | Trainee Accountant | Portsmouth, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/assistant-accountant/57697110 | Elicay Recruitment Ltd | Assistant Accountant | Swanley, Kent | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/graduate-finance-analyst-at-grayce-4504100030 | GRAYCE | Graduate Finance Analyst | Manchester, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-claranet-4503986973 | Claranet | Management Accountant | Gloucester, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/regulation-and-accreditation-officer/57697385 | NFP People Limited | Regulation and Accreditation Officer | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/finance-business-partner/57697288 | VisionFR Ltd | Finance Business Partner | London | note: via Reed
 
 ## Processed
