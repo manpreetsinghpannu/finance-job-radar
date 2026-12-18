@@ -4795,5 +4795,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/management-accountant-at-claranet-4503986973 | Claranet | Management Accountant | Gloucester, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/regulation-and-accreditation-officer/57697385 | NFP People Limited | Regulation and Accreditation Officer | London | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/finance-business-partner/57697288 | VisionFR Ltd | Finance Business Partner | London | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/corporate-development-capital-markets-associate-at-camino-search-4502534198 | Camino Search | Corporate Development & Capital Markets Associate | London Area, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/finance-assistant-accountant/57686407 | Newstaff Employment | Finance Assistant Accountant | London Colney, Hertfordshire | note: via Reed
 
 ## Processed

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T13:29:28.759Z",
+ "generated_at": "2026-12-18T14:17:35.936Z",
  "order": [
   "finance",
   "credit",
@@ -600,20 +600,10 @@
    "cv": "Finance (FP&A) CV",
    "score": 7
   },
-  "https://www.reed.co.uk/jobs/management-accountant/57532854": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
   "https://www.reed.co.uk/jobs/graduate-financial-accountant/57537301": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
-  },
-  "https://www.reed.co.uk/jobs/graduate-assistant-accountant/57534711": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 5
   },
   "https://www.reed.co.uk/jobs/dutch-speaking-finance-graduate-client-service-associate/57530839": {
    "id": "other",
@@ -730,16 +720,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 11
   },
-  "https://www.reed.co.uk/jobs/commercial-management-accountant/57534250": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 13
-  },
-  "https://www.reed.co.uk/jobs/management-accountant/57534282": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
   "https://www.reed.co.uk/jobs/management-accountant/57538142": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -809,11 +789,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-card-factory-4485780642": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 21
   },
   "https://www.reed.co.uk/jobs/management-accountant/57543746": {
    "id": "finance",
@@ -3714,11 +3689,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 9
-  },
-  "https://www.reed.co.uk/jobs/financial-planning-analysis/57608685": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
   },
   "https://www.reed.co.uk/jobs/treasury-assistant/57608728": {
    "id": "finance",
@@ -11539,6 +11509,16 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 11
+  },
+  "https://www.linkedin.com/jobs/view/corporate-development-capital-markets-associate-at-camino-search-4502534198": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 10
+  },
+  "https://www.reed.co.uk/jobs/finance-assistant-accountant/57686407": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 9
   }
  }
 }
