@@ -4751,4 +4751,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/logistics-finance-business-partner-at-m%C3%BCller-uk-ireland-4493427718 | Müller UK & Ireland | Logistics Finance Business Partner | Bridgwater, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-yolk-expressa-4503055618 | Yolk Expressa | Finance Analyst | Rainham, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
 
+- [ ] https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/London-United-Kingdom-of-Great-Britain-and-Northern-Ireland/Associate-Front-Office-Quantitative-Analyst---Commodities--Capital-Markets--London-_R-0000195529-2 | RBC | Associate Front Office Quantitative Analyst - Commodities, Capital Markets (London) | London, United Kingdom of Great Britain and Northern Ireland | posted: 2026-12-18
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-computacenter-4503721230 | Computacenter | Financial Analyst | Hatfield, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-finance-business-partner-ftc-at-the-economist-4493804846 | The Economist | Commercial Finance Business Partner (FTC) | London, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-at-le-monde-b%C3%A9ryl-4503733220 | Le Monde Béryl | Accountant | London Area, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/general-ledger-accountant-at-rose-biosolutions-4502011569 | Rose BioSolutions | General Ledger Accountant | Keele, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+
 ## Processed

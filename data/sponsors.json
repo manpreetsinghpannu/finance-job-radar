@@ -2547,6 +2547,11 @@
    "register_name": "Compass Group UK & Ireland Limited Registered Office",
    "match": "prefix"
   },
+  "Computacenter": {
+   "licensed": true,
+   "register_name": "Computacenter (UK) Ltd",
+   "match": "exact"
+  },
   "Computershare": {
    "licensed": false,
    "register_name": null,
@@ -5642,6 +5647,11 @@
    "register_name": "Lazard & Co., Services Limited",
    "match": "alias"
   },
+  "Le Monde Béryl": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "LeMieux": {
    "licensed": true,
    "register_name": "LeMieux Limited",
@@ -8472,6 +8482,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Rose BioSolutions": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Ross-shire Engineering Limited": {
    "licensed": true,
    "register_name": "Ross-shire Engineering Ltd",
@@ -9941,6 +9956,11 @@
    "licensed": true,
    "register_name": "Dune Advisors Limited",
    "match": "prefix"
+  },
+  "The Economist": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "The Electric Car Scheme": {
    "licensed": false,

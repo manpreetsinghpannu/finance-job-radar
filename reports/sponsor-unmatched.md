@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2300 firms checked, 966 matched, 1334 not found.
+Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2304 firms checked, 967 matched, 1337 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1334)
+## Not found (1337)
 
 - &Dine
 - 01Health
@@ -683,6 +683,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Larbey Evans
 - Latus Group
 - Latymer Search
+- Le Monde Béryl
 - Legends Global
 - Leisure
 - Leisure Employment Services
@@ -1000,6 +1001,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Roke
 - Rokstone Underwriting
 - Room At The Top Recruitment
+- Rose BioSolutions
 - Rothstein Recruitment
 - Royal Caribbean Group
 - Royal College Of Physicians & Surgeons Of Glasgow
@@ -1154,6 +1156,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - The Automobile Association
 - The British Psychological Society
 - The Business Connection Group
+- The Economist
 - The Electric Car Scheme
 - The Emerald Group Ltd, Search and Selection
 - The Employment Network
