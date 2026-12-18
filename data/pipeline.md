@@ -4825,8 +4825,12 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/commercial-finance-business-partner-at-mediq-uk-4504113772 | Mediq UK | Commercial Finance Business Partner | Castle Donington, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/assistant-management-accountant/57698387 | Headstar | Assistant Management Accountant | Leeds, West Yorkshire | note: via Reed
 - [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-bank-of-america-4504138384 | Bank of America | Finance Analyst | Chester, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/navy-command-assistant-finance-business-partner-at-defence-infrastructure-organisation-dio-4504126985 | Defence Infrastructure Organisation (DIO) | Navy Command - Assistant Finance Business Partner | Faslane Port, Scotland, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/accountant-at-perrigo-company-plc-4502553080 | Perrigo Company plc | Accountant | Wrafton, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-finance-business-partner-at-cgp-books-4502555226 | CGP Books | Commercial Finance Business Partner | Broughton In Furness, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-financial-accountant-at-the-university-of-edinburgh-4502560473 | The University of Edinburgh | Assistant Financial Accountant | Edinburgh, Scotland, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/festival-finance-business-partner-at-togather-4504127948 | Togather | Festival Finance Business Partner | London, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/real-estate-valuation-at-deutsche-bank-4504136924 | Deutsche Bank | Real Estate Valuation | London, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
 - [ ] https://www.s1jobs.com/job/accountant-hscp-finance-resources-wdn06880-127912990 | S1Jobs | Accountant Hscp Finance Resources Wdn06880 | Scotland | note: via S1Jobs
 
 ## Processed

@@ -1887,6 +1887,11 @@
    "register_name": "Logica Ltd t/a CGI",
    "match": "trading name"
   },
+  "CGP Books": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "CHEManager International": {
    "licensed": false,
    "register_name": null,
