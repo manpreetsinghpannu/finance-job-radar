@@ -1212,6 +1212,11 @@
    "register_name": null,
    "match": "none"
   },
+  "BRITISH MEDICAL ASSOCIATION": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "BSI": {
    "licensed": false,
    "register_name": null,
@@ -4062,6 +4067,11 @@
    "register_name": "Graham Capital LLP",
    "match": "alias"
   },
+  "Graham Capital Management, L.P.": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Grainger & Worrall": {
    "licensed": false,
    "register_name": null,
@@ -6802,6 +6812,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Müller UK & Ireland": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "NBCUniversal": {
    "licensed": true,
    "register_name": "NBCUniversal International Limited",
@@ -7100,6 +7115,11 @@
   "Nottingham City Council": {
    "licensed": true,
    "register_name": "Nottingham City Council",
+   "match": "exact"
+  },
+  "Nottingham Community Housing Association": {
+   "licensed": true,
+   "register_name": "Nottingham Community Housing Association",
    "match": "exact"
   },
   "Nottingham Trent University": {
@@ -11241,6 +11261,11 @@
    "licensed": true,
    "register_name": "YTL Construction (UK) Ltd",
    "match": "exact"
+  },
+  "Yolk Expressa": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Yolk Recruitment Ltd": {
    "licensed": false,

@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2295 firms checked, 965 matched, 1330 not found.
+Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2300 firms checked, 966 matched, 1334 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1330)
+## Not found (1334)
 
 - &Dine
 - 01Health
@@ -150,6 +150,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - BOC UK & Ireland
 - BOLDSCIENCE
 - BRD Search Limited
+- BRITISH MEDICAL ASSOCIATION
 - BSI
 - BTG Eddisons
 - BTG Recruitment
@@ -501,6 +502,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Go Off Road Powersports
 - Goodlord
 - Grafton Banks Finance Ltd
+- Graham Capital Management, L.P.
 - Grainger & Worrall
 - Granard Consulting
 - Graphite Partners
@@ -813,6 +815,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Morson Edge
 - Motorway
 - Murphy
+- Müller UK & Ireland
 - NC Associates
 - NCR Atleos
 - NEXT Wholly Owned Brands
@@ -1302,6 +1305,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - YETI Coolers
 - YO HR Consultancy
 - YRH Finance Team Limited
+- Yolk Expressa
 - Yolk Recruitment Ltd
 - Your Golf Travel
 - Your Recruitment Partner

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T23:27:42.464Z",
+ "generated_at": "2026-12-18T00:28:52.587Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 364,
+   "matching": 343,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 57,
+   "matching": 54,
    "picks": [
     {
      "title": "2027 Banking, Lending & Trading (within Wealth Management) Graduate Programme",
@@ -120,7 +120,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 63,
+   "matching": 59,
    "picks": [
     {
      "title": "Leveraged Finance Underwriting – Analyst",
@@ -151,7 +151,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 17,
+   "matching": 16,
    "picks": [
     {
      "title": "Interim Corporate Strategy Associate (12 month FTC)",
@@ -182,7 +182,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 23,
+   "matching": 22,
    "picks": [
     {
      "title": "Investment Analyst - Social Impact - Real Estate",
@@ -1830,11 +1830,6 @@
    "cv": "Equity CV",
    "score": 18
   },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-johnsons-workwear-4490462963": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
   "https://www.reed.co.uk/jobs/management-accountant/57584814": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -2334,11 +2329,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 9
-  },
-  "https://www.linkedin.com/jobs/view/contract-finance-analyst-at-harvey-john-4492419010": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/uk-treasury-implementation-specialist-at-embat-4491615357": {
    "id": "finance",
@@ -3730,11 +3720,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 8
   },
-  "https://www.linkedin.com/jobs/view/fund-accountant-at-w-talent-4494155090": {
-   "id": "fund",
-   "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 11
-  },
   "https://www.linkedin.com/jobs/view/strategic-finance-associate-uk-at-prima-4478502563": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -4420,11 +4405,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 14
   },
-  "https://rbs.wd3.myworkdayjobs.com/rbs/job/London/Solution-Architect--Financial-Planning_R-00287460-2": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
   "https://www.linkedin.com/jobs/view/fp-a-analyst-at-control-risks-4495284787": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -4789,11 +4769,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 13
-  },
-  "https://www.linkedin.com/jobs/view/valuation-surveyor-at-carter-jonas-4493894211": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/management-accountant-quick-start-required-at-edward-mann-4493888397": {
    "id": "finance",
@@ -9935,61 +9910,6 @@
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
   },
-  "https://www.adzuna.co.uk/jobs/land/ad/6004076829": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 6
-  },
-  "https://www.adzuna.co.uk/jobs/details/6003992795": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
-  "https://www.adzuna.co.uk/jobs/details/6003986089": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
-  "https://www.adzuna.co.uk/jobs/details/6003922650": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 19
-  },
-  "https://www.adzuna.co.uk/jobs/details/6003863096": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 6
-  },
-  "https://www.adzuna.co.uk/jobs/details/6003838453": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 16
-  },
-  "https://www.adzuna.co.uk/jobs/details/6003771653": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 6
-  },
-  "https://www.adzuna.co.uk/jobs/details/6003746586": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
-  "https://www.adzuna.co.uk/jobs/details/6003669058": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 7
-  },
-  "https://www.adzuna.co.uk/jobs/details/6003453043": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 6
-  },
-  "https://www.adzuna.co.uk/jobs/details/6003142801": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 9
-  },
   "https://www.linkedin.com/jobs/view/group-fp-a-analyst-at-marks-sattin-4500308460": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -10179,11 +10099,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/project-accountant-at-hays-4501252489": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 9
   },
   "https://www.reed.co.uk/jobs/treasury-risk-officer-selby-jennings/57684360": {
    "id": "finance",
@@ -11629,6 +11544,36 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
+  },
+  "https://www.adzuna.co.uk/jobs/details/6008627776": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 18
+  },
+  "https://www.adzuna.co.uk/jobs/details/6008627553": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.adzuna.co.uk/jobs/land/ad/6008578145": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.adzuna.co.uk/jobs/details/6008570685": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 21
+  },
+  "https://www.linkedin.com/jobs/view/logistics-finance-business-partner-at-m%C3%BCller-uk-ireland-4493427718": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/finance-analyst-at-yolk-expressa-4503055618": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
   }
  }
 }

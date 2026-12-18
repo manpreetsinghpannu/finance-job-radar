@@ -4744,5 +4744,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/finance-business-partner-ci-at-culina-4502034331 | Culina | Finance Business Partner - CI | Lutterworth, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-accountant-onsite-role-at-lucy-group-ltd-4383108480 | Lucy Group Ltd | Financial Accountant - Onsite Role | Dartford, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/management-accountant-at-evac-group-4502479405 | Evac Group | Management Accountant | Chesterfield, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.adzuna.co.uk/jobs/details/6008627776 | Graham Capital Management, L.P. | Quantitative Research Analyst | UK | posted: 2026-12-17 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6008627553 | BRITISH MEDICAL ASSOCIATION | Workforce Finance Analyst | UK | posted: 2026-12-17 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/6008578145 | SF Partners | Ledger Assistant Accountant | Lenton, Nottingham | posted: 2026-12-17 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6008570685 | Nottingham Community Housing Association | Assistant Management Accountant | Nottingham, Nottinghamshire | posted: 2026-12-17 | note: via Adzuna
+- [ ] https://www.linkedin.com/jobs/view/logistics-finance-business-partner-at-m%C3%BCller-uk-ireland-4493427718 | Müller UK & Ireland | Logistics Finance Business Partner | Bridgwater, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-yolk-expressa-4503055618 | Yolk Expressa | Finance Analyst | Rainham, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
 
 ## Processed
