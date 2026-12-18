@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T05:27:31.914Z",
+ "generated_at": "2026-12-18T07:30:15.428Z",
  "order": [
   "finance",
   "credit",
@@ -605,40 +605,10 @@
    "cv": "Finance (FP&A) CV",
    "score": 4
   },
-  "https://www.reed.co.uk/jobs/accounts-assistant-progression-to-chartered-accountant/57536249": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 5
-  },
-  "https://www.reed.co.uk/jobs/finance-business-partner/57536236": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 7
-  },
-  "https://www.reed.co.uk/jobs/treasury-accountant/57534932": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 6
-  },
   "https://www.reed.co.uk/jobs/management-accountant/57532879": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 7
-  },
-  "https://www.reed.co.uk/jobs/service-charge-accountant/57533588": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
-  },
-  "https://www.reed.co.uk/jobs/management-accountant/57534852": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
-  },
-  "https://www.reed.co.uk/jobs/management-accountant/57533298": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
   },
   "https://www.reed.co.uk/jobs/management-accountant/57532854": {
    "id": "finance",
@@ -1729,11 +1699,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/portfolio-analyst-mmh261117-4-at-momentum-4491142796": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 12
   },
   "https://www.linkedin.com/jobs/view/portfolio-analyst-at-momentum-4491158684": {
    "id": "equity",
@@ -11549,6 +11514,21 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/2027-graduate-programme-quantitative-credit-risk-trader-at-targetjobs-uk-4502904842": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 19
+  },
+  "https://www.reed.co.uk/jobs/graduate-trainee-aca-accountant--canterbury/57696007": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.s1jobs.com/job/accountant-mor12486-127908061": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 4
   }
  }
 }

@@ -4756,5 +4756,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/commercial-finance-business-partner-ftc-at-the-economist-4493804846 | The Economist | Commercial Finance Business Partner (FTC) | London, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/accountant-at-le-monde-b%C3%A9ryl-4503733220 | Le Monde Béryl | Accountant | London Area, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/general-ledger-accountant-at-rose-biosolutions-4502011569 | Rose BioSolutions | General Ledger Accountant | Keele, England, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/2027-graduate-programme-quantitative-credit-risk-trader-at-targetjobs-uk-4502904842 | targetjobs UK | 2027 Graduate Programme - Quantitative Credit Risk Trader | London Area, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/graduate-trainee-aca-accountant--canterbury/57696007 | Hawke Search | Graduate / Trainee ACA Accountant – Canterbury | Canterbury, Kent | note: via Reed
+- [ ] https://www.s1jobs.com/job/accountant-mor12486-127908061 | S1Jobs | Accountant Mor12486 | Scotland | note: via S1Jobs
 
 ## Processed
