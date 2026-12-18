@@ -1307,6 +1307,11 @@
    "register_name": "Bank of America, N.A.",
    "match": "prefix"
   },
+  "Bank of China": {
+   "licensed": true,
+   "register_name": "Bank of China (UK) Limited",
+   "match": "exact"
+  },
   "Bank of England": {
    "licensed": true,
    "register_name": "BANK OF ENGLAND",
@@ -2838,6 +2843,11 @@
    "match": "exact"
   },
   "Cygnet": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Cytiva": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -5157,6 +5167,11 @@
    "register_name": "ISEMBARD LTD",
    "match": "exact"
   },
+  "Ithaca Energy": {
+   "licensed": true,
+   "register_name": "Ithaca Energy (UK) Limited",
+   "match": "exact"
+  },
   "Ivy Rock Partners": {
    "licensed": false,
    "register_name": null,
@@ -6421,6 +6436,11 @@
    "licensed": true,
    "register_name": "Marshmallow Technology Ltd",
    "match": "alias"
+  },
+  "Martin Veasey Talent Solutions": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Martis Search": {
    "licensed": false,
@@ -9672,6 +9692,11 @@
    "register_name": "Susquehanna UK Limited",
    "match": "exact"
   },
+  "Sustainable Energy First": {
+   "licensed": true,
+   "register_name": "Sustainable Energy First Limited",
+   "match": "exact"
+  },
   "Swiss Re": {
    "licensed": true,
    "register_name": "Swiss Re Services Ltd",
@@ -11231,6 +11256,11 @@
    "licensed": true,
    "register_name": "William Blair International Limited",
    "match": "exact"
+  },
+  "William Blake Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "William Grant & Sons": {
    "licensed": true,

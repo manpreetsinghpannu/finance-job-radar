@@ -4811,5 +4811,18 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/assistant-accountant-at-bede-gaming-limited-4502536760 | BEDE GAMING LIMITED | Assistant Accountant | Newcastle Upon Tyne, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/treasury-analyst-12-month-contract-at-distinct-b-corp-4504114265 | Distinct | B Corp | Treasury Analyst - 12 month contract | West Yorkshire, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/qualified-accountant-part-time-temporary/57698182 | HarrisonParrott Ltd | Qualified Accountant - Part time, Temporary | London | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/finance-graduate-at-ithaca-energy-4504103849 | Ithaca Energy | Finance Graduate | Aberdeen, Scotland, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/analyst-credit-risk-mandarin-speaking-at-bank-of-china-4504125420 | Bank of China | Analyst Credit Risk - Mandarin Speaking | London Area, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/tprm-risk-analyst-at-hargreaves-lansdown-4504109855 | Hargreaves Lansdown | TPRM Risk Analyst | Bristol, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-ncr-atleos-4502968095 | NCR Atleos | Finance Analyst | Dundee, Scotland, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-d-m-at-cytiva-4502528971 | Cytiva | FP&A Analyst, D&M | Little Chalfont, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-fp-a-at-welltower%E2%84%A2-inc-nyse-well-4504119291 | Welltower™ Inc. (NYSE:WELL) | Associate, FP&A | London, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/development-project-accountant-at-notting-hill-genesis-4502554017 | Notting Hill Genesis | Development Project Accountant | Islington, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-operations-associate-at-william-blake-group-4504105973 | William Blake Group | Investment Operations Associate | London Area, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-reporting-and-control-at-notting-hill-genesis-4502541742 | Notting Hill Genesis | Financial Accountant - Reporting and Control | Islington, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/trainee-commercial-finance-broker-at-martin-veasey-talent-solutions-4502946609 | Martin Veasey Talent Solutions | Trainee Commercial Finance Broker | Northampton, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-sustainable-energy-first-4504113830 | Sustainable Energy First | Assistant Management Accountant | Fulwood, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-finance-business-partner-at-mediq-uk-4504113772 | Mediq UK | Commercial Finance Business Partner | Castle Donington, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/assistant-management-accountant/57698387 | Headstar | Assistant Management Accountant | Leeds, West Yorkshire | note: via Reed
 
 ## Processed

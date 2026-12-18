@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2323 firms checked, 974 matched, 1349 not found.
+Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2329 firms checked, 977 matched, 1352 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1349)
+## Not found (1352)
 
 - &Dine
 - 01Health
@@ -347,6 +347,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Curtis Recruitment
 - Curtis Recruitment Limited
 - Cygnet
+- Cytiva
 - DC Advisory
 - DFDS
 - DFS Group
@@ -769,6 +770,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Marktlink
 - Marlin Selection Recruitment
 - Marshall & Machado Recruitment Services Ltd
+- Martin Veasey Talent Solutions
 - Martis Search
 - Mason Blake
 - Matched Group
@@ -1309,6 +1311,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - White Swan Data
 - Whitetree
 - Wilkinson and Associates
+- William Blake Group
 - Woodland Partners
 - Workforce Staffing
 - Workforce Staffing Ltd

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T16:24:41.379Z",
+ "generated_at": "2026-12-18T17:28:32.048Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 355,
+   "matching": 359,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -58,8 +58,20 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 56,
+   "matching": 58,
    "picks": [
+    {
+     "title": "Analyst Credit Risk - Mandarin Speaking",
+     "company": "Bank of China",
+     "location": "London Area, United Kingdom",
+     "posted": "2026-12-18",
+     "url": "https://www.linkedin.com/jobs/view/analyst-credit-risk-mandarin-speaking-at-bank-of-china-4504125420",
+     "score": 22,
+     "why": [
+      "Credit Risk"
+     ],
+     "sponsor": true
+    },
     {
      "title": "2027 Banking, Lending & Trading (within Wealth Management) Graduate Programme",
      "company": "Schroders",
@@ -69,18 +81,6 @@
      "score": 20,
      "why": [
       "Lending"
-     ],
-     "sponsor": true
-    },
-    {
-     "title": "Credit Analyst",
-     "company": "Global Payments Inc.",
-     "location": "London, England, United Kingdom",
-     "posted": "2026-12-11",
-     "url": "https://www.linkedin.com/jobs/view/credit-analyst-at-global-payments-inc-4501528767",
-     "score": 20,
-     "why": [
-      "Credit Analyst"
      ],
      "sponsor": true
     }
@@ -1395,11 +1395,6 @@
    "cv": "Credit CV",
    "score": 6
   },
-  "https://www.reed.co.uk/jobs/fp-a-analyst-treasury/57567724": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 21
-  },
   "https://www.reed.co.uk/jobs/investment-operations-analyst/57567722": {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
@@ -1909,11 +1904,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10
-  },
-  "https://bpinternational.wd3.myworkdayjobs.com/bpCareers/job/United-Kingdom---Sunbury/M-A-Partner_RQ116396-2": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 13
   },
   "https://www.linkedin.com/jobs/view/research-analyst-credit-investments-group-at-ubs-4491870349": {
    "id": "equity",
@@ -2579,11 +2569,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/graduate-finance-at-balfour-beatty-plc-4491954388": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
   },
   "https://www.s1jobs.com/job/revenue-accountant-127783406": {
    "id": "finance",
@@ -3939,11 +3924,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 13
-  },
-  "https://www.linkedin.com/jobs/view/product-control-analyst-ftc-potential-secondment-opportunity-at-smartestenergy-uk-4467233308": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 12
   },
   "https://www.reed.co.uk/jobs/analyst-for-valuations-disputes-bilingual-english-german/57612167": {
    "id": "other",
@@ -11544,6 +11524,71 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/finance-graduate-at-ithaca-energy-4504103849": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/analyst-credit-risk-mandarin-speaking-at-bank-of-china-4504125420": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 22
+  },
+  "https://www.linkedin.com/jobs/view/tprm-risk-analyst-at-hargreaves-lansdown-4504109855": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/finance-analyst-at-ncr-atleos-4502968095": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/fp-a-analyst-d-m-at-cytiva-4502528971": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/associate-fp-a-at-welltower%E2%84%A2-inc-nyse-well-4504119291": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/development-project-accountant-at-notting-hill-genesis-4502554017": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 11
+  },
+  "https://www.linkedin.com/jobs/view/investment-operations-associate-at-william-blake-group-4504105973": {
+   "id": "fund",
+   "cv": "Fund CV (written for India; tweak the header for UK roles)",
+   "score": 16
+  },
+  "https://www.linkedin.com/jobs/view/financial-accountant-reporting-and-control-at-notting-hill-genesis-4502541742": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 11
+  },
+  "https://www.linkedin.com/jobs/view/trainee-commercial-finance-broker-at-martin-veasey-talent-solutions-4502946609": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/assistant-management-accountant-at-sustainable-energy-first-4504113830": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 21
+  },
+  "https://www.linkedin.com/jobs/view/commercial-finance-business-partner-at-mediq-uk-4504113772": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 24
+  },
+  "https://www.reed.co.uk/jobs/assistant-management-accountant/57698387": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
   }
  }
 }
