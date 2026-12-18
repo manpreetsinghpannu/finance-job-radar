@@ -1,6 +1,6 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2306 firms checked, 967 matched, 1339 not found.
+Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2308 firms checked, 969 matched, 1339 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
@@ -1346,7 +1346,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - via ScotJobsNet
 - Şişecam
 
-## Matched automatically by close name; worth a glance (138)
+## Matched automatically by close name; worth a glance (139)
 
 - 3S Money → 3S Money Club Limited (prefix)
 - AVEVA → AVEVA Solutions Ltd (prefix)
@@ -1363,6 +1363,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - B. Braun Group → B. Braun Medical UK Ltd (prefix)
 - BCI → BCI Management Services Limited (prefix)
 - BNP Paribas Real Estate → BNP Paribas real Estate Advisory & Property Management UK Limited (prefix)
+- BPX Electro Mechanical Co. Ltd → BPX Electro Mechanical Co Lt (prefix)
 - Balfour Beatty plc → Balfour Beatty Group Employment Limited (prefix)
 - Bank of America → Bank of America, N.A. (prefix)
 - Barclay Simpson → Barclay Simpson Solutions (prefix)

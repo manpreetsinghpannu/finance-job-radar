@@ -1207,6 +1207,11 @@
    "register_name": "BP plc",
    "match": "alias"
   },
+  "BPX Electro Mechanical Co. Ltd": {
+   "licensed": true,
+   "register_name": "BPX Electro Mechanical Co Lt",
+   "match": "prefix"
+  },
   "BRD Search Limited": {
    "licensed": false,
    "register_name": null,
@@ -10580,6 +10585,11 @@
   "University of Cambridge": {
    "licensed": true,
    "register_name": "The University of Cambridge",
+   "match": "exact"
+  },
+  "University of Derby": {
+   "licensed": true,
+   "register_name": "University of Derby",
    "match": "exact"
   },
   "University of Oxford": {

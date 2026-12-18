@@ -4771,4 +4771,15 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/junior-accountant-mathematician-quant-hedge-fund-london-uk-at-vennbridge-4500839497 | Vennbridge | Junior Accountant/Mathematician - Quant Hedge Fund - London, UK | London Area, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-john-wainwright-co-ltd-4503965424 | John Wainwright & Co Ltd | Finance Business Partner | Shepton Mallet, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
 
+- [ ] https://fa-enor-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20868 | Phoenix Group | Investment Analyst, Private Markets | London, England, United Kingdom · Hybrid | posted: 2026-12-18
+- [ ] https://www.linkedin.com/jobs/view/risk-analyst-at-morson-edge-4503975149 | Morson Edge | Risk Analyst | Glasgow, Scotland, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-asset-investment-management-asset-operations-warwick-at-targetjobs-uk-4502921178 | targetjobs UK | Graduate Asset Investment Management, Asset Operations, Warwick | Warwick, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-bpx-electro-mechanical-co-ltd-4502908861 | BPX Electro Mechanical Co. Ltd | Assistant Management Accountant | Rothley, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/business-accountant-at-university-of-derby-4502516032 | University of Derby | Business Accountant | Derby, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/reporting-accountant-at-imultiply-4476485751 | iMultiply | Reporting Accountant | Grangemouth, Scotland, United Kingdom | posted: 2026-12-17 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-graduate-programme-at-radius-4503972345 | Radius | Finance Graduate Programme | Crewe, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/management-accountant-part-time/57696664 | Morgan McKinley | Management Accountant - Part-time | Bristol, Avon | note: via Reed
+- [ ] https://www.s1jobs.com/job/freelance-quantity-surveyor-127911963 | S1Jobs | Freelance Quantity Surveyor | Scotland | note: via S1Jobs
+- [ ] https://scotjobsnet.co.uk/job/financial-reporting-control-analyst-2/ | via ScotJobsNet | Financial Reporting & Control Analyst | Midlothian, Scotland | posted: 2026-12-18 | note: via ScotJobsNet
+
 ## Processed
