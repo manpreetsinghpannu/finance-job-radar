@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-12 from https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv. 2332 firms checked, 977 matched, 1355 not found.
+Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2332 firms checked, 975 matched, 1357 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1355)
+## Not found (1357)
 
 - &Dine
 - 01Health
@@ -514,6 +514,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Grainger & Worrall
 - Granard Consulting
 - Graphite Partners
+- Great British Energy
 - Great Places Housing Association
 - Green Folk
 - GreenSquareAccord
@@ -808,6 +809,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Milton Keynes City Council
 - Milton Keynes Preparatory School
 - Mint Velvet
+- Miryco Consultants Ltd
 - Mitchell Adam
 - Mitchell Maguire Recruitment Ltd
 - Mitek Systems
@@ -1362,7 +1364,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - via ScotJobsNet
 - Şişecam
 
-## Matched automatically by close name; worth a glance (141)
+## Matched automatically by close name; worth a glance (140)
 
 - 3S Money → 3S Money Club Limited (prefix)
 - AVEVA → AVEVA Solutions Ltd (prefix)
@@ -1410,7 +1412,6 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Form3 → Form3 Technology Limited (prefix)
 - GP Bullhound → GP Bullhound Corporate Finance Ltd (prefix)
 - Global Payment Holding Company → Global Payments UK Ltd (similar (0.96))
-- Great British Energy → Great British Energy - Nuclear (prefix)
 - Griffin → Griffin Bank Ltd (prefix)
 - Ground Control → Ground Control Studios (prefix)
 - Guinness → Guinness Asset Management (prefix)
