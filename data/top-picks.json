@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T06:24:50.613Z",
+ "generated_at": "2026-12-19T07:25:10.179Z",
  "order": [
   "finance",
   "credit",
@@ -589,11 +589,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.reed.co.uk/jobs/financial-accountant/57537297": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
   },
   "https://www.reed.co.uk/jobs/management-accountant/57532879": {
    "id": "finance",
@@ -1800,11 +1795,6 @@
    "cv": "Equity CV",
    "score": 8
   },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-the-curve-group-4492042127": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 13
-  },
   "https://www.linkedin.com/jobs/view/global-graduate-programme-2027-finance-at-bat-4483851925": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -2634,11 +2624,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/risk-associate-at-santander-uk-4493243424": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 9
   },
   "https://www.linkedin.com/jobs/view/management-accountant-maternity-cover-at-theydo-journey-management-4492959427": {
    "id": "finance",
@@ -4539,11 +4524,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/accountant-at-adarga-4495833117": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 5
   },
   "https://www.linkedin.com/jobs/view/junior-commercial-analyst-at-vml-4495819858": {
    "id": "finance",
@@ -7659,11 +7639,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/financial-accountant-at-laithwaites-wine-4499265899": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
   },
   "https://www.reed.co.uk/jobs/production-management-accountant-theatre/57661993": {
    "id": "finance",
