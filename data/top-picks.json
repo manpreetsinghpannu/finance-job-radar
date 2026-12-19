@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T20:20:24.404Z",
+ "generated_at": "2026-12-19T21:21:08.369Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 344,
+   "matching": 343,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 59,
+   "matching": 58,
    "picks": [
     {
      "title": "Wholesale Credit Risk – EMEA Emerging Markets - Associate",
@@ -2006,11 +2006,6 @@
    "cv": "Credit CV",
    "score": 5
   },
-  "https://www.linkedin.com/jobs/view/investment-executive-financial-services-debt-at-british-international-investment-4491393462": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 12
-  },
   "https://www.linkedin.com/jobs/view/investment-banking-france-fig-associate-at-morgan-stanley-4466877888": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -2025,11 +2020,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 13
-  },
-  "https://www.linkedin.com/jobs/view/cash-working-capital-fp-a-accountant-at-grafton-banks-finance-ltd-4492166276": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 15
   },
   "https://www.linkedin.com/jobs/view/management-accountant-at-investigo-4492409507": {
    "id": "finance",
@@ -2075,11 +2065,6 @@
    "id": "consulting",
    "cv": "Consulting CV",
    "score": 12
-  },
-  "https://www.linkedin.com/jobs/view/it-support-analyst-with-2nd-level-treasury-management-systems-tms-support-%E2%80%93-fis-integrity-at-free-work-uk-4492455746": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 9
   },
   "https://www.linkedin.com/jobs/view/uk-treasury-implementation-specialist-at-embat-4491615357": {
    "id": "finance",
@@ -4636,11 +4621,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 7
   },
-  "https://www.linkedin.com/jobs/view/operational-risk-associate-at-barclay-simpson-4494264093": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 9
-  },
   "https://www.linkedin.com/jobs/view/associate-accountant-%E2%80%93-healthcare-%E2%80%93-edinburgh-uk-at-dexcom-4488183506": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -6110,11 +6090,6 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 12
-  },
-  "https://www.linkedin.com/jobs/view/pensions-financial-controller-at-transport-for-london-4497312934": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
   },
   "https://www.linkedin.com/jobs/view/group-accountant-at-inspired-education-group-4498199025": {
    "id": "finance",
@@ -11365,6 +11340,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/finance-systems-graduate-at-aggreko-4504169808": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }
