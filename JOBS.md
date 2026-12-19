@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sat 19 Dec, 02:55** (UK time) · **2238 open roles** at 1330 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sat 19 Dec, 03:19** (UK time) · **2238 open roles** at 1330 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sat 19 Dec, 02:43** · hourly scan · checked 202 boards · **1 new role**
+**Sat 19 Dec, 03:08** · hourly scan · checked 202 boards · **1 new role**
 
 ### Credit CV: 1
 
@@ -64,7 +64,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Saturday 19 December
 
 <details>
-<summary><b>02:43</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
+<summary><b>03:08</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
 
 #### Credit CV: 1
 
@@ -1996,26 +1996,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 |---|---|---|---|---|
 | 2026-12-11 | [Cash and reporting Accountant](https://www.linkedin.com/jobs/view/cash-and-reporting-accountant-at-broster-buchanan-4501381072) | Broster Buchanan | Suffolk, England, United Kingdom | ❔ |
 | 2026-12-11 | [Client Accountant](https://www.linkedin.com/jobs/view/client-accountant-leeds-at-knight-frank-4501351321) | Knight Frank | Leeds | ✅ |
-
-</details>
-
-<details>
-<summary><b>03:16</b> · hourly scan · <b>3 new</b> → Finance 2 · Credit 1</summary>
-
-#### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-12 | [Qualified Management Accountant](https://www.linkedin.com/jobs/view/qualified-management-accountant-at-ethos-4500544053) | Ethos | Kettering, England, United Kingdom | ✅ |
-| 2026-12-11 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-eaton-syalon-ltd-4501387219) | Eaton Syalon Ltd | Derbyshire, England, United Kingdom | ❔ |
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-12 | [Credit Risk and Debt Investigator](https://www.linkedin.com/jobs/view/credit-risk-and-debt-investigator-at-clear-business-4500544041) | Clear Business | Sale, England, United Kingdom | ❔ |
-
-<sub>2 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -4304,16 +4284,16 @@ Everything matched so far, newest first within each CV: [Finance (1471)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>471 roles taken off the list because the firm closed the posting</summary>
+<summary>468 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Sat 19 Dec, 02:53 | Financial Services Accountant | Lochead Sandford Recruitment |
-| Sat 19 Dec, 02:53 | Finance Business Partner | S1Jobs |
-| Sat 19 Dec, 02:51 | Private Credit Investment Specialist | Macquarie Group |
-| Sat 19 Dec, 02:46 | Finance Analyst (12 Month Fixed Term Contract) | Women in Data® |
-| Sat 19 Dec, 02:46 | Finance Graduate | Harrods |
-| Sat 19 Dec, 02:45 | Corporate Finance Exec M&A | Austin Rose Associates |
+| Sat 19 Dec, 03:18 | Financial Services Accountant | Lochead Sandford Recruitment |
+| Sat 19 Dec, 03:17 | Finance Business Partner | S1Jobs |
+| Sat 19 Dec, 03:15 | Private Credit Investment Specialist | Macquarie Group |
+| Sat 19 Dec, 03:10 | Finance Analyst (12 Month Fixed Term Contract) | Women in Data® |
+| Sat 19 Dec, 03:10 | Finance Graduate | Harrods |
+| Sat 19 Dec, 03:10 | Corporate Finance Exec M&A | Austin Rose Associates |
 | Sat 19 Dec, 01:23 | Finance Business Partner | The Niche Partnership |
 | Sat 19 Dec, 01:18 | Portfolio Analyst | Apply Recruitment |
 | Sat 19 Dec, 01:16 | Assistant Finance Business Partner | Ipsos in the UK |
@@ -4776,8 +4756,5 @@ Everything matched so far, newest first within each CV: [Finance (1471)](#financ
 | Sat 12 Dec, 03:29 | Logistics Management Accountant | via ScotJobsNet |
 | Sat 12 Dec, 03:26 | Commercial Finance Business Partner | Accountable Recruitment |
 | Sat 12 Dec, 03:19 | Treasury Systems Level 2 Support Analyst - Ideally with FIS Integrity Experience | Nexus Jobs |
-| Sat 12 Dec, 03:19 | FP&A Analyst | Walker Hamill |
-| Sat 12 Dec, 03:18 | IBA Accountant | ERGO UK SPECIALTY LIMITED |
-| Sat 12 Dec, 03:17 | Business Risk Analyst (Operational) | Great British Energy |
 
 </details>
