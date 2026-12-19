@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T07:25:10.179Z",
+ "generated_at": "2026-12-19T08:09:43.025Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 347,
+   "matching": 345,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -58,8 +58,21 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 55,
+   "matching": 58,
    "picks": [
+    {
+     "title": "Wholesale Credit Risk – EMEA Emerging Markets - Associate",
+     "company": "JPMorgan Chase",
+     "location": "LONDON, United Kingdom",
+     "posted": "2026-12-18",
+     "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210817814",
+     "score": 29,
+     "why": [
+      "Credit Risk",
+      "Wholesale Credit"
+     ],
+     "sponsor": true
+    },
     {
      "title": "Analyst Credit Risk - Mandarin Speaking",
      "company": "Bank of China",
@@ -71,25 +84,13 @@
       "Credit Risk"
      ],
      "sponsor": true
-    },
-    {
-     "title": "2027 Banking, Lending & Trading (within Wealth Management) Graduate Programme",
-     "company": "Schroders",
-     "location": "London, United Kingdom",
-     "posted": "2026-12-15",
-     "url": "https://ekbq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2669",
-     "score": 20,
-     "why": [
-      "Lending"
-     ],
-     "sponsor": true
     }
    ]
   },
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 23,
+   "matching": 24,
    "picks": [
     {
      "title": "Investment/Research Analyst – Single Family Office",
@@ -120,7 +121,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 56,
+   "matching": 58,
    "picks": [
     {
      "title": "Financial Analyst, Portfolio Valuation and Fund Advisory Services (Structured Products), 2027 Graduate - London",
@@ -135,14 +136,14 @@
      "sponsor": true
     },
     {
-     "title": "Leveraged Finance Underwriting – Analyst",
-     "company": "Citi",
-     "location": "London United Kingdom",
-     "posted": "2026-12-16",
-     "url": "https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/Leveraged-Finance-Underwriting---Analyst_261014908",
+     "title": "Investment Banking - EMEA Business Services - Analyst - London",
+     "company": "JPMorgan Chase",
+     "location": "LONDON, LONDON, United Kingdom",
+     "posted": "2026-12-17",
+     "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210817345",
      "score": 22,
      "why": [
-      "Leveraged Finance"
+      "Investment Banking"
      ],
      "sponsor": true
     }
@@ -151,8 +152,20 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 20,
+   "matching": 21,
    "picks": [
+    {
+     "title": "Strategy Associate",
+     "company": "JPMorgan Chase",
+     "location": "LONDON, LONDON, United Kingdom",
+     "posted": "2026-12-17",
+     "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210815501",
+     "score": 19,
+     "why": [
+      "Strategy Associate"
+     ],
+     "sponsor": true
+    },
     {
      "title": "Financial Analyst, Portfolio Valuation and Fund Advisory Services (Structured Products), 2027 Graduate - London",
      "company": "Houlihan Lokey",
@@ -162,18 +175,6 @@
      "score": 16,
      "why": [
       "Advisory"
-     ],
-     "sponsor": true
-    },
-    {
-     "title": "Interim Corporate Strategy Associate (12 month FTC)",
-     "company": "Jupiter Asset Management",
-     "location": "London Area, United Kingdom",
-     "posted": "2026-12-04",
-     "url": "https://www.linkedin.com/jobs/view/interim-corporate-strategy-associate-12-month-ftc-at-jupiter-asset-management-4490393031",
-     "score": 15,
-     "why": [
-      "Strategy Associate"
      ],
      "sponsor": true
     }
@@ -1009,11 +1010,6 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 11
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-rushlift-gse-4481217005": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
   },
   "https://www.linkedin.com/jobs/view/executive-corporate-finance-at-frp-advisory-4487497721": {
    "id": "investment",
@@ -1884,11 +1880,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 12
-  },
-  "https://www.linkedin.com/jobs/view/corporate-credit-associate-at-quantum-search-group-4492133811": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 6
   },
   "https://www.reed.co.uk/jobs/commercial-finance-analyst/57591514": {
    "id": "finance",
@@ -2864,11 +2855,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/fp-a-specialist-ai-expert-remote-emea-at-weekday-ai-yc-w21-4493618407": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
   },
   "https://www.linkedin.com/jobs/view/financial-planning-analyst-at-bnp-paribas-personal-finance-4493633095": {
    "id": "finance",
@@ -5565,11 +5551,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 4
   },
-  "https://www.linkedin.com/jobs/view/corporate-finance-oil-gas-at-hays-4495176252": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 14
-  },
   "https://www.linkedin.com/jobs/view/corporate-finance-consultant-at-marks-sattin-4476647434": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -6780,11 +6761,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 10
   },
-  "https://www.reed.co.uk/jobs/finance-analyst/57652898": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 17
-  },
   "https://scotjobsnet.co.uk/job/cost-accountant/": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -7699,11 +7675,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 27
-  },
-  "https://www.linkedin.com/jobs/view/financial-services-accountant-at-s1jobs-4500018135": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
   },
   "https://www.reed.co.uk/jobs/treasury-executive/57662292": {
    "id": "finance",
@@ -8974,11 +8945,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 12
-  },
-  "https://www.linkedin.com/jobs/view/qualified-accountant-%E2%80%93-cima-acca-aca-at-ethos-4500545003": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 9
   },
   "https://www.reed.co.uk/jobs/project-accountant/57674760": {
    "id": "finance",
@@ -11344,6 +11310,41 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 13
+  },
+  "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210817814": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 29
+  },
+  "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210818299": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 13
+  },
+  "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210815501": {
+   "id": "consulting",
+   "cv": "Consulting CV",
+   "score": 19
+  },
+  "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210817345": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 22
+  },
+  "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210817848": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 16
+  },
+  "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210818236": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 22
+  },
+  "https://www.s1jobs.com/job/trainee-quantity-surveyor-127913729": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }
