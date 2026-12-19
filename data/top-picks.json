@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T15:02:06.729Z",
+ "generated_at": "2026-12-19T15:24:04.712Z",
  "order": [
   "finance",
   "credit",
@@ -6686,6 +6686,11 @@
    "cv": "Finance (FP&A) CV",
    "score": 16
   },
+  "https://www.linkedin.com/jobs/view/assistant-accountant-at-acca-careers-4497754093": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 9
+  },
   "https://www.linkedin.com/jobs/view/finance-business-partner-at-icaew-4498546728": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -8925,6 +8930,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/commercial-accountant-at-bruin-4499905113": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 6
   },
   "https://www.linkedin.com/jobs/view/credit-portfolio-group-xva-pricing-capital-solutions-emea-associate-at-jpmorganchase-4477860979": {
    "id": "credit",
