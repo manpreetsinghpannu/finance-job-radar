@@ -4865,6 +4865,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210817345 | JPMorgan Chase | Investment Banking - EMEA Business Services - Analyst - London | LONDON, LONDON, United Kingdom | posted: 2026-12-17
 - [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210817848 | JPMorgan Chase | Global Corporate Banking- Mid Cap Sponsors Coverage – Senior Analyst/Junior Associate - London | LONDON, United Kingdom | posted: 2026-12-17
 - [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210818236 | JPMorgan Chase | Investment Banking - France & BeNeLux ECM - Analyst - London | LONDON, LONDON, United Kingdom | posted: 2026-12-17
+- [ ] https://www.reed.co.uk/jobs/fp-a-analyst/57699212 | Harper May Ltd | FP&A Analyst | London | note: via Reed
 - [ ] https://www.s1jobs.com/job/trainee-quantity-surveyor-127913729 | S1Jobs | Trainee Quantity Surveyor | Scotland | note: via S1Jobs
 
 ## Processed

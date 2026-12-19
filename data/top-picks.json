@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T08:09:43.025Z",
+ "generated_at": "2026-12-19T08:25:58.553Z",
  "order": [
   "finance",
   "credit",
@@ -11340,6 +11340,11 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 22
+  },
+  "https://www.reed.co.uk/jobs/fp-a-analyst/57699212": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 15
   },
   "https://www.s1jobs.com/job/trainee-quantity-surveyor-127913729": {
    "id": "other",

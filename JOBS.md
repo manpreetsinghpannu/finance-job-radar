@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sat 19 Dec, 08:09** (UK time) · **2220 open roles** at 1318 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sat 19 Dec, 08:25** (UK time) · **2221 open roles** at 1318 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sat 19 Dec, 08:01** · hourly scan · checked 202 boards · **7 new roles**
+**Sat 19 Dec, 08:19** · hourly scan · checked 202 boards · **8 new roles**
+
+### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| — | [FP&A Analyst](https://www.reed.co.uk/jobs/fp-a-analyst/57699212) | Harper May Ltd | London | ❔ |
 
 ### Credit CV: 3
 
@@ -85,7 +91,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Saturday 19 December
 
 <details>
-<summary><b>08:01</b> · hourly scan · <b>7 new</b> → Credit 3 · Investment 2 · Consulting 1 · Other 1</summary>
+<summary><b>08:19</b> · hourly scan · <b>8 new</b> → Finance 1 · Credit 3 · Investment 2 · Consulting 1 · Other 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| — | [FP&A Analyst](https://www.reed.co.uk/jobs/fp-a-analyst/57699212) | Harper May Ltd | London | ❔ |
 
 #### Credit CV: 3
 
@@ -2057,27 +2069,17 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>08:15</b> · hourly scan · <b>1 new</b> → Other 1</summary>
-
-#### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| — | [Managing Quantity Surveyor](https://www.s1jobs.com/job/managing-quantity-surveyor-127880839) | S1Jobs | Scotland | ❔ |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1452)](#finance-fpa-cv-1452) · [Credit (201)](#credit-cv-201) · [Equity (57)](#equity-cv-57) · [Investment (200)](#investment-ib--pe-cv-200) · [Consulting (31)](#consulting-cv-31) · [Real Estate (36)](#real-estate-cv-36) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (197)](#other-fits-no-cv-closely-may-still-be-worth-a-look-197)
+Everything matched so far, newest first within each CV: [Finance (1453)](#finance-fpa-cv-1453) · [Credit (201)](#credit-cv-201) · [Equity (57)](#equity-cv-57) · [Investment (200)](#investment-ib--pe-cv-200) · [Consulting (31)](#consulting-cv-31) · [Real Estate (36)](#real-estate-cv-36) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (197)](#other-fits-no-cv-closely-may-still-be-worth-a-look-197)
 
-### Finance (FP&A) CV: 1452
+### Finance (FP&A) CV: 1453
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-12-19 | [Financial Analyst, Portfolio Valuation and Fund Advisory Services (Structured Products), 2027 Graduate - London](https://hl.wd1.myworkdayjobs.com/campus/job/London-UK/Financial-Analyst--Portfolio-Valuation-and-Fund-Advisory-Services--Structured-Products---2027-Graduate---London_R3864) | Houlihan Lokey | London, UK | ✅ |
 | 2026-12-19 | [Project Finance Analyst](https://www.linkedin.com/jobs/view/project-finance-analyst-at-bae-systems-4504184948) | BAE Systems | Portsmouth, England, United Kingdom | ✅ |
+| — | [FP&A Analyst](https://www.reed.co.uk/jobs/fp-a-analyst/57699212) | Harper May Ltd | London | ❔ |
 | 2026-12-19 | [Graduate Executive – Financial Reporting](https://www.linkedin.com/jobs/view/graduate-executive-%E2%80%93-financial-reporting-at-targetjobs-uk-4503330384) | targetjobs UK | London Area, United Kingdom | ❔ |
 | 2026-12-19 | [Accountant, International](https://www.linkedin.com/jobs/view/accountant-international-at-magnite-4503312396) | Magnite | London, England, United Kingdom | ✅ |
 | 2026-12-18 | [Commercial Finance Analyst - Retail Costs / Shrink](https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400103813) | Sainsbury's | London, London, United Kingdom | ✅ |
@@ -4335,17 +4337,17 @@ Everything matched so far, newest first within each CV: [Finance (1452)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>480 roles taken off the list because the firm closed the posting</summary>
+<summary>479 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Sat 19 Dec, 08:09 | Finance Analyst | Surrey County Council |
-| Sat 19 Dec, 08:07 | Corporate Credit Associate | Quantum Search Group |
-| Sat 19 Dec, 08:07 | FP&A Specialist, AI Expert (Remote, EMEA) | Weekday AI |
-| Sat 19 Dec, 08:06 | Corporate Finance (Oil & Gas) | Hays |
-| Sat 19 Dec, 08:05 | Management Accountant | Rushlift GSE |
-| Sat 19 Dec, 08:03 | Financial Services Accountant | s1jobs |
-| Sat 19 Dec, 08:02 | Qualified Accountant – CIMA ACCA ACA | Ethos |
+| Sat 19 Dec, 08:25 | Finance Analyst | Surrey County Council |
+| Sat 19 Dec, 08:24 | Corporate Credit Associate | Quantum Search Group |
+| Sat 19 Dec, 08:24 | FP&A Specialist, AI Expert (Remote, EMEA) | Weekday AI |
+| Sat 19 Dec, 08:23 | Corporate Finance (Oil & Gas) | Hays |
+| Sat 19 Dec, 08:23 | Management Accountant | Rushlift GSE |
+| Sat 19 Dec, 08:20 | Financial Services Accountant | s1jobs |
+| Sat 19 Dec, 08:20 | Qualified Accountant – CIMA ACCA ACA | Ethos |
 | Sat 19 Dec, 07:22 | Financial Accountant | Robert Walters |
 | Sat 19 Dec, 07:20 | Financial Accountant | Laithwaites Wine |
 | Sat 19 Dec, 07:17 | Management Accountant | The Curve Group |
@@ -4818,6 +4820,5 @@ Everything matched so far, newest first within each CV: [Finance (1452)](#financ
 | Sat 12 Dec, 09:19 | Financial Reporting Analyst | QS Recruitment |
 | Sat 12 Dec, 09:17 | Finance Business Partner | Mitie |
 | Sat 12 Dec, 09:16 | Interim Corporate Finance Consultant (FP&A FDD) | Stanton House |
-| Sat 12 Dec, 08:16 | Entry-Level Assistant Accountant | Westminster Commercial Finance |
 
 </details>
