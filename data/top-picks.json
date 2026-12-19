@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T22:44:59.016Z",
+ "generated_at": "2026-12-19T23:08:14.376Z",
  "order": [
   "finance",
   "credit",
@@ -1896,11 +1896,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 9
   },
-  "https://www.linkedin.com/jobs/view/financial-planning-analysis-specialist-global-revenue-team-at-sapiens-4492446853": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
-  },
   "https://www.linkedin.com/jobs/view/graduate-finance-trainee-at-sanctuary-graduates-apprentices-4492168599": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -1966,11 +1961,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 15
   },
-  "https://www.linkedin.com/jobs/view/junior-finance-business-partner-at-camino-search-4491394568": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 15
-  },
   "https://www.linkedin.com/jobs/view/fp-a-business-partner-at-e-surv-chartered-surveyors-4492478123": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -1980,11 +1970,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 17
-  },
-  "https://www.linkedin.com/jobs/view/finance-business-partner-at-midland-heart-4491634826": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
   },
   "https://www.linkedin.com/jobs/view/commercial-analyst-%E2%80%93-driving-school-at-the-aa-4492196271": {
    "id": "finance",
@@ -2035,11 +2020,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10
-  },
-  "https://www.linkedin.com/jobs/view/graduate-asset-management-operations-cardiff-2027-at-legal-general-4492419584": {
-   "id": "real_estate",
-   "cv": "Real Estate CV",
-   "score": 11
   },
   "https://www.linkedin.com/jobs/view/assistant-accountant-fixed-contract-at-quanex-4492245554": {
    "id": "finance",
