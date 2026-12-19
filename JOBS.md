@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sat 19 Dec, 18:48** (UK time) · **2227 open roles** at 1316 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sat 19 Dec, 19:08** (UK time) · **2226 open roles** at 1316 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,27 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sat 19 Dec, 18:37** · hourly scan · checked 202 boards · **5 new roles**
+**Sat 19 Dec, 18:59** · hourly scan · checked 202 boards · **1 new role**
 
-### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-19 | [Finance Associate](https://www.linkedin.com/jobs/view/finance-associate-at-intact-insurance-uk-4504325825) | Intact Insurance UK | Liverpool, England, United Kingdom | ❔ |
-| 2026-12-18 | [Divisional Financial Controller](https://www.linkedin.com/jobs/view/divisional-financial-controller-at-atkinsclarke-4504187157) | AtkinsClarke | Oxfordshire, England, United Kingdom | ❔ |
-| 2026-12-19 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-talemexa-4503389111) | Talemexa | United Kingdom | ❔ |
-
-### Credit CV: 1
+### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-19 | [Corporate Banking Associate - Metals & Mining (UK Industrials)](https://www.linkedin.com/jobs/view/corporate-banking-associate-metals-mining-uk-industrials-at-citi-4486907860) | Citi | London, England, United Kingdom | ✅ |
-
-### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-19 | [Assistant Quantity Surveyor](https://www.linkedin.com/jobs/view/assistant-quantity-surveyor-at-m-group-4504103959) | M Group | St Ives, England, United Kingdom | ✅ |
+| 2026-12-18 | [Shared Services Accountant](https://www.linkedin.com/jobs/view/shared-services-accountant-at-bromford-4502992822) | Bromford | Wolverhampton, England, United Kingdom | ❔ |
 
 ## Top picks for each CV
 
@@ -76,6 +62,17 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Saturday 19 December
+
+<details>
+<summary><b>18:59</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-18 | [Shared Services Accountant](https://www.linkedin.com/jobs/view/shared-services-accountant-at-bromford-4502992822) | Bromford | Wolverhampton, England, United Kingdom | ❔ |
+
+</details>
 
 <details>
 <summary><b>18:37</b> · hourly scan · <b>5 new</b> → Finance 3 · Credit 1 · Other 1</summary>
@@ -2123,9 +2120,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1449)](#finance-fpa-cv-1449) · [Credit (205)](#credit-cv-205) · [Equity (59)](#equity-cv-59) · [Investment (201)](#investment-ib--pe-cv-201) · [Consulting (31)](#consulting-cv-31) · [Real Estate (38)](#real-estate-cv-38) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (198)](#other-fits-no-cv-closely-may-still-be-worth-a-look-198)
+Everything matched so far, newest first within each CV: [Finance (1448)](#finance-fpa-cv-1448) · [Credit (205)](#credit-cv-205) · [Equity (59)](#equity-cv-59) · [Investment (201)](#investment-ib--pe-cv-201) · [Consulting (31)](#consulting-cv-31) · [Real Estate (38)](#real-estate-cv-38) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (198)](#other-fits-no-cv-closely-may-still-be-worth-a-look-198)
 
-### Finance (FP&A) CV: 1449
+### Finance (FP&A) CV: 1448
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2213,6 +2210,7 @@ Everything matched so far, newest first within each CV: [Finance (1449)](#financ
 | 2026-12-18 | [Financial Accountant](https://www.adzuna.co.uk/jobs/land/ad/6009845846) | Travail Employment Group | East Midlands, UK | ❔ |
 | 2026-12-18 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-broster-buchanan-4504131006) | Broster Buchanan | Milton Keynes, England, United Kingdom | ❔ |
 | 2026-12-18 | [Divisional Financial Controller](https://www.linkedin.com/jobs/view/divisional-financial-controller-at-atkinsclarke-4504187157) | AtkinsClarke | Oxfordshire, England, United Kingdom | ❔ |
+| 2026-12-18 | [Shared Services Accountant](https://www.linkedin.com/jobs/view/shared-services-accountant-at-bromford-4502992822) | Bromford | Wolverhampton, England, United Kingdom | ❔ |
 | — | [Accountant Mor12486](https://www.s1jobs.com/job/accountant-mor12486-127908061) | S1Jobs | Scotland | ❔ |
 | — | [Regional Financial Controller 1 Year Fixed Term](https://www.s1jobs.com/job/regional-financial-controller-1-year-fixed-term-127909871) | S1Jobs | Scotland | ❔ |
 | — | [Accountant Hscp Finance Resources Wdn06880](https://www.s1jobs.com/job/accountant-hscp-finance-resources-wdn06880-127912990) | S1Jobs | Scotland | ❔ |
@@ -3389,7 +3387,6 @@ Everything matched so far, newest first within each CV: [Finance (1449)](#financ
 | 2026-11-19 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-harrow-council-4485505826) | Harrow Council | London, England, United Kingdom | ❔ |
 | 2026-11-19 | [Junior Finance Business Partner](https://www.linkedin.com/jobs/view/junior-finance-business-partner-at-camino-search-4491394568) | Camino Search | London Area, United Kingdom | ❔ |
 | 2026-11-19 | [Cash & Working Capital FP&A Accountant](https://www.linkedin.com/jobs/view/cash-working-capital-fp-a-accountant-at-grafton-banks-finance-ltd-4492166276) | Grafton Banks Finance Ltd | London Area, United Kingdom | ❔ |
-| 2026-11-19 | [Assistant Management Accountant](https://www.linkedin.com/jobs/view/assistant-management-accountant-at-alexander-daniels-finance-recruitment-4492432414) | Alexander Daniels Finance Recruitment | Willenhall, England, United Kingdom | ❔ |
 | — | [Finance Analyst](https://www.reed.co.uk/jobs/finance-analyst/57593394) | Mitchell Adam | Birmingham, West Midlands (County) | ❔ |
 | 2026-11-19 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-at-south-west-water-4492186621) | South West Water | Exeter, England, United Kingdom | ❔ |
 | 2026-11-19 | [Site Finance Business Partner 12 Months FTC](https://www.linkedin.com/jobs/view/site-finance-business-partner-12-months-ftc-at-pepsico-4491646306) | PepsiCo | Lincoln, England, United Kingdom | ✅ |
@@ -3485,7 +3482,6 @@ Everything matched so far, newest first within each CV: [Finance (1449)](#financ
 | 2026-11-12 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-cms-uk-4482137543) | CMS UK | Greater London, England, United Kingdom | ❔ |
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57555063) | Harper May Ltd | City of London, London | ❔ |
 | 2026-11-12 | [Commercial Finance Partner](https://gsk.wd5.myworkdayjobs.com/gskcareers/job/Durham-Blackwell-Street/Commercial-Finance-Partner_451127-1) | GSK | Durham Blackwell Street | ✅ |
-| 2026-11-12 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-fox-s-burton-s-companies-fbc-uk-4454765293) | Fox's Burton's Companies (FBC) UK | Blackpool, England, United Kingdom | ✅ |
 | 2026-11-12 | [Commercial & Investment Bank GF&BM – Global Commodities Group – Product Control – Associate – London](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210767645) | JPMorgan Chase | LONDON, United Kingdom | ✅ |
 | 2026-11-12 | [Commercial Analyst](https://www.reed.co.uk/jobs/commercial-analyst/57562782) | Keeler Recruitment | Norwich, Norfolk | ❔ |
 | 2026-11-12 | [Financial Controller (12 Months Fixed Term Contract)](https://www.linkedin.com/jobs/view/financial-controller-12-months-fixed-term-contract-at-bnp-paribas-asset-management-4490381210) | BNP Paribas Asset Management | London, England, United Kingdom | ✅ |
@@ -4395,10 +4391,12 @@ Everything matched so far, newest first within each CV: [Finance (1449)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>479 roles taken off the list because the firm closed the posting</summary>
+<summary>481 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sat 19 Dec, 19:05 | Assistant Management Accountant | Alexander Daniels Finance Recruitment |
+| Sat 19 Dec, 19:03 | Management Accountant | Fox's Burton's Companies (FBC) UK |
 | Sat 19 Dec, 18:39 | Commercial Finance Business Partner | CityFibre |
 | Sat 19 Dec, 18:39 | Client Accountant | CSC |
 | Sat 19 Dec, 18:38 | Technology Risk Graduate Programme - Northern Ireland - September 2027 intake | EY |

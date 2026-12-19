@@ -4899,5 +4899,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/finance-associate-at-intact-insurance-uk-4504325825 | Intact Insurance UK | Finance Associate | Liverpool, England, United Kingdom | posted: 2026-12-19 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/accountant-at-talemexa-4503389111 | Talemexa | Accountant | United Kingdom | posted: 2026-12-19 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/assistant-quantity-surveyor-at-m-group-4504103959 | M Group | Assistant Quantity Surveyor | St Ives, England, United Kingdom | posted: 2026-12-19 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/shared-services-accountant-at-bromford-4502992822 | Bromford | Shared Services Accountant | Wolverhampton, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
 
 ## Processed
