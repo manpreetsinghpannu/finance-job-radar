@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sat 19 Dec, 19:32** (UK time) · **2225 open roles** at 1316 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sat 19 Dec, 20:20** (UK time) · **2224 open roles** at 1315 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sat 19 Dec, 19:21** · hourly scan · checked 202 boards · **1 new role**
+**Sat 19 Dec, 20:12** · hourly scan · checked 202 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-18 | [Shared Services Accountant](https://www.linkedin.com/jobs/view/shared-services-accountant-at-bromford-4502992822) | Bromford | Wolverhampton, England, United Kingdom | ❔ |
+Nothing new this time. The last scan that found something was **Sat 19 Dec, 19:21** (1: Finance 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Saturday 19 December
+
+<sub>Nothing new at: 20:12</sub>
 
 <details>
 <summary><b>19:21</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -2104,25 +2102,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>20:14</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
-
-#### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-12 | [Graduate Finance Analyst](https://scotjobsnet.co.uk/job/graduate-finance-analyst-2/) | via ScotJobsNet | Angus Forfar, Scotland | ❔ |
-| 2026-12-12 | [Accountant - Qualified](https://www.linkedin.com/jobs/view/accountant-qualified-at-underwood-barron-llp-4501715680) | Underwood Barron LLP | East Hampshire, England, United Kingdom | ❔ |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1447)](#finance-fpa-cv-1447) · [Credit (205)](#credit-cv-205) · [Equity (59)](#equity-cv-59) · [Investment (201)](#investment-ib--pe-cv-201) · [Consulting (31)](#consulting-cv-31) · [Real Estate (38)](#real-estate-cv-38) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (198)](#other-fits-no-cv-closely-may-still-be-worth-a-look-198)
+Everything matched so far, newest first within each CV: [Finance (1446)](#finance-fpa-cv-1446) · [Credit (205)](#credit-cv-205) · [Equity (59)](#equity-cv-59) · [Investment (201)](#investment-ib--pe-cv-201) · [Consulting (31)](#consulting-cv-31) · [Real Estate (38)](#real-estate-cv-38) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (198)](#other-fits-no-cv-closely-may-still-be-worth-a-look-198)
 
-### Finance (FP&A) CV: 1447
+### Finance (FP&A) CV: 1446
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2503,7 +2487,6 @@ Everything matched so far, newest first within each CV: [Finance (1447)](#financ
 | 2026-12-11 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-stephenson-executive-search-4499156407) | Stephenson Executive Search | London Area, United Kingdom | ❔ |
 | 2026-12-11 | [Financial Reporting & Analysis Analyst](https://www.linkedin.com/jobs/view/financial-reporting-analysis-analyst-at-gowling-wlg-4501364956) | Gowling WLG | Birmingham, England, United Kingdom | ✅ |
 | 2026-12-11 | [Finance Analyst / Specialist](https://www.linkedin.com/jobs/view/finance-analyst-specialist-at-nhs-national-services-scotland-4501560092) | NHS National Services Scotland | Edinburgh, Scotland, United Kingdom | ✅ |
-| 2026-12-11 | [Finance Business Partner - Supported Housing](https://www.linkedin.com/jobs/view/finance-business-partner-supported-housing-at-cih-scotland-4501371574) | CIH Scotland | London, England, United Kingdom | ❔ |
 | — | [FP&A / Data Modeller](https://www.reed.co.uk/jobs/fp-a-data-modeller/57677119) | HW Finance | Manchester Airport, Cheshire | ❔ |
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57677096) | RD Financial Recruitment | Windsor, Berkshire | ❔ |
 | 2026-12-11 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-acuity-associates-4501372025) | Acuity Associates | Manchester, England, United Kingdom | ❔ |
@@ -4394,6 +4377,7 @@ Everything matched so far, newest first within each CV: [Finance (1447)](#financ
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sat 19 Dec, 20:15 | Finance Business Partner - Supported Housing | CIH Scotland |
 | Sat 19 Dec, 19:27 | Assistant Management Accountant | Alexander Daniels Finance Recruitment |
 | Sat 19 Dec, 19:25 | Management Accountant | Fox's Burton's Companies (FBC) UK |
 | Sat 19 Dec, 19:24 | Project Financial Analyst I/II (UK/Serbia) | Worldwide Clinical Trials |
@@ -4875,6 +4859,5 @@ Everything matched so far, newest first within each CV: [Finance (1447)](#financ
 | Sat 12 Dec, 22:17 | Commercial Finance Analyst | Orso Search |
 | Sat 12 Dec, 20:25 | 2027 Finance Graduate Programme | targetjobs UK |
 | Sat 12 Dec, 20:22 | Investment Operations Technical Analyst | Standard Life plc |
-| Sat 12 Dec, 20:15 | Recently Qualified Accountant | Hays |
 
 </details>
