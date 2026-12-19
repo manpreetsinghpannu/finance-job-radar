@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T16:19:37.571Z",
+ "generated_at": "2026-12-19T17:19:44.796Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 343,
+   "matching": 345,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -90,8 +90,20 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 24,
+   "matching": 25,
    "picks": [
+    {
+     "title": "Macro Research Analyst",
+     "company": "Binance",
+     "location": "London, England, United Kingdom",
+     "posted": "2026-12-19",
+     "url": "https://www.linkedin.com/jobs/view/macro-research-analyst-at-binance-4479336874",
+     "score": 22,
+     "why": [
+      "Research Analyst"
+     ],
+     "sponsor": true
+    },
     {
      "title": "Investment/Research Analyst – Single Family Office",
      "company": "Agreus",
@@ -99,18 +111,6 @@
      "posted": "2026-12-15",
      "url": "https://www.linkedin.com/jobs/view/investment-research-analyst-%E2%80%93-single-family-office-at-agreus-4500751378",
      "score": 20,
-     "why": [
-      "Research Analyst"
-     ],
-     "sponsor": true
-    },
-    {
-     "title": "Bloomberg Intelligence European Autos Research Analyst",
-     "company": "Bloomberg",
-     "location": "London, England, United Kingdom",
-     "posted": "2026-12-10",
-     "url": "https://www.linkedin.com/jobs/view/bloomberg-intelligence-european-autos-research-analyst-at-bloomberg-4498741245",
-     "score": 18,
      "why": [
       "Research Analyst"
      ],
@@ -1955,11 +1955,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/junior-finance-business-partner-at-fera-science-ltd-4492465384": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 17
   },
   "https://www.linkedin.com/jobs/view/finance-analyst-at-allianz-commercial-4492498788": {
    "id": "finance",
@@ -6671,11 +6666,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 10
   },
-  "https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-acca-careers-4497737590": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 25
-  },
   "https://www.linkedin.com/jobs/view/financial-controller-at-acca-careers-4497731943": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -11335,6 +11325,51 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 17
+  },
+  "https://www.linkedin.com/jobs/view/management-accountant-grants-at-hays-4502958713": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 17
+  },
+  "https://www.linkedin.com/jobs/view/emea-equity-research-aerospace-defence-analyst-or-associate-at-jpmorganchase-4504361578": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/market-risk-coverage-associate-equities-at-jpmorganchase-4504355808": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 10
+  },
+  "https://www.linkedin.com/jobs/view/investment-banking-emea-business-services-analyst-london-at-jpmorganchase-4504376048": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/finance-business-partner-at-atkinsclarke-4504188239": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/macro-research-analyst-at-binance-4479336874": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 22
+  },
+  "https://www.linkedin.com/jobs/view/global-corporate-banking-mid-cap-sponsors-coverage-senior-analyst-junior-associate-london-at-jpmorganchase-4504364423": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 13
+  },
+  "https://www.linkedin.com/jobs/view/financial-accountant-at-corporate-travel-management-ctm-group-4495312339": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/investment-banking-france-benelux-ecm-analyst-london-at-jpmorganchase-4504356827": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 19
   }
  }
 }

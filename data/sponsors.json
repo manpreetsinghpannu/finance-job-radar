@@ -912,6 +912,11 @@
    "register_name": null,
    "match": "none"
   },
+  "AtkinsClarke": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "AtkinsRéalis": {
    "licensed": false,
    "register_name": null,
@@ -1496,6 +1501,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Binance": {
+   "licensed": true,
+   "register_name": "Binance Europe Limited",
+   "match": "exact"
   },
   "Bio-Techne": {
    "licensed": true,
@@ -2741,6 +2751,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Corporate Travel Management (CTM) Group": {
+   "licensed": true,
+   "register_name": "Corporate Travel Management (United Kingdom) Limited",
+   "match": "exact"
   },
   "Corriculo Ltd": {
    "licensed": false,
