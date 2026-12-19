@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T19:08:16.654Z",
+ "generated_at": "2026-12-19T19:32:46.392Z",
  "order": [
   "finance",
   "credit",
@@ -1895,11 +1895,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 9
-  },
-  "https://www.linkedin.com/jobs/view/project-financial-analyst-i-ii-uk-serbia-at-worldwide-clinical-trials-4484149684": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 17
   },
   "https://www.linkedin.com/jobs/view/financial-planning-analysis-specialist-global-revenue-team-at-sapiens-4492446853": {
    "id": "finance",
