@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2346 firms checked, 980 matched, 1366 not found.
+Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2348 firms checked, 981 matched, 1367 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1366)
+## Not found (1367)
 
 - &Dine
 - 01Health
@@ -811,6 +811,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Millenium Site Services UK
 - Miller Homes
 - Miller Homes Ltd
+- MillerKnoll
 - Millwall Football Club
 - Milton Keynes City Council
 - Milton Keynes Preparatory School

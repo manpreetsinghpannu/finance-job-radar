@@ -3397,6 +3397,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Equifax": {
+   "licensed": true,
+   "register_name": "Equifax Limited",
+   "match": "exact"
+  },
   "Equifind": {
    "licensed": false,
    "register_name": null,
@@ -6738,6 +6743,11 @@
    "match": "none"
   },
   "Miller Homes Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "MillerKnoll": {
    "licensed": false,
    "register_name": null,
    "match": "none"

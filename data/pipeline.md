@@ -4883,5 +4883,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/management-accountant-6m-contract/57699380 | Marks Sattin | Management Accountant - 6m Contract | London | note: via Reed
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-127919195 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/asset-management-supervisor-127919188 | S1Jobs | Asset Management Supervisor | Scotland | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/europe-lac-retail-finance-business-partner-at-millerknoll-4502950942 | MillerKnoll | Europe & LAC Retail Finance Business Partner | Melksham, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/revenue-finance-business-partner-at-equifax-4502972849 | Equifax | Revenue Finance Business Partner | Nottingham, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
 
 ## Processed
