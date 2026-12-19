@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sat 19 Dec, 14:40** (UK time) · **2218 open roles** at 1312 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sat 19 Dec, 15:02** (UK time) · **2214 open roles** at 1310 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,14 +10,12 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sat 19 Dec, 14:30** · hourly scan · checked 202 boards · **6 new roles**
+**Sat 19 Dec, 14:51** · hourly scan · checked 202 boards · **4 new roles**
 
-### Finance (FP&A) CV: 3
+### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-18 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-ardeta-search-4504113824) | Ardeta Search | Barnsley, England, United Kingdom | ❔ |
-| — | [Assistant Management Accountant](https://www.reed.co.uk/jobs/assistant-management-accountant/57699324) | Precept Recruit | Derby, Derbyshire | ❔ |
 | — | [Management Accountant - 6m Contract](https://www.reed.co.uk/jobs/management-accountant-6m-contract/57699380) | Marks Sattin | London | ❔ |
 
 ### Credit CV: 1
@@ -84,7 +82,36 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Saturday 19 December
 
 <details>
-<summary><b>14:30</b> · hourly scan · <b>6 new</b> → Finance 3 · Credit 1 · Real Estate 1 · Other 1</summary>
+<summary><b>14:51</b> · hourly scan · <b>4 new</b> → Finance 1 · Credit 1 · Real Estate 1 · Other 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| — | [Management Accountant - 6m Contract](https://www.reed.co.uk/jobs/management-accountant-6m-contract/57699380) | Marks Sattin | London | ❔ |
+
+#### Credit CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-19 | [Market Risk Analyst](https://www.linkedin.com/jobs/view/market-risk-analyst-at-etra-talent-4502576919) | ETRA Talent | London Area, United Kingdom | ❔ |
+
+#### Real Estate CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| — | [Asset Management Supervisor](https://www.s1jobs.com/job/asset-management-supervisor-127919188) | S1Jobs | Scotland | ❔ |
+
+#### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| — | [Quantity Surveyor](https://www.s1jobs.com/job/quantity-surveyor-127919195) | S1Jobs | Scotland | ❔ |
+
+</details>
+
+<details>
+<summary><b>14:12</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
 
 #### Finance (FP&A) CV: 3
 
@@ -2088,9 +2115,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1447)](#finance-fpa-cv-1447) · [Credit (202)](#credit-cv-202) · [Equity (57)](#equity-cv-57) · [Investment (199)](#investment-ib--pe-cv-199) · [Consulting (31)](#consulting-cv-31) · [Real Estate (38)](#real-estate-cv-38) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (198)](#other-fits-no-cv-closely-may-still-be-worth-a-look-198)
+Everything matched so far, newest first within each CV: [Finance (1443)](#finance-fpa-cv-1443) · [Credit (202)](#credit-cv-202) · [Equity (57)](#equity-cv-57) · [Investment (199)](#investment-ib--pe-cv-199) · [Consulting (31)](#consulting-cv-31) · [Real Estate (38)](#real-estate-cv-38) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (198)](#other-fits-no-cv-closely-may-still-be-worth-a-look-198)
 
-### Finance (FP&A) CV: 1447
+### Finance (FP&A) CV: 1443
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2555,7 +2582,6 @@ Everything matched so far, newest first within each CV: [Finance (1447)](#financ
 | 2026-12-09 | [Financial Planning Analyst - Insurance Broker](https://www.linkedin.com/jobs/view/financial-planning-analyst-insurance-broker-at-woodland-partners-4497940935) | Woodland Partners | London Area, United Kingdom | ❔ |
 | 2026-12-09 | [Commercial Finance Associate- Energy Transition](https://www.linkedin.com/jobs/view/commercial-finance-associate-energy-transition-at-hygen-energy-4500280042) | Hygen Energy | Oxford, England, United Kingdom | ❔ |
 | 2026-12-09 | [Financial Planning & Analysis Analyst](https://scotjobsnet.co.uk/job/financial-planning-analysis-analyst/) | via ScotJobsNet | Kincardineshire, Scotland | ❔ |
-| 2026-12-09 | [EMEA Finance Analyst](https://www.linkedin.com/jobs/view/emea-finance-analyst-at-spirax-group-4499093380) | Spirax Group | Cheltenham, England, United Kingdom | ❔ |
 | — | [Finance Analyst](https://www.s1jobs.com/job/finance-analyst-127862399) | S1Jobs | Scotland | ❔ |
 | 2026-12-09 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-lyle-scott-4497940551) | Lyle & Scott | London Area, United Kingdom | ✅ |
 | 2026-12-09 | [Finance Analyst – Operations (FTC up to 12 months)](https://scotjobsnet.co.uk/job/finance-analyst-operations-ftc-up-to-12-months/) | via ScotJobsNet | Glasgow, Scotland | ❔ |
@@ -2798,7 +2824,6 @@ Everything matched so far, newest first within each CV: [Finance (1447)](#financ
 | 2026-12-04 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-acca-careers-4497731943) | ACCA Careers | London, England, United Kingdom | ❔ |
 | — | [Statutory Accountant Part Qualified](https://www.s1jobs.com/job/statutory-accountant-part-qualified-127836115) | S1Jobs | Scotland | ❔ |
 | 2026-12-04 | [Financial Controller](https://www.s1jobs.com/job/financial-controller-127842219) | GLOBAL HIGHLAND LIMITED | Highland, Scotland | ❔ |
-| 2026-12-04 | [Commercial Accountant](https://www.linkedin.com/jobs/view/commercial-accountant-at-acca-careers-4497749192) | ACCA Careers | Sandiacre, England, United Kingdom | ❔ |
 | 2026-12-04 | [Financial Planning Specialist](https://www.linkedin.com/jobs/view/financial-planning-specialist-at-coutts-4498826193) | Coutts | Brighton, England, United Kingdom | ❔ |
 | 2026-12-03 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-rothschild-co-4498134560) | Rothschild & Co | London Area, United Kingdom | ✅ |
 | 2026-12-03 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-allianz-uk-4498156440) | Allianz UK | Bournemouth, England, United Kingdom | ✅ |
@@ -4349,12 +4374,16 @@ Everything matched so far, newest first within each CV: [Finance (1447)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>486 roles taken off the list because the firm closed the posting</summary>
+<summary>490 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Sat 19 Dec, 14:31 | Treasury Specialist | Halliday Marx |
-| Sat 19 Dec, 14:31 | Group Finance Business Partner | M Group |
+| Sat 19 Dec, 14:54 | EMEA Finance Analyst | Spirax Group |
+| Sat 19 Dec, 14:53 | Commercial Accountant | ACCA Careers |
+| Sat 19 Dec, 14:14 | Assistant Accountant | ACCA Careers |
+| Sat 19 Dec, 14:13 | Commercial Accountant | Bruin |
+| Sat 19 Dec, 14:13 | Treasury Specialist | Halliday Marx |
+| Sat 19 Dec, 14:13 | Group Finance Business Partner | M Group |
 | Sat 19 Dec, 12:21 | Freelance Quantity Surveyor | S1Jobs |
 | Sat 19 Dec, 12:16 | Operations Accountant | Mackie Myers |
 | Sat 19 Dec, 11:24 | Management Accountant | BrightPath HR |

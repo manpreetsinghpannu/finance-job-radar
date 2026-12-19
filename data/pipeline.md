@@ -4879,6 +4879,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/market-risk-analyst-at-etra-talent-4502576919 | ETRA Talent | Market Risk Analyst | London Area, United Kingdom | posted: 2026-12-19 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/management-accountant-at-ardeta-search-4504113824 | Ardeta Search | Management Accountant | Barnsley, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/assistant-management-accountant/57699324 | Precept Recruit | Assistant Management Accountant | Derby, Derbyshire | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/market-risk-analyst-at-etra-talent-4502576919 | ETRA Talent | Market Risk Analyst | London Area, United Kingdom | posted: 2026-12-19 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/management-accountant-6m-contract/57699380 | Marks Sattin | Management Accountant - 6m Contract | London | note: via Reed
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-127919195 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/asset-management-supervisor-127919188 | S1Jobs | Asset Management Supervisor | Scotland | note: via S1Jobs
