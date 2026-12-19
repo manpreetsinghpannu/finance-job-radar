@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2345 firms checked, 980 matched, 1365 not found.
+Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2346 firms checked, 980 matched, 1366 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1365)
+## Not found (1366)
 
 - &Dine
 - 01Health
@@ -394,6 +394,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - EMJ
 - EQUALS ONE LIMITED
 - ERGO UK SPECIALTY LIMITED
+- ETRA Talent
 - EVOLVE IN RECRUITMENT LTD
 - Eaglecliff Recruitment
 - EarnIn
