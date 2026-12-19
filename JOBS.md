@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sat 19 Dec, 21:21** (UK time) · **2220 open roles** at 1311 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sat 19 Dec, 22:21** (UK time) · **2219 open roles** at 1311 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sat 19 Dec, 21:11** · hourly scan · checked 202 boards · **1 new role**
+**Sat 19 Dec, 22:11** · hourly scan · checked 202 boards · **0 new roles**
 
-### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-18 | [Finance Systems Graduate](https://www.linkedin.com/jobs/view/finance-systems-graduate-at-aggreko-4504169808) | Aggreko | Glasgow, Scotland, United Kingdom | ✅ |
+Nothing new this time. The last scan that found something was **Sat 19 Dec, 21:11** (1: Other 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Saturday 19 December
+
+<sub>Nothing new at: 22:11</sub>
 
 <details>
 <summary><b>21:11</b> · hourly scan · <b>1 new</b> → Other 1</summary>
@@ -2100,26 +2098,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>22:15</b> · hourly scan · <b>2 new</b> → Finance 1 · Credit 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-12 | [Accountant](https://www.linkedin.com/jobs/view/accountant-4499563945) | Self-employed | London Area, United Kingdom | ❔ |
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-12 | [Investment Risk Analyst](https://www.linkedin.com/jobs/view/investment-risk-analyst-4499573564) | Barclay Simson | London Area, United Kingdom | ❔ |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1443)](#finance-fpa-cv-1443) · [Credit (203)](#credit-cv-203) · [Equity (59)](#equity-cv-59) · [Investment (201)](#investment-ib--pe-cv-201) · [Consulting (31)](#consulting-cv-31) · [Real Estate (38)](#real-estate-cv-38) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (199)](#other-fits-no-cv-closely-may-still-be-worth-a-look-199)
+Everything matched so far, newest first within each CV: [Finance (1443)](#finance-fpa-cv-1443) · [Credit (203)](#credit-cv-203) · [Equity (59)](#equity-cv-59) · [Investment (201)](#investment-ib--pe-cv-201) · [Consulting (31)](#consulting-cv-31) · [Real Estate (38)](#real-estate-cv-38) · [Fund (45)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-45) · [Other (199)](#other-fits-no-cv-closely-may-still-be-worth-a-look-199)
 
 ### Finance (FP&A) CV: 1443
 
@@ -4126,7 +4107,7 @@ Everything matched so far, newest first within each CV: [Finance (1443)](#financ
 | 2026-11-09 | [Associate, Commercial Real Estate Debt (London)](https://www.linkedin.com/jobs/view/associate-commercial-real-estate-debt-london-at-cvc-marathon-4409579927) | CVC Marathon | London, England, United Kingdom | ❔ |
 | — | [Analyst, Real Estate Asset Management](https://aresmgmt.wd1.myworkdayjobs.com/external/job/London-UK/Analyst--Real-Estate-Asset-Management_R7979-1) | Ares Management | London, UK | ✅ |
 
-### Fund CV (written for India; tweak the header for UK roles): 46
+### Fund CV (written for India; tweak the header for UK roles): 45
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -4166,7 +4147,6 @@ Everything matched so far, newest first within each CV: [Finance (1443)](#financ
 | 2026-11-21 | [Trader Assistant (FO) – Leading Hedge Fund – up to £200k total comp](https://www.linkedin.com/jobs/view/trader-assistant-fo-%E2%80%93-leading-hedge-fund-%E2%80%93-up-to-%C2%A3200k-total-comp-at-mondrian-alpha-4488298091) | Mondrian Alpha | London Area, United Kingdom | ✅ |
 | 2026-11-20 | [Fund Accountant](https://www.linkedin.com/jobs/view/fund-accountant-at-gen-ii-fund-services-4418775609) | Gen II Fund Services | Whitley, England, United Kingdom | ❔ |
 | 2026-11-20 | [Fund Accountant](https://www.linkedin.com/jobs/view/fund-accountant-at-lorien-4492932772) | Lorien | Glasgow, Scotland, United Kingdom | ❔ |
-| 2026-11-19 | [Trade Support role with Quant Hedge Fund (STEM background required)](https://www.linkedin.com/jobs/view/trade-support-role-with-quant-hedge-fund-stem-background-required-at-ocr-alpha-4492420087) | OCR Alpha | Greater London, England, United Kingdom | ✅ |
 | 2026-11-18 | [Alternatives Fund Accounting, Associate](https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/Edinburgh-Scotland/Alternatives-Fund-Accounting--Associate_R267202) | BlackRock | Edinburgh, Scotland | ✅ |
 | 2026-11-16 | [Pension Fund Accountant](https://www.linkedin.com/jobs/view/pension-fund-accountant-at-xps-group-4490686616) | XPS Group | Reading, England, United Kingdom | ❔ |
 | — | [Investment Operations Analyst](https://www.reed.co.uk/jobs/investment-operations-analyst/57567722) | AJ Bell | Salford, Lancashire | ✅ |
@@ -4384,10 +4364,11 @@ Everything matched so far, newest first within each CV: [Finance (1443)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>485 roles taken off the list because the firm closed the posting</summary>
+<summary>484 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sat 19 Dec, 22:14 | Trade Support role with Quant Hedge Fund (STEM background required) | OCR Alpha |
 | Sat 19 Dec, 21:18 | Investment Executive, Financial Services, Debt | British International Investment |
 | Sat 19 Dec, 21:16 | Operational Risk Associate | Barclay Simpson |
 | Sat 19 Dec, 21:15 | IT Support Analyst with 2nd Level Treasury Management Systems TMS Support – FIS Integrity | Free-Work UK |
@@ -4871,7 +4852,5 @@ Everything matched so far, newest first within each CV: [Finance (1443)](#financ
 | Sun 13 Dec, 02:28 | Financial Planning & Analysis Analyst | Hydrasun Group Ltd |
 | Sat 12 Dec, 23:21 | Corporate Finance Accountant | Michael Page |
 | Sat 12 Dec, 23:20 | Finance Analyst | Safran |
-| Sat 12 Dec, 22:18 | Finance Business Partner - SoundOn (Mandarin Speaking) | TikTok |
-| Sat 12 Dec, 22:17 | Commercial Finance Analyst | Orso Search |
 
 </details>

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T21:21:08.369Z",
+ "generated_at": "2026-12-19T22:21:55.097Z",
  "order": [
   "finance",
   "credit",
@@ -2160,11 +2160,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/trade-support-role-with-quant-hedge-fund-stem-background-required-at-ocr-alpha-4492420087": {
-   "id": "fund",
-   "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 8
   },
   "https://www.reed.co.uk/jobs/assistant-accountant/57595279": {
    "id": "finance",
