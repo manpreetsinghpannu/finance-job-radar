@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sat 19 Dec, 12:23** (UK time) · **2212 open roles** at 1310 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sat 19 Dec, 13:22** (UK time) · **2214 open roles** at 1310 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,19 +10,14 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sat 19 Dec, 12:13** · hourly scan · checked 202 boards · **2 new roles**
+**Sat 19 Dec, 13:13** · hourly scan · checked 202 boards · **2 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-18 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-agora-talent-4502556066) | Agora Talent | London Area, United Kingdom | ✅ |
-
-### Equity CV: 1
+### Finance (FP&A) CV: 2
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-18 | [Investment Analyst](https://www.linkedin.com/jobs/view/investment-analyst-at-cornell-fitness-centers-4504177764) | Cornell Fitness Centers | Glasgow, Scotland, United Kingdom | ❔ |
+| 2026-12-19 | [UK Treasury Implementation Associate](https://www.linkedin.com/jobs/view/uk-treasury-implementation-associate-at-embat-4502594306) | Embat | London, England, United Kingdom | ❔ |
+| 2026-12-18 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-broster-buchanan-4504131006) | Broster Buchanan | Milton Keynes, England, United Kingdom | ❔ |
 
 ## Top picks for each CV
 
@@ -68,6 +63,18 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Saturday 19 December
+
+<details>
+<summary><b>13:13</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
+
+#### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-19 | [UK Treasury Implementation Associate](https://www.linkedin.com/jobs/view/uk-treasury-implementation-associate-at-embat-4502594306) | Embat | London, England, United Kingdom | ❔ |
+| 2026-12-18 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-broster-buchanan-4504131006) | Broster Buchanan | Milton Keynes, England, United Kingdom | ❔ |
+
+</details>
 
 <details>
 <summary><b>12:13</b> · hourly scan · <b>2 new</b> → Finance 1 · Equity 1</summary>
@@ -2040,30 +2047,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>13:17</b> · hourly scan · <b>4 new</b> → Finance 3 · Investment 1</summary>
-
-#### Finance (FP&A) CV: 3
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-11 | [Finance Business Partner - Supported Housing](https://www.linkedin.com/jobs/view/finance-business-partner-supported-housing-at-cih-scotland-4501371574) | CIH Scotland | London, England, United Kingdom | ❔ |
-| 2026-12-11 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-uk-hydrographic-office-4499513356) | UK Hydrographic Office | Taunton, England, United Kingdom | ❔ |
-| 2026-12-11 | [Cost Accountant](https://www.linkedin.com/jobs/view/cost-accountant-at-granard-consulting-4500674739) | Granard Consulting | London Area, United Kingdom | ❔ |
-
-#### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-12 | [Investment Banking - London - 2027 ReEntry Program](https://www.linkedin.com/jobs/view/investment-banking-london-2027-reentry-program-at-jpmorganchase-4492914362) | JPMorganChase | Greater London, England, United Kingdom | ❔ |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1444)](#finance-fpa-cv-1444) · [Credit (201)](#credit-cv-201) · [Equity (57)](#equity-cv-57) · [Investment (199)](#investment-ib--pe-cv-199) · [Consulting (31)](#consulting-cv-31) · [Real Estate (37)](#real-estate-cv-37) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (197)](#other-fits-no-cv-closely-may-still-be-worth-a-look-197)
+Everything matched so far, newest first within each CV: [Finance (1446)](#finance-fpa-cv-1446) · [Credit (201)](#credit-cv-201) · [Equity (57)](#equity-cv-57) · [Investment (199)](#investment-ib--pe-cv-199) · [Consulting (31)](#consulting-cv-31) · [Real Estate (37)](#real-estate-cv-37) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (197)](#other-fits-no-cv-closely-may-still-be-worth-a-look-197)
 
-### Finance (FP&A) CV: 1444
+### Finance (FP&A) CV: 1446
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2073,6 +2061,7 @@ Everything matched so far, newest first within each CV: [Finance (1444)](#financ
 | 2026-12-19 | [Graduate Executive – Financial Reporting](https://www.linkedin.com/jobs/view/graduate-executive-%E2%80%93-financial-reporting-at-targetjobs-uk-4503330384) | targetjobs UK | London Area, United Kingdom | ❔ |
 | 2026-12-19 | [Accountant, International](https://www.linkedin.com/jobs/view/accountant-international-at-magnite-4503312396) | Magnite | London, England, United Kingdom | ✅ |
 | 2026-12-19 | [NUVIA UK - Project Accountant Support](https://www.linkedin.com/jobs/view/nuvia-uk-project-accountant-support-at-nuvia-4504330989) | NUVIA | Warrington, England, United Kingdom | ✅ |
+| 2026-12-19 | [UK Treasury Implementation Associate](https://www.linkedin.com/jobs/view/uk-treasury-implementation-associate-at-embat-4502594306) | Embat | London, England, United Kingdom | ❔ |
 | — | [Finance Associate](https://www.s1jobs.com/job/finance-associate-127916555) | S1Jobs | Scotland | ❔ |
 | 2026-12-18 | [Commercial Finance Analyst - Retail Costs / Shrink](https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400103813) | Sainsbury's | London, London, United Kingdom | ✅ |
 | 2026-12-18 | [FP&A Finance Analyst (FTC)](https://www.adzuna.co.uk/jobs/details/6009888292) | Tarmac | Solihull, West Midlands | ✅ |
@@ -2138,6 +2127,7 @@ Everything matched so far, newest first within each CV: [Finance (1444)](#financ
 | 2026-12-18 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-perrigo-company-plc-4502553080) | Perrigo Company plc | Wrafton, England, United Kingdom | ❔ |
 | 2026-12-18 | [Service Charge Accountant](https://www.adzuna.co.uk/jobs/details/6010054337) | Hugo Reeves Recruitment | Balsall Heath, Birmingham | ❔ |
 | 2026-12-18 | [Financial Accountant](https://www.adzuna.co.uk/jobs/land/ad/6009845846) | Travail Employment Group | East Midlands, UK | ❔ |
+| 2026-12-18 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-broster-buchanan-4504131006) | Broster Buchanan | Milton Keynes, England, United Kingdom | ❔ |
 | — | [Accountant Mor12486](https://www.s1jobs.com/job/accountant-mor12486-127908061) | S1Jobs | Scotland | ❔ |
 | — | [Regional Financial Controller 1 Year Fixed Term](https://www.s1jobs.com/job/regional-financial-controller-1-year-fixed-term-127909871) | S1Jobs | Scotland | ❔ |
 | — | [Accountant Hscp Finance Resources Wdn06880](https://www.s1jobs.com/job/accountant-hscp-finance-resources-wdn06880-127912990) | S1Jobs | Scotland | ❔ |
@@ -4318,7 +4308,7 @@ Everything matched so far, newest first within each CV: [Finance (1444)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>485 roles taken off the list because the firm closed the posting</summary>
+<summary>484 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -4806,6 +4796,5 @@ Everything matched so far, newest first within each CV: [Finance (1444)](#financ
 | Sat 12 Dec, 15:18 | Treasury Analyst (Front Office) | Empirical Search |
 | Sat 12 Dec, 15:17 | Financial Controller | Glenholme Specialist Healthcare |
 | Sat 12 Dec, 15:16 | Finance Analyst | PHMG |
-| Sat 12 Dec, 13:20 | Junior Project Accountant | Hitachi Rail |
 
 </details>

@@ -4874,5 +4874,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/cost-modelling-analyst-quantity-surveyor-main-works-at-mace-4495529160 | Mace | Cost Modelling Analyst/Quantity Surveyor - Main Works | London, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-agora-talent-4502556066 | Agora Talent | Finance Business Partner | London Area, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-analyst-at-cornell-fitness-centers-4504177764 | Cornell Fitness Centers | Investment Analyst | Glasgow, Scotland, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-broster-buchanan-4504131006 | Broster Buchanan | Financial Accountant | Milton Keynes, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/uk-treasury-implementation-associate-at-embat-4502594306 | Embat | UK Treasury Implementation Associate | London, England, United Kingdom | posted: 2026-12-19 | note: via LinkedIn
 
 ## Processed

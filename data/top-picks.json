@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T12:23:09.753Z",
+ "generated_at": "2026-12-19T13:22:31.715Z",
  "order": [
   "finance",
   "credit",
@@ -11305,6 +11305,16 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/financial-accountant-at-broster-buchanan-4504131006": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/uk-treasury-implementation-associate-at-embat-4502594306": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 10
   }
  }
 }
