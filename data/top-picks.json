@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T01:26:18.401Z",
+ "generated_at": "2026-12-19T02:55:19.332Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 347,
+   "matching": 346,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -5400,11 +5400,6 @@
    "cv": "Real Estate CV",
    "score": 19
   },
-  "https://www.linkedin.com/jobs/view/private-credit-investment-specialist-at-macquarie-group-4494845196": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 3
-  },
   "https://www.linkedin.com/jobs/view/emea-junior-accountant-at-jimmy-choo-4494860258": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -7445,11 +7440,6 @@
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
   },
-  "https://www.s1jobs.com/job/financial-services-accountant-127859689": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
-  },
   "https://scotjobsnet.co.uk/job/qualified-accountant/": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -8295,11 +8285,6 @@
    "cv": "Equity CV",
    "score": 18
   },
-  "https://www.linkedin.com/jobs/view/corporate-finance-exec-m-a-at-austin-rose-associates-4498718281": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 21
-  },
   "https://www.linkedin.com/jobs/view/finance-analyst-at-sanctuary-4500811161": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -8314,11 +8299,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10
-  },
-  "https://www.linkedin.com/jobs/view/finance-graduate-at-harrods-4500672444": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
   },
   "https://www.linkedin.com/jobs/view/assistant-accountant-at-creative-artists-agency-4458217916": {
    "id": "finance",
@@ -8339,11 +8319,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10
-  },
-  "https://www.linkedin.com/jobs/view/finance-analyst-12-month-fixed-term-contract-at-women-in-data%C2%AE-4498398633": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 17
   },
   "https://www.linkedin.com/jobs/view/finance-analyst-12-month-ftc-telford-at-kraft-heinz-4491857751": {
    "id": "finance",
@@ -9429,11 +9404,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.s1jobs.com/job/finance-business-partner-127894498": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
   },
   "https://marex.breezy.hr/p/0de43d1c955c01-solutions-product-controller-vn3250": {
    "id": "other",
@@ -11459,6 +11429,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/2027-bny-analyst-program-%E2%80%93-credit-lending-london-at-targetjobs-uk-4503307888": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 23
   }
  }
 }
