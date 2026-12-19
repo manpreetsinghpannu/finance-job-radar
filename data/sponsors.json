@@ -2722,6 +2722,11 @@
    "register_name": "Corient Services Limited",
    "match": "exact"
   },
+  "Cornell Fitness Centers": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Cornell Search": {
    "licensed": false,
    "register_name": null,

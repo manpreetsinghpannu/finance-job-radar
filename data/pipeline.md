@@ -4872,5 +4872,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/graduate-asset-management-plan-price-control-asset-operations-asset-operations-warwick-at-targetjobs-uk-4502939097 | targetjobs UK | Graduate Asset Management Plan & Price Control Asset Operations, Asset Operations, Warwick | Warwick, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/nuvia-uk-project-accountant-support-at-nuvia-4504330989 | NUVIA | NUVIA UK - Project Accountant Support | Warrington, England, United Kingdom | posted: 2026-12-19 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/cost-modelling-analyst-quantity-surveyor-main-works-at-mace-4495529160 | Mace | Cost Modelling Analyst/Quantity Surveyor - Main Works | London, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-agora-talent-4502556066 | Agora Talent | Finance Business Partner | London Area, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-analyst-at-cornell-fitness-centers-4504177764 | Cornell Fitness Centers | Investment Analyst | Glasgow, Scotland, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
 
 ## Processed
