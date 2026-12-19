@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sat 19 Dec, 23:08** (UK time) · **2215 open roles** at 1308 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sat 19 Dec, 23:33** (UK time) · **2214 open roles** at 1308 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sat 19 Dec, 22:57** · hourly scan · checked 202 boards · **0 new roles**
+**Sat 19 Dec, 23:23** · hourly scan · checked 202 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sat 19 Dec, 21:11** (1: Other 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Saturday 19 December
 
-<sub>Nothing new at: 22:57, 22:11</sub>
+<sub>Nothing new at: 23:23, 22:33</sub>
 
 <details>
 <summary><b>21:11</b> · hourly scan · <b>1 new</b> → Other 1</summary>
@@ -2085,24 +2085,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-### Saturday 12 December
-
-<details>
-<summary><b>23:16</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-11 | [Part-Time Management Accountant](https://www.reed.co.uk/jobs/part-time-management-accountant/57677224) | Hays Specialist Recruitment Limited | Telford, Shropshire | ❔ |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1440)](#finance-fpa-cv-1440) · [Credit (203)](#credit-cv-203) · [Equity (59)](#equity-cv-59) · [Investment (201)](#investment-ib--pe-cv-201) · [Consulting (31)](#consulting-cv-31) · [Real Estate (37)](#real-estate-cv-37) · [Fund (45)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-45) · [Other (199)](#other-fits-no-cv-closely-may-still-be-worth-a-look-199)
+Everything matched so far, newest first within each CV: [Finance (1439)](#finance-fpa-cv-1439) · [Credit (203)](#credit-cv-203) · [Equity (59)](#equity-cv-59) · [Investment (201)](#investment-ib--pe-cv-201) · [Consulting (31)](#consulting-cv-31) · [Real Estate (37)](#real-estate-cv-37) · [Fund (45)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-45) · [Other (199)](#other-fits-no-cv-closely-may-still-be-worth-a-look-199)
 
-### Finance (FP&A) CV: 1440
+### Finance (FP&A) CV: 1439
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -4359,15 +4346,16 @@ Everything matched so far, newest first within each CV: [Finance (1440)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>488 roles taken off the list because the firm closed the posting</summary>
+<summary>487 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Sat 19 Dec, 23:01 | Finance Business Partner | Midland Heart |
-| Sat 19 Dec, 23:00 | Financial Planning & Analysis Specialist (global revenue team) | Sapiens |
-| Sat 19 Dec, 23:00 | Graduate - Asset Management - Operations - Cardiff - 2027 | Legal & General |
-| Sat 19 Dec, 22:58 | Junior Finance Business Partner | Camino Search |
-| Sat 19 Dec, 22:14 | Trade Support role with Quant Hedge Fund (STEM background required) | OCR Alpha |
+| Sat 19 Dec, 23:27 | Finance Business Partner | Midland Heart |
+| Sat 19 Dec, 23:27 | Financial Planning & Analysis Specialist (global revenue team) | Sapiens |
+| Sat 19 Dec, 23:26 | Graduate - Asset Management - Operations - Cardiff - 2027 | Legal & General |
+| Sat 19 Dec, 23:25 | Junior Finance Business Partner | Camino Search |
+| Sat 19 Dec, 22:36 | Trade Support role with Quant Hedge Fund (STEM background required) | OCR Alpha |
+| Sat 19 Dec, 22:34 | Junior Finance Analyst | Robert Walters |
 | Sat 19 Dec, 21:18 | Investment Executive, Financial Services, Debt | British International Investment |
 | Sat 19 Dec, 21:16 | Operational Risk Associate | Barclay Simpson |
 | Sat 19 Dec, 21:15 | IT Support Analyst with 2nd Level Treasury Management Systems TMS Support – FIS Integrity | Free-Work UK |
@@ -4849,7 +4837,5 @@ Everything matched so far, newest first within each CV: [Finance (1440)](#financ
 | Sun 13 Dec, 02:28 | Corporate Banking Associate - Technology, Media & Telecommunications | Citigroup |
 | Sun 13 Dec, 02:28 | Financial Controller | Robert Half |
 | Sun 13 Dec, 02:28 | Financial Planning & Analysis Analyst | Hydrasun Group Ltd |
-| Sat 12 Dec, 23:21 | Corporate Finance Accountant | Michael Page |
-| Sat 12 Dec, 23:20 | Finance Analyst | Safran |
 
 </details>
