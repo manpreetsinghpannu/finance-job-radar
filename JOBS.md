@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sat 19 Dec, 08:54** (UK time) · **2218 open roles** at 1317 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sat 19 Dec, 09:20** (UK time) · **2216 open roles** at 1316 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sat 19 Dec, 08:43** · hourly scan · checked 202 boards · **0 new roles**
+**Sat 19 Dec, 09:12** · hourly scan · checked 202 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sat 19 Dec, 08:19** (8: Finance 1 · Credit 3 · Investment 2 · Consulting 1 · Other 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Saturday 19 December
 
-<sub>Nothing new at: 08:43</sub>
+<sub>Nothing new at: 09:12, 08:43</sub>
 
 <details>
 <summary><b>08:19</b> · hourly scan · <b>8 new</b> → Finance 1 · Credit 3 · Investment 2 · Consulting 1 · Other 1</summary>
@@ -2029,22 +2029,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>09:16</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| — | [Assistant Management Accountant](https://www.reed.co.uk/jobs/assistant-management-accountant/57680029) | JANE GORSE RECRUITMENT LIMITED | Manchester, Lancashire | ❔ |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1451)](#finance-fpa-cv-1451) · [Credit (201)](#credit-cv-201) · [Equity (57)](#equity-cv-57) · [Investment (200)](#investment-ib--pe-cv-200) · [Consulting (31)](#consulting-cv-31) · [Real Estate (36)](#real-estate-cv-36) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (196)](#other-fits-no-cv-closely-may-still-be-worth-a-look-196)
+Everything matched so far, newest first within each CV: [Finance (1449)](#finance-fpa-cv-1449) · [Credit (201)](#credit-cv-201) · [Equity (57)](#equity-cv-57) · [Investment (200)](#investment-ib--pe-cv-200) · [Consulting (31)](#consulting-cv-31) · [Real Estate (36)](#real-estate-cv-36) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (196)](#other-fits-no-cv-closely-may-still-be-worth-a-look-196)
 
-### Finance (FP&A) CV: 1451
+### Finance (FP&A) CV: 1449
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3297,7 +3286,6 @@ Everything matched so far, newest first within each CV: [Finance (1451)](#financ
 | — | [Commercial Finance Analyst](https://www.reed.co.uk/jobs/commercial-finance-analyst/57591514) | CMC Consulting Limited | London | ❔ |
 | — | [Commercial Finance Analyst](https://www.reed.co.uk/jobs/commercial-finance-analyst/57593086) | Accountable Recruitment | Liverpool, Merseyside | ❔ |
 | 2026-11-19 | [Commercial Finance Business Partner](https://www.reed.co.uk/jobs/commercial-finance-business-partner/57590053) | Marks Sattin | Bradford, West Yorkshire | ❔ |
-| 2026-11-19 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-boots-uk-4492411933) | Boots UK | Nottingham, England, United Kingdom | ✅ |
 | 2026-11-19 | [Project Financial Analyst I/II (UK/Serbia)](https://www.linkedin.com/jobs/view/project-financial-analyst-i-ii-uk-serbia-at-worldwide-clinical-trials-4484149684) | Worldwide Clinical Trials | England, United Kingdom | ✅ |
 | 2026-11-19 | [Financial Analyst, Category Controlling](https://www.linkedin.com/jobs/view/financial-analyst-category-controlling-at-harman-international-4476705248) | HARMAN International | Southwater, England, United Kingdom | ✅ |
 | 2026-11-19 | [Junior Finance Business Partner](https://www.linkedin.com/jobs/view/junior-finance-business-partner-at-fera-science-ltd-4492465384) | Fera Science Ltd. | York, England, United Kingdom | ✅ |
@@ -3352,7 +3340,6 @@ Everything matched so far, newest first within each CV: [Finance (1451)](#financ
 | — | [Assistant Management Accountant](https://www.reed.co.uk/jobs/assistant-management-accountant/57589405) | Chalk Hill Group | Southampton, Hampshire | ❔ |
 | — | [Junior Finance Analyst - Immediate Start Entry Level Role](https://www.reed.co.uk/jobs/junior-finance-analyst-immediate-start-entry-level-role/57589951) | Mitchell Adam | Birmingham, West Midlands (County) | ❔ |
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57586637) | FryerMiles | Theale, Reading, Berkshire | ❔ |
-| 2026-11-18 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-corecruitment-ltd-4492002854) | COREcruitment Ltd | Watford, England, United Kingdom | ❔ |
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57586989) | Heap & Co | Royston, Hertfordshire | ❔ |
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57589654) | Sharp Consultancy | Sheffield, South Yorkshire | ❔ |
 | — | [Graduate / Junior Practice Accountant](https://www.reed.co.uk/jobs/graduate-junior-practice-accountant/57587350) | Mitchell Adam | Birmingham, West Midlands (County) | ❔ |
@@ -4305,10 +4292,12 @@ Everything matched so far, newest first within each CV: [Finance (1451)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>482 roles taken off the list because the firm closed the posting</summary>
+<summary>481 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sat 19 Dec, 09:18 | Finance Analyst | Boots UK |
+| Sat 19 Dec, 09:15 | Management Accountant | COREcruitment Ltd |
 | Sat 19 Dec, 08:52 | Finance Business Partner | Robertson Bell |
 | Sat 19 Dec, 08:47 | Finance Business Partner | Breedon Group plc |
 | Sat 19 Dec, 08:44 | FINSIGHT - European CreditFlow Market Analyst | CreditFlow |
@@ -4788,8 +4777,5 @@ Everything matched so far, newest first within each CV: [Finance (1451)](#financ
 | Sat 12 Dec, 10:21 | Client Accountant - Funds | IQ-EQ |
 | Sat 12 Dec, 10:17 | Associate, Private Equity Fund Investments | ICG |
 | Sat 12 Dec, 10:16 | Investment Analyst - Long/Short Credit | Confidential Global |
-| Sat 12 Dec, 09:19 | Financial Reporting Analyst | QS Recruitment |
-| Sat 12 Dec, 09:17 | Finance Business Partner | Mitie |
-| Sat 12 Dec, 09:16 | Interim Corporate Finance Consultant (FP&A FDD) | Stanton House |
 
 </details>

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T08:54:28.929Z",
+ "generated_at": "2026-12-19T09:20:28.429Z",
  "order": [
   "finance",
   "credit",
@@ -1746,11 +1746,6 @@
    "cv": "Consulting CV",
    "score": 16
   },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-corecruitment-ltd-4492002854": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
   "https://www.reed.co.uk/jobs/management-accountant/57586989": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -1890,11 +1885,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/finance-analyst-at-boots-uk-4492411933": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 17
   },
   "https://www.linkedin.com/jobs/view/global-equities-financial-reporting-analysis-control-associate-at-jpmorganchase-4372709633": {
    "id": "finance",
