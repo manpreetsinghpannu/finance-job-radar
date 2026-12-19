@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T18:25:51.684Z",
+ "generated_at": "2026-12-19T18:48:26.342Z",
  "order": [
   "finance",
   "credit",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 58,
+   "matching": 59,
    "picks": [
     {
      "title": "Wholesale Credit Risk – EMEA Emerging Markets - Associate",
@@ -121,7 +121,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 58,
+   "matching": 59,
    "picks": [
     {
      "title": "Financial Analyst, Portfolio Valuation and Fund Advisory Services (Structured Products), 2027 Graduate - London",
@@ -11356,6 +11356,11 @@
    "cv": "Investment (IB / PE) CV",
    "score": 19
   },
+  "https://www.linkedin.com/jobs/view/corporate-banking-associate-metals-mining-uk-industrials-at-citi-4486907860": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 13
+  },
   "https://www.linkedin.com/jobs/view/divisional-financial-controller-at-atkinsclarke-4504187157": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -11365,6 +11370,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/accountant-at-talemexa-4503389111": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   },
   "https://www.linkedin.com/jobs/view/assistant-quantity-surveyor-at-m-group-4504103959": {
    "id": "other",

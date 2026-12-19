@@ -4894,8 +4894,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/global-corporate-banking-mid-cap-sponsors-coverage-senior-analyst-junior-associate-london-at-jpmorganchase-4504364423 | JPMorganChase | Global Corporate Banking- Mid Cap Sponsors Coverage - Senior Analyst/Junior Associate - London | Greater London, England, United Kingdom | posted: 2026-12-19 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-corporate-travel-management-ctm-group-4495312339 | Corporate Travel Management (CTM) Group | Financial Accountant | London, England, United Kingdom | posted: 2026-12-19 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-banking-france-benelux-ecm-analyst-london-at-jpmorganchase-4504356827 | JPMorganChase | Investment Banking - France & BeNeLux ECM - Analyst - London | Greater London, England, United Kingdom | posted: 2026-12-19 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/corporate-banking-associate-metals-mining-uk-industrials-at-citi-4486907860 | Citi | Corporate Banking Associate - Metals & Mining (UK Industrials) | London, England, United Kingdom | posted: 2026-12-19 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/divisional-financial-controller-at-atkinsclarke-4504187157 | AtkinsClarke | Divisional Financial Controller | Oxfordshire, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-associate-at-intact-insurance-uk-4504325825 | Intact Insurance UK | Finance Associate | Liverpool, England, United Kingdom | posted: 2026-12-19 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-at-talemexa-4503389111 | Talemexa | Accountant | United Kingdom | posted: 2026-12-19 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/assistant-quantity-surveyor-at-m-group-4504103959 | M Group | Assistant Quantity Surveyor | St Ives, England, United Kingdom | posted: 2026-12-19 | note: via LinkedIn
 
 ## Processed
