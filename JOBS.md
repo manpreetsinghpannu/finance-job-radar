@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sat 19 Dec, 10:18** (UK time) · **2211 open roles** at 1310 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sat 19 Dec, 11:25** (UK time) · **2212 open roles** at 1309 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,25 +10,31 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sat 19 Dec, 10:11** · hourly scan · checked 202 boards · **2 new roles**
+**Sat 19 Dec, 11:14** · hourly scan · checked 202 boards · **3 new roles**
 
 ### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| — | [Finance Associate](https://www.s1jobs.com/job/finance-associate-127916555) | S1Jobs | Scotland | ❔ |
+| 2026-12-19 | [NUVIA UK - Project Accountant Support](https://www.linkedin.com/jobs/view/nuvia-uk-project-accountant-support-at-nuvia-4504330989) | NUVIA | Warrington, England, United Kingdom | ✅ |
+
+### Real Estate CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-18 | [Graduate Asset Management Plan & Price Control Asset Operations, Asset Operations, Warwick](https://www.linkedin.com/jobs/view/graduate-asset-management-plan-price-control-asset-operations-asset-operations-warwick-at-targetjobs-uk-4502939097) | targetjobs UK | Warwick, England, United Kingdom | ❔ |
 
 ### Other (fits no CV closely, may still be worth a look): 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| — | [Quantity Surveyor](https://www.s1jobs.com/job/quantity-surveyor-127916260) | S1Jobs | Scotland | ❔ |
+| 2026-12-18 | [Cost Modelling Analyst/Quantity Surveyor - Main Works](https://www.linkedin.com/jobs/view/cost-modelling-analyst-quantity-surveyor-main-works-at-mace-4495529160) | Mace | London, England, United Kingdom | ✅ |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days at firms with a sponsor licence, ranked on title fit, junior level, how recent, London and sponsor licence. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (341 matching)
+**Finance (FP&A) CV** (342 matching)
 
 1. [Financial Analyst II (FP&A & Commercial Finance)](https://www.linkedin.com/jobs/view/financial-analyst-ii-fp-a-commercial-finance-at-zebra-technologies-4495402547) · Zebra Technologies · Bourne End, England, United Kingdom · posted 2026-12-02 · ✅
 2. [Commercial Finance Analyst - Retail Costs / Shrink](https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400103813) · Sainsbury's · London, London, United Kingdom · posted 2026-12-18 · ✅
@@ -68,6 +74,29 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Saturday 19 December
+
+<details>
+<summary><b>11:14</b> · hourly scan · <b>3 new</b> → Finance 1 · Real Estate 1 · Other 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-19 | [NUVIA UK - Project Accountant Support](https://www.linkedin.com/jobs/view/nuvia-uk-project-accountant-support-at-nuvia-4504330989) | NUVIA | Warrington, England, United Kingdom | ✅ |
+
+#### Real Estate CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-18 | [Graduate Asset Management Plan & Price Control Asset Operations, Asset Operations, Warwick](https://www.linkedin.com/jobs/view/graduate-asset-management-plan-price-control-asset-operations-asset-operations-warwick-at-targetjobs-uk-4502939097) | targetjobs UK | Warwick, England, United Kingdom | ❔ |
+
+#### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-18 | [Cost Modelling Analyst/Quantity Surveyor - Main Works](https://www.linkedin.com/jobs/view/cost-modelling-analyst-quantity-surveyor-main-works-at-mace-4495529160) | Mace | London, England, United Kingdom | ✅ |
+
+</details>
 
 <details>
 <summary><b>10:11</b> · hourly scan · <b>2 new</b> → Finance 1 · Other 1</summary>
@@ -2039,9 +2068,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1445)](#finance-fpa-cv-1445) · [Credit (201)](#credit-cv-201) · [Equity (56)](#equity-cv-56) · [Investment (199)](#investment-ib--pe-cv-199) · [Consulting (31)](#consulting-cv-31) · [Real Estate (36)](#real-estate-cv-36) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (197)](#other-fits-no-cv-closely-may-still-be-worth-a-look-197)
+Everything matched so far, newest first within each CV: [Finance (1444)](#finance-fpa-cv-1444) · [Credit (201)](#credit-cv-201) · [Equity (56)](#equity-cv-56) · [Investment (199)](#investment-ib--pe-cv-199) · [Consulting (31)](#consulting-cv-31) · [Real Estate (37)](#real-estate-cv-37) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (198)](#other-fits-no-cv-closely-may-still-be-worth-a-look-198)
 
-### Finance (FP&A) CV: 1445
+### Finance (FP&A) CV: 1444
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2050,6 +2079,7 @@ Everything matched so far, newest first within each CV: [Finance (1445)](#financ
 | — | [FP&A Analyst](https://www.reed.co.uk/jobs/fp-a-analyst/57699212) | Harper May Ltd | London | ❔ |
 | 2026-12-19 | [Graduate Executive – Financial Reporting](https://www.linkedin.com/jobs/view/graduate-executive-%E2%80%93-financial-reporting-at-targetjobs-uk-4503330384) | targetjobs UK | London Area, United Kingdom | ❔ |
 | 2026-12-19 | [Accountant, International](https://www.linkedin.com/jobs/view/accountant-international-at-magnite-4503312396) | Magnite | London, England, United Kingdom | ✅ |
+| 2026-12-19 | [NUVIA UK - Project Accountant Support](https://www.linkedin.com/jobs/view/nuvia-uk-project-accountant-support-at-nuvia-4504330989) | NUVIA | Warrington, England, United Kingdom | ✅ |
 | — | [Finance Associate](https://www.s1jobs.com/job/finance-associate-127916555) | S1Jobs | Scotland | ❔ |
 | 2026-12-18 | [Commercial Finance Analyst - Retail Costs / Shrink](https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400103813) | Sainsbury's | London, London, United Kingdom | ✅ |
 | 2026-12-18 | [FP&A Finance Analyst (FTC)](https://www.adzuna.co.uk/jobs/details/6009888292) | Tarmac | Solihull, West Midlands | ✅ |
@@ -2573,7 +2603,6 @@ Everything matched so far, newest first within each CV: [Finance (1445)](#financ
 | 2026-12-08 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-accountancy-action-a-factotum-company-4499833511) | Accountancy Action - A Factotum Company | London Area, United Kingdom | ❔ |
 | — | [Management Accountant (part-qualified)](https://www.reed.co.uk/jobs/management-accountant-part-qualified/57660350) | VisionFR Ltd | London | ❔ |
 | — | [Assistant Accountant](https://www.reed.co.uk/jobs/assistant-accountant/57660799) | Morgan McKinley | Guildford, Surrey | ✅ |
-| 2026-12-08 | [Management Accountant](https://www.s1jobs.com/job/management-accountant-127861401) | BrightPath HR | North Lanarkshire, Scotland | ❔ |
 | 2026-12-08 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-accountable-recruitment-limited-4499871147) | Accountable Recruitment Limited | Wirral, England, United Kingdom | ❔ |
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57661254) | Corestone Talent | Cardiff, South Glamorgan | ❔ |
 | 2026-12-08 | [Management Accountant](https://www.s1jobs.com/job/management-accountant-127861408) | Cooper Parry Finance Recruitment | Aberdeen Area, Scotland | ❔ |
@@ -3089,7 +3118,6 @@ Everything matched so far, newest first within each CV: [Finance (1445)](#financ
 | 2026-11-25 | [Pricing Analyst](https://www.linkedin.com/jobs/view/pricing-analyst-at-nuffield-health-4494687185) | Nuffield Health | London, England, United Kingdom | ✅ |
 | 2026-11-25 | [Assistant Accountant](https://www.linkedin.com/jobs/view/assistant-accountant-at-trelleborg-sealing-solutions-4486071831) | Trelleborg Sealing Solutions | Tewkesbury, England, United Kingdom | ✅ |
 | 2026-11-25 | [Financial Reporting and Analysis Analyst](https://www.linkedin.com/jobs/view/financial-reporting-and-analysis-analyst-at-gowling-wlg-4494616655) | Gowling WLG | Birmingham, England, United Kingdom | ✅ |
-| 2026-11-25 | [Assistant Accountant](https://www.linkedin.com/jobs/view/assistant-accountant-at-vertu-motors-plc-4478439356) | Vertu Motors plc | Rotherham, England, United Kingdom | ✅ |
 | — | [Management Accountant - London](https://www.reed.co.uk/jobs/management-accountant-london/57611563) | Marks Sattin | London | ❔ |
 | 2026-11-25 | [Reporting Accountant](https://www.linkedin.com/jobs/view/reporting-accountant-at-cbre-4494656807) | CBRE | Glasgow, Scotland, United Kingdom | ✅ |
 | 2026-11-25 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-wh-scott-4494903389) | WH Scott | Bristol, England, United Kingdom | ❔ |
@@ -3998,11 +4026,12 @@ Everything matched so far, newest first within each CV: [Finance (1445)](#financ
 | 2026-10-07 | [Oracle ERP Finance Transformation Consultant](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/London/Oracle-ERP-Finance-Transformation-Consultant_R00361406) | Accenture | London | ❔ |
 | 2026-10-06 | [Intercompany Finance Transformation Consultant](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/London/Intercompany-Finance-Transformation-Consultant_R00359314) | Accenture | London | ❔ |
 
-### Real Estate CV: 36
+### Real Estate CV: 37
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-12-18 | [Real Estate Valuation](https://www.linkedin.com/jobs/view/real-estate-valuation-at-deutsche-bank-4504136924) | Deutsche Bank | London, England, United Kingdom | ❔ |
+| 2026-12-18 | [Graduate Asset Management Plan & Price Control Asset Operations, Asset Operations, Warwick](https://www.linkedin.com/jobs/view/graduate-asset-management-plan-price-control-asset-operations-asset-operations-warwick-at-targetjobs-uk-4502939097) | targetjobs UK | Warwick, England, United Kingdom | ❔ |
 | 2026-12-17 | [Portfolio Analyst (Real Estate)](https://www.linkedin.com/jobs/view/portfolio-analyst-real-estate-at-psd-group-4503492431) | PSD Group | London Area, United Kingdom | ❔ |
 | — | [Portfolio Analyst Real Estate - PSD](https://www.reed.co.uk/jobs/portfolio-analyst-real-estate-psd/57694070) | eFinancialCareers | London | ✅ |
 | 2026-12-17 | [Associate - Asset Management](https://www.linkedin.com/jobs/view/associate-asset-management-at-metis-search-4501691150) | Metis Search | London Area, United Kingdom | ❔ |
@@ -4090,7 +4119,7 @@ Everything matched so far, newest first within each CV: [Finance (1445)](#financ
 | 2026-11-08 | [Investment Operations Analyst](https://www.linkedin.com/jobs/view/investment-operations-analyst-at-lgps-central-4488771441) | LGPS Central | Wolverhampton, England, United Kingdom | ✅ |
 | 2026-11-03 | [UK Product Team – NAV & Valuation Oversight - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210804341) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 
-### Other (fits no CV closely, may still be worth a look): 197
+### Other (fits no CV closely, may still be worth a look): 198
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -4103,6 +4132,7 @@ Everything matched so far, newest first within each CV: [Finance (1445)](#financ
 | — | [Freelance Quantity Surveyor](https://www.s1jobs.com/job/freelance-quantity-surveyor-127911963) | S1Jobs | Scotland | ❔ |
 | — | [Regulation and Accreditation Officer](https://www.reed.co.uk/jobs/regulation-and-accreditation-officer/57697385) | NFP People Limited | London | ❔ |
 | 2026-12-18 | [Finance Graduate](https://www.linkedin.com/jobs/view/finance-graduate-at-ithaca-energy-4504103849) | Ithaca Energy | Aberdeen, Scotland, United Kingdom | ✅ |
+| 2026-12-18 | [Cost Modelling Analyst/Quantity Surveyor - Main Works](https://www.linkedin.com/jobs/view/cost-modelling-analyst-quantity-surveyor-main-works-at-mace-4495529160) | Mace | London, England, United Kingdom | ✅ |
 | 2026-12-17 | [Graduate - Finance](https://www.linkedin.com/jobs/view/graduate-finance-at-premier-foods-4503480564) | Premier Foods | St Albans, England, United Kingdom | ✅ |
 | — | [Managing Quantity Surveyor](https://www.s1jobs.com/job/managing-quantity-surveyor-127907582) | S1Jobs | Scotland | ❔ |
 | — | [Quantity Surveyor](https://www.s1jobs.com/job/quantity-surveyor-127907572) | S1Jobs | Scotland | ❔ |
@@ -4299,6 +4329,8 @@ Everything matched so far, newest first within each CV: [Finance (1445)](#financ
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sat 19 Dec, 11:24 | Management Accountant | BrightPath HR |
+| Sat 19 Dec, 11:16 | Assistant Accountant | Vertu Motors plc |
 | Sat 19 Dec, 10:17 | Financial Analyst | Surrey County Council |
 | Sat 19 Dec, 10:14 | Assistant Management Accountant | Tandem Bank |
 | Sat 19 Dec, 10:14 | Finance Analyst – Cost Insights & Performance | Landsec |
@@ -4783,7 +4815,5 @@ Everything matched so far, newest first within each CV: [Finance (1445)](#financ
 | Sat 12 Dec, 11:45 | Finance Business Partner | Hays |
 | Sat 12 Dec, 11:45 | Assistant Theatre Accountant | VisionFR Limited |
 | Sat 12 Dec, 11:45 | Quant - Macro Trend | Man Group |
-| Sat 12 Dec, 10:22 | Payments Risk Analyst | Lightspeed Commerce |
-| Sat 12 Dec, 10:21 | Client Accountant - Funds | IQ-EQ |
 
 </details>

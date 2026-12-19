@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T10:18:35.992Z",
+ "generated_at": "2026-12-19T11:25:30.498Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 341,
+   "matching": 342,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -3726,11 +3726,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 10
   },
-  "https://www.linkedin.com/jobs/view/assistant-accountant-at-vertu-motors-plc-4478439356": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
-  },
   "https://www.linkedin.com/jobs/view/corporate-finance-specialist-at-%C5%9Fi%C5%9Fecam-4493430112": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -7350,11 +7345,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 11
-  },
-  "https://www.s1jobs.com/job/management-accountant-127861401": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
   },
   "https://www.s1jobs.com/job/financial-accountant-127861389": {
    "id": "finance",
@@ -11297,6 +11287,21 @@
    "score": 5
   },
   "https://www.s1jobs.com/job/quantity-surveyor-127916260": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/graduate-asset-management-plan-price-control-asset-operations-asset-operations-warwick-at-targetjobs-uk-4502939097": {
+   "id": "real_estate",
+   "cv": "Real Estate CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/nuvia-uk-project-accountant-support-at-nuvia-4504330989": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 11
+  },
+  "https://www.linkedin.com/jobs/view/cost-modelling-analyst-quantity-surveyor-main-works-at-mace-4495529160": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0

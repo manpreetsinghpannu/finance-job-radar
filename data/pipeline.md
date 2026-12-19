@@ -4869,5 +4869,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/trainee-quantity-surveyor-127913729 | S1Jobs | Trainee Quantity Surveyor | Scotland | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/finance-associate-127916555 | S1Jobs | Finance Associate | Scotland | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-127916260 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/graduate-asset-management-plan-price-control-asset-operations-asset-operations-warwick-at-targetjobs-uk-4502939097 | targetjobs UK | Graduate Asset Management Plan & Price Control Asset Operations, Asset Operations, Warwick | Warwick, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/nuvia-uk-project-accountant-support-at-nuvia-4504330989 | NUVIA | NUVIA UK - Project Accountant Support | Warrington, England, United Kingdom | posted: 2026-12-19 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/cost-modelling-analyst-quantity-surveyor-main-works-at-mace-4495529160 | Mace | Cost Modelling Analyst/Quantity Surveyor - Main Works | London, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
 
 ## Processed
