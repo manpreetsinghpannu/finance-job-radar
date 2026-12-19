@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T03:19:43.092Z",
+ "generated_at": "2026-12-19T03:43:52.598Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 346,
+   "matching": 347,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -120,14 +120,14 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 55,
+   "matching": 56,
    "picks": [
     {
      "title": "Financial Analyst, Portfolio Valuation and Fund Advisory Services (Structured Products), 2027 Graduate - London",
      "company": "Houlihan Lokey",
-     "location": "London, England, United Kingdom",
-     "posted": "2026-12-18",
-     "url": "https://www.linkedin.com/jobs/view/financial-analyst-portfolio-valuation-and-fund-advisory-services-structured-products-2027-graduate-london-at-houlihan-lokey-4504170703",
+     "location": "London, UK",
+     "posted": "2026-12-19",
+     "url": "https://hl.wd1.myworkdayjobs.com/campus/job/London-UK/Financial-Analyst--Portfolio-Valuation-and-Fund-Advisory-Services--Structured-Products---2027-Graduate---London_R3864",
      "score": 22,
      "why": [
       "Valuation"
@@ -151,14 +151,14 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 19,
+   "matching": 20,
    "picks": [
     {
      "title": "Financial Analyst, Portfolio Valuation and Fund Advisory Services (Structured Products), 2027 Graduate - London",
      "company": "Houlihan Lokey",
-     "location": "London, England, United Kingdom",
-     "posted": "2026-12-18",
-     "url": "https://www.linkedin.com/jobs/view/financial-analyst-portfolio-valuation-and-fund-advisory-services-structured-products-2027-graduate-london-at-houlihan-lokey-4504170703",
+     "location": "London, UK",
+     "posted": "2026-12-19",
+     "url": "https://hl.wd1.myworkdayjobs.com/campus/job/London-UK/Financial-Analyst--Portfolio-Valuation-and-Fund-Advisory-Services--Structured-Products---2027-Graduate---London_R3864",
      "score": 16,
      "why": [
       "Advisory"
@@ -182,7 +182,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 23,
+   "matching": 24,
    "picks": [
     {
      "title": "Investment Analyst - Social Impact - Real Estate",
@@ -215,7 +215,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 11,
+   "matching": 12,
    "picks": [
     {
      "title": "Finance Analyst – Portfolio Monitoring & Valuations",
@@ -600,11 +600,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 7
   },
-  "https://www.reed.co.uk/jobs/graduate-financial-accountant/57537301": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
-  },
   "https://www.reed.co.uk/jobs/dutch-speaking-finance-graduate-client-service-associate/57530839": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -700,11 +695,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 12
   },
-  "https://www.reed.co.uk/jobs/commercial-analyst/57538349": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 5
-  },
   "https://www.linkedin.com/jobs/view/management-accountant-integrations-%E2%80%93-global-business-services-12-month-fixed-term-contract-at-ivc-evidensia-4460981986": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -719,11 +709,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 11
-  },
-  "https://www.reed.co.uk/jobs/management-accountant/57538142": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
   },
   "https://www.linkedin.com/jobs/view/quantitative-researcher-equities-at-drw-4408269115": {
    "id": "equity",
@@ -774,21 +759,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 8
-  },
-  "https://www.reed.co.uk/jobs/management-accountant/57539782": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 13
-  },
-  "https://www.reed.co.uk/jobs/management-accountant/57540093": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
-  "https://www.reed.co.uk/jobs/management-accountant/57540744": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
   },
   "https://www.reed.co.uk/jobs/management-accountant/57543746": {
    "id": "finance",
@@ -1759,11 +1729,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/credit-analyst-at-octus-4474602560": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 18
   },
   "https://www.linkedin.com/jobs/view/analyst-associate-real-estate-debt-at-gic-4481890972": {
    "id": "real_estate",
@@ -3574,11 +3539,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
-  },
-  "https://www.linkedin.com/jobs/view/leveraged-finance-credit-analyst-at-bear-consulting-uk-ltd-4493047085": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 19
   },
   "https://www.linkedin.com/jobs/view/quantitative-researcher-at-bnp-paribas-asset-management-4494194094": {
    "id": "other",
@@ -11434,6 +11394,11 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 23
+  },
+  "https://hl.wd1.myworkdayjobs.com/campus/job/London-UK/Financial-Analyst--Portfolio-Valuation-and-Fund-Advisory-Services--Structured-Products---2027-Graduate---London_R3864": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 22
   }
  }
 }
