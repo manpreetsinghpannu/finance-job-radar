@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T09:20:28.429Z",
+ "generated_at": "2026-12-19T10:18:35.992Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 344,
+   "matching": 341,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -435,11 +435,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://landsecurities.wd3.myworkdayjobs.com/landseccareers/job/London/Finance-Analyst---Cost-Insights---Performance_R0003866": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 15
   },
   "https://job-boards.greenhouse.io/liberis/jobs/8349067": {
    "id": "credit",
@@ -2385,11 +2380,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 11
-  },
-  "https://www.linkedin.com/jobs/view/investment-associate-at-liverpool-city-region-combined-authority-4487297589": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 8
   },
   "https://www.reed.co.uk/jobs/finance-analyst/57597959": {
    "id": "finance",
@@ -4596,11 +4586,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 4
   },
-  "https://www.linkedin.com/jobs/view/catastrophe-portfolio-analyst-at-the-fidelis-partnership-4495843298": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 9
-  },
   "https://www.linkedin.com/jobs/view/finance-systems-accountant-at-riverlane-4488137443": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5751,11 +5736,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 4
   },
-  "https://www.linkedin.com/jobs/view/financial-accountant-at-white-swan-data-4480640857": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 5
-  },
   "https://www.linkedin.com/jobs/view/finance-business-partner-at-south-staffs-water-4496915921": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -6656,11 +6636,6 @@
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
   },
-  "https://www.reed.co.uk/jobs/financial-analyst/57652895": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 17
-  },
   "https://www.s1jobs.com/job/finance-analyst-uk-i-127851620": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -7262,11 +7237,6 @@
    "score": 11
   },
   "https://www.linkedin.com/jobs/view/client-accountant-client-finance-birmingham-at-bnp-paribas-real-estate-4496496242": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 7
-  },
-  "https://www.linkedin.com/jobs/view/client-accountant-client-finance-birmingham-at-bnp-paribas-4499276396": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 7
@@ -9666,11 +9636,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 14
   },
-  "https://job-boards.greenhouse.io/tandemmoneylimited/jobs/8986594002": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 20
-  },
   "https://www.linkedin.com/jobs/view/financial-analyst-at-lockheed-martin-4500719827": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -11322,6 +11287,16 @@
    "score": 15
   },
   "https://www.s1jobs.com/job/trainee-quantity-surveyor-127913729": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.s1jobs.com/job/finance-associate-127916555": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 5
+  },
+  "https://www.s1jobs.com/job/quantity-surveyor-127916260": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
