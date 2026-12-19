@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sat 19 Dec, 05:26** (UK time) · **2228 open roles** at 1325 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sat 19 Dec, 06:24** (UK time) · **2225 open roles** at 1324 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sat 19 Dec, 05:14** · hourly scan · checked 202 boards · **0 new roles**
+**Sat 19 Dec, 06:14** · hourly scan · checked 202 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sat 19 Dec, 04:13** (2: Finance 1 · Other 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Saturday 19 December
 
-<sub>Nothing new at: 05:14</sub>
+<sub>Nothing new at: 06:14, 05:14</sub>
 
 <details>
 <summary><b>04:13</b> · hourly scan · <b>2 new</b> → Finance 1 · Other 1</summary>
@@ -2010,13 +2010,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 07:15, 06:16</sub>
+<sub>Nothing new at: 07:15</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1463)](#finance-fpa-cv-1463) · [Credit (200)](#credit-cv-200) · [Equity (58)](#equity-cv-58) · [Investment (199)](#investment-ib--pe-cv-199) · [Consulting (30)](#consulting-cv-30) · [Real Estate (36)](#real-estate-cv-36) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (196)](#other-fits-no-cv-closely-may-still-be-worth-a-look-196)
+Everything matched so far, newest first within each CV: [Finance (1461)](#finance-fpa-cv-1461) · [Credit (200)](#credit-cv-200) · [Equity (57)](#equity-cv-57) · [Investment (199)](#investment-ib--pe-cv-199) · [Consulting (30)](#consulting-cv-30) · [Real Estate (36)](#real-estate-cv-36) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (196)](#other-fits-no-cv-closely-may-still-be-worth-a-look-196)
 
-### Finance (FP&A) CV: 1463
+### Finance (FP&A) CV: 1461
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3209,7 +3209,6 @@ Everything matched so far, newest first within each CV: [Finance (1463)](#financ
 | 2026-11-22 | [Interim Syndicate Accountant](https://www.linkedin.com/jobs/view/interim-syndicate-accountant-at-grant-thornton-uk-4476814846) | Grant Thornton UK | Birmingham, England, United Kingdom | ✅ |
 | 2026-11-22 | [Financial Accountant (12-Month Fixed-Term Contract)](https://www.linkedin.com/jobs/view/financial-accountant-12-month-fixed-term-contract-at-waters-corporation-4492075310) | Waters Corporation | Wilmslow, England, United Kingdom | ✅ |
 | 2026-11-22 | [Project Accountant](https://www.linkedin.com/jobs/view/project-accountant-at-l3harris-technologies-4469513908) | L3Harris Technologies | Brighton, England, United Kingdom | ❔ |
-| 2026-11-21 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-kraft-heinz-4475979220) | Kraft Heinz | Greater Manchester, England, United Kingdom | ❔ |
 | 2026-11-21 | [Commercial Finance Graduate](https://www.linkedin.com/jobs/view/commercial-finance-graduate-at-targetjobs-uk-4492876180) | targetjobs UK | Surrey, England, United Kingdom | ❔ |
 | 2026-11-21 | [Interim Finance Business Partner](https://www.linkedin.com/jobs/view/interim-finance-business-partner-at-investigo-4487287716) | Investigo | London Area, United Kingdom | ✅ |
 | 2026-11-21 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-fairbanks-environmental-4475265128) | Fairbanks Environmental | Skelmersdale, England, United Kingdom | ✅ |
@@ -3323,7 +3322,6 @@ Everything matched so far, newest first within each CV: [Finance (1463)](#financ
 | 2026-11-19 | [UK Treasury Implementation Specialist](https://www.linkedin.com/jobs/view/uk-treasury-implementation-specialist-at-embat-4491615357) | Embat | London, England, United Kingdom | ❔ |
 | 2026-11-18 | [Finance Business Partner – FP&A – 12-month fixed term contract](https://bailliegifford.wd3.myworkdayjobs.com/bailliegiffordcareers/job/Edinburgh/Finance-Business-Partner---FP-A---12-month-fixed-term-contract_R0004642) | Baillie Gifford | Edinburgh | ✅ |
 | 2026-11-18 | [Financial Analyst - Revenue](https://www.linkedin.com/jobs/view/financial-analyst-revenue-at-global-payments-inc-4492201673) | Global Payments Inc. | London, England, United Kingdom | ✅ |
-| 2026-11-18 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-investigo-4492065051) | Investigo | Central Bedfordshire, England, United Kingdom | ✅ |
 | — | [FP&A Analyst, Temp to Perm](https://www.reed.co.uk/jobs/fp-a-analyst-temp-to-perm/57590059) | Morgan McKinley | Bristol, Avon | ✅ |
 | 2026-11-18 | [Financial Planning Graduate Trainee - September 2027](https://www.linkedin.com/jobs/view/financial-planning-graduate-trainee-september-2027-at-targetjobs-uk-4491454647) | targetjobs UK | Milton Keynes, England, United Kingdom | ❔ |
 | 2026-11-18 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-jss-4490889361) | JSS | Central Bedfordshire, England, United Kingdom | ❔ |
@@ -3689,7 +3687,7 @@ Everything matched so far, newest first within each CV: [Finance (1463)](#financ
 | 2026-10-27 | [Graduate Credit Policy Analyst](https://ayvens.wd3.myworkdayjobs.com/ayvenscareers/job/Bristol-CEC/Credit-Policy-Analyst_JR_10039776-1) | Ayvens | Bristol CEC | ✅ |
 | 2026-10-09 | [Credit Portfolio Group – XVA Pricing & Capital Solutions EMEA - Analyst or Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210798397) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 
-### Equity CV: 58
+### Equity CV: 57
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3738,7 +3736,6 @@ Everything matched so far, newest first within each CV: [Finance (1463)](#financ
 | 2026-11-18 | [Equity Index Options Trader](https://job-boards.greenhouse.io/drweng/jobs/8392316) | DRW | London | ✅ |
 | 2026-11-18 | [Quantitative Equity Researcher](https://www.linkedin.com/jobs/view/quantitative-equity-researcher-at-sei-4411772308) | SEI | London, England, United Kingdom | ✅ |
 | 2026-11-17 | [Quantitative Research Analyst](https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/London-GBR/Quantitative-Research-Analyst_R107014) | PIMCO | London, GBR | ✅ |
-| 2026-11-17 | [Portfolio Analyst](https://www.linkedin.com/jobs/view/portfolio-analyst-at-momentum-4491158684) | Momentum | London, England, United Kingdom | ✅ |
 | 2026-11-16 | [Equity Research Analyst](https://www.linkedin.com/jobs/view/equity-research-analyst-at-mfs-investment-management-4466316823) | MFS Investment Management | London Area, United Kingdom | ❔ |
 | 2026-11-14 | [EMEA Equity Research - Real Estate - Analyst or Associate](https://www.linkedin.com/jobs/view/emea-equity-research-real-estate-analyst-or-associate-at-jpmorganchase-4483189885) | JPMorganChase | Greater London, England, United Kingdom | ❔ |
 | 2026-11-13 | [Equities Quantitative Researcher](https://www.linkedin.com/jobs/view/equities-quantitative-researcher-at-point-one-hedge-fund-talent-4467720194) | Point One - Hedge Fund Talent | London Area, United Kingdom | ❔ |
@@ -4287,10 +4284,13 @@ Everything matched so far, newest first within each CV: [Finance (1463)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>473 roles taken off the list because the firm closed the posting</summary>
+<summary>475 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sat 19 Dec, 06:16 | Finance Analyst | Kraft Heinz |
+| Sat 19 Dec, 06:16 | Portfolio Analyst | Momentum |
+| Sat 19 Dec, 06:15 | Financial Analyst | Investigo |
 | Sat 19 Dec, 05:25 | Manufacturing FP&A Analyst | via ScotJobsNet |
 | Sat 19 Dec, 05:24 | Financial Reporting & Control Analyst | via ScotJobsNet |
 | Sat 19 Dec, 05:17 | Finance Analyst, Major Builds | Colt Data Centre Services |
@@ -4763,6 +4763,5 @@ Everything matched so far, newest first within each CV: [Finance (1463)](#financ
 | Sat 12 Dec, 07:18 | WIP/ Revenue Accountant | Ignition Collective |
 | Sat 12 Dec, 07:17 | Management Accountant | Sheridan Maine - Accounting, Audit & Tax Recruitment |
 | Sat 12 Dec, 07:17 | Part Qualified Accountant | Sheridan Maine - Accounting, Audit & Tax Recruitment |
-| Sat 12 Dec, 06:18 | Capula Analyst Programme | Capula Investment Management LLP |
 
 </details>
