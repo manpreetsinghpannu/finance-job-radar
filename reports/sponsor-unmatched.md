@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2332 firms checked, 975 matched, 1357 not found.
+Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2343 firms checked, 980 matched, 1363 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1357)
+## Not found (1363)
 
 - &Dine
 - 01Health
@@ -196,6 +196,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Booker Group
 - Boutique investment bank
 - Brainkind
+- Brellis Recruitment
 - Brellis Recruitment Limited
 - BrewDog
 - Brewer Morris
@@ -270,6 +271,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Carter Wahlberg
 - CassonX
 - Castle Employment Group
+- Castle Trust Bank
 - Castrol
 - Cathedral Appointments
 - Cazoo
@@ -584,6 +586,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Hoop Recruitment
 - Howden, A Chart Industries Company
 - Howmet Aerospace
+- Hugo Reeves Recruitment
 - Hull College
 - Human Capital Partners Limited
 - Huntress
@@ -611,6 +614,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Ignition Collective
 - Impact Food Group
 - In2 Consult
+- Independent Football Regulator
 - Independent Office for Police Conduct
 - Infinite Talent
 - Infleqtion UK
@@ -911,6 +915,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Parkside
 - Parkside Office Professional
 - Parkside Recruitment
+- Partners Group AG
 - Partou Childcare
 - Pave Bank
 - Pavilion Recruitment Solutions
@@ -1222,6 +1227,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Trainline
 - TransUnion
 - Transaction Recruitment
+- Travail Employment Group
 - Trexon Packaging
 - Tri Mach Group Inc
 - Trial Balance Consulting

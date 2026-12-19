@@ -4837,5 +4837,21 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/navy-command-assistant-finance-business-partner-at-uk-ministry-of-defence-4502969081 | UK Ministry of Defence | Navy Command - Assistant Finance Business Partner | Faslane Port, Scotland, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-management-accountant-at-investigo-4503990241 | Investigo | Financial Management Accountant | Stevenage, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/finance-business-partner/57691433 | Trace | Expert Accountancy & Finance Recruitment | Finance Business Partner | London | note: via Reed
+- [ ] https://www.adzuna.co.uk/jobs/details/6010160047 | Civic Recruitment Limited | Assistant Management Accountant | Clifton, Nottingham | posted: 2026-12-18 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6010159242 | Pennon Group | Group Financial Controller | Ringswell Park, Exeter | posted: 2026-12-18 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6010149904 | Hays Accounts and Finance | Management Accountant | Pound Hill, Crawley | posted: 2026-12-18 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6010146339 | Brellis Recruitment | Management Accountant | Oxford Airport, Kidlington | posted: 2026-12-18 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6010122348 | Partners Group AG | Financial Analyst REAL Directs | London, UK | posted: 2026-12-18 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/6010079694 | Wrightbus | Treasury Assistant | UK | posted: 2026-12-18 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6010054337 | Hugo Reeves Recruitment | Service Charge Accountant | Balsall Heath, Birmingham | posted: 2026-12-18 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/6010054316 | Look Ahead Care and Support | Systems Accountant | Islington, North London | posted: 2026-12-18 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6009996149 | Independent Football Regulator | Finance Associate | Salford, Greater Manchester | posted: 2026-12-18 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6009888292 | Tarmac | FP&A Finance Analyst (FTC) | Solihull, West Midlands | posted: 2026-12-18 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6009886581 | Marks Sattin FS | Management Accountant - 6m Contract - Marks Sattin FS | London, UK | posted: 2026-12-18 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6009884903 | Castle Trust Bank | Credit Risk Analyst | Liverpool Street, Central London | posted: 2026-12-18 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/6009850033 | Federation of European Biochemical Societies | Accountant | Cambridge, Cambridgeshire | posted: 2026-12-18 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/6009845846 | Travail Employment Group | Financial Accountant | East Midlands, UK | posted: 2026-12-18 | note: via Adzuna
+- [ ] https://www.linkedin.com/jobs/view/project-finance-analyst-at-bae-systems-4504184948 | BAE Systems | Project Finance Analyst | Portsmouth, England, United Kingdom | posted: 2026-12-19 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-international-at-magnite-4503312396 | Magnite | Accountant, International | London, England, United Kingdom | posted: 2026-12-19 | note: via LinkedIn
 
 ## Processed

@@ -1632,6 +1632,11 @@
    "register_name": "Breedon Group Services Ltd",
    "match": "exact"
   },
+  "Brellis Recruitment": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Brellis Recruitment Limited": {
    "licensed": false,
    "register_name": null,
@@ -2212,6 +2217,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Castle Trust Bank": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Castleton Commodities International": {
    "licensed": true,
    "register_name": "Castleton Commodities UK Limited",
@@ -2421,6 +2431,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Civic Recruitment Limited": {
+   "licensed": true,
+   "register_name": "Civic Recruitment Limited",
+   "match": "exact"
   },
   "Claranet": {
    "licensed": true,
@@ -3597,6 +3612,11 @@
    "register_name": "Fauna & Flora International",
    "match": "exact"
   },
+  "Federation of European Biochemical Societies": {
+   "licensed": true,
+   "register_name": "The Federation of European Biochemical Societies",
+   "match": "exact"
+  },
   "Fera Science Ltd.": {
    "licensed": true,
    "register_name": "Fera Science Ltd",
@@ -4757,6 +4777,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Hugo Reeves Recruitment": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Hull College": {
    "licensed": false,
    "register_name": null,
@@ -5006,6 +5031,11 @@
    "licensed": true,
    "register_name": "Inchcape Management (Services) Limited",
    "match": "prefix"
+  },
+  "Independent Football Regulator": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Independent Office for Police Conduct": {
    "licensed": false,
@@ -5992,6 +6022,11 @@
    "register_name": "London & Quadrant Housing Trust",
    "match": "exact"
   },
+  "Look Ahead Care and Support": {
+   "licensed": true,
+   "register_name": "Look Ahead Care and Support Ltd",
+   "match": "exact"
+  },
   "Lookers Motor Group Limited": {
    "licensed": false,
    "register_name": null,
@@ -6280,6 +6315,11 @@
   "Madison Berkeley": {
    "licensed": true,
    "register_name": "MADISON BERKELEY LIMITED",
+   "match": "exact"
+  },
+  "Magnite": {
+   "licensed": true,
+   "register_name": "Magnite Limited",
    "match": "exact"
   },
   "Malaberg": {
@@ -7691,6 +7731,11 @@
    "licensed": true,
    "register_name": "Partners Group (UK) Ltd.",
    "match": "exact"
+  },
+  "Partners Group AG": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Partou Childcare": {
    "licensed": false,
@@ -10457,6 +10502,11 @@
    "register_name": "Transport for London",
    "match": "exact"
   },
+  "Travail Employment Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Trayport": {
    "licensed": true,
    "register_name": "Trayport Limited",
@@ -11376,6 +11426,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Wrightbus": {
+   "licensed": true,
+   "register_name": "Bamford Bus Company Limited Trading as Wrightbus",
+   "match": "trading name"
   },
   "XPS Group": {
    "licensed": false,
