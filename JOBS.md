@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sat 19 Dec, 03:43** (UK time) · **2231 open roles** at 1328 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sat 19 Dec, 04:24** (UK time) · **2231 open roles** at 1326 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,19 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sat 19 Dec, 03:33** · hourly scan · checked 202 boards · **1 new role**
+**Sat 19 Dec, 04:13** · hourly scan · checked 202 boards · **2 new roles**
 
 ### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-19 | [Financial Analyst, Portfolio Valuation and Fund Advisory Services (Structured Products), 2027 Graduate - London](https://hl.wd1.myworkdayjobs.com/campus/job/London-UK/Financial-Analyst--Portfolio-Valuation-and-Fund-Advisory-Services--Structured-Products---2027-Graduate---London_R3864) | Houlihan Lokey | London, UK | ✅ |
+| 2026-12-19 | [Graduate Executive – Financial Reporting](https://www.linkedin.com/jobs/view/graduate-executive-%E2%80%93-financial-reporting-at-targetjobs-uk-4503330384) | targetjobs UK | London Area, United Kingdom | ❔ |
+
+### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-19 | [Portfolio Management Analyst - Graduate](https://www.linkedin.com/jobs/view/portfolio-management-analyst-graduate-at-targetjobs-uk-4503316968) | targetjobs UK | London Area, United Kingdom | ❔ |
 
 ## Top picks for each CV
 
@@ -62,6 +68,23 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Saturday 19 December
+
+<details>
+<summary><b>04:13</b> · hourly scan · <b>2 new</b> → Finance 1 · Other 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-19 | [Graduate Executive – Financial Reporting](https://www.linkedin.com/jobs/view/graduate-executive-%E2%80%93-financial-reporting-at-targetjobs-uk-4503330384) | targetjobs UK | London Area, United Kingdom | ❔ |
+
+#### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-19 | [Portfolio Management Analyst - Graduate](https://www.linkedin.com/jobs/view/portfolio-management-analyst-graduate-at-targetjobs-uk-4503316968) | targetjobs UK | London Area, United Kingdom | ❔ |
+
+</details>
 
 <details>
 <summary><b>03:33</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -819,7 +842,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Wednesday 16 December
 
 <details>
-<summary><b>23:15</b> · hourly scan · <b>45 new</b> → Finance 33 · Credit 3 · Investment 5 · Other 4</summary>
+<summary><b>23:15</b> · hourly scan · <b>44 new</b> → Finance 33 · Credit 3 · Investment 4 · Other 4</summary>
 
 #### Finance (FP&A) CV: 33
 
@@ -867,7 +890,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | — | [Emerging Markets Corporate Credit Analyst - Hedge Fund - Selby Jennings](https://www.reed.co.uk/jobs/emerging-markets-corporate-credit-analyst-hedge-fund-selby-jennings/57692006) | eFinancialCareers | London | ✅ |
 | 2026-12-16 | [Associate, Private Credit Strategy](https://www.linkedin.com/jobs/view/associate-private-credit-strategy-at-pearse-partners-4502185297) | Pearse Partners | Greater London, England, United Kingdom | ✅ |
 
-#### Investment (IB / PE) CV: 5
+#### Investment (IB / PE) CV: 4
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -875,7 +898,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | 2026-12-16 | [Investment Banking Analyst, Tech Enabled Services](https://www.linkedin.com/jobs/view/investment-banking-analyst-tech-enabled-services-at-william-blair-4501197528) | William Blair | London, England, United Kingdom | ✅ |
 | 2026-12-16 | [Investment Banking Analyst, Services & Industrials](https://www.linkedin.com/jobs/view/investment-banking-analyst-services-industrials-at-william-blair-4501195603) | William Blair | London, England, United Kingdom | ✅ |
 | 2026-12-16 | [Investment Banking - Generalist/EdTech - Associate](https://www.adzuna.co.uk/jobs/details/6006716376) | DC Advisory | UK | ❔ |
-| 2026-12-15 | [Restructuring Analyst - AI Trainer](https://www.linkedin.com/jobs/view/restructuring-analyst-ai-trainer-at-dataannotation-4502782075) | DataAnnotation | United Kingdom | ❔ |
 
 #### Other (fits no CV closely, may still be worth a look): 4
 
@@ -886,7 +908,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | 2026-12-16 | [Finance Graduate - GRP 2027](https://www.linkedin.com/jobs/view/finance-graduate-grp-2027-at-qinetiq-4502155919) | QinetiQ | Farnborough, England, United Kingdom | ✅ |
 | 2026-12-16 | [Structured Trade Finance Graduate (12 Month FTC)](https://www.linkedin.com/jobs/view/structured-trade-finance-graduate-12-month-ftc-at-cz-4502190599) | CZ | London, England, United Kingdom | ❔ |
 
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
+<sub>2 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -1998,21 +2020,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 07:15, 06:16, 05:17</sub>
 
-<details>
-<summary><b>04:10</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
-
-#### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-11 | [Cash and reporting Accountant](https://www.linkedin.com/jobs/view/cash-and-reporting-accountant-at-broster-buchanan-4501381072) | Broster Buchanan | Suffolk, England, United Kingdom | ❔ |
-| 2026-12-11 | [Client Accountant](https://www.linkedin.com/jobs/view/client-accountant-leeds-at-knight-frank-4501351321) | Knight Frank | Leeds | ✅ |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1466)](#finance-fpa-cv-1466) · [Credit (200)](#credit-cv-200) · [Equity (58)](#equity-cv-58) · [Investment (200)](#investment-ib--pe-cv-200) · [Consulting (30)](#consulting-cv-30) · [Real Estate (36)](#real-estate-cv-36) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (195)](#other-fits-no-cv-closely-may-still-be-worth-a-look-195)
+Everything matched so far, newest first within each CV: [Finance (1466)](#finance-fpa-cv-1466) · [Credit (200)](#credit-cv-200) · [Equity (58)](#equity-cv-58) · [Investment (199)](#investment-ib--pe-cv-199) · [Consulting (30)](#consulting-cv-30) · [Real Estate (36)](#real-estate-cv-36) · [Fund (46)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-46) · [Other (196)](#other-fits-no-cv-closely-may-still-be-worth-a-look-196)
 
 ### Finance (FP&A) CV: 1466
 
@@ -2020,6 +2030,7 @@ Everything matched so far, newest first within each CV: [Finance (1466)](#financ
 |---|---|---|---|---|
 | 2026-12-19 | [Financial Analyst, Portfolio Valuation and Fund Advisory Services (Structured Products), 2027 Graduate - London](https://hl.wd1.myworkdayjobs.com/campus/job/London-UK/Financial-Analyst--Portfolio-Valuation-and-Fund-Advisory-Services--Structured-Products---2027-Graduate---London_R3864) | Houlihan Lokey | London, UK | ✅ |
 | 2026-12-19 | [Project Finance Analyst](https://www.linkedin.com/jobs/view/project-finance-analyst-at-bae-systems-4504184948) | BAE Systems | Portsmouth, England, United Kingdom | ✅ |
+| 2026-12-19 | [Graduate Executive – Financial Reporting](https://www.linkedin.com/jobs/view/graduate-executive-%E2%80%93-financial-reporting-at-targetjobs-uk-4503330384) | targetjobs UK | London Area, United Kingdom | ❔ |
 | 2026-12-19 | [Accountant, International](https://www.linkedin.com/jobs/view/accountant-international-at-magnite-4503312396) | Magnite | London, England, United Kingdom | ✅ |
 | 2026-12-18 | [Commercial Finance Analyst - Retail Costs / Shrink](https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400103813) | Sainsbury's | London, London, United Kingdom | ✅ |
 | 2026-12-18 | [FP&A Finance Analyst (FTC)](https://www.adzuna.co.uk/jobs/details/6009888292) | Tarmac | Solihull, West Midlands | ✅ |
@@ -2978,7 +2989,6 @@ Everything matched so far, newest first within each CV: [Finance (1466)](#financ
 | — | [Assistant Financial Controller](https://www.reed.co.uk/jobs/assistant-financial-controller/57619675) | Nomad Foods | Hammersmith, London, London | ✅ |
 | 2026-11-27 | [Junior Commercial Analyst](https://www.linkedin.com/jobs/view/junior-commercial-analyst-at-vml-4495819858) | VML | London Area, United Kingdom | ✅ |
 | 2026-11-27 | [Assistant Accountant / Bookkeeper](https://www.reed.co.uk/jobs/assistant-accountant-bookkeeper/57617393) | The GK Group Limited | London | ✅ |
-| 2026-11-27 | [Management Accountant - quick start required](https://www.linkedin.com/jobs/view/management-accountant-quick-start-required-at-edward-mann-4493888397) | Edward Mann | London Area, United Kingdom | ❔ |
 | 2026-11-27 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-hyerhub-4494219077) | Hyerhub | London Area, United Kingdom | ❔ |
 | 2026-11-27 | [Finance Business Partner](https://www.reed.co.uk/jobs/finance-business-partner/57619703) | Next Best Move | West London, London | ❔ |
 | 2026-11-27 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-destination-sport-4493879690) | Destination Sport | Manchester, England, United Kingdom | ❔ |
@@ -3753,7 +3763,7 @@ Everything matched so far, newest first within each CV: [Finance (1466)](#financ
 | 2026-10-21 | [Quantitative Research Analyst](https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/London-GBR/Quantitative-Research-Analyst_R107074) | PIMCO | London, GBR | ✅ |
 | 2026-10-19 | [Quantitative Investment Analyst - Investment Data Insights](https://troweprice.wd5.myworkdayjobs.com/trowepriceinternational/job/London-Warwick-Court/Quantitative-Investment-Analyst---Investment-Data-Insights_83998-1) | T. Rowe Price | London, Warwick Court | ✅ |
 
-### Investment (IB / PE) CV: 200
+### Investment (IB / PE) CV: 199
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3786,7 +3796,6 @@ Everything matched so far, newest first within each CV: [Finance (1466)](#financ
 | 2026-12-15 | [M&A AI Analyst (Recent Graduates)](https://www.linkedin.com/jobs/view/m-a-ai-analyst-recent-graduates-at-vela-software-4502748084) | Vela Software | City Of Bristol, England, United Kingdom | ❔ |
 | — | [An Opening for a Proactive Team Assistant in Private Equity](https://www.reed.co.uk/jobs/an-opening-for-a-proactive-team-assistant-in-private-equity/57687242) | Angela Mortimer | London | ❔ |
 | 2026-12-15 | [M&A Healthcare](https://www.linkedin.com/jobs/view/m-a-healthcare-at-cmc-consulting-ltd-4500705405) | CMC Consulting Ltd | London Area, United Kingdom | ❔ |
-| 2026-12-15 | [Restructuring Analyst - AI Trainer](https://www.linkedin.com/jobs/view/restructuring-analyst-ai-trainer-at-dataannotation-4502782075) | DataAnnotation | United Kingdom | ❔ |
 | 2026-12-15 | [Investment Associate](https://www.linkedin.com/jobs/view/investment-associate-at-medaccess-4502633638) | MedAccess | London Area, United Kingdom | ❔ |
 | 2026-12-14 | [Investment Banking Associate, Sports, Media & Entertainment](https://www.linkedin.com/jobs/view/investment-banking-associate-sports-media-entertainment-at-william-blair-4500360184) | William Blair | London, England, United Kingdom | ✅ |
 | — | [Investment Banking Entry-Level Opportunity](https://www.reed.co.uk/jobs/investment-banking-entry-level-opportunity/57681742) | Regal Brooke Limited | London | ❔ |
@@ -4085,10 +4094,11 @@ Everything matched so far, newest first within each CV: [Finance (1466)](#financ
 | 2026-11-08 | [Investment Operations Analyst](https://www.linkedin.com/jobs/view/investment-operations-analyst-at-lgps-central-4488771441) | LGPS Central | Wolverhampton, England, United Kingdom | ✅ |
 | 2026-11-03 | [UK Product Team – NAV & Valuation Oversight - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210804341) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 
-### Other (fits no CV closely, may still be worth a look): 195
+### Other (fits no CV closely, may still be worth a look): 196
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| 2026-12-19 | [Portfolio Management Analyst - Graduate](https://www.linkedin.com/jobs/view/portfolio-management-analyst-graduate-at-targetjobs-uk-4503316968) | targetjobs UK | London Area, United Kingdom | ❔ |
 | 2026-12-18 | [Esports Trading Analyst](https://www.linkedin.com/jobs/view/esports-trading-analyst-at-jobgether-4502056380) | Jobgether | United Kingdom | ❔ |
 | 2026-12-18 | [Graduate Asset Investment Management, Asset Operations, Warwick](https://www.linkedin.com/jobs/view/graduate-asset-investment-management-asset-operations-warwick-at-targetjobs-uk-4502921178) | targetjobs UK | Warwick, England, United Kingdom | ❔ |
 | 2026-12-18 | [Finance Graduate Programme](https://www.linkedin.com/jobs/view/finance-graduate-programme-at-radius-4503972345) | Radius | Crewe, England, United Kingdom | ✅ |
@@ -4288,10 +4298,12 @@ Everything matched so far, newest first within each CV: [Finance (1466)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>468 roles taken off the list because the firm closed the posting</summary>
+<summary>471 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sat 19 Dec, 04:21 | Management Accountant - quick start required | Edward Mann |
+| Sat 19 Dec, 04:16 | Restructuring Analyst - AI Trainer | DataAnnotation |
 | Sat 19 Dec, 03:43 | Management Accountant | We Do Group |
 | Sat 19 Dec, 03:43 | Management Accountant | Kenneth Brian Associates Limited |
 | Sat 19 Dec, 03:43 | Management Accountant | Robert Walters |
@@ -4300,12 +4312,12 @@ Everything matched so far, newest first within each CV: [Finance (1466)](#financ
 | Sat 19 Dec, 03:42 | Graduate Financial Accountant | Robert Walters |
 | Sat 19 Dec, 03:37 | Credit Analyst | Octus |
 | Sat 19 Dec, 03:35 | Leveraged Finance Credit Analyst | Bear Consulting (UK) Ltd |
-| Sat 19 Dec, 02:53 | Financial Services Accountant | Lochead Sandford Recruitment |
-| Sat 19 Dec, 02:53 | Finance Business Partner | S1Jobs |
-| Sat 19 Dec, 02:51 | Private Credit Investment Specialist | Macquarie Group |
-| Sat 19 Dec, 02:46 | Finance Analyst (12 Month Fixed Term Contract) | Women in Data® |
-| Sat 19 Dec, 02:46 | Finance Graduate | Harrods |
-| Sat 19 Dec, 02:45 | Corporate Finance Exec M&A | Austin Rose Associates |
+| Sat 19 Dec, 03:18 | Financial Services Accountant | Lochead Sandford Recruitment |
+| Sat 19 Dec, 03:17 | Finance Business Partner | S1Jobs |
+| Sat 19 Dec, 03:15 | Private Credit Investment Specialist | Macquarie Group |
+| Sat 19 Dec, 03:10 | Finance Analyst (12 Month Fixed Term Contract) | Women in Data® |
+| Sat 19 Dec, 03:10 | Finance Graduate | Harrods |
+| Sat 19 Dec, 03:10 | Corporate Finance Exec M&A | Austin Rose Associates |
 | Sat 19 Dec, 01:23 | Finance Business Partner | The Niche Partnership |
 | Sat 19 Dec, 01:18 | Portfolio Analyst | Apply Recruitment |
 | Sat 19 Dec, 01:16 | Assistant Finance Business Partner | Ipsos in the UK |
@@ -4761,7 +4773,5 @@ Everything matched so far, newest first within each CV: [Finance (1466)](#financ
 | Sat 12 Dec, 07:17 | Part Qualified Accountant | Sheridan Maine - Accounting, Audit & Tax Recruitment |
 | Sat 12 Dec, 06:18 | Capula Analyst Programme | Capula Investment Management LLP |
 | Sat 12 Dec, 05:18 | Corporate Finance Specialist | MJ Recruitment |
-| Sat 12 Dec, 04:11 | Finance Analyst | Change Grow Live |
-| Sat 12 Dec, 04:11 | Finance Analyst | Change Grow Live |
 
 </details>

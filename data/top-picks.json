@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T03:43:52.598Z",
+ "generated_at": "2026-12-19T04:24:25.562Z",
  "order": [
   "finance",
   "credit",
@@ -4459,11 +4459,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 13
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-quick-start-required-at-edward-mann-4493888397": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
   },
   "https://www.linkedin.com/jobs/view/finance-systems-accountant-at-natwest-group-4495598577": {
    "id": "finance",
@@ -10395,11 +10390,6 @@
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
   },
-  "https://www.linkedin.com/jobs/view/restructuring-analyst-ai-trainer-at-dataannotation-4502782075": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 10
-  },
   "https://www.linkedin.com/jobs/view/2676834-lf-assistant-management-accountant-at-nhs-lothian-4503232482": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -11399,6 +11389,16 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 22
+  },
+  "https://www.linkedin.com/jobs/view/portfolio-management-analyst-graduate-at-targetjobs-uk-4503316968": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/graduate-executive-%E2%80%93-financial-reporting-at-targetjobs-uk-4503330384": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 13
   }
  }
 }

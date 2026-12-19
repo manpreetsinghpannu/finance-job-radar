@@ -4856,5 +4856,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/2027-bny-analyst-program-%E2%80%93-credit-lending-london-at-targetjobs-uk-4503307888 | targetjobs UK | 2027 BNY Analyst Program – Credit & Lending (London) | London Area, United Kingdom | posted: 2026-12-19 | note: via LinkedIn
 
 - [ ] https://hl.wd1.myworkdayjobs.com/campus/job/London-UK/Financial-Analyst--Portfolio-Valuation-and-Fund-Advisory-Services--Structured-Products---2027-Graduate---London_R3864 | Houlihan Lokey (Campus) | Financial Analyst, Portfolio Valuation and Fund Advisory Services (Structured Products), 2027 Graduate - London | London, UK | posted: 2026-12-19
+- [ ] https://www.linkedin.com/jobs/view/portfolio-management-analyst-graduate-at-targetjobs-uk-4503316968 | targetjobs UK | Portfolio Management Analyst - Graduate | London Area, United Kingdom | posted: 2026-12-19 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-executive-%E2%80%93-financial-reporting-at-targetjobs-uk-4503330384 | targetjobs UK | Graduate Executive – Financial Reporting | London Area, United Kingdom | posted: 2026-12-19 | note: via LinkedIn
 
 ## Processed
