@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T00:21:56.735Z",
+ "generated_at": "2026-12-20T01:17:42.360Z",
  "order": [
   "finance",
   "credit",
@@ -415,11 +415,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 15
-  },
-  "https://msamlin.wd3.myworkdayjobs.com/msamlincareers/job/London/Reinsurance-Pricing-Analyst_RQ14184": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 12
   },
   "https://msamlin.wd3.myworkdayjobs.com/msamlincareers/job/London/Investment-Analyst_RQ13445": {
    "id": "equity",
@@ -1966,11 +1961,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 10
   },
-  "https://www.linkedin.com/jobs/view/portfolio-finance-analyst-at-anglian-water-services-4491628705": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 17
-  },
   "https://www.linkedin.com/jobs/view/commercial-analyst-%E2%80%93-driving-school-at-the-aa-4492196271": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -2006,27 +1996,12 @@
    "cv": "Finance (FP&A) CV",
    "score": 13
   },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-university-of-york-4492415647": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 13
-  },
-  "https://www.linkedin.com/jobs/view/group-management-accountant-uk-top-100-firm-at-butler-rose-4492440672": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
   "https://www.linkedin.com/jobs/view/assistant-accountant-fixed-contract-at-quanex-4492245554": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
   },
   "https://www.linkedin.com/jobs/view/financial-accountant-at-automata-4486522963": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/pricing-analyst-foodbuy-group-at-foodbuy-group-4492469423": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
@@ -2647,11 +2622,6 @@
    "score": 7
   },
   "https://www.linkedin.com/jobs/view/quantity-surveyor-at-mercury-4467837987": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/modeling-quant-analytics-ai-agentic-model-validation-at-moody-s-corporation-4469237830": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
@@ -6810,11 +6780,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
-  },
-  "https://www.linkedin.com/jobs/view/commercial-analyst-at-kdr-talent-solutions-4499238507": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
   },
   "https://www.linkedin.com/jobs/view/assistant-accountant-at-parkside-recruitment-4499224836": {
    "id": "finance",
