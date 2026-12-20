@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sun 20 Dec, 08:21** (UK time) · **2211 open roles** at 1310 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sun 20 Dec, 09:26** (UK time) · **2208 open roles** at 1309 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sun 20 Dec, 08:13** · hourly scan · checked 202 boards · **0 new roles**
+**Sun 20 Dec, 09:16** · hourly scan · checked 202 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sun 20 Dec, 07:41** (2: Other 2); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Sunday 20 December
 
-<sub>Nothing new at: 08:13</sub>
+<sub>Nothing new at: 09:16, 08:13</sub>
 
 <details>
 <summary><b>07:41</b> · hourly scan · <b>2 new</b> → Other 2</summary>
@@ -2125,22 +2125,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>09:16</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-13 | [Commercial Accountant](https://www.linkedin.com/jobs/view/commercial-accountant-at-bruin-4499905113) | Bruin | Salford, England, United Kingdom | ❔ |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1435)](#finance-fpa-cv-1435) · [Credit (203)](#credit-cv-203) · [Equity (59)](#equity-cv-59) · [Investment (201)](#investment-ib--pe-cv-201) · [Consulting (30)](#consulting-cv-30) · [Real Estate (38)](#real-estate-cv-38) · [Fund (44)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-44) · [Other (201)](#other-fits-no-cv-closely-may-still-be-worth-a-look-201)
+Everything matched so far, newest first within each CV: [Finance (1433)](#finance-fpa-cv-1433) · [Credit (203)](#credit-cv-203) · [Equity (59)](#equity-cv-59) · [Investment (200)](#investment-ib--pe-cv-200) · [Consulting (30)](#consulting-cv-30) · [Real Estate (38)](#real-estate-cv-38) · [Fund (44)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-44) · [Other (201)](#other-fits-no-cv-closely-may-still-be-worth-a-look-201)
 
-### Finance (FP&A) CV: 1435
+### Finance (FP&A) CV: 1433
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2975,7 +2964,6 @@ Everything matched so far, newest first within each CV: [Finance (1435)](#financ
 | — | [Qualified Accountant](https://www.reed.co.uk/jobs/qualified-accountant/57641230) | Si Recruitment | Edinburgh, Midlothian | ❔ |
 | 2026-12-02 | [Accountant - UK Fuels](https://www.linkedin.com/jobs/view/accountant-uk-fuels-at-asco-workforce-solutions-4495404355) | ASCO - Workforce Solutions | Aberdeen, Scotland, United Kingdom | ❔ |
 | 2026-12-02 | [IBA Accountant](https://www.linkedin.com/jobs/view/iba-accountant-at-sure-exec-search-4497695764) | Sure Exec Search | Birmingham, England, United Kingdom | ❔ |
-| 2026-12-02 | [Cost Accountant](https://www.linkedin.com/jobs/view/cost-accountant-at-acca-careers-4498151499) | ACCA Careers | Cheshire East, England, United Kingdom | ❔ |
 | 2026-12-02 | [Treasury Operations Specialist](https://www.linkedin.com/jobs/view/treasury-operations-specialist-at-alexander-lloyd-4495400278) | Alexander Lloyd | London Area, United Kingdom | ❔ |
 | 2026-12-01 | [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-lagard%C3%A8re-travel-retail-4494840332) | Lagardère Travel Retail | London Area, United Kingdom | ❔ |
 | 2026-12-01 | [Junior Commercial Finance Analyst](https://www.linkedin.com/jobs/view/junior-commercial-finance-analyst-at-rise-resourcing-4496759131) | Rise Resourcing | United Kingdom | ❔ |
@@ -3407,7 +3395,6 @@ Everything matched so far, newest first within each CV: [Finance (1435)](#financ
 | 2026-11-19 | [Assistant Management Accountant](https://www.reed.co.uk/jobs/assistant-management-accountant/57591193) | Robert Half | Oxford, Oxfordshire | ✅ |
 | 2026-11-19 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-murphy-4492422425) | Murphy | London, England, United Kingdom | ❔ |
 | — | [Finance Analyst](https://www.reed.co.uk/jobs/finance-analyst/57593394) | Mitchell Adam | Birmingham, West Midlands (County) | ❔ |
-| 2026-11-19 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-at-south-west-water-4492186621) | South West Water | Exeter, England, United Kingdom | ❔ |
 | 2026-11-19 | [Site Finance Business Partner 12 Months FTC](https://www.linkedin.com/jobs/view/site-finance-business-partner-12-months-ftc-at-pepsico-4491646306) | PepsiCo | Lincoln, England, United Kingdom | ✅ |
 | 2026-11-19 | [Solvency Reporting Accountant](https://lloyds.wd3.myworkdayjobs.com/lloyds-of-london/job/Lloyds-UK-London/Solvency-Reporting-Accountant_R5345) | Lloyd's of London | Lloyd's UK: London | ✅ |
 | 2026-11-19 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-burman-recruitment-4492297561) | Burman Recruitment | London Area, United Kingdom | ❔ |
@@ -3852,7 +3839,7 @@ Everything matched so far, newest first within each CV: [Finance (1435)](#financ
 | 2026-10-21 | [Quantitative Research Analyst](https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/London-GBR/Quantitative-Research-Analyst_R107074) | PIMCO | London, GBR | ✅ |
 | 2026-10-19 | [Quantitative Investment Analyst - Investment Data Insights](https://troweprice.wd5.myworkdayjobs.com/trowepriceinternational/job/London-Warwick-Court/Quantitative-Investment-Analyst---Investment-Data-Insights_83998-1) | T. Rowe Price | London, Warwick Court | ✅ |
 
-### Investment (IB / PE) CV: 201
+### Investment (IB / PE) CV: 200
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3971,7 +3958,6 @@ Everything matched so far, newest first within each CV: [Finance (1435)](#financ
 | 2026-11-26 | [Global Banking & Markets, Investment Banking, Classic, TMT, Analyst, London](https://www.linkedin.com/jobs/view/global-banking-markets-investment-banking-classic-tmt-analyst-london-at-goldman-sachs-4495019503) | Goldman Sachs | London, England, United Kingdom | ✅ |
 | 2026-11-26 | [Real Estate, Gaming, Lodging and Leisure (REGLL), Investment Banking & Capital Markets (IBCM)](https://www.linkedin.com/jobs/view/real-estate-gaming-lodging-and-leisure-regll-investment-banking-capital-markets-ibcm-at-deutsche-bank-4495242200) | Deutsche Bank | London, England, United Kingdom | ❔ |
 | 2026-11-26 | [2027 - Global Investment Banking Analyst Program - Full-Time - London](https://www.linkedin.com/jobs/view/2027-global-investment-banking-analyst-program-full-time-london-at-jpmorganchase-4470666717) | JPMorganChase | Greater London, England, United Kingdom | ❔ |
-| 2026-11-26 | [M&A Associate](https://www.linkedin.com/jobs/view/m-a-associate-at-sixth-street-4495031567) | Sixth Street | London, England, United Kingdom | ✅ |
 | 2026-11-26 | [Associate 3 to VP2 - Consumer (inc Consumer Health) & Retail investment banking](https://www.linkedin.com/jobs/view/associate-3-to-vp2-consumer-inc-consumer-health-retail-investment-banking-4495033074) | Top investment banking franchise | London Area, United Kingdom | ❔ |
 | — | [Private Equity Role EA role in Central London](https://www.reed.co.uk/jobs/private-equity-role-ea-role-in-central-london/57615866) | Angela Mortimer | London | ❔ |
 | 2026-11-26 | [Valuation Roles - Updated list of opportunities across UK - Permanent & consultancy](https://www.linkedin.com/jobs/view/valuation-roles-updated-list-of-opportunities-across-uk-permanent-consultancy-at-latymer-search-4495500672) | Latymer Search | England, United Kingdom | ❔ |
@@ -4398,6 +4384,9 @@ Everything matched so far, newest first within each CV: [Finance (1435)](#financ
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sun 20 Dec, 09:18 | Financial Planning Analyst | South West Water |
+| Sun 20 Dec, 09:18 | Cost Accountant | ACCA Careers |
+| Sun 20 Dec, 09:17 | M&A Associate | Sixth Street |
 | Sun 20 Dec, 06:55 | German or Dutch Speaking Assistant Accountant - Remote | Reed |
 | Sun 20 Dec, 06:48 | Finance Analyst | Allianz Commercial |
 | Sun 20 Dec, 05:18 | Financial Controller | Frontier Economics |
@@ -4903,8 +4892,5 @@ Everything matched so far, newest first within each CV: [Finance (1435)](#financ
 | Sun 13 Dec, 12:17 | Management Accountant – Band 5 | North London NHS Foundation Trust |
 | Sun 13 Dec, 11:18 | Securities Lending Trader, Specialist | Vanguard |
 | Sun 13 Dec, 11:18 | Operations Intermediate Analyst - Cash Management Treasury Operations | Citi |
-| Sun 13 Dec, 09:20 | Credit Officer | Megaport |
-| Sun 13 Dec, 09:17 | Management Accountant | Vitae Financial Recruitment |
-| Sun 13 Dec, 08:24 | Excellence Reporting Accountant | The Travel Corporation |
 
 </details>
