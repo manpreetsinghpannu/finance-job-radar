@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sun 20 Dec, 15:34** (UK time) · **2206 open roles** at 1306 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sun 20 Dec, 16:21** (UK time) · **2208 open roles** at 1307 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,9 +10,15 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sun 20 Dec, 15:22** · hourly scan · checked 202 boards · **0 new roles**
+**Sun 20 Dec, 16:10** · hourly scan · checked 202 boards · **3 new roles**
 
-Nothing new this time. The last scan that found something was **Sun 20 Dec, 13:34** (2: Finance 1 · Other 1); open it in the scan log below.
+### Other (fits no CV closely, may still be worth a look): 3
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-20 | [FS Business Risk Services Graduate Programme](https://www.linkedin.com/jobs/view/fs-business-risk-services-graduate-programme-at-targetjobs-uk-4503606703) | targetjobs UK | London Area, United Kingdom | ❔ |
+| 2026-12-19 | [Junior Quantity Surveyor](https://www.linkedin.com/jobs/view/junior-quantity-surveyor-at-national-gas-4495857294) | National Gas | Bristol, England, United Kingdom | ✅ |
+| 2026-12-19 | [Assistant Quantity Surveyor](https://www.linkedin.com/jobs/view/assistant-quantity-surveyor-at-vargo-group-4488071123) | Vargo Group | Bristol, England, United Kingdom | ❔ |
 
 ## Top picks for each CV
 
@@ -58,6 +64,19 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Sunday 20 December
+
+<details>
+<summary><b>16:10</b> · hourly scan · <b>3 new</b> → Other 3</summary>
+
+#### Other (fits no CV closely, may still be worth a look): 3
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-20 | [FS Business Risk Services Graduate Programme](https://www.linkedin.com/jobs/view/fs-business-risk-services-graduate-programme-at-targetjobs-uk-4503606703) | targetjobs UK | London Area, United Kingdom | ❔ |
+| 2026-12-19 | [Junior Quantity Surveyor](https://www.linkedin.com/jobs/view/junior-quantity-surveyor-at-national-gas-4495857294) | National Gas | Bristol, England, United Kingdom | ✅ |
+| 2026-12-19 | [Assistant Quantity Surveyor](https://www.linkedin.com/jobs/view/assistant-quantity-surveyor-at-vargo-group-4488071123) | Vargo Group | Bristol, England, United Kingdom | ❔ |
+
+</details>
 
 <sub>Nothing new at: 15:22, 14:22</sub>
 
@@ -265,15 +284,14 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <details>
-<summary><b>18:37</b> · hourly scan · <b>5 new</b> → Finance 3 · Credit 1 · Other 1</summary>
+<summary><b>18:37</b> · hourly scan · <b>4 new</b> → Finance 2 · Credit 1 · Other 1</summary>
 
-#### Finance (FP&A) CV: 3
+#### Finance (FP&A) CV: 2
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-12-19 | [Finance Associate](https://www.linkedin.com/jobs/view/finance-associate-at-intact-insurance-uk-4504325825) | Intact Insurance UK | Liverpool, England, United Kingdom | ❔ |
 | 2026-12-18 | [Divisional Financial Controller](https://www.linkedin.com/jobs/view/divisional-financial-controller-at-atkinsclarke-4504187157) | AtkinsClarke | Oxfordshire, England, United Kingdom | ❔ |
-| 2026-12-19 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-talemexa-4503389111) | Talemexa | United Kingdom | ❔ |
 
 #### Credit CV: 1
 
@@ -286,6 +304,8 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-12-19 | [Assistant Quantity Surveyor](https://www.linkedin.com/jobs/view/assistant-quantity-surveyor-at-m-group-4504103959) | M Group | St Ives, England, United Kingdom | ✅ |
+
+<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -2111,36 +2131,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>16:15</b> · hourly scan · <b>5 new</b> → Finance 3 · Consulting 1 · Other 1</summary>
-
-#### Finance (FP&A) CV: 3
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-13 | [Assistant Accountant](https://www.linkedin.com/jobs/view/assistant-accountant-4501778476) | Jane Gorse Recruitment Limited | Denton, England, United Kingdom | ❔ |
-| 2026-12-13 | [Graduate Trainee Accountant - ACA & ACA/CTA - September 2027 Start](https://www.linkedin.com/jobs/view/graduate-trainee-accountant-aca-aca-cta-september-2027-start-at-targetjobs-uk-4500916526) | targetjobs UK | Bristol, England, United Kingdom | ❔ |
-| 2026-12-13 | [Client Accountant](https://www.linkedin.com/jobs/view/client-accountant-at-bidwell-accountancy-limited-4500927126) | Bidwell Accountancy Limited | Milton Keynes, England, United Kingdom | ❔ |
-
-#### Consulting CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-12 | [Strategy Analyst, Governance and Experience - TikTok Shop](https://www.linkedin.com/jobs/view/strategy-analyst-governance-and-experience-tiktok-shop-at-tiktok-4500598034) | TikTok | London, England, United Kingdom | ❔ |
-
-#### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-12 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-mitchell-maguire-recruitment-ltd-4499562624) | Mitchell Maguire Recruitment Ltd | London Area, United Kingdom | ❔ |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1431)](#finance-fpa-cv-1431) · [Credit (203)](#credit-cv-203) · [Equity (59)](#equity-cv-59) · [Investment (200)](#investment-ib--pe-cv-200) · [Consulting (30)](#consulting-cv-30) · [Real Estate (38)](#real-estate-cv-38) · [Fund (44)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-44) · [Other (201)](#other-fits-no-cv-closely-may-still-be-worth-a-look-201)
+Everything matched so far, newest first within each CV: [Finance (1430)](#finance-fpa-cv-1430) · [Credit (203)](#credit-cv-203) · [Equity (59)](#equity-cv-59) · [Investment (200)](#investment-ib--pe-cv-200) · [Consulting (30)](#consulting-cv-30) · [Real Estate (38)](#real-estate-cv-38) · [Fund (44)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-44) · [Other (204)](#other-fits-no-cv-closely-may-still-be-worth-a-look-204)
 
-### Finance (FP&A) CV: 1431
+### Finance (FP&A) CV: 1430
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2176,7 +2171,6 @@ Everything matched so far, newest first within each CV: [Finance (1431)](#financ
 | 2026-12-19 | [Finance Associate](https://www.linkedin.com/jobs/view/finance-associate-at-intact-insurance-uk-4504325825) | Intact Insurance UK | Liverpool, England, United Kingdom | ❔ |
 | 2026-12-19 | [Systems Accountant](https://www.reed.co.uk/jobs/systems-accountant/57697493) | Look Ahead Care, Support and Housing | London | ❔ |
 | 2026-12-19 | [Financial Accountant](https://www.adzuna.co.uk/jobs/details/6010991919) | Lockton | London, UK | ❔ |
-| 2026-12-19 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-talemexa-4503389111) | Talemexa | United Kingdom | ❔ |
 | 2026-12-19 | [Financial Controller](https://www.reed.co.uk/jobs/financial-controller/57699223) | Harper May Ltd | Waltham Cross, Hertfordshire | ❔ |
 | 2026-12-19 | [Asset Accountant](https://www.adzuna.co.uk/jobs/land/ad/6011000827) | Moat Homes | Dartford, Kent | ❔ |
 | 2026-12-19 | [Development Accountant](https://www.adzuna.co.uk/jobs/land/ad/6010966331) | Moat Homes | Dartford, Kent | ❔ |
@@ -4180,7 +4174,7 @@ Everything matched so far, newest first within each CV: [Finance (1431)](#financ
 | 2026-11-08 | [Investment Operations Analyst](https://www.linkedin.com/jobs/view/investment-operations-analyst-at-lgps-central-4488771441) | LGPS Central | Wolverhampton, England, United Kingdom | ✅ |
 | 2026-11-03 | [UK Product Team – NAV & Valuation Oversight - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210804341) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 
-### Other (fits no CV closely, may still be worth a look): 201
+### Other (fits no CV closely, may still be worth a look): 204
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -4189,12 +4183,15 @@ Everything matched so far, newest first within each CV: [Finance (1431)](#financ
 | 2026-12-20 | [Quantity Surveyor (Main Contractor/Sub-Contractor)](https://www.linkedin.com/jobs/view/quantity-surveyor-main-contractor-sub-contractor-at-addison-hunt-4504504445) | Addison Hunt | Loughborough, England, United Kingdom | ❔ |
 | — | [Quantity Surveyor](https://www.s1jobs.com/job/quantity-surveyor-127923607) | S1Jobs | Scotland | ❔ |
 | 2026-12-20 | [Quantity Surveyor - Heathrow](https://www.linkedin.com/jobs/view/quantity-surveyor-heathrow-at-mace-4480514822) | Mace | London, England, United Kingdom | ✅ |
+| 2026-12-20 | [FS Business Risk Services Graduate Programme](https://www.linkedin.com/jobs/view/fs-business-risk-services-graduate-programme-at-targetjobs-uk-4503606703) | targetjobs UK | London Area, United Kingdom | ❔ |
 | 2026-12-19 | [Portfolio Management Analyst - Graduate](https://www.linkedin.com/jobs/view/portfolio-management-analyst-graduate-at-targetjobs-uk-4503316968) | targetjobs UK | London Area, United Kingdom | ❔ |
 | — | [Trainee Quantity Surveyor](https://www.s1jobs.com/job/trainee-quantity-surveyor-127913729) | S1Jobs | Scotland | ❔ |
 | — | [Quantity Surveyor](https://www.s1jobs.com/job/quantity-surveyor-127916260) | S1Jobs | Scotland | ❔ |
 | — | [Quantity Surveyor](https://www.s1jobs.com/job/quantity-surveyor-127919195) | S1Jobs | Scotland | ❔ |
 | 2026-12-19 | [Assistant Quantity Surveyor](https://www.linkedin.com/jobs/view/assistant-quantity-surveyor-at-m-group-4504103959) | M Group | St Ives, England, United Kingdom | ✅ |
 | 2026-12-19 | [Quantity Surveyor, Chartered](https://www.linkedin.com/jobs/view/quantity-surveyor-chartered-at-ridge-and-partners-llp-4486993096) | Ridge and Partners LLP | Leeds, England, United Kingdom | ✅ |
+| 2026-12-19 | [Junior Quantity Surveyor](https://www.linkedin.com/jobs/view/junior-quantity-surveyor-at-national-gas-4495857294) | National Gas | Bristol, England, United Kingdom | ✅ |
+| 2026-12-19 | [Assistant Quantity Surveyor](https://www.linkedin.com/jobs/view/assistant-quantity-surveyor-at-vargo-group-4488071123) | Vargo Group | Bristol, England, United Kingdom | ❔ |
 | 2026-12-18 | [Esports Trading Analyst](https://www.linkedin.com/jobs/view/esports-trading-analyst-at-jobgether-4502056380) | Jobgether | United Kingdom | ❔ |
 | 2026-12-18 | [Graduate Asset Investment Management, Asset Operations, Warwick](https://www.linkedin.com/jobs/view/graduate-asset-investment-management-asset-operations-warwick-at-targetjobs-uk-4502921178) | targetjobs UK | Warwick, England, United Kingdom | ❔ |
 | 2026-12-18 | [Finance Graduate Programme](https://www.linkedin.com/jobs/view/finance-graduate-programme-at-radius-4503972345) | Radius | Crewe, England, United Kingdom | ✅ |
@@ -4389,10 +4386,11 @@ Everything matched so far, newest first within each CV: [Finance (1431)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>508 roles taken off the list because the firm closed the posting</summary>
+<summary>509 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sun 20 Dec, 16:12 | Accountant | Talemexa |
 | Sun 20 Dec, 15:25 | Assistant Accountant | The Electric Car Scheme |
 | Sun 20 Dec, 14:26 | Assistant Accountant | Citizens Advice |
 | Sun 20 Dec, 14:25 | Finance Graduate | Dŵr Cymru Welsh Water |

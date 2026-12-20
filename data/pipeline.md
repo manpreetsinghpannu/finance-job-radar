@@ -4937,5 +4937,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-127923607 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
 - [ ] https://www.linkedin.com/jobs/view/big-4-accounting-firm-accountant-remote-at-datacow-4503608197 | DataCow | Big 4 Accounting Firm Accountant - Remote | United Kingdom | posted: 2026-12-20 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-heathrow-at-mace-4480514822 | Mace | Quantity Surveyor - Heathrow | London, England, United Kingdom | posted: 2026-12-20 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fs-business-risk-services-graduate-programme-at-targetjobs-uk-4503606703 | targetjobs UK | FS Business Risk Services Graduate Programme | London Area, United Kingdom | posted: 2026-12-20 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/junior-quantity-surveyor-at-national-gas-4495857294 | National Gas | Junior Quantity Surveyor | Bristol, England, United Kingdom | posted: 2026-12-19 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-quantity-surveyor-at-vargo-group-4488071123 | Vargo Group | Assistant Quantity Surveyor | Bristol, England, United Kingdom | posted: 2026-12-19 | note: via LinkedIn
 
 ## Processed

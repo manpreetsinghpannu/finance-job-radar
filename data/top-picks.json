@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T15:34:37.420Z",
+ "generated_at": "2026-12-20T16:21:26.007Z",
  "order": [
   "finance",
   "credit",
@@ -11077,11 +11077,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 9
   },
-  "https://www.linkedin.com/jobs/view/accountant-at-talemexa-4503389111": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
-  },
   "https://www.linkedin.com/jobs/view/assistant-quantity-surveyor-at-m-group-4504103959": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -11273,6 +11268,21 @@
    "score": 8
   },
   "https://www.linkedin.com/jobs/view/quantity-surveyor-heathrow-at-mace-4480514822": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/fs-business-risk-services-graduate-programme-at-targetjobs-uk-4503606703": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/junior-quantity-surveyor-at-national-gas-4495857294": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/assistant-quantity-surveyor-at-vargo-group-4488071123": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0

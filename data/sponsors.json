@@ -7142,6 +7142,11 @@
    "register_name": "NatWest Group PLC",
    "match": "alias"
   },
+  "National Gas": {
+   "licensed": true,
+   "register_name": "National Gas Transmission plc",
+   "match": "prefix"
+  },
   "National Grid": {
    "licensed": true,
    "register_name": "National Grid plc",
@@ -11006,6 +11011,11 @@
    "licensed": true,
    "register_name": "Vanquis Bank Limited",
    "match": "prefix"
+  },
+  "Vargo Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Vecta": {
    "licensed": false,

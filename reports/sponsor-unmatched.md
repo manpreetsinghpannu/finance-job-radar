@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2373 firms checked, 991 matched, 1382 not found.
+Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2375 firms checked, 992 matched, 1383 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1382)
+## Not found (1383)
 
 - &Dine
 - 01Health
@@ -1280,6 +1280,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Valeo Foods UK
 - Valuations
 - Vanilla Recruitment
+- Vargo Group
 - Vecta
 - Vela Software
 - Vennbridge
@@ -1389,7 +1390,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - via ScotJobsNet
 - Şişecam
 
-## Matched automatically by close name; worth a glance (141)
+## Matched automatically by close name; worth a glance (142)
 
 - 3S Money → 3S Money Club Limited (prefix)
 - AVEVA → AVEVA Solutions Ltd (prefix)
@@ -1470,6 +1471,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Michael Page → Michael Page International Recruitment Ltd (prefix)
 - Moody's Corporation → Moody's Analytics UK Ltd (prefix)
 - NEXT → Next Retail Ltd (prefix)
+- National Gas → National Gas Transmission plc (prefix)
 - Network Rail → Network Rail Infrastructure (prefix)
 - Next Generation Ltd → Next Generation ICT LTD (TA Fractional Teams) (prefix)
 - Nigel Wright Group → Nigel Wright Consultancy Limited (prefix)
