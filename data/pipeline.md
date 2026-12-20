@@ -4942,5 +4942,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/assistant-quantity-surveyor-at-vargo-group-4488071123 | Vargo Group | Assistant Quantity Surveyor | Bristol, England, United Kingdom | posted: 2026-12-19 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/quant-model-risk-associate-rates-at-jpmorganchase-4418459935 | JPMorganChase | Quant Model Risk Associate - Rates | Greater London, England, United Kingdom | posted: 2026-12-20 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-at-regen-solutions-4504511685 | Regen Solutions | Quantity Surveyor | Southgate, England, United Kingdom | posted: 2026-12-20 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/revenue-accountant-fast-growing-pr-agency-london-at-better-placed-4501956327 | Better Placed | Revenue Accountant | Fast-Growing PR Agency | London | London Area, United Kingdom | posted: 2026-12-20 | note: via LinkedIn
 
 ## Processed

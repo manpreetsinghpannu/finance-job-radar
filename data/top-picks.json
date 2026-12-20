@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T19:49:30.449Z",
+ "generated_at": "2026-12-20T20:20:13.017Z",
  "order": [
   "finance",
   "credit",
@@ -2141,11 +2141,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
-  },
-  "https://www.linkedin.com/jobs/view/investment-banking-associate-healthcare-m-a-at-selby-jennings-4492940713": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 22
   },
   "https://www.linkedin.com/jobs/view/m-a-finance-analyst-at-arcadis-4491942338": {
    "id": "finance",
