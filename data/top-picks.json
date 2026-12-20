@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T03:21:45.931Z",
+ "generated_at": "2026-12-20T04:22:12.387Z",
  "order": [
   "finance",
   "credit",
@@ -1935,16 +1935,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/finance-analyst-at-harrow-council-4485505826": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/fp-a-business-partner-at-e-surv-chartered-surveyors-4492478123": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
   },
   "https://www.linkedin.com/jobs/view/associate-loan-asset-management-commercial-real-estate-at-situsamc-4491391289": {
    "id": "real_estate",
