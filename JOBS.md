@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sun 20 Dec, 22:15** (UK time) · **2177 open roles** at 1301 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sun 20 Dec, 22:36** (UK time) · **2177 open roles** at 1301 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sun 20 Dec, 22:04** · hourly scan · checked 202 boards · **0 new roles**
+**Sun 20 Dec, 22:26** · hourly scan · checked 202 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sun 20 Dec, 21:14** (2: Finance 1 · Other 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Sunday 20 December
 
-<sub>Nothing new at: 22:04</sub>
+<sub>Nothing new at: 22:26</sub>
 
 <details>
 <summary><b>21:14</b> · hourly scan · <b>2 new</b> → Finance 1 · Other 1</summary>
@@ -2118,17 +2118,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-12-13 | [Management Accountant - 1 year contract ( Part Time / Full Time )](https://www.linkedin.com/jobs/view/management-accountant-1-year-contract-part-time-full-time-at-s1jobs-4501903316) | s1jobs | Westhill, Scotland, United Kingdom | ❔ |
-
-</details>
-
-<details>
-<summary><b>22:16</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| — | [Financial Accountant](https://www.reed.co.uk/jobs/financial-accountant/57680926) | Impact Food Group | Woking, Surrey | ❔ |
 
 </details>
 
@@ -4356,13 +4345,13 @@ Everything matched so far, newest first within each CV: [Finance (1407)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>537 roles taken off the list because the firm closed the posting</summary>
+<summary>535 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Sun 20 Dec, 22:08 | Accountant – Children’s Services | WMJobs |
-| Sun 20 Dec, 22:07 | Finance Analyst | Baker Charles |
-| Sun 20 Dec, 22:06 | Capital Accountant | Leicester City Council |
+| Sun 20 Dec, 22:29 | Accountant – Children’s Services | WMJobs |
+| Sun 20 Dec, 22:28 | Finance Analyst | Baker Charles |
+| Sun 20 Dec, 22:27 | Capital Accountant | Leicester City Council |
 | Sun 20 Dec, 21:17 | UK Treasury Implementation Specialist | Embat |
 | Sun 20 Dec, 20:14 | Investment Banking Associate - Healthcare M&A | Selby Jennings |
 | Sun 20 Dec, 19:47 | Trainee Quantitative Research Analyst | Societe Generale Corporate and Investment Banking - SGCIB |
@@ -4895,7 +4884,5 @@ Everything matched so far, newest first within each CV: [Finance (1407)](#financ
 | Mon 14 Dec, 00:16 | Operations Accountant | Banham Poultry (2018) Limited |
 | Sun 13 Dec, 23:20 | VodafoneThree - Commercial Finance Analyst | VodafoneThree |
 | Sun 13 Dec, 23:18 | Assistant Finance Business Partner | OCS |
-| Sun 13 Dec, 22:20 | Junior Finance Business Partner | Totum Partners |
-| Sun 13 Dec, 22:18 | Finance Analyst - Costing & Supply Chain Finance | Atlas Copco Group |
 
 </details>
