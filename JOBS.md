@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sun 20 Dec, 18:17** (UK time) · **2180 open roles** at 1301 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sun 20 Dec, 18:37** (UK time) · **2182 open roles** at 1302 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,9 +10,19 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sun 20 Dec, 18:08** · hourly scan · checked 202 boards · **0 new roles**
+**Sun 20 Dec, 18:28** · hourly scan · checked 202 boards · **2 new roles**
 
-Nothing new this time. The last scan that found something was **Sun 20 Dec, 16:10** (3: Other 3); open it in the scan log below.
+### Credit CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-20 | [Quant Model Risk Associate - Rates](https://www.linkedin.com/jobs/view/quant-model-risk-associate-rates-at-jpmorganchase-4418459935) | JPMorganChase | Greater London, England, United Kingdom | ❔ |
+
+### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-20 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-regen-solutions-4504511685) | Regen Solutions | Southgate, England, United Kingdom | ❔ |
 
 ## Top picks for each CV
 
@@ -59,7 +69,24 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Sunday 20 December
 
-<sub>Nothing new at: 18:08, 17:12</sub>
+<details>
+<summary><b>18:28</b> · hourly scan · <b>2 new</b> → Credit 1 · Other 1</summary>
+
+#### Credit CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-20 | [Quant Model Risk Associate - Rates](https://www.linkedin.com/jobs/view/quant-model-risk-associate-rates-at-jpmorganchase-4418459935) | JPMorganChase | Greater London, England, United Kingdom | ❔ |
+
+#### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-20 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-regen-solutions-4504511685) | Regen Solutions | Southgate, England, United Kingdom | ❔ |
+
+</details>
+
+<sub>Nothing new at: 17:12</sub>
 
 <details>
 <summary><b>16:10</b> · hourly scan · <b>3 new</b> → Other 3</summary>
@@ -2113,7 +2140,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1410)](#finance-fpa-cv-1410) · [Credit (199)](#credit-cv-199) · [Equity (59)](#equity-cv-59) · [Investment (197)](#investment-ib--pe-cv-197) · [Consulting (30)](#consulting-cv-30) · [Real Estate (38)](#real-estate-cv-38) · [Fund (43)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-43) · [Other (204)](#other-fits-no-cv-closely-may-still-be-worth-a-look-204)
+Everything matched so far, newest first within each CV: [Finance (1410)](#finance-fpa-cv-1410) · [Credit (200)](#credit-cv-200) · [Equity (59)](#equity-cv-59) · [Investment (197)](#investment-ib--pe-cv-197) · [Consulting (30)](#consulting-cv-30) · [Real Estate (38)](#real-estate-cv-38) · [Fund (43)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-43) · [Other (205)](#other-fits-no-cv-closely-may-still-be-worth-a-look-205)
 
 ### Finance (FP&A) CV: 1410
 
@@ -3530,10 +3557,11 @@ Everything matched so far, newest first within each CV: [Finance (1410)](#financ
 | — | [Production Accountant - TV/Film](https://www.reed.co.uk/jobs/production-accountant-tv-film/57658610) | Handle Recruitment | London | ✅ |
 | — | [assistant accountant](https://www.reed.co.uk/jobs/assistant-accountant/57658233) | Page Group | Cambridge, Cambridgeshire | ❔ |
 
-### Credit CV: 199
+### Credit CV: 200
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| 2026-12-20 | [Quant Model Risk Associate - Rates](https://www.linkedin.com/jobs/view/quant-model-risk-associate-rates-at-jpmorganchase-4418459935) | JPMorganChase | Greater London, England, United Kingdom | ❔ |
 | 2026-12-19 | [2027 BNY Analyst Program – Credit & Lending (London)](https://www.linkedin.com/jobs/view/2027-bny-analyst-program-%E2%80%93-credit-lending-london-at-targetjobs-uk-4503307888) | targetjobs UK | London Area, United Kingdom | ❔ |
 | 2026-12-19 | [Market Risk Analyst](https://www.linkedin.com/jobs/view/market-risk-analyst-at-etra-talent-4502576919) | ETRA Talent | London Area, United Kingdom | ❔ |
 | 2026-12-19 | [Financial Solutions - Market Specialist - Leveraged Finance & Private Credit](https://www.adzuna.co.uk/jobs/details/6010997305) | Bloomberg | London, UK | ✅ |
@@ -4126,7 +4154,7 @@ Everything matched so far, newest first within each CV: [Finance (1410)](#financ
 | 2026-11-08 | [Investment Operations Analyst](https://www.linkedin.com/jobs/view/investment-operations-analyst-at-lgps-central-4488771441) | LGPS Central | Wolverhampton, England, United Kingdom | ✅ |
 | 2026-11-03 | [UK Product Team – NAV & Valuation Oversight - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210804341) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 
-### Other (fits no CV closely, may still be worth a look): 204
+### Other (fits no CV closely, may still be worth a look): 205
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -4136,6 +4164,7 @@ Everything matched so far, newest first within each CV: [Finance (1410)](#financ
 | — | [Quantity Surveyor](https://www.s1jobs.com/job/quantity-surveyor-127923607) | S1Jobs | Scotland | ❔ |
 | 2026-12-20 | [Quantity Surveyor - Heathrow](https://www.linkedin.com/jobs/view/quantity-surveyor-heathrow-at-mace-4480514822) | Mace | London, England, United Kingdom | ✅ |
 | 2026-12-20 | [FS Business Risk Services Graduate Programme](https://www.linkedin.com/jobs/view/fs-business-risk-services-graduate-programme-at-targetjobs-uk-4503606703) | targetjobs UK | London Area, United Kingdom | ❔ |
+| 2026-12-20 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-regen-solutions-4504511685) | Regen Solutions | Southgate, England, United Kingdom | ❔ |
 | 2026-12-19 | [Portfolio Management Analyst - Graduate](https://www.linkedin.com/jobs/view/portfolio-management-analyst-graduate-at-targetjobs-uk-4503316968) | targetjobs UK | London Area, United Kingdom | ❔ |
 | — | [Trainee Quantity Surveyor](https://www.s1jobs.com/job/trainee-quantity-surveyor-127913729) | S1Jobs | Scotland | ❔ |
 | — | [Quantity Surveyor](https://www.s1jobs.com/job/quantity-surveyor-127916260) | S1Jobs | Scotland | ❔ |
@@ -4342,10 +4371,10 @@ Everything matched so far, newest first within each CV: [Finance (1410)](#financ
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Sun 20 Dec, 18:15 | Finance Associate - 1 Year Maternity Cover | LMAX Group |
-| Sun 20 Dec, 18:15 | Markets Treasury & Fixed Income Finance Quant | Citi |
-| Sun 20 Dec, 18:10 | Investment Banking, Debt Advisory Associate (London, UK) | Alantra |
-| Sun 20 Dec, 18:09 | M&A Associate - TMT | Robertson Wright |
+| Sun 20 Dec, 18:35 | Finance Associate - 1 Year Maternity Cover | LMAX Group |
+| Sun 20 Dec, 18:34 | Markets Treasury & Fixed Income Finance Quant | Citi |
+| Sun 20 Dec, 18:29 | Investment Banking, Debt Advisory Associate (London, UK) | Alantra |
+| Sun 20 Dec, 18:29 | M&A Associate - TMT | Robertson Wright |
 | Sun 20 Dec, 17:24 | EG263548 – Management Accountant | via ScotJobsNet |
 | Sun 20 Dec, 17:24 | Investment Analyst – Fund Accounting – 12 month Fixed Term Contract | via ScotJobsNet |
 | Sun 20 Dec, 17:24 | FP&A Analyst | via ScotJobsNet |

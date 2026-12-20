@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T18:17:34.270Z",
+ "generated_at": "2026-12-20T18:37:19.309Z",
  "order": [
   "finance",
   "credit",
@@ -11143,6 +11143,16 @@
    "score": 0
   },
   "https://www.linkedin.com/jobs/view/assistant-quantity-surveyor-at-vargo-group-4488071123": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/quant-model-risk-associate-rates-at-jpmorganchase-4418459935": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/quantity-surveyor-at-regen-solutions-4504511685": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
