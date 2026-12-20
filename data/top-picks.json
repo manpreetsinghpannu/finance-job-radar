@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T21:24:39.678Z",
+ "generated_at": "2026-12-20T22:15:46.821Z",
  "order": [
   "finance",
   "credit",
@@ -1907,11 +1907,6 @@
    "cv": "Consulting CV",
    "score": 9
   },
-  "https://www.linkedin.com/jobs/view/capital-accountant-at-leicester-city-council-4492507433": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
-  },
   "https://www.linkedin.com/jobs/view/eic-leeds-residential-valuation-advisory-graduate-programme-immediate-start-at-cushman-wakefield-4484479592": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -2031,11 +2026,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10
-  },
-  "https://www.linkedin.com/jobs/view/accountant-%E2%80%93-children%E2%80%99s-services-at-wmjobs-4492555214": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
   },
   "https://www.linkedin.com/jobs/view/trainee-accountant-at-acca-careers-4492906822": {
    "id": "finance",
@@ -4221,11 +4211,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
-  },
-  "https://www.linkedin.com/jobs/view/finance-analyst-at-baker-charles-4495828269": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 15
   },
   "https://www.linkedin.com/jobs/view/financial-controller-at-selby-jennings-4495846027": {
    "id": "finance",
