@@ -1432,6 +1432,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Belron UK Limited": {
+   "licensed": true,
+   "register_name": "Belron International Limited",
+   "match": "exact"
+  },
   "Benchmark International": {
    "licensed": true,
    "register_name": "Benchmark Group Limited",
@@ -2667,6 +2672,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Connections The Recruitment Specialists": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Connells Survey and Valuation": {
    "licensed": false,
    "register_name": null,
@@ -3056,6 +3066,11 @@
    "licensed": true,
    "register_name": "Deloitte LLP",
    "match": "exact"
+  },
+  "Desjardins": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Destination Sport": {
    "licensed": false,
@@ -4281,6 +4296,11 @@
    "licensed": true,
    "register_name": "Greystar Europe Holdings Ltd",
    "match": "exact"
+  },
+  "Greystar Management Services": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Greywell Ventures": {
    "licensed": true,
@@ -6022,6 +6042,11 @@
    "register_name": "Lockheed Martin UK Ltd",
    "match": "exact"
   },
+  "Lockton": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Lombard Odier": {
    "licensed": true,
    "register_name": "LOMBARD ODIER ASSET MANAGEMENT (EUROPE) LIMITED",
@@ -6522,6 +6547,11 @@
    "register_name": "Marshall Motor Group",
    "match": "exact"
   },
+  "Marshall Motor Group Careers": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Marshalls plc": {
    "licensed": true,
    "register_name": "Marshalls Plc",
@@ -6842,6 +6872,11 @@
    "register_name": "Mizuho Bank, Ltd.",
    "match": "alias"
   },
+  "Moat Homes": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Mobilize Financial Services": {
    "licensed": false,
    "register_name": null,
@@ -7105,6 +7140,11 @@
   "National Unplanned Pregnancy Advisory Service": {
    "licensed": true,
    "register_name": "National Unplanned Pregnancy Advisory Service Limited",
+   "match": "exact"
+  },
+  "Nationwide": {
+   "licensed": true,
+   "register_name": "Nationwide Holdings Limited",
    "match": "exact"
   },
   "Natixis Corporate & Investment Banking": {
@@ -7761,6 +7801,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Park Dean Resorts": {
+   "licensed": true,
+   "register_name": "Parkdean Resorts UK Limited",
+   "match": "exact"
   },
   "Parkdean Resorts": {
    "licensed": true,
@@ -8721,6 +8766,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Royal Bank of Canada": {
+   "licensed": true,
+   "register_name": "Royal Bank of Canada",
+   "match": "exact"
   },
   "Royal Caribbean Group": {
    "licensed": false,
@@ -9763,6 +9813,11 @@
    "match": "exact"
   },
   "Summit Energy Europe": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Sun Life": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -11341,6 +11396,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Wessex Water Services": {
+   "licensed": true,
+   "register_name": "Wessex Water Services Ltd",
+   "match": "exact"
   },
   "West of England Mayoral Combined Authority": {
    "licensed": false,

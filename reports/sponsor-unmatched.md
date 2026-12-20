@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2356 firms checked, 984 matched, 1372 not found.
+Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2368 firms checked, 989 matched, 1379 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1372)
+## Not found (1379)
 
 - &Dine
 - 01Health
@@ -322,6 +322,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Connect Appointments
 - Connect Recruitment Consultants Ltd.
 - Connect2Hackney
+- Connections The Recruitment Specialists
 - Connells Survey and Valuation
 - Conrad Consulting
 - Consula Group LTD
@@ -370,6 +371,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Debenhams Group
 - Deckers Brands
 - Defence Infrastructure Organisation
+- Desjardins
 - Destination Sport
 - Deutsche Asset Management
 - Deutsche Bank
@@ -530,6 +532,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Greenwell Gleeson
 - Greenwich Partners
 - Gresham Hunt
+- Greystar Management Services
 - Growth Drivers
 - Gunvor Group
 - HB Partners Limited
@@ -724,6 +727,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Lloyd Recruitment - Epsom
 - Lloyd Recruitment Services Ltd
 - Lochead Sandford Recruitment
+- Lockton
 - Lomond
 - Lomond Group
 - London Irish Centre
@@ -782,6 +786,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Marktlink
 - Marlin Selection Recruitment
 - Marshall & Machado Recruitment Services Ltd
+- Marshall Motor Group Careers
 - Martin Veasey Talent Solutions
 - Martis Search
 - Mason Blake
@@ -825,6 +830,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Mitchell Maguire Recruitment Ltd
 - Mitek Systems
 - Mitsubishi Heavy Industries Air-Conditioning Europe
+- Moat Homes
 - Mobilize Financial Services
 - Mollie
 - Molson Coors Beverage Company
@@ -1145,6 +1151,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Strand Hill
 - Succeed Recruitment Solutions
 - Summit Energy Europe
+- Sun Life
 - Sunbelt Rentals UK & Ireland
 - Super Retail Group
 - Superdrug

@@ -4909,5 +4909,22 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/event-accountant-outdoor-shows/57693047 | Live Nation | Event Accountant, Outdoor Shows | Preston, Lancashire | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/systems-accountant/57697493 | Look Ahead Care, Support and Housing | Systems Accountant | London | posted: 2026-12-19 | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/interim-finance-business-partner/57695064 | Cedar | Interim Finance Business Partner | London | note: via Reed
+- [ ] https://www.adzuna.co.uk/jobs/details/6011438872 | Wessex Water Services | Assistant Accountant | UK | posted: 2026-12-19 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6011338738 | Sun Life | Associate, Investment Research | UK | posted: 2026-12-19 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6011338749 | Desjardins | Investment Banking Associate, M&A | UK | posted: 2026-12-19 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6011338707 | Marsh | Commercial Analyst | UK | posted: 2026-12-19 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6011303690 | Harper May | FP&A Analyst | London, UK | posted: 2026-12-19 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6011225429 | Connections The Recruitment Specialists | Finance Analyst | UK | posted: 2026-12-19 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/6011000827 | Moat Homes | Asset Accountant | Dartford, Kent | posted: 2026-12-19 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6010999462 | Nationwide | Treasury Operations Analyst | Shaw, Swindon | posted: 2026-12-19 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6010997305 | Bloomberg | Financial Solutions - Market Specialist - Leveraged Finance & Private Credit | London, UK | posted: 2026-12-19 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6010991919 | Lockton | Financial Accountant | London, UK | posted: 2026-12-19 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/6010990124 | Belron UK Limited | Finance Business Partner | UK | posted: 2026-12-19 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6010982940 | Royal Bank of Canada | Associate Front Office Quantitative Analyst - Commodities, Capital Markets (London) | London, UK | posted: 2026-12-19 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6010974252 | Greystar Management Services | Analyst, Asset Management | London, UK | posted: 2026-12-19 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6010967659 | Park Dean Resorts | Accounts Receivable - Finance Analyst - AC6 | UK | posted: 2026-12-19 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/6010966331 | Moat Homes | Development Accountant | Dartford, Kent | posted: 2026-12-19 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/6010964725 | OCS Group | Treasury Supervisor | Ransomes Europark, Ipswich | posted: 2026-12-19 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6010962524 | Marshall Motor Group Careers | Management Accountant | Fengate, Peterborough | posted: 2026-12-19 | note: via Adzuna
 
 ## Processed
