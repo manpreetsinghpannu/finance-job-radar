@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T18:37:19.309Z",
+ "generated_at": "2026-12-20T19:00:05.058Z",
  "order": [
   "finance",
   "credit",
@@ -1871,11 +1871,6 @@
    "id": "real_estate",
    "cv": "Real Estate CV",
    "score": 13
-  },
-  "https://www.linkedin.com/jobs/view/model-risk-analyst-divisional-at-pacific-life-re-4492529361": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 16
   },
   "https://www.linkedin.com/jobs/view/trading-market-risk-advisor-emea-gas-at-exxonmobil-4421249679": {
    "id": "credit",
@@ -11151,11 +11146,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/quantity-surveyor-at-regen-solutions-4504511685": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
   }
  }
 }
