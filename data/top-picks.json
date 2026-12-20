@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T04:22:12.387Z",
+ "generated_at": "2026-12-20T05:22:48.060Z",
  "order": [
   "finance",
   "credit",
@@ -1430,11 +1430,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
-  },
-  "https://www.linkedin.com/jobs/view/financial-controller-at-frontier-economics-4481942310": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 5
   },
   "https://www.linkedin.com/jobs/view/investment-banking-division-fig-benelux-associate-at-morgan-stanley-4437562989": {
    "id": "investment",
@@ -3050,11 +3045,6 @@
    "id": "real_estate",
    "cv": "Real Estate CV",
    "score": 14
-  },
-  "https://rbs.wd3.myworkdayjobs.com/rbs/job/London/Strategy-Associate_R-00286987-1": {
-   "id": "consulting",
-   "cv": "Consulting CV",
-   "score": 15
   },
   "https://www.linkedin.com/jobs/view/cost-finance-business-partner-at-premium-credit-ltd-4494096738": {
    "id": "finance",
