@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T07:52:56.969Z",
+ "generated_at": "2026-12-20T08:21:47.296Z",
  "order": [
   "finance",
   "credit",
@@ -2070,6 +2070,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/management-accountant-at-johnson-controls-4483404082": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 10
   },
   "https://www.linkedin.com/jobs/view/management-accountant-at-amey-4484950367": {
    "id": "finance",
