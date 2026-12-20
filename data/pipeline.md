@@ -4935,5 +4935,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-main-contractor-sub-contractor-at-addison-hunt-4504504445 | Addison Hunt | Quantity Surveyor (Main Contractor/Sub-Contractor) | Loughborough, England, United Kingdom | posted: 2026-12-20 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-controller-at-m-group-4502506343 | M Group | Financial Controller | Stevenage, England, United Kingdom | posted: 2026-12-20 | note: via LinkedIn
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-127923607 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/big-4-accounting-firm-accountant-remote-at-datacow-4503608197 | DataCow | Big 4 Accounting Firm Accountant - Remote | United Kingdom | posted: 2026-12-20 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-heathrow-at-mace-4480514822 | Mace | Quantity Surveyor - Heathrow | London, England, United Kingdom | posted: 2026-12-20 | note: via LinkedIn
 
 ## Processed
