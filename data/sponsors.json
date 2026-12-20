@@ -2797,6 +2797,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Cpl UK": {
+   "licensed": true,
+   "register_name": "CPL Global Ltd",
+   "match": "prefix"
+  },
   "Creative Artists Agency": {
    "licensed": true,
    "register_name": "Creative Artists Agency UK Ltd",
@@ -6066,6 +6071,11 @@
    "licensed": true,
    "register_name": "Look Ahead Care and Support Ltd",
    "match": "exact"
+  },
+  "Look Ahead Care, Support and Housing": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Lookers Motor Group Limited": {
    "licensed": false,

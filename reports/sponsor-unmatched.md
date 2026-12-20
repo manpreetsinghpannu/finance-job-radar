@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2354 firms checked, 983 matched, 1371 not found.
+Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2356 firms checked, 984 matched, 1372 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1371)
+## Not found (1372)
 
 - &Dine
 - 01Health
@@ -728,6 +728,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Lomond Group
 - London Irish Centre
 - London United Busways Limited T/as First Bus London
+- Look Ahead Care, Support and Housing
 - Lookers Motor Group Limited
 - Lord Accounting & Finance
 - Lord Search & Selection
@@ -1378,7 +1379,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - via ScotJobsNet
 - Şişecam
 
-## Matched automatically by close name; worth a glance (140)
+## Matched automatically by close name; worth a glance (141)
 
 - 3S Money → 3S Money Club Limited (prefix)
 - AVEVA → AVEVA Solutions Ltd (prefix)
@@ -1414,6 +1415,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Cobalt → Cobalt Labs UK Limited (prefix)
 - Columbia Lake Partners → Columbia Lake Partners Manager, LLP (prefix)
 - Compass Group UK & Ireland Ltd → Compass Group UK & Ireland Limited Registered Office (prefix)
+- Cpl UK → CPL Global Ltd (prefix)
 - Cushman & Wakefield → Cushman & Wakefield Debenham Tie Leung Limited (prefix)
 - DS Smith → DS Smith Business Services Limited (prefix)
 - Duco → Duco Technology Limited (prefix)

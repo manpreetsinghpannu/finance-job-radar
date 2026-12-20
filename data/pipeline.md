@@ -4901,5 +4901,13 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/assistant-quantity-surveyor-at-m-group-4504103959 | M Group | Assistant Quantity Surveyor | St Ives, England, United Kingdom | posted: 2026-12-19 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/shared-services-accountant-at-bromford-4502992822 | Bromford | Shared Services Accountant | Wolverhampton, England, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-systems-graduate-at-aggreko-4504169808 | Aggreko | Finance Systems Graduate | Glasgow, Scotland, United Kingdom | posted: 2026-12-18 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-associate-tmt-at-robertson-wright-4504378658 | Robertson Wright | Investment banking associate - TMT | London Area, United Kingdom | posted: 2026-12-19 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-chartered-at-ridge-and-partners-llp-4486993096 | Ridge and Partners LLP | Quantity Surveyor, Chartered | Leeds, England, United Kingdom | posted: 2026-12-19 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/financial-controller/57699223 | Harper May Ltd | Financial Controller | Waltham Cross, Hertfordshire | posted: 2026-12-19 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/finance-business-partner/57694456 | Cpl UK | Finance Business Partner | Darlington, County Durham | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/event-accountant-theatres/57693051 | Live Nation | Event Accountant, Theatres | Preston, Lancashire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/event-accountant-outdoor-shows/57693047 | Live Nation | Event Accountant, Outdoor Shows | Preston, Lancashire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/systems-accountant/57697493 | Look Ahead Care, Support and Housing | Systems Accountant | London | posted: 2026-12-19 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/interim-finance-business-partner/57695064 | Cedar | Interim Finance Business Partner | London | note: via Reed
 
 ## Processed

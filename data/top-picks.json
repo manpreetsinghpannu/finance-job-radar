@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T23:33:13.004Z",
+ "generated_at": "2026-12-20T00:21:56.735Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 342,
+   "matching": 338,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 58,
+   "matching": 56,
    "picks": [
     {
      "title": "Wholesale Credit Risk – EMEA Emerging Markets - Associate",
@@ -2006,11 +2006,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 13
   },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-investigo-4492409507": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 13
-  },
   "https://www.linkedin.com/jobs/view/management-accountant-at-university-of-york-4492415647": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -2027,11 +2022,6 @@
    "score": 8
   },
   "https://www.linkedin.com/jobs/view/financial-accountant-at-automata-4486522963": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/commercial-analyst-at-peabody-4492409528": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
@@ -9336,11 +9326,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 17
   },
-  "https://www.linkedin.com/jobs/view/investment-operations-analyst-at-jpmorganchase-4502620114": {
-   "id": "fund",
-   "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 16
-  },
   "https://www.reed.co.uk/jobs/finance-business-partner-fp-a/57684149": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -10012,61 +9997,6 @@
    "score": 20
   },
   "https://jobs.ashbyhq.com/marshmallow/a6a7d01a-8e50-4622-8689-cfe3f41a1131": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
-  "https://www.adzuna.co.uk/jobs/land/ad/6007181707": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 12
-  },
-  "https://www.adzuna.co.uk/jobs/land/ad/6007181590": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 16
-  },
-  "https://www.adzuna.co.uk/jobs/details/6007130586": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 24
-  },
-  "https://www.adzuna.co.uk/jobs/details/6007106183": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 15
-  },
-  "https://www.adzuna.co.uk/jobs/land/ad/6007105716": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 16
-  },
-  "https://www.adzuna.co.uk/jobs/land/ad/6007104120": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 6
-  },
-  "https://www.adzuna.co.uk/jobs/details/6006993951": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 17
-  },
-  "https://www.adzuna.co.uk/jobs/land/ad/6006906804": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 12
-  },
-  "https://www.adzuna.co.uk/jobs/details/6006716376": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 13
-  },
-  "https://www.adzuna.co.uk/jobs/details/6006715989": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 16
-  },
-  "https://www.adzuna.co.uk/jobs/land/ad/6006600156": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10
@@ -11315,6 +11245,46 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/investment-banking-associate-tmt-at-robertson-wright-4504378658": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 16
+  },
+  "https://www.linkedin.com/jobs/view/quantity-surveyor-chartered-at-ridge-and-partners-llp-4486993096": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.reed.co.uk/jobs/financial-controller/57699223": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.reed.co.uk/jobs/finance-business-partner/57694456": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 13
+  },
+  "https://www.reed.co.uk/jobs/event-accountant-theatres/57693051": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 7
+  },
+  "https://www.reed.co.uk/jobs/event-accountant-outdoor-shows/57693047": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 7
+  },
+  "https://www.reed.co.uk/jobs/systems-accountant/57697493": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 9
+  },
+  "https://www.reed.co.uk/jobs/interim-finance-business-partner/57695064": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
   }
  }
 }
