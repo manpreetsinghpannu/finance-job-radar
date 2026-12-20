@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T05:22:48.060Z",
+ "generated_at": "2026-12-20T06:57:56.870Z",
  "order": [
   "finance",
   "credit",
@@ -1911,11 +1911,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 14
   },
-  "https://www.linkedin.com/jobs/view/finance-analyst-at-allianz-commercial-4492498788": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 15
-  },
   "https://www.linkedin.com/jobs/view/quantitative-researcher-systematic-equities-at-millennium-4371171326": {
    "id": "equity",
    "cv": "Equity CV",
@@ -2040,11 +2035,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10
-  },
-  "https://www.reed.co.uk/jobs/german-or-dutch-speaking-assistant-accountant-remote/57591912": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 9
   },
   "https://www.reed.co.uk/jobs/commercial-finance-business-partner/57590053": {
    "id": "finance",
@@ -11292,6 +11282,11 @@
    "score": 14
   },
   "https://www.linkedin.com/jobs/view/accountant-at-the-global-institute-for-health-and-human-rights-4504383633": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.reed.co.uk/jobs/graduate-pricing-analyst/57699823": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
