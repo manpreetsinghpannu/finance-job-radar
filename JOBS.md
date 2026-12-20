@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sun 20 Dec, 07:23** (UK time) · **2210 open roles** at 1309 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sun 20 Dec, 07:52** (UK time) · **2211 open roles** at 1310 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sun 20 Dec, 07:14** · hourly scan · checked 202 boards · **2 new roles**
+**Sun 20 Dec, 07:41** · hourly scan · checked 202 boards · **2 new roles**
 
 ### Other (fits no CV closely, may still be worth a look): 2
 
@@ -65,7 +65,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Sunday 20 December
 
 <details>
-<summary><b>07:14</b> · hourly scan · <b>2 new</b> → Other 2</summary>
+<summary><b>07:41</b> · hourly scan · <b>2 new</b> → Other 2</summary>
 
 #### Other (fits no CV closely, may still be worth a look): 2
 
@@ -2152,7 +2152,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1434)](#finance-fpa-cv-1434) · [Credit (203)](#credit-cv-203) · [Equity (59)](#equity-cv-59) · [Investment (201)](#investment-ib--pe-cv-201) · [Consulting (30)](#consulting-cv-30) · [Real Estate (38)](#real-estate-cv-38) · [Fund (44)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-44) · [Other (201)](#other-fits-no-cv-closely-may-still-be-worth-a-look-201)
+Everything matched so far, newest first within each CV: [Finance (1435)](#finance-fpa-cv-1435) · [Credit (203)](#credit-cv-203) · [Equity (59)](#equity-cv-59) · [Investment (201)](#investment-ib--pe-cv-201) · [Consulting (30)](#consulting-cv-30) · [Real Estate (38)](#real-estate-cv-38) · [Fund (44)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-44) · [Other (201)](#other-fits-no-cv-closely-may-still-be-worth-a-look-201)
 
 ### Finance (FP&A) CV: 1434
 
