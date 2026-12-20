@@ -4931,5 +4931,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-at-persimmon-homes-4503388676 | Persimmon Homes | Quantity Surveyor | Greater Nottingham | posted: 2026-12-20 | note: via LinkedIn
 - [ ] https://www.s1jobs.com/job/finance-systems-graduate-127920542 | S1Jobs | Finance Systems Graduate | Scotland | note: via S1Jobs
 - [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-uniqlo-4501997785 | UNIQLO | Financial Accountant | London, England, United Kingdom | posted: 2026-12-20 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/trainee-accountant-%E2%80%93-virtual-finance-office-office-based-milton-school-leaver-%E2%80%93-aat-acca-at-pem-4502019390 | PEM | Trainee Accountant – Virtual Finance Office (Office Based, Milton) School Leaver – AAT/ACCA | Cambridge, England, United Kingdom | posted: 2026-12-20 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-main-contractor-sub-contractor-at-addison-hunt-4504504445 | Addison Hunt | Quantity Surveyor (Main Contractor/Sub-Contractor) | Loughborough, England, United Kingdom | posted: 2026-12-20 | note: via LinkedIn
 
 ## Processed

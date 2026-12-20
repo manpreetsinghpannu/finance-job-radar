@@ -292,6 +292,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Addison Hunt": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Adecco": {
    "licensed": true,
    "register_name": "Adecco UK Limited",
@@ -7691,6 +7696,11 @@
    "licensed": true,
    "register_name": "Peak Retail Ltd",
    "match": "prefix"
+  },
+  "PEM": {
+   "licensed": true,
+   "register_name": "P.E.M. (Kirkcaldy) Limited",
+   "match": "exact"
   },
   "PER": {
    "licensed": false,
