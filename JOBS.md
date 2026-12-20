@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sun 20 Dec, 22:55** (UK time) · **2173 open roles** at 1299 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sun 20 Dec, 23:22** (UK time) · **2170 open roles** at 1298 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sun 20 Dec, 22:46** · hourly scan · checked 202 boards · **0 new roles**
+**Sun 20 Dec, 23:14** · hourly scan · checked 202 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sun 20 Dec, 21:14** (2: Finance 1 · Other 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Sunday 20 December
 
-<sub>Nothing new at: 22:46, 22:04</sub>
+<sub>Nothing new at: 23:14, 22:46, 22:04</sub>
 
 <details>
 <summary><b>21:14</b> · hourly scan · <b>2 new</b> → Finance 1 · Other 1</summary>
@@ -2097,24 +2097,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-### Sunday 13 December
-
-<details>
-<summary><b>23:16</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-13 | [Management Accountant - 1 year contract ( Part Time / Full Time )](https://www.linkedin.com/jobs/view/management-accountant-1-year-contract-part-time-full-time-at-s1jobs-4501903316) | s1jobs | Westhill, Scotland, United Kingdom | ❔ |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1405)](#finance-fpa-cv-1405) · [Credit (198)](#credit-cv-198) · [Equity (58)](#equity-cv-58) · [Investment (196)](#investment-ib--pe-cv-196) · [Consulting (30)](#consulting-cv-30) · [Real Estate (38)](#real-estate-cv-38) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (206)](#other-fits-no-cv-closely-may-still-be-worth-a-look-206)
+Everything matched so far, newest first within each CV: [Finance (1402)](#finance-fpa-cv-1402) · [Credit (198)](#credit-cv-198) · [Equity (58)](#equity-cv-58) · [Investment (196)](#investment-ib--pe-cv-196) · [Consulting (30)](#consulting-cv-30) · [Real Estate (38)](#real-estate-cv-38) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (206)](#other-fits-no-cv-closely-may-still-be-worth-a-look-206)
 
-### Finance (FP&A) CV: 1405
+### Finance (FP&A) CV: 1402
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3106,7 +3093,6 @@ Everything matched so far, newest first within each CV: [Finance (1405)](#financ
 | 2026-11-26 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-universal-music-group-4423004563) | Universal Music Group | London, England, United Kingdom | ✅ |
 | 2026-11-26 | [Finance Analyst Trading](https://www.linkedin.com/jobs/view/finance-analyst-trading-at-superdrug-4495277781) | Superdrug | Croydon, England, United Kingdom | ❔ |
 | 2026-11-26 | [Commercial Data & FP&A Analyst](https://www.linkedin.com/jobs/view/commercial-data-fp-a-analyst-at-succeed-recruitment-solutions-4495502119) | Succeed Recruitment Solutions | Birmingham, England, United Kingdom | ❔ |
-| 2026-11-26 | [Finance Business Partner](https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/London-United-Kingdom/Finance-Business-Partner_184014-3) | Vanguard | London, United Kingdom | ✅ |
 | 2026-11-26 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-carlsberg-britvic-4493828847) | Carlsberg Britvic | Solihull, England, United Kingdom | ❔ |
 | 2026-11-26 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-anglian-water-services-4493845189) | Anglian Water Services | Huntingdon, England, United Kingdom | ✅ |
 | 2026-11-26 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-hsl-compliance-4495061100) | HSL Compliance | Chorley, England, United Kingdom | ✅ |
@@ -3327,7 +3313,6 @@ Everything matched so far, newest first within each CV: [Finance (1405)](#financ
 | 2026-11-20 | [Finance Business Partner - Central Fulfilment Centre & Stock](https://www.linkedin.com/jobs/view/finance-business-partner-central-fulfilment-centre-stock-at-morrisons-4483407255) | Morrisons | Bradford, England, United Kingdom | ✅ |
 | 2026-11-20 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-vertu-motors-plc-4492819352) | Vertu Motors plc | Banbury, England, United Kingdom | ✅ |
 | 2026-11-20 | [Wholesale Finance Business Partner](https://www.linkedin.com/jobs/view/wholesale-finance-business-partner-at-morrisons-4491964316) | Morrisons | Bradford, England, United Kingdom | ✅ |
-| 2026-11-20 | [Product Control Analyst](https://www.linkedin.com/jobs/view/product-control-analyst-at-smartestenergy-4492915975) | SmartestEnergy | London, England, United Kingdom | ✅ |
 | — | [Assistant Accountant](https://www.reed.co.uk/jobs/assistant-accountant/57595279) | Robert Half | Addlestone, Surrey | ✅ |
 | 2026-11-20 | [Treasury Accountant](https://www.linkedin.com/jobs/view/treasury-accountant-at-goodman-masson-4492811196) | Goodman Masson | Surrey, England, United Kingdom | ✅ |
 | — | [Part Qualified Management Accountant](https://www.reed.co.uk/jobs/part-qualified-management-accountant/57584994) | Marks Sattin | Leeds, West Yorkshire | ❔ |
@@ -3341,7 +3326,6 @@ Everything matched so far, newest first within each CV: [Finance (1405)](#financ
 | 2026-11-20 | [Management Accountant - Maternity Cover](https://www.linkedin.com/jobs/view/management-accountant-maternity-cover-at-theydo-journey-management-4492959427) | TheyDo - Journey Management | United Kingdom | ❔ |
 | — | [Assistant Accountant](https://www.reed.co.uk/jobs/assistant-accountant/57582364) | Fletcher George Recruitment Ltd | Farnham, Surrey | ❔ |
 | — | [Junior Assistant Accountant](https://www.reed.co.uk/jobs/junior-assistant-accountant/57583225) | Mitchell Adam | Birmingham, West Midlands (County) | ❔ |
-| 2026-11-20 | [Commercial Analyst](https://www.linkedin.com/jobs/view/commercial-analyst-at-sowena-group-4492023589) | Sowena Group | Macclesfield, England, United Kingdom | ❔ |
 | 2026-11-20 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-leigh-day-4483058726) | Leigh Day | London, England, United Kingdom | ✅ |
 | 2026-11-20 | [Assistant Accountant - Derby](https://www.linkedin.com/jobs/view/assistant-accountant-derby-at-miller-homes-ltd-4492594782) | Miller Homes Ltd | Derby, England, United Kingdom | ❔ |
 | 2026-11-20 | [Assistant Accountant - Basingstoke](https://www.linkedin.com/jobs/view/assistant-accountant-basingstoke-at-miller-homes-ltd-4492805307) | Miller Homes Ltd | Basingstoke, England, United Kingdom | ❔ |
@@ -4330,17 +4314,20 @@ Everything matched so far, newest first within each CV: [Finance (1405)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>539 roles taken off the list because the firm closed the posting</summary>
+<summary>540 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sun 20 Dec, 23:15 | Product Control Analyst | SmartestEnergy |
+| Sun 20 Dec, 23:15 | Commercial Analyst | Sowena Group |
+| Sun 20 Dec, 23:14 | Finance Business Partner | Vanguard |
 | Sun 20 Dec, 22:53 | Accountant | The Global Institute for Health and Human Rights |
 | Sun 20 Dec, 22:53 | Management Accountant / Junior Financial Controller | Cooper Parry Finance Recruitment |
 | Sun 20 Dec, 22:51 | Fund Accountant | Lorien |
 | Sun 20 Dec, 22:47 | Quantitative Risk Analyst -– Power & Gas | Summit Energy Europe |
-| Sun 20 Dec, 22:08 | Accountant – Children’s Services | WMJobs |
-| Sun 20 Dec, 22:07 | Finance Analyst | Baker Charles |
-| Sun 20 Dec, 22:06 | Capital Accountant | Leicester City Council |
+| Sun 20 Dec, 22:29 | Accountant – Children’s Services | WMJobs |
+| Sun 20 Dec, 22:28 | Finance Analyst | Baker Charles |
+| Sun 20 Dec, 22:27 | Capital Accountant | Leicester City Council |
 | Sun 20 Dec, 21:17 | UK Treasury Implementation Specialist | Embat |
 | Sun 20 Dec, 20:14 | Investment Banking Associate - Healthcare M&A | Selby Jennings |
 | Sun 20 Dec, 19:47 | Trainee Quantitative Research Analyst | Societe Generale Corporate and Investment Banking - SGCIB |
@@ -4871,7 +4858,5 @@ Everything matched so far, newest first within each CV: [Finance (1405)](#financ
 | Mon 14 Dec, 00:16 | Investment Associate | 7IM |
 | Mon 14 Dec, 00:16 | Finance Business Partner Analyst | Malvern Panalytical |
 | Mon 14 Dec, 00:16 | Operations Accountant | Banham Poultry (2018) Limited |
-| Sun 13 Dec, 23:20 | VodafoneThree - Commercial Finance Analyst | VodafoneThree |
-| Sun 13 Dec, 23:18 | Assistant Finance Business Partner | OCS |
 
 </details>
