@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T02:04:49.668Z",
+ "generated_at": "2026-12-20T02:30:09.866Z",
  "order": [
   "finance",
   "credit",
@@ -415,6 +415,11 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 15
+  },
+  "https://msamlin.wd3.myworkdayjobs.com/msamlincareers/job/London/Reinsurance-Pricing-Analyst_RQ14184": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
   },
   "https://msamlin.wd3.myworkdayjobs.com/msamlincareers/job/London/Investment-Analyst_RQ13445": {
    "id": "equity",
@@ -11305,6 +11310,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/accountant-at-the-global-institute-for-health-and-human-rights-4504383633": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   }
  }
 }

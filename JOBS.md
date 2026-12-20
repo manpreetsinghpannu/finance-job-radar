@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sun 20 Dec, 02:04** (UK time) · **2213 open roles** at 1311 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sun 20 Dec, 02:30** (UK time) · **2215 open roles** at 1312 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,49 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sun 20 Dec, 01:52** · hourly scan · checked 202 boards · **17 new roles**
+**Sun 20 Dec, 02:17** · hourly scan · checked 202 boards · **1 new role**
 
-### Finance (FP&A) CV: 12
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-19 | [Accounts Receivable - Finance Analyst - AC6](https://www.adzuna.co.uk/jobs/details/6010967659) | Park Dean Resorts | UK | ✅ |
-| 2026-12-19 | [FP&A Analyst](https://www.adzuna.co.uk/jobs/details/6011303690) | Harper May | London, UK | ❔ |
-| 2026-12-19 | [Finance Analyst](https://www.adzuna.co.uk/jobs/details/6011225429) | Connections The Recruitment Specialists | UK | ❔ |
-| 2026-12-19 | [Finance Business Partner](https://www.adzuna.co.uk/jobs/land/ad/6010990124) | Belron UK Limited | UK | ✅ |
-| 2026-12-19 | [Assistant Accountant](https://www.adzuna.co.uk/jobs/details/6011438872) | Wessex Water Services | UK | ✅ |
-| 2026-12-19 | [Commercial Analyst](https://www.adzuna.co.uk/jobs/details/6011338707) | Marsh | UK | ✅ |
-| 2026-12-19 | [Treasury Operations Analyst](https://www.adzuna.co.uk/jobs/details/6010999462) | Nationwide | Shaw, Swindon | ✅ |
-| 2026-12-19 | [Management Accountant](https://www.adzuna.co.uk/jobs/details/6010962524) | Marshall Motor Group Careers | Fengate, Peterborough | ❔ |
-| 2026-12-19 | [Treasury Supervisor](https://www.adzuna.co.uk/jobs/land/ad/6010964725) | OCS Group | Ransomes Europark, Ipswich | ✅ |
-| 2026-12-19 | [Financial Accountant](https://www.adzuna.co.uk/jobs/details/6010991919) | Lockton | London, UK | ❔ |
-| 2026-12-19 | [Asset Accountant](https://www.adzuna.co.uk/jobs/land/ad/6011000827) | Moat Homes | Dartford, Kent | ❔ |
-| 2026-12-19 | [Development Accountant](https://www.adzuna.co.uk/jobs/land/ad/6010966331) | Moat Homes | Dartford, Kent | ❔ |
-
-### Credit CV: 1
+### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-19 | [Financial Solutions - Market Specialist - Leveraged Finance & Private Credit](https://www.adzuna.co.uk/jobs/details/6010997305) | Bloomberg | London, UK | ✅ |
-
-### Equity CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-19 | [Associate, Investment Research](https://www.adzuna.co.uk/jobs/details/6011338738) | Sun Life | UK | ❔ |
-
-### Investment (IB / PE) CV: 2
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-19 | [Investment Banking Associate, M&A](https://www.adzuna.co.uk/jobs/details/6011338749) | Desjardins | UK | ❔ |
-| 2026-12-19 | [Associate Front Office Quantitative Analyst - Commodities, Capital Markets (London)](https://www.adzuna.co.uk/jobs/details/6010982940) | Royal Bank of Canada | London, UK | ✅ |
-
-### Real Estate CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-19 | [Analyst, Asset Management](https://www.adzuna.co.uk/jobs/details/6010974252) | Greystar Management Services | London, UK | ❔ |
+| 2026-12-20 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-the-global-institute-for-health-and-human-rights-4504383633) | The Global Institute for Health and Human Rights | Horton, England, United Kingdom | ❔ |
 
 ## Top picks for each CV
 
@@ -100,53 +64,15 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Sunday 20 December
 
 <details>
-<summary><b>01:52</b> · hourly scan · <b>17 new</b> → Finance 12 · Credit 1 · Equity 1 · Investment 2 · Real Estate 1</summary>
+<summary><b>02:17</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
 
-#### Finance (FP&A) CV: 12
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-19 | [Accounts Receivable - Finance Analyst - AC6](https://www.adzuna.co.uk/jobs/details/6010967659) | Park Dean Resorts | UK | ✅ |
-| 2026-12-19 | [FP&A Analyst](https://www.adzuna.co.uk/jobs/details/6011303690) | Harper May | London, UK | ❔ |
-| 2026-12-19 | [Finance Analyst](https://www.adzuna.co.uk/jobs/details/6011225429) | Connections The Recruitment Specialists | UK | ❔ |
-| 2026-12-19 | [Finance Business Partner](https://www.adzuna.co.uk/jobs/land/ad/6010990124) | Belron UK Limited | UK | ✅ |
-| 2026-12-19 | [Assistant Accountant](https://www.adzuna.co.uk/jobs/details/6011438872) | Wessex Water Services | UK | ✅ |
-| 2026-12-19 | [Commercial Analyst](https://www.adzuna.co.uk/jobs/details/6011338707) | Marsh | UK | ✅ |
-| 2026-12-19 | [Treasury Operations Analyst](https://www.adzuna.co.uk/jobs/details/6010999462) | Nationwide | Shaw, Swindon | ✅ |
-| 2026-12-19 | [Management Accountant](https://www.adzuna.co.uk/jobs/details/6010962524) | Marshall Motor Group Careers | Fengate, Peterborough | ❔ |
-| 2026-12-19 | [Treasury Supervisor](https://www.adzuna.co.uk/jobs/land/ad/6010964725) | OCS Group | Ransomes Europark, Ipswich | ✅ |
-| 2026-12-19 | [Financial Accountant](https://www.adzuna.co.uk/jobs/details/6010991919) | Lockton | London, UK | ❔ |
-| 2026-12-19 | [Asset Accountant](https://www.adzuna.co.uk/jobs/land/ad/6011000827) | Moat Homes | Dartford, Kent | ❔ |
-| 2026-12-19 | [Development Accountant](https://www.adzuna.co.uk/jobs/land/ad/6010966331) | Moat Homes | Dartford, Kent | ❔ |
-
-#### Credit CV: 1
+#### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-19 | [Financial Solutions - Market Specialist - Leveraged Finance & Private Credit](https://www.adzuna.co.uk/jobs/details/6010997305) | Bloomberg | London, UK | ✅ |
-
-#### Equity CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-19 | [Associate, Investment Research](https://www.adzuna.co.uk/jobs/details/6011338738) | Sun Life | UK | ❔ |
-
-#### Investment (IB / PE) CV: 2
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-19 | [Investment Banking Associate, M&A](https://www.adzuna.co.uk/jobs/details/6011338749) | Desjardins | UK | ❔ |
-| 2026-12-19 | [Associate Front Office Quantitative Analyst - Commodities, Capital Markets (London)](https://www.adzuna.co.uk/jobs/details/6010982940) | Royal Bank of Canada | London, UK | ✅ |
-
-#### Real Estate CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-19 | [Analyst, Asset Management](https://www.adzuna.co.uk/jobs/details/6010974252) | Greystar Management Services | London, UK | ❔ |
+| 2026-12-20 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-the-global-institute-for-health-and-human-rights-4504383633) | The Global Institute for Health and Human Rights | Horton, England, United Kingdom | ❔ |
 
 </details>
-
-<sub>Nothing new at: 01:08</sub>
 
 <details>
 <summary><b>01:29</b> · hourly scan · <b>17 new</b> → Finance 12 · Credit 1 · Equity 1 · Investment 2 · Real Estate 1</summary>
@@ -2211,39 +2137,17 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>02:16</b> · hourly scan · <b>11 new</b> → Finance 11</summary>
-
-#### Finance (FP&A) CV: 11
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-12 | [Finance Business Partner](https://www.reed.co.uk/jobs/finance-business-partner/57677376) | LHH Recruitment Solutions | Bristol, Avon | ✅ |
-| 2026-12-12 | [Finance Business Partner](https://www.reed.co.uk/jobs/finance-business-partner/57678748) | Lorus Partners LTD | Slough, Berkshire | ❔ |
-| — | [Interim Management Accountant](https://www.reed.co.uk/jobs/interim-management-accountant/57670580) | Michael Page Finance | Tunbridge Wells, Kent | ❔ |
-| 2026-12-12 | [Interim Transactions Accountant](https://www.reed.co.uk/jobs/interim-transactions-accountant/57677006) | Grant Thornton | London | ✅ |
-| 2026-12-12 | [Interim Insurance Financial Accountant](https://www.reed.co.uk/jobs/interim-insurance-financial-accountant/57676968) | Grant Thornton | United Kingdom | ✅ |
-| — | [Interim Accountant Assistant](https://www.reed.co.uk/jobs/interim-accountant-assistant/57670892) | Global Accounting Network | Borehamwood, Hertfordshire | ❔ |
-| — | [Project Accountant](https://www.reed.co.uk/jobs/project-accountant/57674760) | Telespazio | Edinburgh, Midlothian | ✅ |
-| — | [Interim Financial Accountant](https://www.reed.co.uk/jobs/interim-financial-accountant/57671429) | Robert Half | Berkshire | ✅ |
-| 2026-12-12 | [Temporary General Practice Accountant](https://www.reed.co.uk/jobs/temporary-general-practice-accountant/57676861) | TPF Recruitment | Lingfield, Surrey | ❔ |
-| — | [Finance & Royalties Accountant](https://www.reed.co.uk/jobs/finance-royalties-accountant/57671156) | Reading Industrial Pertemps | Reading, Berkshire | ❔ |
-| — | [Company Accountant & Secretary](https://www.reed.co.uk/jobs/company-accountant-secretary/57669128) | CRA Consulting | Sheffield, South Yorkshire | ❔ |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1438)](#finance-fpa-cv-1438) · [Credit (203)](#credit-cv-203) · [Equity (59)](#equity-cv-59) · [Investment (201)](#investment-ib--pe-cv-201) · [Consulting (31)](#consulting-cv-31) · [Real Estate (38)](#real-estate-cv-38) · [Fund (44)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-44) · [Other (199)](#other-fits-no-cv-closely-may-still-be-worth-a-look-199)
+Everything matched so far, newest first within each CV: [Finance (1440)](#finance-fpa-cv-1440) · [Credit (203)](#credit-cv-203) · [Equity (59)](#equity-cv-59) · [Investment (201)](#investment-ib--pe-cv-201) · [Consulting (31)](#consulting-cv-31) · [Real Estate (38)](#real-estate-cv-38) · [Fund (44)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-44) · [Other (199)](#other-fits-no-cv-closely-may-still-be-worth-a-look-199)
 
-### Finance (FP&A) CV: 1438
+### Finance (FP&A) CV: 1440
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | — | [Interim Finance Business Partner](https://www.reed.co.uk/jobs/interim-finance-business-partner/57695064) | Cedar | London | ✅ |
 | — | [Finance Business Partner](https://www.reed.co.uk/jobs/finance-business-partner/57694456) | Cpl UK | Darlington, County Durham | ✅ |
+| 2026-12-20 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-the-global-institute-for-health-and-human-rights-4504383633) | The Global Institute for Health and Human Rights | Horton, England, United Kingdom | ❔ |
 | — | [Event Accountant, Theatres](https://www.reed.co.uk/jobs/event-accountant-theatres/57693051) | Live Nation | Preston, Lancashire | ✅ |
 | — | [Event Accountant, Outdoor Shows](https://www.reed.co.uk/jobs/event-accountant-outdoor-shows/57693047) | Live Nation | Preston, Lancashire | ✅ |
 | 2026-12-19 | [Financial Analyst, Portfolio Valuation and Fund Advisory Services (Structured Products), 2027 Graduate - London](https://hl.wd1.myworkdayjobs.com/campus/job/London-UK/Financial-Analyst--Portfolio-Valuation-and-Fund-Advisory-Services--Structured-Products---2027-Graduate---London_R3864) | Houlihan Lokey | London, UK | ✅ |
@@ -3658,6 +3562,7 @@ Everything matched so far, newest first within each CV: [Finance (1438)](#financ
 | — | [Financial Analyst - Corporate Finance (Healthcare)](https://hl.wd1.myworkdayjobs.com/lateral/job/London-UK/Financial-Analyst---Corporate-Finance--Healthcare-_R3620) | Houlihan Lokey | London, UK | ✅ |
 | — | [Management Accountant](https://umusic.wd5.myworkdayjobs.com/umguk/job/Kings-Cross-London/Management-Accountant_UMG-26262) | Universal Music UK | Kings Cross, London | ✅ |
 | — | [Experienced Financial Analyst, Portfolio Valuation and Fund Advisory (Structured Products) - London](https://hl.wd1.myworkdayjobs.com/lateral/job/London-UK/Experienced-Financial-Analyst--Portfolio-Valuation-and-Fund-Advisory--Structured-Products----London_R3225) | Houlihan Lokey | London, UK | ✅ |
+| — | [Reinsurance Pricing Analyst](https://msamlin.wd3.myworkdayjobs.com/msamlincareers/job/London/Reinsurance-Pricing-Analyst_RQ14184) | MS Amlin | London | ✅ |
 | 2026-11-05 | [Finance Business Partner - Commercial](https://travelers.wd5.myworkdayjobs.com/simplybusinesssexternal/job/LON---London/Finance-Business-Partner---Commercial_R-53611) | Simply Business | LON - London | ✅ |
 | 2026-11-05 | [Commercial Analyst](https://umusic.wd5.myworkdayjobs.com/umguk/job/Kings-Cross-London/Commercial-Analyst_UMG-27761) | Universal Music UK | Kings Cross, London | ✅ |
 | — | [Blackstone Credit & Insurance (BXCI) Investment Fund Modeling & Forecasting](https://blackstone.wd1.myworkdayjobs.com/blackstone_careers/job/London/Blackstone-Credit---Insurance----FP-A--Associate_41787) | Blackstone | London | ✅ |
@@ -3888,7 +3793,7 @@ Everything matched so far, newest first within each CV: [Finance (1438)](#financ
 | 2026-10-27 | [Graduate Credit Policy Analyst](https://ayvens.wd3.myworkdayjobs.com/ayvenscareers/job/Bristol-CEC/Credit-Policy-Analyst_JR_10039776-1) | Ayvens | Bristol CEC | ✅ |
 | 2026-10-09 | [Credit Portfolio Group – XVA Pricing & Capital Solutions EMEA - Analyst or Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210798397) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 
-### Equity CV: 60
+### Equity CV: 59
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -4493,24 +4398,23 @@ Everything matched so far, newest first within each CV: [Finance (1438)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>515 roles taken off the list because the firm closed the posting</summary>
+<summary>506 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Sun 20 Dec, 01:56 | Accountant | Westmorland and Furness Council |
-| Sun 20 Dec, 01:55 | Corporate Finance Executive | Xeinadin |
-| Sun 20 Dec, 01:54 | UK Treasury Implementation Specialist | Embat |
-| Sun 20 Dec, 01:54 | Finance Business Partner - Foodbuy Group | Foodbuy Group |
-| Sun 20 Dec, 01:53 | Equity Research Analyst – Japanese Equities | UBS |
-| Sun 20 Dec, 01:11 | Group Management Accountant - UK Top 100 Firm | Butler Rose |
-| Sun 20 Dec, 01:11 | Group Management Accountant - UK Top 100 Firm | Butler Rose |
-| Sun 20 Dec, 01:11 | Management Accountant | University of York |
-| Sun 20 Dec, 01:11 | Management Accountant | University of York |
-| Sun 20 Dec, 01:11 | Pricing Analyst - Foodbuy Group | Foodbuy Group |
-| Sun 20 Dec, 01:10 | Portfolio Finance Analyst | Anglian Water Services |
-| Sun 20 Dec, 01:09 | Modeling & Quant Analytics - AI & Agentic Model Validation | Moody's Corporation |
-| Sun 20 Dec, 01:09 | Commercial Analyst | KDR Talent Solutions |
-| Sun 20 Dec, 01:09 | Reinsurance Pricing Analyst | MS Amlin |
+| Sun 20 Dec, 02:21 | Accountant | Westmorland and Furness Council |
+| Sun 20 Dec, 02:21 | Corporate Finance Executive | Xeinadin |
+| Sun 20 Dec, 02:19 | Finance Business Partner - Foodbuy Group | Foodbuy Group |
+| Sun 20 Dec, 02:18 | Equity Research Analyst – Japanese Equities | UBS |
+| Sun 20 Dec, 01:33 | Group Management Accountant - UK Top 100 Firm | Butler Rose |
+| Sun 20 Dec, 01:33 | Group Management Accountant - UK Top 100 Firm | Butler Rose |
+| Sun 20 Dec, 01:32 | Management Accountant | University of York |
+| Sun 20 Dec, 01:32 | Management Accountant | University of York |
+| Sun 20 Dec, 01:32 | Commercial Analyst – Driving School | The AA |
+| Sun 20 Dec, 01:32 | Pricing Analyst - Foodbuy Group | Foodbuy Group |
+| Sun 20 Dec, 01:32 | Portfolio Finance Analyst | Anglian Water Services |
+| Sun 20 Dec, 01:31 | Modeling & Quant Analytics - AI & Agentic Model Validation | Moody's Corporation |
+| Sun 20 Dec, 01:30 | Commercial Analyst | KDR Talent Solutions |
 | Sun 20 Dec, 00:21 | Interim Management Accountant | Bayman Atkinson Smythe |
 | Sun 20 Dec, 00:21 | Assistant Management Accountant | Command Recruitment |
 | Sun 20 Dec, 00:21 | Investment Banking Associate - Healthcare M&A | Selby Jennings London |
@@ -5004,13 +4908,5 @@ Everything matched so far, newest first within each CV: [Finance (1438)](#financ
 | Sun 13 Dec, 03:13 | Graduate Credit Risk Analyst | Radius |
 | Sun 13 Dec, 03:12 | Management Accountant | Chromatography Direct Ltd |
 | Sun 13 Dec, 03:11 | Associate, Structured Finance | Lightsource bp |
-| Sun 13 Dec, 02:28 | Assistant Financial Accountant - London | itsu |
-| Sun 13 Dec, 02:28 | Finance Analyst - Interim | Robert Half |
-| Sun 13 Dec, 02:28 | Trainee Accountant | Castle Employment Group |
-| Sun 13 Dec, 02:28 | Finance Transformation Analyst | Pertemps |
-| Sun 13 Dec, 02:28 | Credit Officer | Citigroup |
-| Sun 13 Dec, 02:28 | Corporate Banking Associate - Technology, Media & Telecommunications | Citigroup |
-| Sun 13 Dec, 02:28 | Financial Controller | Robert Half |
-| Sun 13 Dec, 02:28 | Financial Planning & Analysis Analyst | Hydrasun Group Ltd |
 
 </details>

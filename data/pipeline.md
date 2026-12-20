@@ -4926,5 +4926,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.adzuna.co.uk/jobs/land/ad/6010966331 | Moat Homes | Development Accountant | Dartford, Kent | posted: 2026-12-19 | note: via Adzuna
 - [ ] https://www.adzuna.co.uk/jobs/land/ad/6010964725 | OCS Group | Treasury Supervisor | Ransomes Europark, Ipswich | posted: 2026-12-19 | note: via Adzuna
 - [ ] https://www.adzuna.co.uk/jobs/details/6010962524 | Marshall Motor Group Careers | Management Accountant | Fengate, Peterborough | posted: 2026-12-19 | note: via Adzuna
+- [ ] https://www.linkedin.com/jobs/view/accountant-at-the-global-institute-for-health-and-human-rights-4504383633 | The Global Institute for Health and Human Rights | Accountant | Horton, England, United Kingdom | posted: 2026-12-20 | note: via LinkedIn
 
 ## Processed
