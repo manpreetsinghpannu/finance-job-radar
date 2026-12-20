@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T22:36:23.924Z",
+ "generated_at": "2026-12-20T22:55:22.508Z",
  "order": [
   "finance",
   "credit",
@@ -2057,11 +2057,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 12
   },
-  "https://www.linkedin.com/jobs/view/quantitative-risk-analyst-%E2%80%93-power-gas-at-summit-energy-europe-4491902976": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 9
-  },
   "https://www.linkedin.com/jobs/view/trainee-financial-adviser-graduate-at-raymond-james-thorpe-park-leeds-4491297946": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -2116,16 +2111,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 12
-  },
-  "https://www.linkedin.com/jobs/view/fund-accountant-at-lorien-4492932772": {
-   "id": "fund",
-   "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 10
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-junior-financial-controller-at-cooper-parry-finance-recruitment-4492950018": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 18
   },
   "https://www.linkedin.com/jobs/view/m-a-finance-analyst-at-arcadis-4491942338": {
    "id": "finance",
@@ -11041,11 +11026,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/accountant-at-the-global-institute-for-health-and-human-rights-4504383633": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
   },
   "https://www.reed.co.uk/jobs/graduate-pricing-analyst/57699823": {
    "id": "finance",
