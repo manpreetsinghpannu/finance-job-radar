@@ -10782,6 +10782,11 @@
    "register_name": null,
    "match": "none"
   },
+  "UNIQLO": {
+   "licensed": true,
+   "register_name": "UNIQLO EUROPE LTD",
+   "match": "exact"
+  },
   "USAA": {
    "licensed": false,
    "register_name": null,
