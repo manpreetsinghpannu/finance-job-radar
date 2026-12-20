@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sun 20 Dec, 14:30** (UK time) · **2207 open roles** at 1307 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sun 20 Dec, 15:34** (UK time) · **2206 open roles** at 1306 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sun 20 Dec, 14:22** · hourly scan · checked 202 boards · **0 new roles**
+**Sun 20 Dec, 15:22** · hourly scan · checked 202 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sun 20 Dec, 13:34** (2: Finance 1 · Other 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Sunday 20 December
 
-<sub>Nothing new at: 14:22</sub>
+<sub>Nothing new at: 15:22, 14:22</sub>
 
 <details>
 <summary><b>13:34</b> · hourly scan · <b>2 new</b> → Finance 1 · Other 1</summary>
@@ -1804,9 +1804,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <details>
-<summary><b>20:16</b> · hourly scan · <b>36 new</b> → Finance 29 · Credit 2 · Investment 1 · Real Estate 1 · Other 3</summary>
+<summary><b>20:16</b> · hourly scan · <b>35 new</b> → Finance 28 · Credit 2 · Investment 1 · Real Estate 1 · Other 3</summary>
 
-#### Finance (FP&A) CV: 29
+#### Finance (FP&A) CV: 28
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -1825,7 +1825,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | 2026-12-14 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-warwick-employment-group-weg-4501969665) | Warwick Employment Group | Coventry, England, United Kingdom | ❔ |
 | 2026-12-14 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-quantuma-4501238278) | Quantuma | Bolton, England, United Kingdom | ❔ |
 | 2026-12-14 | [Management Accountant - 15063](https://www.linkedin.com/jobs/view/management-accountant-15063-at-brunel-law-school-4501258121) | Brunel Law School | Uxbridge, England, United Kingdom | ❔ |
-| 2026-12-14 | [Assistant Accountant](https://www.linkedin.com/jobs/view/assistant-accountant-at-the-electric-car-scheme-4502204657) | The Electric Car Scheme | London Area, United Kingdom | ❔ |
 | 2026-12-14 | [Treasury Risk Control Officer](https://www.linkedin.com/jobs/view/treasury-risk-control-officer-at-hays-4501240462) | Hays | City Of London, England, United Kingdom | ✅ |
 | 2026-12-14 | [Assistant Accountant](https://www.linkedin.com/jobs/view/assistant-accountant-at-skills-federation-4500303756) | Skills Federation | Edinburgh, Scotland, United Kingdom | ❔ |
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57683800) | TN Recruits | Tunbridge Wells, Kent | ❔ |
@@ -1867,7 +1866,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | — | [Strategist (Quant dev) - STRC Platform & AI](https://careers.nomura.com/Nomura/job/London-Strategist-%28Quant-dev%29-STRC-Platform-&-AI-Lond-EC4R-3AB/1375202900/) | Nomura | London | ✅ |
 | — | [Graduate Investment Management Associate](https://www.reed.co.uk/jobs/graduate-investment-management-associate/57682857) | Regal Brooke Limited | Manchester, Lancashire | ❔ |
 
-<sub>14 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
+<sub>15 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -2139,9 +2138,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1432)](#finance-fpa-cv-1432) · [Credit (203)](#credit-cv-203) · [Equity (59)](#equity-cv-59) · [Investment (200)](#investment-ib--pe-cv-200) · [Consulting (30)](#consulting-cv-30) · [Real Estate (38)](#real-estate-cv-38) · [Fund (44)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-44) · [Other (201)](#other-fits-no-cv-closely-may-still-be-worth-a-look-201)
+Everything matched so far, newest first within each CV: [Finance (1431)](#finance-fpa-cv-1431) · [Credit (203)](#credit-cv-203) · [Equity (59)](#equity-cv-59) · [Investment (200)](#investment-ib--pe-cv-200) · [Consulting (30)](#consulting-cv-30) · [Real Estate (38)](#real-estate-cv-38) · [Fund (44)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-44) · [Other (201)](#other-fits-no-cv-closely-may-still-be-worth-a-look-201)
 
-### Finance (FP&A) CV: 1432
+### Finance (FP&A) CV: 1431
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2456,7 +2455,6 @@ Everything matched so far, newest first within each CV: [Finance (1432)](#financ
 | 2026-12-14 | [Management Accountant - 15063](https://www.linkedin.com/jobs/view/management-accountant-15063-at-brunel-law-school-4501258121) | Brunel Law School | Uxbridge, England, United Kingdom | ❔ |
 | 2026-12-14 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-kick-4501994216) | Kick | Greater Glasgow Area | ❔ |
 | — | [Treasury Assistant](https://www.reed.co.uk/jobs/treasury-assistant/57681998) | Nigel Wright Group | Durham, County Durham | ✅ |
-| 2026-12-14 | [Assistant Accountant](https://www.linkedin.com/jobs/view/assistant-accountant-at-the-electric-car-scheme-4502204657) | The Electric Car Scheme | London Area, United Kingdom | ❔ |
 | 2026-12-14 | [Treasury Systems Level 2 Support Analyst – Ideally with FIS Integrity Experience](https://www.linkedin.com/jobs/view/treasury-systems-level-2-support-analyst-%E2%80%93-ideally-with-fis-integrity-experience-at-free-work-uk-4502255412) | Free-Work UK | London, England, United Kingdom | ❔ |
 | 2026-12-14 | [Treasury Operations Officer](https://www.linkedin.com/jobs/view/treasury-operations-officer-at-cameron-kennedy-4499975256) | Cameron Kennedy | London Area, United Kingdom | ✅ |
 | 2026-12-14 | [Treasury Risk Control Officer](https://www.linkedin.com/jobs/view/treasury-risk-control-officer-at-hays-4501240462) | Hays | City Of London, England, United Kingdom | ✅ |
@@ -4395,6 +4393,7 @@ Everything matched so far, newest first within each CV: [Finance (1432)](#financ
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sun 20 Dec, 15:25 | Assistant Accountant | The Electric Car Scheme |
 | Sun 20 Dec, 14:26 | Assistant Accountant | Citizens Advice |
 | Sun 20 Dec, 14:25 | Finance Graduate | Dŵr Cymru Welsh Water |
 | Sun 20 Dec, 14:24 | FP&A Analyst (Maternity Cover) | Circana |
