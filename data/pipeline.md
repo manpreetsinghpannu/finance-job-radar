@@ -4928,5 +4928,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.adzuna.co.uk/jobs/details/6010962524 | Marshall Motor Group Careers | Management Accountant | Fengate, Peterborough | posted: 2026-12-19 | note: via Adzuna
 - [ ] https://www.linkedin.com/jobs/view/accountant-at-the-global-institute-for-health-and-human-rights-4504383633 | The Global Institute for Health and Human Rights | Accountant | Horton, England, United Kingdom | posted: 2026-12-20 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/graduate-pricing-analyst/57699823 | The Automobile Association | Graduate Pricing Analyst | Basingstoke, Hampshire | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-at-persimmon-homes-4503388676 | Persimmon Homes | Quantity Surveyor | Greater Nottingham | posted: 2026-12-20 | note: via LinkedIn
+- [ ] https://www.s1jobs.com/job/finance-systems-graduate-127920542 | S1Jobs | Finance Systems Graduate | Scotland | note: via S1Jobs
 
 ## Processed

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T06:57:56.870Z",
+ "generated_at": "2026-12-20T07:23:48.589Z",
  "order": [
   "finance",
   "credit",
@@ -2070,11 +2070,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-johnson-controls-4483404082": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
   },
   "https://www.linkedin.com/jobs/view/management-accountant-at-amey-4484950367": {
    "id": "finance",
@@ -11290,6 +11285,16 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/quantity-surveyor-at-persimmon-homes-4503388676": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.s1jobs.com/job/finance-systems-graduate-127920542": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }
