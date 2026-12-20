@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T20:20:13.017Z",
+ "generated_at": "2026-12-20T21:24:39.678Z",
  "order": [
   "finance",
   "credit",
@@ -1906,11 +1906,6 @@
    "id": "consulting",
    "cv": "Consulting CV",
    "score": 9
-  },
-  "https://www.linkedin.com/jobs/view/uk-treasury-implementation-specialist-at-embat-4491615357": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": -4
   },
   "https://www.linkedin.com/jobs/view/capital-accountant-at-leicester-city-council-4492507433": {
    "id": "finance",
@@ -11138,6 +11133,16 @@
    "score": 14
   },
   "https://www.linkedin.com/jobs/view/quantity-surveyor-at-regen-solutions-4504511685": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/corporate-finance-analyst-at-robertson-wright-4504540267": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/graduate-finance-broker-programme-london-march-2027-at-vecta-4504526843": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
