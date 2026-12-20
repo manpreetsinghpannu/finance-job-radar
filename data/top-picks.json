@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T02:30:09.866Z",
+ "generated_at": "2026-12-20T03:21:45.931Z",
  "order": [
   "finance",
   "credit",
@@ -585,11 +585,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.reed.co.uk/jobs/management-accountant/57532879": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 7
   },
   "https://www.reed.co.uk/jobs/dutch-speaking-finance-graduate-client-service-associate/57530839": {
    "id": "other",
@@ -1995,6 +1990,11 @@
    "id": "consulting",
    "cv": "Consulting CV",
    "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/uk-treasury-implementation-specialist-at-embat-4491615357": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": -1
   },
   "https://www.linkedin.com/jobs/view/capital-accountant-at-leicester-city-council-4492507433": {
    "id": "finance",
