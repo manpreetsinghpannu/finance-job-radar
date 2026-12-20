@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sun 20 Dec, 19:00** (UK time) · **2180 open roles** at 1300 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sun 20 Dec, 19:49** (UK time) · **2180 open roles** at 1300 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sun 20 Dec, 18:48** · hourly scan · checked 202 boards · **1 new role**
+**Sun 20 Dec, 19:39** · hourly scan · checked 202 boards · **1 new role**
 
-### Credit CV: 1
+### Other (fits no CV closely, may still be worth a look): 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-20 | [Quant Model Risk Associate - Rates](https://www.linkedin.com/jobs/view/quant-model-risk-associate-rates-at-jpmorganchase-4418459935) | JPMorganChase | Greater London, England, United Kingdom | ❔ |
+| 2026-12-20 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-regen-solutions-4504511685) | Regen Solutions | Southgate, England, United Kingdom | ❔ |
 
 ## Top picks for each CV
 
@@ -62,6 +62,17 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Sunday 20 December
+
+<details>
+<summary><b>19:39</b> · hourly scan · <b>1 new</b> → Other 1</summary>
+
+#### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-20 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-regen-solutions-4504511685) | Regen Solutions | Southgate, England, United Kingdom | ❔ |
+
+</details>
 
 <details>
 <summary><b>18:48</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
@@ -2104,20 +2115,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>19:16</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-13 | [Financial Controller (AC15FC6)](https://www.linkedin.com/jobs/view/financial-controller-ac15fc6-at-referment-4501781889) | Referment | Grimsby, England, United Kingdom | ❔ |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1410)](#finance-fpa-cv-1410) · [Credit (200)](#credit-cv-200) · [Equity (59)](#equity-cv-59) · [Investment (197)](#investment-ib--pe-cv-197) · [Consulting (30)](#consulting-cv-30) · [Real Estate (38)](#real-estate-cv-38) · [Fund (43)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-43) · [Other (205)](#other-fits-no-cv-closely-may-still-be-worth-a-look-205)
+Everything matched so far, newest first within each CV: [Finance (1410)](#finance-fpa-cv-1410) · [Credit (199)](#credit-cv-199) · [Equity (58)](#equity-cv-58) · [Investment (197)](#investment-ib--pe-cv-197) · [Consulting (30)](#consulting-cv-30) · [Real Estate (38)](#real-estate-cv-38) · [Fund (43)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-43) · [Other (205)](#other-fits-no-cv-closely-may-still-be-worth-a-look-205)
 
 ### Finance (FP&A) CV: 1410
 
@@ -3534,7 +3534,7 @@ Everything matched so far, newest first within each CV: [Finance (1410)](#financ
 | — | [Production Accountant - TV/Film](https://www.reed.co.uk/jobs/production-accountant-tv-film/57658610) | Handle Recruitment | London | ✅ |
 | — | [assistant accountant](https://www.reed.co.uk/jobs/assistant-accountant/57658233) | Page Group | Cambridge, Cambridgeshire | ❔ |
 
-### Credit CV: 200
+### Credit CV: 199
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3738,7 +3738,7 @@ Everything matched so far, newest first within each CV: [Finance (1410)](#financ
 | 2026-10-27 | [Graduate Credit Policy Analyst](https://ayvens.wd3.myworkdayjobs.com/ayvenscareers/job/Bristol-CEC/Credit-Policy-Analyst_JR_10039776-1) | Ayvens | Bristol CEC | ✅ |
 | 2026-10-09 | [Credit Portfolio Group – XVA Pricing & Capital Solutions EMEA - Analyst or Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210798397) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 
-### Equity CV: 59
+### Equity CV: 58
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3780,7 +3780,6 @@ Everything matched so far, newest first within each CV: [Finance (1410)](#financ
 | 2026-11-23 | [Investment Analyst – Public & Private Equities - $5bn Investment Fund](https://www.linkedin.com/jobs/view/investment-analyst-%E2%80%93-public-private-equities-%245bn-investment-fund-at-mondrian-delta-4492617504) | Mondrian Delta | London Area, United Kingdom | ❔ |
 | 2026-11-23 | [2027 Asset Management Investments - Equities - Analyst Training Program - London](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210811189) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 | 2026-11-23 | [Equity Quant Researcher](https://www.linkedin.com/jobs/view/equity-quant-researcher-hedge-fund-london-at-undisclosed-4493615957) | Undisclosed | Hedge Fund, London | ❔ |
-| 2026-11-21 | [Trainee Quantitative Research Analyst](https://www.linkedin.com/jobs/view/trainee-quantitative-research-analyst-at-societe-generale-corporate-and-investment-banking-sgcib-4493249830) | Societe Generale Corporate and Investment Banking - SGCIB | London, England, United Kingdom | ❔ |
 | 2026-11-20 | [Investment Analyst or Associate](https://mgpru.wd3.myworkdayjobs.com/mandgprudential/job/London/Investment-Analyst-or-Associate_R20557) | M&G | London | ✅ |
 | 2026-11-19 | [Portfolio Analyst (HCP Investment Team)](https://hiscox.wd3.myworkdayjobs.com/hiscox_external_site/job/Bermuda/Portfolio-Analyst--HCP-Investment-Team-_R0020554) | Hiscox | Bermuda · London - 22 Bishopsgate | ✅ |
 | 2026-11-19 | [Quantitative Researcher, Systematic Equities](https://www.linkedin.com/jobs/view/quantitative-researcher-systematic-equities-at-millennium-4371171326) | Millennium | London, England, United Kingdom | ✅ |
@@ -4347,11 +4346,12 @@ Everything matched so far, newest first within each CV: [Finance (1410)](#financ
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sun 20 Dec, 19:47 | Trainee Quantitative Research Analyst | Societe Generale Corporate and Investment Banking - SGCIB |
 | Sun 20 Dec, 18:49 | Model Risk Analyst, Divisional | Pacific Life Re |
-| Sun 20 Dec, 18:15 | Finance Associate - 1 Year Maternity Cover | LMAX Group |
-| Sun 20 Dec, 18:15 | Markets Treasury & Fixed Income Finance Quant | Citi |
-| Sun 20 Dec, 18:10 | Investment Banking, Debt Advisory Associate (London, UK) | Alantra |
-| Sun 20 Dec, 18:09 | M&A Associate - TMT | Robertson Wright |
+| Sun 20 Dec, 18:35 | Finance Associate - 1 Year Maternity Cover | LMAX Group |
+| Sun 20 Dec, 18:34 | Markets Treasury & Fixed Income Finance Quant | Citi |
+| Sun 20 Dec, 18:29 | Investment Banking, Debt Advisory Associate (London, UK) | Alantra |
+| Sun 20 Dec, 18:29 | M&A Associate - TMT | Robertson Wright |
 | Sun 20 Dec, 17:24 | EG263548 – Management Accountant | via ScotJobsNet |
 | Sun 20 Dec, 17:24 | Investment Analyst – Fund Accounting – 12 month Fixed Term Contract | via ScotJobsNet |
 | Sun 20 Dec, 17:24 | FP&A Analyst | via ScotJobsNet |
@@ -4878,6 +4878,5 @@ Everything matched so far, newest first within each CV: [Finance (1410)](#financ
 | Sun 13 Dec, 23:18 | Assistant Finance Business Partner | OCS |
 | Sun 13 Dec, 22:20 | Junior Finance Business Partner | Totum Partners |
 | Sun 13 Dec, 22:18 | Finance Analyst - Costing & Supply Chain Finance | Atlas Copco Group |
-| Sun 13 Dec, 19:17 | Graduate Credit & Strategy Analyst | Teya |
 
 </details>

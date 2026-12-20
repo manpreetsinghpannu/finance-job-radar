@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T19:00:05.058Z",
+ "generated_at": "2026-12-20T19:49:30.449Z",
  "order": [
   "finance",
   "credit",
@@ -2271,11 +2271,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/trainee-quantitative-research-analyst-at-societe-generale-corporate-and-investment-banking-sgcib-4493249830": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 15
   },
   "https://www.linkedin.com/jobs/view/commercial-analyst-role-at-dhl-express-4492032269": {
    "id": "finance",
@@ -11146,6 +11141,11 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/quantity-surveyor-at-regen-solutions-4504511685": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }
