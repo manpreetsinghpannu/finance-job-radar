@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T22:22:23.628Z",
+ "generated_at": "2026-12-21T23:25:30.570Z",
  "order": [
   "finance",
   "credit",
@@ -121,7 +121,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 60,
+   "matching": 61,
    "picks": [
     {
      "title": "Financial Analyst, Portfolio Valuation and Fund Advisory Services (Structured Products), 2027 Graduate - London",
@@ -184,7 +184,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 23,
+   "matching": 24,
    "picks": [
     {
      "title": "Investment Analyst - Social Impact - Real Estate",
@@ -1263,11 +1263,6 @@
    "score": 2
   },
   "https://www.linkedin.com/jobs/view/financial-controller-12-months-fixed-term-contract-at-bnp-paribas-asset-management-4490381210": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 5
-  },
-  "https://www.linkedin.com/jobs/view/financial-controller-12-months-fixed-term-contract-at-bnp-paribas-4490356691": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 5
@@ -2511,11 +2506,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/finance-business-partner-at-baker-charles-4492202293": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
   },
   "https://www.linkedin.com/jobs/view/financial-analyst-at-tether-io-4492601520": {
    "id": "finance",
@@ -4031,11 +4021,6 @@
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 11
-  },
-  "https://www.linkedin.com/jobs/view/finance-analyst-operations-at-wasabi-sushi-bento-4481125698": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 15
   },
   "https://www.linkedin.com/jobs/view/assistant-finance-business-partner-at-b-braun-group-4495839655": {
    "id": "finance",
@@ -11161,6 +11146,21 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 13
+  },
+  "https://www.linkedin.com/jobs/view/finance-graduate-at-ipsum-4503143011": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/3rd-level-treasury-systems-support-with-fis-integrity-treasury-application-at-free-work-uk-4505106015": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 9
+  },
+  "https://www.reed.co.uk/jobs/etf-capital-markets-asset-management-london-efinancialcareers/57701414": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 8
   }
  }
 }

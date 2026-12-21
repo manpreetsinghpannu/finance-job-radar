@@ -5051,5 +5051,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/corporate-finance-associate-at-chris-hayes-associates-4503128298 | Chris Hayes Associates | Corporate Finance Associate | Birmingham, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/stock-management-accountant-at-jobssistant-4503116781 | Jobssistant | Stock Management Accountant | London Area, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/pricing-analyst-at-grant-thornton-cyber-defence-centre-4504872770 | Grant Thornton Cyber Defence Centre | Pricing Analyst | London, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-graduate-at-ipsum-4503143011 | Ipsum | Finance Graduate | Stoke Prior, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/3rd-level-treasury-systems-support-with-fis-integrity-treasury-application-at-free-work-uk-4505106015 | Free-Work UK | 3rd Level Treasury Systems Support with FIS Integrity Treasury Application | London, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/etf-capital-markets-asset-management-london-efinancialcareers/57701414 | eFinancialCareers | ETF Capital Markets, Asset Management, London - eFinancialCareers | London | note: via Reed
 
 ## Processed
