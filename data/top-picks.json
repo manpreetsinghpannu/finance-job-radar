@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T02:41:42.433Z",
+ "generated_at": "2026-12-21T03:20:57.807Z",
  "order": [
   "finance",
   "credit",
@@ -1582,11 +1582,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 10
   },
-  "https://www.linkedin.com/jobs/view/m-a-analyst-fig-at-alan-mitchell-4480787999": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 12
-  },
   "https://www.reed.co.uk/jobs/graduate-finance-assistant/57584419": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -2101,11 +2096,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 17
-  },
-  "https://www.linkedin.com/jobs/view/operational-risk-analyst-at-simmons-simmons-4492808499": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 11
   },
   "https://www.linkedin.com/jobs/view/management-accountant-at-vertu-motors-plc-4492819352": {
    "id": "finance",
