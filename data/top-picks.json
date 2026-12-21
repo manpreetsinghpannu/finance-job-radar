@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T07:30:39.717Z",
+ "generated_at": "2026-12-21T08:49:08.838Z",
  "order": [
   "finance",
   "credit",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 59,
+   "matching": 58,
    "picks": [
     {
      "title": "Wholesale Credit Risk – EMEA Emerging Markets - Associate",
@@ -121,7 +121,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 60,
+   "matching": 59,
    "picks": [
     {
      "title": "Financial Analyst, Portfolio Valuation and Fund Advisory Services (Structured Products), 2027 Graduate - London",
@@ -7142,11 +7142,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 4
   },
-  "https://www.reed.co.uk/jobs/fig-m-a-analyst-goodman-masson/57663806": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 18
-  },
   "https://hl.wd1.myworkdayjobs.com/campus/job/London-UK/XMLNAME-2027-Black-Heritage-M-A-Insight-Day_R3837": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -7176,11 +7171,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 13
-  },
-  "https://www.reed.co.uk/jobs/credit-officer-western-europe-nam-public-sector-citi/57663171": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 8
   },
   "https://www.s1jobs.com/job/finance-business-partner-127861692": {
    "id": "finance",
@@ -8586,11 +8576,6 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/healthcare-investment-banking-at-robertson-wright-4501951297": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 13
   },
   "https://www.linkedin.com/jobs/view/strategy-analyst-at-consumer-brands-startup-%C2%A335-45k-at-jumpstart-4501941894": {
    "id": "consulting",
