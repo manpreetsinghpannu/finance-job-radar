@@ -5001,4 +5001,13 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/treasury-analyst/57702769 | Communicate Recruitment Solutions LTD | Treasury Analyst | London | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/financial-accountant-family-office-investments/57702743 | Michael Page Banking | Financial Accountant - Family Office / Investments | London | note: via Reed
 
+- [ ] https://ekeq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/78571 | Next | Finance Analyst - 12 month FTC | Leicester, Leicestershire, United Kingdom | posted: 2026-12-21
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-and-analysis-mi-and-reporting-analyst-at-hs2-high-speed-two-ltd-4504801425 | HS2 (High Speed Two) Ltd | Financial Planning and Analysis MI and Reporting Analyst | Birmingham, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/portfolio-monitoring-consultant-private-equity-contract-at-marks-sattin-4503694805 | Marks Sattin | Portfolio Monitoring Consultant - Private Equity (Contract) | London, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/renewable-energy-investment-banking-associate-at-mizuho-4465587774 | Mizuho | Renewable Energy Investment Banking - Associate | London Area, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/private-markets-data-associate-at-pmdx-private-markets-data-exchange-4504592762 | PMDX - Private Markets Data Exchange | Private Markets Data Associate | Greater Northampton Area, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/2027-finance-graduate-programme-at-bca-uk-4502877899 | BCA UK | 2027 Finance Graduate Programme | England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/fund-financial-accountant/57703034 | Trace | Expert Accountancy & Finance Recruitment | Fund Financial Accountant | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/interim-finance-business-partner/57703047 | Michael Page Finance | Interim Finance Business Partner | Cardiff, South Glamorgan | note: via Reed
+
 ## Processed

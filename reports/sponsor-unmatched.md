@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2404 firms checked, 1004 matched, 1400 not found.
+Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2407 firms checked, 1004 matched, 1403 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1400)
+## Not found (1403)
 
 - &Dine
 - 01Health
@@ -146,6 +146,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - B&Q
 - BAT
 - BBC UK
+- BCA UK
 - BCG Platinion
 - BEAUTY BAY
 - BEDE GAMING LIMITED
@@ -548,6 +549,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - HEI
 - HFG Insurance Recruitment
 - HOPWOOD HALL COLLEGE
+- HS2 (High Speed Two) Ltd
 - HSBC Innovation Banking
 - HULL COLLEGE GROUP
 - HW Finance
@@ -926,6 +928,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - PFC Careers Limited
 - PGS LTD
 - PHMG
+- PMDX - Private Markets Data Exchange
 - PPHE Hotel Group
 - PRATAP PARTNERSHIP LTD
 - PSD Group

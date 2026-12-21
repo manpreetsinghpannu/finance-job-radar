@@ -1137,6 +1137,11 @@
    "register_name": "Banco Bilbao Vizcaya Argentaria S.A.",
    "match": "alias"
   },
+  "BCA UK": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "BCG Platinion": {
    "licensed": false,
    "register_name": null,
@@ -4443,6 +4448,11 @@
    "match": "exact"
   },
   "HOPWOOD HALL COLLEGE": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "HS2 (High Speed Two) Ltd": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -7821,6 +7831,11 @@
    "licensed": true,
    "register_name": "Place UK Ltd",
    "match": "exact"
+  },
+  "PMDX - Private Markets Data Exchange": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "PPHE Hotel Group": {
    "licensed": false,
