@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Mon 21 Dec, 21:24** (UK time) · **2184 open roles** at 1324 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Mon 21 Dec, 22:22** (UK time) · **2183 open roles** at 1324 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,19 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Mon 21 Dec, 21:14** · hourly scan · checked 204 boards · **2 new roles**
+**Mon 21 Dec, 22:13** · hourly scan · checked 204 boards · **1 new role**
 
 ### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-21 | [Stock Management Accountant](https://www.linkedin.com/jobs/view/stock-management-accountant-at-jobssistant-4503116781) | Jobssistant | London Area, United Kingdom | ❔ |
-
-### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-21 | [Corporate Finance Associate](https://www.linkedin.com/jobs/view/corporate-finance-associate-at-chris-hayes-associates-4503128298) | Chris Hayes Associates | Birmingham, England, United Kingdom | ❔ |
+| 2026-12-21 | [Pricing Analyst](https://www.linkedin.com/jobs/view/pricing-analyst-at-grant-thornton-cyber-defence-centre-4504872770) | Grant Thornton Cyber Defence Centre | London, England, United Kingdom | ❔ |
 
 ## Top picks for each CV
 
@@ -68,6 +62,17 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Monday 21 December
+
+<details>
+<summary><b>22:13</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-21 | [Pricing Analyst](https://www.linkedin.com/jobs/view/pricing-analyst-at-grant-thornton-cyber-defence-centre-4504872770) | Grant Thornton Cyber Defence Centre | London, England, United Kingdom | ❔ |
+
+</details>
 
 <details>
 <summary><b>21:14</b> · hourly scan · <b>2 new</b> → Finance 1 · Investment 1</summary>
@@ -2185,11 +2190,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 22:16</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1421)](#finance-fpa-cv-1421) · [Credit (197)](#credit-cv-197) · [Equity (57)](#equity-cv-57) · [Investment (195)](#investment-ib--pe-cv-195) · [Consulting (29)](#consulting-cv-29) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (206)](#other-fits-no-cv-closely-may-still-be-worth-a-look-206)
+Everything matched so far, newest first within each CV: [Finance (1421)](#finance-fpa-cv-1421) · [Credit (197)](#credit-cv-197) · [Equity (57)](#equity-cv-57) · [Investment (195)](#investment-ib--pe-cv-195) · [Consulting (29)](#consulting-cv-29) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (205)](#other-fits-no-cv-closely-may-still-be-worth-a-look-205)
 
 ### Finance (FP&A) CV: 1421
 
@@ -2229,6 +2232,7 @@ Everything matched so far, newest first within each CV: [Finance (1421)](#financ
 | 2026-12-21 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-the-percy-hedley-foundation-4504589127) | The Percy Hedley Foundation | Newcastle Upon Tyne, England, United Kingdom | ❔ |
 | — | [Assistant Management Accountant](https://www.reed.co.uk/jobs/assistant-management-accountant/57702505) | Ascend Learning Trust | Swindon, Wiltshire | ❔ |
 | — | [Assistant Management Accountant](https://www.reed.co.uk/jobs/assistant-management-accountant/57704522) | No1 Legal and Professional | Bristol, Avon | ❔ |
+| 2026-12-21 | [Pricing Analyst](https://www.linkedin.com/jobs/view/pricing-analyst-at-grant-thornton-cyber-defence-centre-4504872770) | Grant Thornton Cyber Defence Centre | London, England, United Kingdom | ❔ |
 | 2026-12-21 | [Assistant Accountant (Hybrid)](https://www.linkedin.com/jobs/view/assistant-accountant-hybrid-at-yolk-recruitment-ltd-4504588058) | Yolk Recruitment Ltd | Cardiff, Wales, United Kingdom | ❔ |
 | 2026-12-21 | [General Ledger Accountant](https://www.linkedin.com/jobs/view/general-ledger-accountant-at-solutions-driven-4502884440) | Solutions Driven | Leicester, England, United Kingdom | ✅ |
 | 2026-12-21 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-venesky-brown-4503666749) | Venesky Brown | Orkney, Scotland, United Kingdom | ✅ |
@@ -3436,7 +3440,6 @@ Everything matched so far, newest first within each CV: [Finance (1421)](#financ
 | — | [Management Accountant - Grants](https://www.reed.co.uk/jobs/management-accountant-grants/57598235) | Hays Specialist Recruitment Limited | Harpenden, Hertfordshire | ❔ |
 | — | [Assistant Accountant](https://www.reed.co.uk/jobs/assistant-accountant/57582364) | Fletcher George Recruitment Ltd | Farnham, Surrey | ❔ |
 | — | [Junior Assistant Accountant](https://www.reed.co.uk/jobs/junior-assistant-accountant/57583225) | Mitchell Adam | Birmingham, West Midlands (County) | ❔ |
-| 2026-11-20 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-johnson-controls-4483404082) | Johnson Controls | Manchester, England, United Kingdom | ❔ |
 | 2026-11-20 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-howden-a-chart-industries-company-4483412862) | Howden, A Chart Industries Company | Renfrew, Scotland, United Kingdom | ❔ |
 | 2026-11-20 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-imultiply-4483435628) | iMultiply | Larbert, Scotland, United Kingdom | ❔ |
 | 2026-11-20 | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57596622) | Integris | Hertfordshire | ❔ |
@@ -4204,7 +4207,7 @@ Everything matched so far, newest first within each CV: [Finance (1421)](#financ
 | 2026-11-08 | [Investment Operations Analyst](https://www.linkedin.com/jobs/view/investment-operations-analyst-at-lgps-central-4488771441) | LGPS Central | Wolverhampton, England, United Kingdom | ✅ |
 | 2026-11-03 | [UK Product Team – NAV & Valuation Oversight - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210804341) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 
-### Other (fits no CV closely, may still be worth a look): 206
+### Other (fits no CV closely, may still be worth a look): 205
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -4368,7 +4371,6 @@ Everything matched so far, newest first within each CV: [Finance (1421)](#financ
 | 2026-11-22 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-mercury-4467837987) | Mercury | Oxford, England, United Kingdom | ✅ |
 | 2026-11-22 | [Quantitative Analyst – Football Modelling](https://www.linkedin.com/jobs/view/quantitative-analyst-%E2%80%93-football-modelling-at-singular-recruitment-4493367234) | Singular Recruitment | London Area, United Kingdom | ❔ |
 | 2026-11-22 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-colas-rail-uk-4491645050) | Colas Rail UK | Birmingham, England, United Kingdom | ✅ |
-| 2026-11-21 | [Graduate - Finance (m/f/d)](https://www.linkedin.com/jobs/view/graduate-finance-m-f-d-at-targetjobs-uk-4492863597) | targetjobs UK | London Area, United Kingdom | ❔ |
 | 2026-11-21 | [Quantitative Trader - Graduate: 2027](https://www.linkedin.com/jobs/view/quantitative-trader-graduate-2027-at-susquehanna-international-group-4438424006) | Susquehanna International Group | London, England, United Kingdom | ✅ |
 | 2026-11-21 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-m-group-4389712794) | M Group | Suffolk, England, United Kingdom | ✅ |
 | 2026-11-21 | [Project Quantity Surveyor](https://www.linkedin.com/jobs/view/project-quantity-surveyor-at-wps-4477404704) | WPS | Worcestershire, England, United Kingdom | ❔ |
@@ -4418,10 +4420,12 @@ Everything matched so far, newest first within each CV: [Finance (1421)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>595 roles taken off the list because the firm closed the posting</summary>
+<summary>593 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Mon 21 Dec, 22:20 | Graduate - Finance (m/f/d) | targetjobs UK |
+| Mon 21 Dec, 22:13 | Management Accountant | Johnson Controls |
 | Mon 21 Dec, 21:17 | Commercial Accountant | Counted |
 | Mon 21 Dec, 21:15 | Graduate - Risk (m/f/d) - London | targetjobs UK |
 | Mon 21 Dec, 20:17 | Management Accountant | Via |
@@ -5013,9 +5017,5 @@ Everything matched so far, newest first within each CV: [Finance (1421)](#financ
 | Tue 15 Dec, 05:57 | Accounts Payable Accountant | JADE RECRUITMENT LIMITED |
 | Mon 14 Dec, 23:26 | Management Accountant | Capital Outsourcing Group Ltd |
 | Mon 14 Dec, 23:15 | Finance Analyst | Gleeson Recruitment Group |
-| Mon 14 Dec, 22:18 | Associate - Private Credit / Direct Lending (Nordic Speaker) - Credit Investor | Flynn and Chase |
-| Mon 14 Dec, 22:17 | Investment Analyst (2-5 Years) - Special Situations | Mondrian Alpha |
-| Mon 14 Dec, 21:27 | Systems Accountant Elite 3e | Ashurst Perkins Coie |
-| Mon 14 Dec, 21:25 | FP&A Analyst | Klipboard |
 
 </details>

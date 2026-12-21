@@ -5050,5 +5050,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/graduate-financial-advisor--the-shard-london/57704675 | Regal Brooke Limited | Graduate Financial Advisor – The Shard, London | London | note: via Reed
 - [ ] https://www.linkedin.com/jobs/view/corporate-finance-associate-at-chris-hayes-associates-4503128298 | Chris Hayes Associates | Corporate Finance Associate | Birmingham, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/stock-management-accountant-at-jobssistant-4503116781 | Jobssistant | Stock Management Accountant | London Area, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/pricing-analyst-at-grant-thornton-cyber-defence-centre-4504872770 | Grant Thornton Cyber Defence Centre | Pricing Analyst | London, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
 
 ## Processed
