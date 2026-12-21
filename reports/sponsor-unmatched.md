@@ -1,6 +1,6 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2376 firms checked, 992 matched, 1384 not found.
+Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2378 firms checked, 994 matched, 1384 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
@@ -1391,7 +1391,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - via ScotJobsNet
 - Şişecam
 
-## Matched automatically by close name; worth a glance (142)
+## Matched automatically by close name; worth a glance (143)
 
 - 3S Money → 3S Money Club Limited (prefix)
 - AVEVA → AVEVA Solutions Ltd (prefix)
@@ -1417,6 +1417,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - BlueCrest Capital → BlueCrest Capital Management (UK) LLP (prefix)
 - Brookfield → Brookfield Global Asset Management Limited (prefix)
 - Brunel University of London → Brunel University London (similar (0.94))
+- Buro Happold → Buro Happold Engineers Limited (prefix)
 - C&C Group → C & C ALPHA GROUP LIMITED (prefix)
 - CSC → CSC MANAGEMENT SERVICES (UK) LIMITED (prefix)
 - Carter Jonas → Carter Jonas Service Company (prefix)

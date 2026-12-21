@@ -4945,5 +4945,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/revenue-accountant-fast-growing-pr-agency-london-at-better-placed-4501956327 | Better Placed | Revenue Accountant | Fast-Growing PR Agency | London | London Area, United Kingdom | posted: 2026-12-20 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/corporate-finance-analyst-at-robertson-wright-4504540267 | Robertson Wright | Corporate Finance Analyst | London Area, United Kingdom | posted: 2026-12-20 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/graduate-finance-broker-programme-london-march-2027-at-vecta-4504526843 | Vecta | Graduate Finance Broker Programme - London March 2027 | Greater London, England, United Kingdom | posted: 2026-12-20 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-fp-a-analyst-at-buro-happold-4504549255 | Buro Happold | Associate FP&A Analyst | Bath, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/fund-controller-10bn-pan-european-credit-fund-95000-100000-up-to-50-bonus/57698552 | eFinancialCareers | Fund Controller - £10bn Pan-European Credit Fund - £95,000-£100,000 up to 50 bonus | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/management-accountant-erp-experience/57700063 | No1 Legal and Professional | Management Accountant - ERP experience | Manchester, Lancashire | posted: 2026-12-20 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/accountant-12-month-fixed-term-contract/57695281 | Willmott Dixon | Accountant (12 month fixed term contract) | Letchworth Garden City, Hertfordshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/in-house-accountant/57697711 | Lloyd Recruitment Services Ltd | In-House Accountant | Reigate, Surrey | note: via Reed
 
 ## Processed

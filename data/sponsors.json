@@ -1837,6 +1837,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Buro Happold": {
+   "licensed": true,
+   "register_name": "Buro Happold Engineers Limited",
+   "match": "prefix"
+  },
   "Butler Rose": {
    "licensed": false,
    "register_name": null,
@@ -11495,6 +11500,11 @@
   "William Grant & Sons": {
    "licensed": true,
    "register_name": "William Grant & Sons Ltd",
+   "match": "exact"
+  },
+  "Willmott Dixon": {
+   "licensed": true,
+   "register_name": "Willmott Dixon Group",
    "match": "exact"
   },
   "Wintermute": {
