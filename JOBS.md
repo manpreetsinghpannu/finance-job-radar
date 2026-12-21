@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Mon 21 Dec, 04:20** (UK time) · **2168 open roles** at 1301 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Mon 21 Dec, 05:26** (UK time) · **2165 open roles** at 1302 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Mon 21 Dec, 04:12** · hourly scan · checked 202 boards · **1 new role**
+**Mon 21 Dec, 05:14** · hourly scan · checked 202 boards · **1 new role**
 
-### Credit CV: 1
+### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-21 | [Credit Data Commercial Specialist New Cardiff, London or Remote (UK)](https://www.linkedin.com/jobs/view/credit-data-commercial-specialist-new%0Acardiff-london-or-remote-uk-at-monzo9-4503640244) | Monzo9 | Cardiff, Wales, United Kingdom | ❔ |
+| 2026-12-21 | [SPV Accountant IS](https://www.linkedin.com/jobs/view/spv-accountant-is-at-g4s-4504565035) | G4S | Tewkesbury, England, United Kingdom | ❔ |
 
 ## Top picks for each CV
 
@@ -62,6 +62,17 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Monday 21 December
+
+<details>
+<summary><b>05:14</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-21 | [SPV Accountant IS](https://www.linkedin.com/jobs/view/spv-accountant-is-at-g4s-4504565035) | G4S | Tewkesbury, England, United Kingdom | ❔ |
+
+</details>
 
 <details>
 <summary><b>04:12</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
@@ -2147,17 +2158,16 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 05:15</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1401)](#finance-fpa-cv-1401) · [Credit (200)](#credit-cv-200) · [Equity (56)](#equity-cv-56) · [Investment (194)](#investment-ib--pe-cv-194) · [Consulting (30)](#consulting-cv-30) · [Real Estate (38)](#real-estate-cv-38) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (207)](#other-fits-no-cv-closely-may-still-be-worth-a-look-207)
+Everything matched so far, newest first within each CV: [Finance (1398)](#finance-fpa-cv-1398) · [Credit (200)](#credit-cv-200) · [Equity (56)](#equity-cv-56) · [Investment (194)](#investment-ib--pe-cv-194) · [Consulting (30)](#consulting-cv-30) · [Real Estate (38)](#real-estate-cv-38) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (207)](#other-fits-no-cv-closely-may-still-be-worth-a-look-207)
 
-### Finance (FP&A) CV: 1401
+### Finance (FP&A) CV: 1398
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-12-21 | [Associate FP&A Analyst](https://www.linkedin.com/jobs/view/associate-fp-a-analyst-at-buro-happold-4504549255) | Buro Happold | Bath, England, United Kingdom | ✅ |
+| 2026-12-21 | [SPV Accountant IS](https://www.linkedin.com/jobs/view/spv-accountant-is-at-g4s-4504565035) | G4S | Tewkesbury, England, United Kingdom | ❔ |
 | — | [Accountant (12 month fixed term contract)](https://www.reed.co.uk/jobs/accountant-12-month-fixed-term-contract/57695281) | Willmott Dixon | Letchworth Garden City, Hertfordshire | ✅ |
 | — | [In-House Accountant](https://www.reed.co.uk/jobs/in-house-accountant/57697711) | Lloyd Recruitment Services Ltd | Reigate, Surrey | ❔ |
 | 2026-12-20 | [Financial Analyst](https://www.adzuna.co.uk/jobs/details/6012453636) | St Charles | UK | ✅ |
@@ -2521,7 +2531,6 @@ Everything matched so far, newest first within each CV: [Finance (1401)](#financ
 | — | [Financial Accountant](https://www.reed.co.uk/jobs/financial-accountant/57680926) | Impact Food Group | Woking, Surrey | ❔ |
 | — | [Finance Analyst](https://www.reed.co.uk/jobs/finance-analyst/57679786) | Bright Horizons | Northampton, Northamptonshire | ✅ |
 | — | [Assistant Management Accountant](https://www.reed.co.uk/jobs/assistant-management-accountant/57680029) | JANE GORSE RECRUITMENT LIMITED | Manchester, Lancashire | ❔ |
-| 2026-12-12 | [Graduate Finance Analyst](https://scotjobsnet.co.uk/job/graduate-finance-analyst-2/) | via ScotJobsNet | Angus Forfar, Scotland | ❔ |
 | 2026-12-12 | [Qualified Management Accountant](https://www.linkedin.com/jobs/view/qualified-management-accountant-at-ethos-4500544053) | Ethos | Kettering, England, United Kingdom | ✅ |
 | 2026-12-12 | [Regional Finance Business Partner](https://www.linkedin.com/jobs/view/regional-finance-business-partner-at-dpd-4499518871) | DPD | Bristol, England, United Kingdom | ✅ |
 | 2026-12-12 | [Finance Business Partner](https://www.reed.co.uk/jobs/finance-business-partner/57677376) | LHH Recruitment Solutions | Bristol, Avon | ✅ |
@@ -2807,7 +2816,6 @@ Everything matched so far, newest first within each CV: [Finance (1401)](#financ
 | 2026-12-06 | [Interim Financial Accountant](https://www.linkedin.com/jobs/view/interim-financial-accountant-at-talentedge-4496427004) | Talentedge | London Area, United Kingdom | ❔ |
 | — | [Part-Time Company Accountant](https://www.reed.co.uk/jobs/part-time-company-accountant/57647079) | Platinum Recruitment Group | Manchester, Lancashire | ❔ |
 | — | [Systems Accountant](https://www.s1jobs.com/job/systems-accountant-127857745) | S1Jobs | Scotland | ❔ |
-| 2026-12-06 | [Portfolio Accountant](https://scotjobsnet.co.uk/job/portfolio-accountant/) | via ScotJobsNet | Lanarkshire, Scotland | ❔ |
 | 2026-12-05 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-hult-international-business-school-4481660523) | Hult International Business School | London, England, United Kingdom | ✅ |
 | 2026-12-05 | [Financial Analyst - Global Liquidity Management](https://www.linkedin.com/jobs/view/financial-analyst-global-liquidity-management-at-bank-of-america-4482783154) | Bank of America | Chester, England, United Kingdom | ✅ |
 | — | [Finance Analyst Uk I](https://www.s1jobs.com/job/finance-analyst-uk-i-127851620) | S1Jobs | Scotland | ❔ |
@@ -3089,7 +3097,6 @@ Everything matched so far, newest first within each CV: [Finance (1401)](#financ
 | 2026-11-28 | [Systems Accountant (3E)](https://www.linkedin.com/jobs/view/systems-accountant-3e-at-ashurst-perkins-coie-4486242861) | Ashurst Perkins Coie | Glasgow, Scotland, United Kingdom | ✅ |
 | 2026-11-28 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-stryker-4479384719) | Stryker | Newbury, England, United Kingdom | ✅ |
 | 2026-11-28 | [Associate Accountant – Healthcare – Edinburgh, UK](https://www.linkedin.com/jobs/view/associate-accountant-%E2%80%93-healthcare-%E2%80%93-edinburgh-uk-at-dexcom-4488183506) | Dexcom | Edinburgh, Scotland, United Kingdom | ❔ |
-| 2026-11-28 | [Interim Accountant](https://scotjobsnet.co.uk/job/interim-accountant/) | via ScotJobsNet | Midlothian, Scotland | ❔ |
 | 2026-11-28 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-tiptopjob-4495895729) | TipTopJob | Lincoln, England, United Kingdom | ❔ |
 | — | [Accountant](https://www.reed.co.uk/jobs/accountant/57612627) | Reed | Godstone, Surrey | ❔ |
 | 2026-11-28 | [Group Accountant](https://www.reed.co.uk/jobs/group-accountant/57618416) | Adele Carr Recruitment Limited | Preston, Lancashire | ❔ |
@@ -3323,7 +3330,6 @@ Everything matched so far, newest first within each CV: [Finance (1401)](#financ
 | — | [Trust Accountant - High Profile Team - Great Progression.....](https://www.reed.co.uk/jobs/trust-accountant-high-profile-team-great-progression/57595625) | Hawke Search | Canterbury, Kent | ❔ |
 | — | [Remote Technical Accountant](https://www.reed.co.uk/jobs/remote-technical-accountant/57602781) | Essential Employment | Bournemouth, Dorset | ❔ |
 | 2026-11-23 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-the-sterling-choice-4493667406) | The Sterling Choice | Blackburn, England, United Kingdom | ❔ |
-| 2026-11-22 | [Finance Business Partner – FP&A – 12-month fixed term contract](https://scotjobsnet.co.uk/job/finance-business-partner-fpa-12-month-fixed-term-contract/) | via ScotJobsNet | Midlothian, Scotland | ❔ |
 | 2026-11-22 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-universal-music-group-uk-4423005627) | Universal Music Group UK | London, England, United Kingdom | ✅ |
 | — | [Finance Analyst](https://www.reed.co.uk/jobs/finance-analyst/57599743) | CMA Recruitment Group | Bournemouth, Dorset | ❔ |
 | 2026-11-22 | [Commercial Analyst](https://www.linkedin.com/jobs/view/commercial-analyst-at-capital-one-4469104807) | Capital One | London, England, United Kingdom | ✅ |
@@ -4364,10 +4370,14 @@ Everything matched so far, newest first within each CV: [Finance (1401)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>550 roles taken off the list because the firm closed the posting</summary>
+<summary>548 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Mon 21 Dec, 05:26 | Interim Accountant | via ScotJobsNet |
+| Mon 21 Dec, 05:26 | Finance Business Partner – FP&A – 12-month fixed term contract | via ScotJobsNet |
+| Mon 21 Dec, 05:26 | Portfolio Accountant | via ScotJobsNet |
+| Mon 21 Dec, 05:26 | Graduate Finance Analyst | via ScotJobsNet |
 | Mon 21 Dec, 03:16 | M&A Analyst - FIG | Alan Mitchell |
 | Mon 21 Dec, 03:14 | Operational Risk Analyst | Simmons & Simmons |
 | Mon 21 Dec, 02:41 | Finance Analyst (Temporary) | Talentedge |
@@ -4912,11 +4922,5 @@ Everything matched so far, newest first within each CV: [Finance (1401)](#financ
 | Mon 14 Dec, 10:17 | Investment Accountant | Just Group plc |
 | Mon 14 Dec, 09:24 | Management Accountant | University Hospitals Tees |
 | Mon 14 Dec, 09:19 | Commercial Accountant | Samworth Brothers |
-| Mon 14 Dec, 05:22 | Retail Commercial Trading Analyst | Quest Search and Selection |
-| Mon 14 Dec, 05:22 | Financial Accountant | Genius Sports |
-| Mon 14 Dec, 05:19 | Gaelic Evaluation Information Officer Stornoway 11352 Fixed | S1Jobs |
-| Mon 14 Dec, 05:18 | Fund Accountant | Apollo Global Management, Inc. |
-| Mon 14 Dec, 05:16 | Credit Assurance Analyst | Macquarie Group |
-| Mon 14 Dec, 04:21 | M&A Associate - Specialty Finance | Stephens |
 
 </details>

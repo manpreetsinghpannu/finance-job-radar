@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T04:20:43.581Z",
+ "generated_at": "2026-12-21T05:26:29.070Z",
  "order": [
   "finance",
   "credit",
@@ -2422,11 +2422,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 8
   },
-  "https://scotjobsnet.co.uk/job/finance-business-partner-fpa-12-month-fixed-term-contract/": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 20
-  },
   "https://www.linkedin.com/jobs/view/global-banking-markets-structured-credit-strats-london-at-goldman-sachs-4476862508": {
    "id": "credit",
    "cv": "Credit CV",
@@ -4311,11 +4306,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 7
-  },
-  "https://scotjobsnet.co.uk/job/interim-accountant/": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
   },
   "https://www.linkedin.com/jobs/view/finance-analyst-research-and-grants-temporary-cover-at-university-of-cambridge-4495348309": {
    "id": "finance",
@@ -6407,11 +6397,6 @@
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
   },
-  "https://scotjobsnet.co.uk/job/portfolio-accountant/": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
-  },
   "https://www.linkedin.com/jobs/view/fp-a-analyst-at-mcl-finance-4498999028": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -8341,11 +8326,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
-  },
-  "https://scotjobsnet.co.uk/job/graduate-finance-analyst-2/": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/investment-risk-analyst-4499573564": {
    "id": "credit",
@@ -11086,6 +11066,11 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 2
+  },
+  "https://www.linkedin.com/jobs/view/spv-accountant-is-at-g4s-4504565035": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   }
  }
 }
