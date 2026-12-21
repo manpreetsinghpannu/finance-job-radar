@@ -5482,6 +5482,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Janus International Europe Ltd": {
+   "licensed": true,
+   "register_name": "Janus International Europe Limited",
+   "match": "exact"
+  },
   "JasperRose": {
    "licensed": false,
    "register_name": null,

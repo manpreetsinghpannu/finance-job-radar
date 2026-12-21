@@ -5009,5 +5009,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/2027-finance-graduate-programme-at-bca-uk-4502877899 | BCA UK | 2027 Finance Graduate Programme | England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/fund-financial-accountant/57703034 | Trace | Expert Accountancy & Finance Recruitment | Fund Financial Accountant | London | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/interim-finance-business-partner/57703047 | Michael Page Finance | Interim Finance Business Partner | Cardiff, South Glamorgan | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/junior-accountant-at-janus-international-europe-ltd-4504024226 | Janus International Europe Ltd | Junior Accountant | Twickenham, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
 
 ## Processed
