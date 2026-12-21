@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T08:49:08.838Z",
+ "generated_at": "2026-12-21T09:14:48.194Z",
  "order": [
   "finance",
   "credit",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 58,
+   "matching": 57,
    "picks": [
     {
      "title": "Wholesale Credit Risk – EMEA Emerging Markets - Associate",
@@ -121,7 +121,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 59,
+   "matching": 58,
    "picks": [
     {
      "title": "Financial Analyst, Portfolio Valuation and Fund Advisory Services (Structured Products), 2027 Graduate - London",
@@ -1486,11 +1486,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.reed.co.uk/jobs/fp-a-analyst/57580553": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 15
   },
   "https://www.reed.co.uk/jobs/group-management-accountant/57579996": {
    "id": "finance",
@@ -9847,20 +9842,10 @@
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
   },
-  "https://www.reed.co.uk/jobs/leveraged-finance-underwriting-analyst-citi/57694152": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 18
-  },
   "https://www.reed.co.uk/jobs/financial-accountant-part-qualified/57694277": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
-  },
-  "https://www.reed.co.uk/jobs/portfolio-analyst-real-estate-psd/57694070": {
-   "id": "real_estate",
-   "cv": "Real Estate CV",
-   "score": 18
   },
   "https://www.s1jobs.com/job/valuation-surveyor-127907796": {
    "id": "investment",
@@ -11076,6 +11061,11 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/investment-analyst-hedge-funds-at-lgps-central-4503660585": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 15
   }
  }
 }
