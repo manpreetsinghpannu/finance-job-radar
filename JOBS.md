@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Mon 21 Dec, 19:20** (UK time) · **2186 open roles** at 1326 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Mon 21 Dec, 19:47** (UK time) · **2186 open roles** at 1326 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,9 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Mon 21 Dec, 19:09** · hourly scan · checked 204 boards · **0 new roles**
+**Mon 21 Dec, 19:34** · hourly scan · checked 204 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Mon 21 Dec, 18:39** (9: Finance 9); open it in the scan log below.
+### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57704540) | Nxtgen Recruitment | Norwich, Norfolk | ❔ |
 
 ## Top picks for each CV
 
@@ -60,6 +64,17 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Monday 21 December
 
 <sub>Nothing new at: 19:09</sub>
+
+<details>
+<summary><b>19:34</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57704540) | Nxtgen Recruitment | Norwich, Norfolk | ❔ |
+
+</details>
 
 <details>
 <summary><b>18:39</b> · hourly scan · <b>9 new</b> → Finance 9</summary>
@@ -2263,6 +2278,7 @@ Everything matched so far, newest first within each CV: [Finance (1423)](#financ
 | 2026-12-21 | [General Ledger Accountant](https://www.linkedin.com/jobs/view/general-ledger-accountant-at-solutions-driven-4502884440) | Solutions Driven | Leicester, England, United Kingdom | ✅ |
 | 2026-12-21 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-venesky-brown-4503666749) | Venesky Brown | Orkney, Scotland, United Kingdom | ✅ |
 | — | [Interim Finance Business Partner](https://www.reed.co.uk/jobs/interim-finance-business-partner/57703047) | Michael Page Finance | Cardiff, South Glamorgan | ❔ |
+| — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57704540) | Nxtgen Recruitment | Norwich, Norfolk | ❔ |
 | — | [Treasury Analyst](https://www.reed.co.uk/jobs/treasury-analyst/57702769) | Communicate Recruitment Solutions LTD | London | ❔ |
 | 2026-12-21 | [SPV Accountant IS](https://www.linkedin.com/jobs/view/spv-accountant-is-at-g4s-4504565035) | G4S | Tewkesbury, England, United Kingdom | ❔ |
 | 2026-12-21 | [SPV Financial Accountant](https://www.linkedin.com/jobs/view/spv-financial-accountant-at-g4s-4504556439) | G4S | Tewkesbury, England, United Kingdom | ❔ |
@@ -2894,7 +2910,6 @@ Everything matched so far, newest first within each CV: [Finance (1423)](#financ
 | — | [ASSSISTANT ACCOUNTANT](https://www.reed.co.uk/jobs/asssistant-accountant/57657005) | Financial Staffing Solutions | London | ❔ |
 | — | [Group Financial Accountant](https://www.reed.co.uk/jobs/group-financial-accountant/57655774) | Reed | Dundee, Angus | ❔ |
 | 2026-12-07 | [Interim Financial Controller](https://www.linkedin.com/jobs/view/interim-financial-controller-at-jss-4496444486) | JSS | Bournemouth, England, United Kingdom | ❔ |
-| 2026-12-07 | [Qualified Accountant](https://www.s1jobs.com/job/qualified-accountant-127859678) | FT Recruitment Group | Dundee Area, Scotland | ❔ |
 | 2026-12-07 | [Revenue Accountant](https://scotjobsnet.co.uk/job/revenue-accountant/) | via ScotJobsNet | Aberdeenshire, Scotland | ❔ |
 | 2026-12-07 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-digital-appointments-4496479080) | Digital Appointments | Dudley, England, United Kingdom | ❔ |
 | 2026-12-07 | [Project Accountant](https://www.linkedin.com/jobs/view/project-accountant-at-cubic-corporation-4483534249) | Cubic Corporation | Amesbury, England, United Kingdom | ❔ |
@@ -4451,11 +4466,13 @@ Everything matched so far, newest first within each CV: [Finance (1423)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>596 roles taken off the list because the firm closed the posting</summary>
+<summary>598 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Mon 21 Dec, 19:12 | Graduate - Analyst, Technology Risk & Assurance (m/f/d) | targetjobs UK |
+| Mon 21 Dec, 19:46 | Qualified Accountant | FT Recruitment Group |
+| Mon 21 Dec, 19:46 | Qualified Accountant | S1Jobs |
+| Mon 21 Dec, 19:37 | Graduate - Analyst, Technology Risk & Assurance (m/f/d) | targetjobs UK |
 | Mon 21 Dec, 18:48 | Assistant Management Accountant | Nigel Wright Group |
 | Mon 21 Dec, 18:45 | Accountant Abc14042 | S1Jobs |
 | Mon 21 Dec, 18:42 | Investment Analyst - Alternatives | LGPS Central |

@@ -5046,5 +5046,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/junior-management-accountant-at-atlas-copco-group-4504039784 | Atlas Copco Group | Junior Management Accountant | Deeside, Wales, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/group-accountant-at-arco-experts-in-safety-4504848395 | Arco: Experts In Safety | Group Accountant | Kingston upon Hull, England Metropolitan Area | posted: 2026-12-21 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/management-accountant-at-mthree-4503113227 | mthree | Management Accountant | London, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57704540 | Nxtgen Recruitment | Management Accountant | Norwich, Norfolk | note: via Reed
 
 ## Processed

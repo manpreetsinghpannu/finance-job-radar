@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T19:20:16.004Z",
+ "generated_at": "2026-12-21T19:47:58.883Z",
  "order": [
   "finance",
   "credit",
@@ -6567,11 +6567,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 8
   },
-  "https://www.s1jobs.com/job/qualified-accountant-127859678": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
-  },
   "https://scotjobsnet.co.uk/job/revenue-accountant/": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -11176,6 +11171,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
+  },
+  "https://www.reed.co.uk/jobs/management-accountant/57704540": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 10
   }
  }
 }
