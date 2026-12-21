@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T01:23:44.561Z",
+ "generated_at": "2026-12-21T01:56:28.563Z",
  "order": [
   "finance",
   "credit",
@@ -2306,11 +2306,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-maternity-cover-at-theydo-journey-management-4492959427": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
   },
   "https://www.linkedin.com/jobs/view/forward-deployed-investment-professional-private-credit-at-harvey-4485170415": {
    "id": "credit",
