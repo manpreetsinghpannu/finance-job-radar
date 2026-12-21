@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T20:26:35.919Z",
+ "generated_at": "2026-12-21T21:24:56.610Z",
  "order": [
   "finance",
   "credit",
@@ -2131,11 +2131,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 11
-  },
-  "https://www.linkedin.com/jobs/view/graduate-risk-m-f-d-london-at-targetjobs-uk-4492860670": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
   },
   "https://www.linkedin.com/jobs/view/graduate-finance-m-f-d-at-targetjobs-uk-4492863597": {
    "id": "other",
@@ -8907,11 +8902,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 9
   },
-  "https://www.linkedin.com/jobs/view/commercial-accountant-at-counted-4502671030": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 6
-  },
   "https://www.linkedin.com/jobs/view/finance-assistant-assistant-accountant-at-hays-4501482605": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -11166,6 +11156,16 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/corporate-finance-associate-at-chris-hayes-associates-4503128298": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/stock-management-accountant-at-jobssistant-4503116781": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 15
   }
  }
 }

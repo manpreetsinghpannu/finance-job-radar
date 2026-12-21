@@ -2437,6 +2437,11 @@
    "register_name": "Chip Financial Ltd",
    "match": "alias"
   },
+  "Chris Hayes Associates": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Chris Syrimis & Co": {
    "licensed": false,
    "register_name": null,
