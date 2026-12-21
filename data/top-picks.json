@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T14:25:52.713Z",
+ "generated_at": "2026-12-21T15:22:38.623Z",
  "order": [
   "finance",
   "credit",
@@ -751,16 +751,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 12
-  },
-  "https://www.reed.co.uk/jobs/management-accountant/57544054": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
-  "https://www.reed.co.uk/jobs/assistant-management-accountant/57543913": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/finance-analyst-at-eaton-4487144504": {
    "id": "finance",
@@ -2446,11 +2436,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/finance-business-partner-at-rexel-uk-ltd-4493606924": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 13
   },
   "https://www.linkedin.com/jobs/view/governance-assistant-accountant-at-bae-systems-4493604991": {
    "id": "finance",
@@ -6412,11 +6397,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 4
   },
-  "https://www.linkedin.com/jobs/view/strategy-analyst-at-fintech-startup-at-jumpstart-4499243027": {
-   "id": "consulting",
-   "cv": "Consulting CV",
-   "score": 15
-  },
   "https://marex.breezy.hr/p/26c685a2a81101-operational-risk-associate-vn3387": {
    "id": "credit",
    "cv": "Credit CV",
@@ -7331,11 +7311,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 23
-  },
-  "https://www.reed.co.uk/jobs/portfolio-valuations-otc-derivatives-analyst/57666181": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
   },
   "https://www.linkedin.com/jobs/view/assistant-management-accountant-at-elevation-recruitment-group-4497984110": {
    "id": "finance",
@@ -8757,11 +8732,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 15
   },
-  "https://www.reed.co.uk/jobs/treasury-risk-officer-selby-jennings/57684360": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
-  },
   "https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-robert-half-4500345698": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -9156,11 +9126,6 @@
    "id": "real_estate",
    "cv": "Real Estate CV",
    "score": 21
-  },
-  "https://www.reed.co.uk/jobs/quant-researcher-alt-data-selby-jennings/57688092": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
   },
   "https://www.s1jobs.com/job/accountant-127896437": {
    "id": "finance",
@@ -11151,6 +11116,21 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/finance-business-partner-at-jd-com-4504007968": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.reed.co.uk/jobs/porsche-assistant-accountant/57703675": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.reed.co.uk/jobs/financial-controller/57703630": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 4
   }
  }
 }

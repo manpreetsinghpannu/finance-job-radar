@@ -5011,4 +5011,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/interim-finance-business-partner/57703047 | Michael Page Finance | Interim Finance Business Partner | Cardiff, South Glamorgan | note: via Reed
 - [ ] https://www.linkedin.com/jobs/view/junior-accountant-at-janus-international-europe-ltd-4504024226 | Janus International Europe Ltd | Junior Accountant | Twickenham, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
 
+- [ ] https://bdouk.wd3.myworkdayjobs.com/bdo_careers/job/Edinburgh/Transaction-Services-Executive---Scotland_R21914 | BDO UK | Transaction Services Executive - Scotland | 2 Locations | posted: 2026-12-21
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-jd-com-4504007968 | JD.COM | Finance Business Partner | London Area, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/porsche-assistant-accountant/57703675 | Sytner Group | Porsche Assistant Accountant | Solihull, West Midlands (County) | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/financial-controller/57703630 | Reed | Financial Controller | Derby, Derbyshire | note: via Reed
+
 ## Processed
