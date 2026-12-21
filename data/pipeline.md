@@ -4968,5 +4968,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/quant-macro-strategies-london--base-bonus/57700561 | eFinancialCareers | Quant Macro Strategies / London / £ Base Bonus | London | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/uk-fund-hiring-entry-level-quant-analysts-systematic-equity-team/57700912 | eFinancialCareers | UK Fund Hiring Entry Level Quant Analysts - Systematic Equity Team | London | note: via Reed
 - [ ] https://www.linkedin.com/jobs/view/investment-analyst-hedge-funds-at-lgps-central-4503660585 | LGPS Central | Investment Analyst - Hedge Funds | Wolverhampton, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-risk-analyst-at-x4-technology-4502857800 | X4 Technology | Credit Risk Analyst | London Area, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/fig-m-a-analyst-leading-fig-platform-goodman-masson/57701328 | eFinancialCareers | FIG M&A Analyst - leading FIG platform - Goodman Masson | London | note: via Reed
 
 ## Processed
