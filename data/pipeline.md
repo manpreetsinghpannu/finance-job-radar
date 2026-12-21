@@ -4959,5 +4959,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.adzuna.co.uk/jobs/details/6012165137 | One | FX / Crypto Trader | The City, Central London | posted: 2026-12-20 | note: via Adzuna
 - [ ] https://www.adzuna.co.uk/jobs/details/6011849190 | Warner Recruitment | Accountant | Northampton, Northamptonshire | posted: 2026-12-20 | note: via Adzuna
 - [ ] https://www.adzuna.co.uk/jobs/details/6011795478 | Allegion | Credit Adjustment Specialist | UK | posted: 2026-12-20 | note: via Adzuna
+- [ ] https://www.linkedin.com/jobs/view/credit-data-commercial-specialist-new%0Acardiff-london-or-remote-uk-at-monzo9-4503640244 | Monzo9 | Credit Data Commercial Specialist New Cardiff, London or Remote (UK) | Cardiff, Wales, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
 
 ## Processed

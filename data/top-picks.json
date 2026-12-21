@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T03:20:57.807Z",
+ "generated_at": "2026-12-21T04:20:43.581Z",
  "order": [
   "finance",
   "credit",
@@ -11081,6 +11081,11 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 5
+  },
+  "https://www.linkedin.com/jobs/view/credit-data-commercial-specialist-new%0Acardiff-london-or-remote-uk-at-monzo9-4503640244": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 2
   }
  }
 }
