@@ -1632,6 +1632,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Boldyn Networks": {
+   "licensed": true,
+   "register_name": "Boldyn Networks Group Limited",
+   "match": "exact"
+  },
   "Bolton Associates": {
    "licensed": false,
    "register_name": null,
@@ -5642,6 +5647,11 @@
    "register_name": "Kainos Software Ltd",
    "match": "prefix"
   },
+  "Kearney": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Keeler Recruitment": {
    "licensed": false,
    "register_name": null,
@@ -7427,6 +7437,11 @@
    "register_name": "North west Ambulance Service NHS Trust",
    "match": "exact"
   },
+  "Northern Care Alliance NHS Foundation Trust": {
+   "licensed": true,
+   "register_name": "Northern Care Alliance NHS Foundation Trust",
+   "match": "exact"
+  },
   "Northern Trust": {
    "licensed": true,
    "register_name": "Northern Trust Management Services Limited",
@@ -7838,6 +7853,11 @@
    "match": "exact"
   },
   "PMDX - Private Markets Data Exchange": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "PMR": {
    "licensed": false,
    "register_name": null,
    "match": "none"

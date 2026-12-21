@@ -5022,5 +5022,18 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-tulleys-4504808490 | Tulleys | Assistant Management Accountant | Turners Hill, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/assistant-accountant-german-or-dutch-speaking-remote/57703980 | Reed | Assistant Accountant - German or Dutch Speaking - Remote | London | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/portfolio-monitoring-consultant-private-equity-contract-marks-sattin-fs/57703884 | eFinancialCareers | Portfolio Monitoring Consultant - Private Equity Contract - Marks Sattin FS | London | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/investment-analyst-stressed-distressed-opportunistic-credit-at-undisclosed-4504033788 | Undisclosed | Investment Analyst - Stressed, Distressed & Opportunistic Credit | London Area, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/uk-fig-m-a-associate-at-alvarez-marsal-4496347253 | Alvarez & Marsal | UK FIG M&A - Associate | London, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-northern-care-alliance-nhs-foundation-trust-4504026778 | Northern Care Alliance NHS Foundation Trust | Assistant Management Accountant | Salford, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-culina-4503102525 | Culina | Assistant Management Accountant | Sheffield, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/pricing-analyst-at-radius-4504830158 | Radius | Pricing Analyst | Crewe, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-accountant-at-boldyn-networks-4503104552 | Boldyn Networks | Treasury Accountant | London Area, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finanzbuchhalter-finance-analyst-at-ncr-atleos-4504043533 | NCR Atleos | Finanzbuchhalter / Finance Analyst | Hatfield, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/residential-service-charge-accountant/57704376 | PMR | Residential Service Charge Accountant | Birmingham, West Midlands (County) | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/assistant-management-accountant/57704522 | No1 Legal and Professional | Assistant Management Accountant | Bristol, Avon | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/assistant-management-accountant--hybrid-working/57704292 | Harvey John | Assistant Management Accountant | Hybrid- Working | London | note: via Reed
+- [ ] https://www.s1jobs.com/job/project-quantity-surveyor-127926247 | HAYS | Project Quantity Surveyor | Glasgow Area, Scotland | posted: 2026-12-21 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/technical-accountant-127926020 | Rutherford Cross | Technical Accountant | Falkirk, Scotland | posted: 2026-12-21 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/accountant-abc14042-127926184 | S1Jobs | Accountant Abc14042 | Scotland | note: via S1Jobs
 
 ## Processed
