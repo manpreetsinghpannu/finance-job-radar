@@ -5036,4 +5036,12 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/technical-accountant-127926020 | Rutherford Cross | Technical Accountant | Falkirk, Scotland | posted: 2026-12-21 | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/accountant-abc14042-127926184 | S1Jobs | Accountant Abc14042 | Scotland | note: via S1Jobs
 
+- [ ] https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400102788 | Sainsbury's | Value & Pricing Analyst | London, London, United Kingdom | posted: 2026-12-21
+- [ ] https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400102792 | Sainsbury's | Value & Pricing Analyst (12m FTC) | London, London, United Kingdom | posted: 2026-12-21
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-revenue-at-goodman-masson-4504041669 | Goodman Masson | Finance Analyst - Revenue | Maidenhead, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-fp-a-at-leggett-platt-4504832782 | Leggett & Platt | Financial Analyst FP&A | Ammanford, Wales, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-sandvik-4503107713 | Sandvik | Management accountant | Tyrone, Northern Ireland, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/group-accountant-at-arco-experts-in-safety-4504848395 | Arco: Experts In Safety | Group Accountant | Kingston upon Hull, England Metropolitan Area | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/junior-management-accountant-at-atlas-copco-group-4504039784 | Atlas Copco Group | Junior Management Accountant | Deeside, Wales, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+
 ## Processed

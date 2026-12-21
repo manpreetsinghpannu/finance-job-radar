@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2413 firms checked, 1007 matched, 1406 not found.
+Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2416 firms checked, 1008 matched, 1408 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1406)
+## Not found (1408)
 
 - &Dine
 - 01Health
@@ -97,6 +97,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Aramark Global Energy
 - Arcade Food Halls
 - Arcana
+- Arco: Experts In Safety
 - Ardeta Search
 - Aria Finance
 - Aria Partners
@@ -722,6 +723,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Latymer Search
 - Le Monde Béryl
 - Legends Global
+- Leggett & Platt
 - Leisure
 - Leisure Employment Services
 - Lemonade

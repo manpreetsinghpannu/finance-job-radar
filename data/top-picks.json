@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T17:28:05.191Z",
+ "generated_at": "2026-12-21T18:25:04.800Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 351,
+   "matching": 355,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -90,7 +90,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 25,
+   "matching": 24,
    "picks": [
     {
      "title": "Macro Research Analyst",
@@ -184,7 +184,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 24,
+   "matching": 23,
    "picks": [
     {
      "title": "Investment Analyst - Social Impact - Real Estate",
@@ -4392,11 +4392,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 15
   },
-  "https://www.linkedin.com/jobs/view/investment-analyst-alternatives-at-lgps-central-4495914919": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 11
-  },
   "https://www.linkedin.com/jobs/view/revenue-pricing-analyst-at-investigo-4496327771": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -4821,11 +4816,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
-  },
-  "https://www.reed.co.uk/jobs/assistant-management-accountant/57630527": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 17
   },
   "https://www.myjobscotland.gov.uk/apply?jobId=PXOFK026203F3VBQB798M8MZY-664934": {
    "id": "other",
@@ -6916,11 +6906,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/consumer-credit-underwriter-at-ultimate-banking-4499880895": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 4
   },
   "https://www.linkedin.com/jobs/view/graduate-executive-%E2%80%93-financial-reporting-at-frp-advisory-4497459146": {
    "id": "finance",
@@ -11152,10 +11137,40 @@
    "cv": "Finance (FP&A) CV",
    "score": 8
   },
-  "https://www.s1jobs.com/job/accountant-abc14042-127926184": {
+  "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400102788": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 4
+   "score": 16
+  },
+  "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400102792": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 16
+  },
+  "https://www.linkedin.com/jobs/view/finance-analyst-revenue-at-goodman-masson-4504041669": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 21
+  },
+  "https://www.linkedin.com/jobs/view/financial-analyst-fp-a-at-leggett-platt-4504832782": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 28
+  },
+  "https://www.linkedin.com/jobs/view/management-accountant-at-sandvik-4503107713": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 17
+  },
+  "https://www.linkedin.com/jobs/view/group-accountant-at-arco-experts-in-safety-4504848395": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/junior-management-accountant-at-atlas-copco-group-4504039784": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 21
   }
  }
 }

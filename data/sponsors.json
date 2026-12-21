@@ -747,6 +747,11 @@
    "register_name": "ARCHER (UK) LIMITED",
    "match": "exact"
   },
+  "Arco: Experts In Safety": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Ardeta Search": {
    "licensed": false,
    "register_name": null,
@@ -5952,6 +5957,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Leggett & Platt": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Leicester City Council": {
    "licensed": true,
    "register_name": "Leicester City Council",
@@ -9215,6 +9225,11 @@
   "Sanctuary Group": {
    "licensed": true,
    "register_name": "Sanctuary Ltd",
+   "match": "exact"
+  },
+  "Sandvik": {
+   "licensed": true,
+   "register_name": "Sandvik Holdings Limited",
    "match": "exact"
   },
   "Santander": {
