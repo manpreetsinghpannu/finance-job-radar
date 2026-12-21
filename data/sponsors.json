@@ -842,6 +842,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Ascend Learning Trust": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Ascent Recruitment Limited": {
    "licensed": false,
    "register_name": null,
@@ -1566,6 +1571,11 @@
    "licensed": true,
    "register_name": "Blenheim Chalcot LTF Limited",
    "match": "alias"
+  },
+  "Block MB": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Blockchain.com": {
    "licensed": false,
@@ -5682,6 +5692,11 @@
    "register_name": "Kingfisher (Eu) Ltd",
    "match": "exact"
   },
+  "Kitt": {
+   "licensed": true,
+   "register_name": "Kitt Technology Ltd",
+   "match": "prefix"
+  },
   "Klarna": {
    "licensed": false,
    "register_name": null,
@@ -9312,6 +9327,11 @@
    "register_name": "Serco Ltd t/a Serco Group",
    "match": "trading name"
   },
+  "Serious Fraud Office": {
+   "licensed": true,
+   "register_name": "Serious Fraud Office",
+   "match": "exact"
+  },
   "Service Care Solutions": {
    "licensed": false,
    "register_name": null,
@@ -10352,6 +10372,11 @@
    "register_name": null,
    "match": "none"
   },
+  "The Estée Lauder Companies Inc.": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "The FA": {
    "licensed": false,
    "register_name": null,
@@ -10458,6 +10483,11 @@
    "match": "prefix"
   },
   "The Opportunity Provider Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "The Percy Hedley Foundation": {
    "licensed": false,
    "register_name": null,
    "match": "none"

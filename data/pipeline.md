@@ -4976,5 +4976,15 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/mergers-and-acquisitions-associate-at-vwa-ltd-4504562965 | VWA Ltd | Mergers and Acquisitions Associate | London Area, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/assistant-accountant-hybrid-at-yolk-recruitment-ltd-4504588058 | Yolk Recruitment Ltd | Assistant Accountant (Hybrid) | Cardiff, Wales, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/operational-accountant-at-culina-4502874295 | Culina | Operational Accountant | Appleton Roebuck, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/operations-accountant-at-the-est%C3%A9e-lauder-companies-inc-4503660907 | The Estée Lauder Companies Inc. | Operations Accountant | Ham, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-finance-business-partner-at-serious-fraud-office-uk-4503682025 | Serious Fraud Office (UK) | Assistant Finance Business Partner | London, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-the-percy-hedley-foundation-4504589127 | The Percy Hedley Foundation | Finance Business Partner | Newcastle Upon Tyne, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/pricing-analyst-at-grant-thornton-uk-4502870697 | Grant Thornton UK | Pricing Analyst | Milton Keynes, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-kitt-4504572748 | Kitt | Management Accountant | London, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quantitative-researcher-at-venture-search-4502865868 | Venture Search | Quantitative Researcher | London Area, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-analyst-german-speaking-at-block-mb-4504586231 | Block MB | Credit Analyst - German Speaking | London Area, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/fp-a-analyst-leeds-clear-progression-to-finance-bp/57702566 | Axon Moore Group Ltd | FP&A Analyst - Leeds - Clear progression to Finance BP | Leeds, West Yorkshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/assistant-management-accountant/57702505 | Ascend Learning Trust | Assistant Management Accountant | Swindon, Wiltshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/temporary-part-time-financial-accountant/57702480 | Robertson Bell | Temporary Part Time Financial Accountant | London | note: via Reed
 
 ## Processed

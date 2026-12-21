@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2393 firms checked, 1000 matched, 1393 not found.
+Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2399 firms checked, 1002 matched, 1397 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1393)
+## Not found (1397)
 
 - &Dine
 - 01Health
@@ -109,6 +109,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Artscapy
 - Arup
 - Arval BNP Paribas Group
+- Ascend Learning Trust
 - Ascent Recruitment Limited
 - Ascent Recruitment Ltd
 - Ashbury
@@ -187,6 +188,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - BioticNRG
 - Bis Henderson
 - Blacklock Group
+- Block MB
 - Blockchain.com
 - Blood Cancer UK
 - Bloom Money
@@ -1209,6 +1211,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - The Electric Car Scheme
 - The Emerald Group Ltd, Search and Selection
 - The Employment Network
+- The Estée Lauder Companies Inc.
 - The FA
 - The Fidelis Partnership
 - The Fragrance Shop
@@ -1220,6 +1223,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - The Newt in Somerset
 - The Niche Partnership
 - The Opportunity Provider Ltd
+- The Percy Hedley Foundation
 - The Portfolio Group
 - The RP Research
 - The Roof Gardens
@@ -1400,7 +1404,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - via ScotJobsNet
 - Şişecam
 
-## Matched automatically by close name; worth a glance (145)
+## Matched automatically by close name; worth a glance (146)
 
 - 3S Money → 3S Money Club Limited (prefix)
 - AVEVA → AVEVA Solutions Ltd (prefix)
@@ -1469,6 +1473,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Just Group plc → Just Global UK Ltd (prefix)
 - Kainos → Kainos Software Ltd (prefix)
 - Kingdom Services Group Ltd → Kingdom Energy Limited (prefix)
+- Kitt → Kitt Technology Ltd (prefix)
 - Kroll → Kroll Advisory Ltd (prefix)
 - Kroo → Kroo Bank Ltd (prefix)
 - LHH → LHH Investments Ltd (prefix)
