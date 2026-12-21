@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Mon 21 Dec, 18:50** (UK time) · **2187 open roles** at 1326 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Mon 21 Dec, 19:20** (UK time) · **2186 open roles** at 1326 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,21 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Mon 21 Dec, 18:39** · hourly scan · checked 204 boards · **9 new roles**
+**Mon 21 Dec, 19:09** · hourly scan · checked 204 boards · **0 new roles**
 
-### Finance (FP&A) CV: 7
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-21 | [Financial Analyst FP&A](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-at-leggett-platt-4504832782) | Leggett & Platt | Ammanford, Wales, United Kingdom | ❔ |
-| 2026-12-21 | [Finance Analyst - Revenue](https://www.linkedin.com/jobs/view/finance-analyst-revenue-at-goodman-masson-4504041669) | Goodman Masson | Maidenhead, England, United Kingdom | ✅ |
-| 2026-12-21 | [Junior Management Accountant](https://www.linkedin.com/jobs/view/junior-management-accountant-at-atlas-copco-group-4504039784) | Atlas Copco Group | Deeside, Wales, United Kingdom | ✅ |
-| 2026-12-21 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-mthree-4503113227) | mthree | London, England, United Kingdom | ✅ |
-| 2026-12-21 | [Management accountant](https://www.linkedin.com/jobs/view/management-accountant-at-sandvik-4503107713) | Sandvik | Tyrone, Northern Ireland, United Kingdom | ✅ |
-| 2026-12-21 | [Value & Pricing Analyst](https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400102788) | Sainsbury's | London, London, United Kingdom | ✅ |
-| 2026-12-21 | [Value & Pricing Analyst (12m FTC)](https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400102792) | Sainsbury's | London, London, United Kingdom | ✅ |
-| 2026-12-21 | [Corporate Accountant](https://www.linkedin.com/jobs/view/corporate-accountant-at-north-east-mayoral-strategic-authority-4503109840) | North East Mayoral Strategic Authority | Newcastle Upon Tyne, England, United Kingdom | ❔ |
-| 2026-12-21 | [Group Accountant](https://www.linkedin.com/jobs/view/group-accountant-at-arco-experts-in-safety-4504848395) | Arco: Experts In Safety | Kingston upon Hull, England Metropolitan Area | ❔ |
+Nothing new this time. The last scan that found something was **Mon 21 Dec, 18:39** (9: Finance 9); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -71,27 +59,12 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Monday 21 December
 
+<sub>Nothing new at: 19:09</sub>
+
 <details>
 <summary><b>18:39</b> · hourly scan · <b>9 new</b> → Finance 9</summary>
 
-#### Finance (FP&A) CV: 7
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-21 | [Financial Analyst FP&A](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-at-leggett-platt-4504832782) | Leggett & Platt | Ammanford, Wales, United Kingdom | ❔ |
-| 2026-12-21 | [Finance Analyst - Revenue](https://www.linkedin.com/jobs/view/finance-analyst-revenue-at-goodman-masson-4504041669) | Goodman Masson | Maidenhead, England, United Kingdom | ✅ |
-| 2026-12-21 | [Junior Management Accountant](https://www.linkedin.com/jobs/view/junior-management-accountant-at-atlas-copco-group-4504039784) | Atlas Copco Group | Deeside, Wales, United Kingdom | ✅ |
-| 2026-12-21 | [Management accountant](https://www.linkedin.com/jobs/view/management-accountant-at-sandvik-4503107713) | Sandvik | Tyrone, Northern Ireland, United Kingdom | ✅ |
-| 2026-12-21 | [Value & Pricing Analyst](https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400102788) | Sainsbury's | London, London, United Kingdom | ✅ |
-| 2026-12-21 | [Value & Pricing Analyst (12m FTC)](https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400102792) | Sainsbury's | London, London, United Kingdom | ✅ |
-| 2026-12-21 | [Group Accountant](https://www.linkedin.com/jobs/view/group-accountant-at-arco-experts-in-safety-4504848395) | Arco: Experts In Safety | Kingston upon Hull, England Metropolitan Area | ❔ |
-
-</details>
-
-<details>
-<summary><b>17:16</b> · hourly scan · <b>11 new</b> → Finance 8 · Credit 1 · Investment 1 · Other 1</summary>
-
-#### Finance (FP&A) CV: 8
+#### Finance (FP&A) CV: 9
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2247,7 +2220,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1423)](#finance-fpa-cv-1423) · [Credit (198)](#credit-cv-198) · [Equity (57)](#equity-cv-57) · [Investment (194)](#investment-ib--pe-cv-194) · [Consulting (29)](#consulting-cv-29) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (207)](#other-fits-no-cv-closely-may-still-be-worth-a-look-207)
+Everything matched so far, newest first within each CV: [Finance (1423)](#finance-fpa-cv-1423) · [Credit (198)](#credit-cv-198) · [Equity (57)](#equity-cv-57) · [Investment (194)](#investment-ib--pe-cv-194) · [Consulting (29)](#consulting-cv-29) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (206)](#other-fits-no-cv-closely-may-still-be-worth-a-look-206)
 
 ### Finance (FP&A) CV: 1423
 
@@ -4264,7 +4237,7 @@ Everything matched so far, newest first within each CV: [Finance (1423)](#financ
 | 2026-11-08 | [Investment Operations Analyst](https://www.linkedin.com/jobs/view/investment-operations-analyst-at-lgps-central-4488771441) | LGPS Central | Wolverhampton, England, United Kingdom | ✅ |
 | 2026-11-03 | [UK Product Team – NAV & Valuation Oversight - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210804341) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 
-### Other (fits no CV closely, may still be worth a look): 207
+### Other (fits no CV closely, may still be worth a look): 206
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -4428,7 +4401,6 @@ Everything matched so far, newest first within each CV: [Finance (1423)](#financ
 | 2026-11-22 | [Quantitative Analyst – Football Modelling](https://www.linkedin.com/jobs/view/quantitative-analyst-%E2%80%93-football-modelling-at-singular-recruitment-4493367234) | Singular Recruitment | London Area, United Kingdom | ❔ |
 | 2026-11-22 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-colas-rail-uk-4491645050) | Colas Rail UK | Birmingham, England, United Kingdom | ✅ |
 | 2026-11-21 | [Graduate - Risk (m/f/d) - London](https://www.linkedin.com/jobs/view/graduate-risk-m-f-d-london-at-targetjobs-uk-4492860670) | targetjobs UK | London Area, United Kingdom | ❔ |
-| 2026-11-21 | [Graduate - Analyst, Technology Risk & Assurance (m/f/d)](https://www.linkedin.com/jobs/view/graduate-analyst-technology-risk-assurance-m-f-d-at-targetjobs-uk-4492874108) | targetjobs UK | London Area, United Kingdom | ❔ |
 | 2026-11-21 | [Graduate - Finance (m/f/d)](https://www.linkedin.com/jobs/view/graduate-finance-m-f-d-at-targetjobs-uk-4492863597) | targetjobs UK | London Area, United Kingdom | ❔ |
 | 2026-11-21 | [Quantitative Trader - Graduate: 2027](https://www.linkedin.com/jobs/view/quantitative-trader-graduate-2027-at-susquehanna-international-group-4438424006) | Susquehanna International Group | London, England, United Kingdom | ✅ |
 | 2026-11-21 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-m-group-4389712794) | M Group | Suffolk, England, United Kingdom | ✅ |
@@ -4479,10 +4451,11 @@ Everything matched so far, newest first within each CV: [Finance (1423)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>595 roles taken off the list because the firm closed the posting</summary>
+<summary>596 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Mon 21 Dec, 19:12 | Graduate - Analyst, Technology Risk & Assurance (m/f/d) | targetjobs UK |
 | Mon 21 Dec, 18:48 | Assistant Management Accountant | Nigel Wright Group |
 | Mon 21 Dec, 18:45 | Accountant Abc14042 | S1Jobs |
 | Mon 21 Dec, 18:42 | Investment Analyst - Alternatives | LGPS Central |
