@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T01:56:28.563Z",
+ "generated_at": "2026-12-21T02:22:27.556Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 342,
+   "matching": 344,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 58,
+   "matching": 59,
    "picks": [
     {
      "title": "Wholesale Credit Risk – EMEA Emerging Markets - Associate",
@@ -971,11 +971,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/vodafonethree-graduate-finance-programme-core-finance-at-vodafonethree-4487809200": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
   },
   "https://www.reed.co.uk/jobs/finance-business-partner/57554865": {
    "id": "finance",
@@ -1982,11 +1977,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 11
   },
-  "https://www.linkedin.com/jobs/view/fp-a-analyst-at-itrs-4491698786": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 18
-  },
   "https://www.linkedin.com/jobs/view/management-accountant-at-johnson-controls-4483404082": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -2102,11 +2092,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 18
   },
-  "https://www.linkedin.com/jobs/view/treasury-accountant-at-goodman-masson-4492811196": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
-  },
   "https://www.reed.co.uk/jobs/finance-analyst/57597959": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -2156,11 +2141,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10
-  },
-  "https://www.reed.co.uk/jobs/assistant-accountant/57598288": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
   },
   "https://www.linkedin.com/jobs/view/investment-banking-associate-technology-at-william-blair-4437622721": {
    "id": "investment",
@@ -7612,11 +7592,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 11
   },
-  "https://www.reed.co.uk/jobs/finance-analyst-temporary/57669023": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 15
-  },
   "https://www.reed.co.uk/jobs/long-term-financial-planning-treasury-accountant/57669133": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -11076,6 +11051,51 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
+  },
+  "https://www.adzuna.co.uk/jobs/details/6012670060": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.adzuna.co.uk/jobs/details/6012453636": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 21
+  },
+  "https://www.adzuna.co.uk/jobs/details/6012453458": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.adzuna.co.uk/jobs/details/6012180206": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.adzuna.co.uk/jobs/details/6012179342": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.adzuna.co.uk/jobs/details/6012168243": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 15
+  },
+  "https://www.adzuna.co.uk/jobs/details/6012165137": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.adzuna.co.uk/jobs/details/6011849190": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.adzuna.co.uk/jobs/details/6011795478": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 5
   }
  }
 }

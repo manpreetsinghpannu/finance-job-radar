@@ -4950,5 +4950,14 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/management-accountant-erp-experience/57700063 | No1 Legal and Professional | Management Accountant - ERP experience | Manchester, Lancashire | posted: 2026-12-20 | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/accountant-12-month-fixed-term-contract/57695281 | Willmott Dixon | Accountant (12 month fixed term contract) | Letchworth Garden City, Hertfordshire | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/in-house-accountant/57697711 | Lloyd Recruitment Services Ltd | In-House Accountant | Reigate, Surrey | note: via Reed
+- [ ] https://www.adzuna.co.uk/jobs/details/6012670060 | South Buckinghamshire | The Finance Pathway of Impact - CIPFA Trainee Accountant | UK | posted: 2026-12-20 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6012453636 | St Charles | Financial Analyst | UK | posted: 2026-12-20 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6012453458 | UofL Health | Research Finance Analyst | UK | posted: 2026-12-20 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6012180206 | Atkins Clarke | Finance Business Partner (Contract) | Birmingham, West Midlands | posted: 2026-12-20 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6012179342 | Morgan Stanley | Assoc, P3, Product Controllers : Job Level - Associate | London, UK | posted: 2026-12-20 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6012168243 | University of Edinburgh | Assistant Financial Accountant | UK | posted: 2026-12-20 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6012165137 | One | FX / Crypto Trader | The City, Central London | posted: 2026-12-20 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6011849190 | Warner Recruitment | Accountant | Northampton, Northamptonshire | posted: 2026-12-20 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6011795478 | Allegion | Credit Adjustment Specialist | UK | posted: 2026-12-20 | note: via Adzuna
 
 ## Processed

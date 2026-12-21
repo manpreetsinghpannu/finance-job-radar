@@ -477,6 +477,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Allegion": {
+   "licensed": true,
+   "register_name": "Allegion (UK) Limited",
+   "match": "exact"
+  },
   "Allen Associates": {
    "licensed": false,
    "register_name": null,
@@ -913,6 +918,11 @@
    "match": "none"
   },
   "Atari": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Atkins Clarke": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -7597,6 +7607,11 @@
    "register_name": null,
    "match": "none"
   },
+  "One": {
+   "licensed": true,
+   "register_name": "One Retail Group Limited",
+   "match": "prefix"
+  },
   "One Stop Healthcare": {
    "licensed": true,
    "register_name": "One Stop Healthcare",
@@ -9527,6 +9542,11 @@
    "register_name": "Sotheby's",
    "match": "exact"
   },
+  "South Buckinghamshire": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "South Staffs Water": {
    "licensed": false,
    "register_name": null,
@@ -9651,6 +9671,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "St Charles": {
+   "licensed": true,
+   "register_name": "St Charles Catholic Sixth Form College",
+   "match": "prefix"
   },
   "St Peter s Hospice": {
    "licensed": false,
@@ -10917,6 +10942,11 @@
    "register_name": "University of Derby",
    "match": "exact"
   },
+  "University of Edinburgh": {
+   "licensed": true,
+   "register_name": "University of Edinburgh",
+   "match": "exact"
+  },
   "University of Oxford": {
    "licensed": true,
    "register_name": "University of Oxford",
@@ -10931,6 +10961,11 @@
    "licensed": true,
    "register_name": "University of York",
    "match": "exact"
+  },
+  "UofL Health": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Upward Trend": {
    "licensed": false,
@@ -11351,6 +11386,11 @@
    "licensed": true,
    "register_name": "Walker Sime",
    "match": "exact"
+  },
+  "Warner Recruitment": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Warner Recruitment Limited": {
    "licensed": false,

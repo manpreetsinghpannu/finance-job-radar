@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2378 firms checked, 994 matched, 1384 not found.
+Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2386 firms checked, 998 matched, 1388 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1384)
+## Not found (1388)
 
 - &Dine
 - 01Health
@@ -120,6 +120,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Aster Group UK
 - Astute Recruitment Ltd
 - Atari
+- Atkins Clarke
 - AtkinsClarke
 - AtkinsRéalis
 - Atkinson Moss
@@ -1125,6 +1126,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Social Care Locums
 - Societe Generale Corporate and Investment Banking - SGCIB
 - Soho House & Co
+- South Buckinghamshire
 - South Staffs Water
 - South Tyneside College
 - South West Water
@@ -1271,6 +1273,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Undisclosed
 - Univar Solutions
 - University Hospitals Tees
+- UofL Health
 - Upward Trend
 - Urban Outfitters, Inc.
 - VANRATH
@@ -1327,6 +1330,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - WVC
 - Wade Macdonald
 - Walker Dendle Financial Recruitment
+- Warner Recruitment
 - Warner Recruitment Limited
 - Warwick Employment Group
 - Wasabi Sushi & Bento
@@ -1391,7 +1395,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - via ScotJobsNet
 - Şişecam
 
-## Matched automatically by close name; worth a glance (143)
+## Matched automatically by close name; worth a glance (145)
 
 - 3S Money → 3S Money Club Limited (prefix)
 - AVEVA → AVEVA Solutions Ltd (prefix)
@@ -1490,6 +1494,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Ohme → Ohme Operations UK Limited (prefix)
 - Old Mill → The Old Mill Cafe (prefix)
 - Oliver James → Oliver James Homes Ltd (prefix)
+- One → One Retail Group Limited (prefix)
 - Orbit Group → Orbit Partners Limited (prefix)
 - Outsized → OUTSIZED VENTURES LIMITED (prefix)
 - PEAK International Group → Peak Retail Ltd (prefix)
@@ -1508,6 +1513,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - SEI → SEI Investments (Europe) Ltd (prefix)
 - SMBC → SMBC Bank International plc (prefix)
 - Silverfin → Silverfin Software Ltd (prefix)
+- St Charles → St Charles Catholic Sixth Form College (prefix)
 - Standard Chartered → Standard Chartered Bank (prefix)
 - Strata → Strata Financial Services Consulting Ltd (prefix)
 - SumUp → SumUp Payments Limited (prefix)
