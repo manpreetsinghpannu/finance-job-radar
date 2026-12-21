@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Mon 21 Dec, 16:27** (UK time) · **2174 open roles** at 1318 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Mon 21 Dec, 16:33** (UK time) · **2177 open roles** at 1317 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,29 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Mon 21 Dec, 16:13** · hourly scan · checked 202 boards · **7 new roles**
+**Mon 21 Dec, 16:33** · new firms added: roles already open at firms added this day (no alerts sent) · checked 204 boards · **0 new roles**
 
-### Finance (FP&A) CV: 3
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-21 | [Assistant Management Accountant](https://www.linkedin.com/jobs/view/assistant-management-accountant-at-tulleys-4504808490) | Tulleys | Turners Hill, England, United Kingdom | ❔ |
-| 2026-12-21 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-c-c-group-4503106235) | C&C Group | Greater Bristol Area, United Kingdom | ✅ |
-| — | [Assistant Accountant - German or Dutch Speaking - Remote](https://www.reed.co.uk/jobs/assistant-accountant-german-or-dutch-speaking-remote/57703980) | Reed | London | ❔ |
-
-### Credit CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-21 | [Risk Analyst – Supervision](https://www.linkedin.com/jobs/view/risk-analyst-%E2%80%93-supervision-at-uk-regulators-%E2%80%8B-network-4503100399) | UK Regulators' Network | Birmingham, England, United Kingdom | ❔ |
-
-### Investment (IB / PE) CV: 3
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-21 | [Wealth & Asset Management FIG M&A - Associate](https://www.linkedin.com/jobs/view/wealth-asset-management-fig-m-a-associate-at-alvarez-marsal-4496340338) | Alvarez & Marsal | London, England, United Kingdom | ✅ |
-| 2026-12-21 | [High Yield Bond Origination & Leveraged Finance, MD](https://www.linkedin.com/jobs/view/high-yield-bond-origination-leveraged-finance-md-at-bbva-4496334552) | BBVA | London, England, United Kingdom | ✅ |
-| — | [Portfolio Monitoring Consultant - Private Equity Contract - Marks Sattin FS](https://www.reed.co.uk/jobs/portfolio-monitoring-consultant-private-equity-contract-marks-sattin-fs/57703884) | eFinancialCareers | London | ✅ |
+Nothing new this time. The last scan that found something was **Mon 21 Dec, 15:12** (3: Finance 3); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -78,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Monday 21 December
+
+<sub>Nothing new at: 16:33</sub>
 
 <details>
 <summary><b>16:13</b> · hourly scan · <b>7 new</b> → Finance 3 · Credit 1 · Investment 3</summary>
