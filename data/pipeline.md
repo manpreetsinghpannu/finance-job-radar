@@ -4966,5 +4966,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/spv-financial-accountant-at-g4s-4504556439 | G4S | SPV Financial Accountant | Tewkesbury, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/front-office-quantitative-analyst-quanteam/57700539 | eFinancialCareers | Front Office Quantitative Analyst - Quanteam | London | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/quant-macro-strategies-london--base-bonus/57700561 | eFinancialCareers | Quant Macro Strategies / London / £ Base Bonus | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/uk-fund-hiring-entry-level-quant-analysts-systematic-equity-team/57700912 | eFinancialCareers | UK Fund Hiring Entry Level Quant Analysts - Systematic Equity Team | London | note: via Reed
 
 ## Processed
