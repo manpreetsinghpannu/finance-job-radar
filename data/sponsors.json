@@ -1857,6 +1857,11 @@
    "register_name": "Buro Happold Engineers Limited",
    "match": "prefix"
   },
+  "Buro Happold Engineer India Private Limited": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Butler Rose": {
    "licensed": false,
    "register_name": null,
@@ -5023,6 +5028,11 @@
    "match": "none"
   },
   "IN2 Consult": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "INEOS Automotive": {
    "licensed": false,
    "register_name": null,
    "match": "none"

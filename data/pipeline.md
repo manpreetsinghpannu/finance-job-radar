@@ -4970,5 +4970,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/investment-analyst-hedge-funds-at-lgps-central-4503660585 | LGPS Central | Investment Analyst - Hedge Funds | Wolverhampton, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/credit-risk-analyst-at-x4-technology-4502857800 | X4 Technology | Credit Risk Analyst | London Area, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/fig-m-a-analyst-leading-fig-platform-goodman-masson/57701328 | eFinancialCareers | FIG M&A Analyst - leading FIG platform - Goodman Masson | London | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/associate-fp-a-analyst-at-buro-happold-engineer-india-private-limited-4504573710 | Buro Happold Engineer India Private Limited | Associate FP&A Analyst | Bath, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-analyst-at-jss-4502873024 | JSS | Financial Planning Analyst | London Area, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-ineos-automotive-4504568826 | INEOS Automotive | Finance Analyst | London, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/mergers-and-acquisitions-associate-at-vwa-ltd-4504562965 | VWA Ltd | Mergers and Acquisitions Associate | London Area, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-accountant-hybrid-at-yolk-recruitment-ltd-4504588058 | Yolk Recruitment Ltd | Assistant Accountant (Hybrid) | Cardiff, Wales, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/operational-accountant-at-culina-4502874295 | Culina | Operational Accountant | Appleton Roebuck, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
 
 ## Processed
