@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2399 firms checked, 1002 matched, 1397 not found.
+Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2404 firms checked, 1004 matched, 1400 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1397)
+## Not found (1400)
 
 - &Dine
 - 01Health
@@ -177,6 +177,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Belinda Roberts Ltd
 - Bellwether
 - Belmont Search Ltd
+- Benefact Group
 - Bennett and Game Recruitment LTD
 - Berkeley Croft
 - Bess Broadway
@@ -318,6 +319,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Combined Facilities Management (CFM) Ltd
 - Command Recruitment
 - Communicate Recruitment Solutions
+- Communicate Recruitment Solutions LTD
 - Company Confidential
 - Computershare
 - Computershare UK
@@ -1169,6 +1171,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Superdrug
 - Sure Exec Search
 - Swoop Funding
+- Synthires
 - Sytner Group
 - T2M Resourcing
 - T2M Resourcing Ltd
@@ -1404,7 +1407,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - via ScotJobsNet
 - Şişecam
 
-## Matched automatically by close name; worth a glance (146)
+## Matched automatically by close name; worth a glance (147)
 
 - 3S Money → 3S Money Club Limited (prefix)
 - AVEVA → AVEVA Solutions Ltd (prefix)
@@ -1544,6 +1547,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Universal Music Group UK → Universal Music Operations Ltd (prefix)
 - VE3 → VE3 Global Ltd (prefix)
 - Vanquis → Vanquis Bank Limited (prefix)
+- Venesky Brown → Venesky-Brown Recruitment Ltd. (prefix)
 - Venn Group → Venn Partners LLP (prefix)
 - Vertice → Vertice Technology Ltd (prefix)
 - Vitality → VITALITY TRADING LIMITED (prefix)

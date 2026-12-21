@@ -1462,6 +1462,11 @@
    "register_name": "Benchmark Group Limited",
    "match": "exact"
   },
+  "Benefact Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Bennett and Game Recruitment LTD": {
    "licensed": false,
    "register_name": null,
@@ -2648,6 +2653,11 @@
    "match": "none"
   },
   "Communicate Recruitment Solutions": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Communicate Recruitment Solutions LTD": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -7817,6 +7827,11 @@
    "register_name": null,
    "match": "none"
   },
+  "PRA Group": {
+   "licensed": true,
+   "register_name": "PRA",
+   "match": "exact"
+  },
   "PRATAP PARTNERSHIP LTD": {
    "licensed": false,
    "register_name": null,
@@ -9997,6 +10012,11 @@
    "register_name": "Synthesia Limited",
    "match": "exact"
   },
+  "Synthires": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Sysco": {
    "licensed": true,
    "register_name": "Sysco GB Ltd",
@@ -11131,6 +11151,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Venesky Brown": {
+   "licensed": true,
+   "register_name": "Venesky-Brown Recruitment Ltd.",
+   "match": "prefix"
   },
   "Venn Group": {
    "licensed": true,

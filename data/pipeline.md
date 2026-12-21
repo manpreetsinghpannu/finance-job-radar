@@ -4986,5 +4986,19 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/fp-a-analyst-leeds-clear-progression-to-finance-bp/57702566 | Axon Moore Group Ltd | FP&A Analyst - Leeds - Clear progression to Finance BP | Leeds, West Yorkshire | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/assistant-management-accountant/57702505 | Ascend Learning Trust | Assistant Management Accountant | Swindon, Wiltshire | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/temporary-part-time-financial-accountant/57702480 | Robertson Bell | Temporary Part Time Financial Accountant | London | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-sowena-group-4504585808 | Sowena Group | Commercial Finance Analyst | Manchester, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fp-a-analyst-at-jss-4502889089 | JSS | FP&A Analyst | London Area, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-assistant-fp-a-at-benefact-group-4502874682 | Benefact Group | Finance Assistant (FP&A) | Gloucester, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/private-equity-analyst-remote-%24400k%E2%80%93%24800k-year-at-synthires-4502881504 | Synthires | Private Equity Analyst (Remote | $400K–$800K/year) | London Area, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-research-analyst-remote-%24400k%E2%80%93%24800k-year-at-synthires-4502890213 | Synthires | Investment Banking Research Analyst (Remote | $400K–$800K/year) | London Area, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/valuations-analyst-at-pra-group-nasdaq-praa-4503675371 | PRA Group (Nasdaq: PRAA) | Valuations Analyst | Greater London, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fund-financial-accountant-vct-at-trace-expert-accountancy-finance-recruitment-4502873860 | Trace | Expert Accountancy & Finance Recruitment | Fund Financial Accountant - VCT | City Of London, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/client-services-accountant-at-centralis-group-4413037386 | Centralis Group | Client Services Accountant | Didcot, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/general-ledger-accountant-at-solutions-driven-4502884440 | Solutions Driven | General Ledger Accountant | Leicester, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-venesky-brown-4503666749 | Venesky Brown | Financial Accountant | Orkney, Scotland, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/credit-risk-analyst/57702852 | SF Partners | Credit & Risk Analyst | Leicester, Leicestershire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/fp-a-analyst-clear-progression-route-to-finance-business-partner/57702886 | Axon Moore Group Ltd | FP&A Analyst - Clear progression route to Finance Business Partner | Leeds, West Yorkshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/treasury-analyst/57702769 | Communicate Recruitment Solutions LTD | Treasury Analyst | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/financial-accountant-family-office-investments/57702743 | Michael Page Banking | Financial Accountant - Family Office / Investments | London | note: via Reed
 
 ## Processed
