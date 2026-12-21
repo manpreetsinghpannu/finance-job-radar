@@ -7437,6 +7437,11 @@
    "register_name": null,
    "match": "none"
   },
+  "North East Mayoral Strategic Authority": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "North London NHS Foundation Trust": {
    "licensed": true,
    "register_name": "North London NHS Foundation Trust (NLFT)",
@@ -12046,6 +12051,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "mthree": {
+   "licensed": true,
+   "register_name": "Mthree Corporation Consulting Ltd",
+   "match": "prefix"
   },
   "one2one Recruitment": {
    "licensed": false,

@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2416 firms checked, 1008 matched, 1408 not found.
+Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2418 firms checked, 1009 matched, 1409 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1408)
+## Not found (1409)
 
 - &Dine
 - 01Health
@@ -888,6 +888,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - North
 - North Air
 - North East & North Cumbria ICB
+- North East Mayoral Strategic Authority
 - NoteMachine UK Ltd
 - Nottinghamshire Police
 - Novuna
@@ -1415,7 +1416,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - via ScotJobsNet
 - Şişecam
 
-## Matched automatically by close name; worth a glance (147)
+## Matched automatically by close name; worth a glance (148)
 
 - 3S Money → 3S Money Club Limited (prefix)
 - AVEVA → AVEVA Solutions Ltd (prefix)
@@ -1564,3 +1565,4 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Wells Fargo → Wells Fargo Bank N.A. (prefix)
 - Zuba → Zuba Technologies (prefix)
 - emh → EMH Global Ltd (prefix)
+- mthree → Mthree Corporation Consulting Ltd (prefix)

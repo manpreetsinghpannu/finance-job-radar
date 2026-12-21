@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T18:25:04.800Z",
+ "generated_at": "2026-12-21T18:50:09.733Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 355,
+   "matching": 356,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -11147,22 +11147,22 @@
    "cv": "Finance (FP&A) CV",
    "score": 16
   },
-  "https://www.linkedin.com/jobs/view/finance-analyst-revenue-at-goodman-masson-4504041669": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 21
-  },
   "https://www.linkedin.com/jobs/view/financial-analyst-fp-a-at-leggett-platt-4504832782": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 28
+  },
+  "https://www.linkedin.com/jobs/view/finance-analyst-revenue-at-goodman-masson-4504041669": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 21
   },
   "https://www.linkedin.com/jobs/view/management-accountant-at-sandvik-4503107713": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 17
   },
-  "https://www.linkedin.com/jobs/view/group-accountant-at-arco-experts-in-safety-4504848395": {
+  "https://www.linkedin.com/jobs/view/corporate-accountant-at-north-east-mayoral-strategic-authority-4503109840": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
@@ -11171,6 +11171,16 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 21
+  },
+  "https://www.linkedin.com/jobs/view/group-accountant-at-arco-experts-in-safety-4504848395": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/management-accountant-at-mthree-4503113227": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
   }
  }
 }

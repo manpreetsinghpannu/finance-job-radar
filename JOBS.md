@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Mon 21 Dec, 18:25** (UK time) · **2185 open roles** at 1324 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Mon 21 Dec, 18:50** (UK time) · **2187 open roles** at 1326 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Mon 21 Dec, 18:16** · hourly scan · checked 204 boards · **7 new roles**
+**Mon 21 Dec, 18:39** · hourly scan · checked 204 boards · **9 new roles**
 
 ### Finance (FP&A) CV: 7
 
@@ -19,16 +19,18 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 | 2026-12-21 | [Financial Analyst FP&A](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-at-leggett-platt-4504832782) | Leggett & Platt | Ammanford, Wales, United Kingdom | ❔ |
 | 2026-12-21 | [Finance Analyst - Revenue](https://www.linkedin.com/jobs/view/finance-analyst-revenue-at-goodman-masson-4504041669) | Goodman Masson | Maidenhead, England, United Kingdom | ✅ |
 | 2026-12-21 | [Junior Management Accountant](https://www.linkedin.com/jobs/view/junior-management-accountant-at-atlas-copco-group-4504039784) | Atlas Copco Group | Deeside, Wales, United Kingdom | ✅ |
+| 2026-12-21 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-mthree-4503113227) | mthree | London, England, United Kingdom | ✅ |
 | 2026-12-21 | [Management accountant](https://www.linkedin.com/jobs/view/management-accountant-at-sandvik-4503107713) | Sandvik | Tyrone, Northern Ireland, United Kingdom | ✅ |
 | 2026-12-21 | [Value & Pricing Analyst](https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400102788) | Sainsbury's | London, London, United Kingdom | ✅ |
 | 2026-12-21 | [Value & Pricing Analyst (12m FTC)](https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400102792) | Sainsbury's | London, London, United Kingdom | ✅ |
+| 2026-12-21 | [Corporate Accountant](https://www.linkedin.com/jobs/view/corporate-accountant-at-north-east-mayoral-strategic-authority-4503109840) | North East Mayoral Strategic Authority | Newcastle Upon Tyne, England, United Kingdom | ❔ |
 | 2026-12-21 | [Group Accountant](https://www.linkedin.com/jobs/view/group-accountant-at-arco-experts-in-safety-4504848395) | Arco: Experts In Safety | Kingston upon Hull, England Metropolitan Area | ❔ |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days at firms with a sponsor licence, ranked on title fit, junior level, how recent, London and sponsor licence. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (355 matching)
+**Finance (FP&A) CV** (356 matching)
 
 1. [Financial Analyst II (FP&A & Commercial Finance)](https://www.linkedin.com/jobs/view/financial-analyst-ii-fp-a-commercial-finance-at-zebra-technologies-4495402547) · Zebra Technologies · Bourne End, England, United Kingdom · posted 2026-12-02 · ✅
 2. [Commercial Finance Analyst - Retail Costs / Shrink](https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400103813) · Sainsbury's · London, London, United Kingdom · posted 2026-12-18 · ✅
@@ -70,7 +72,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Monday 21 December
 
 <details>
-<summary><b>18:16</b> · hourly scan · <b>7 new</b> → Finance 7</summary>
+<summary><b>18:39</b> · hourly scan · <b>9 new</b> → Finance 9</summary>
 
 #### Finance (FP&A) CV: 7
 
@@ -83,6 +85,27 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | 2026-12-21 | [Value & Pricing Analyst](https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400102788) | Sainsbury's | London, London, United Kingdom | ✅ |
 | 2026-12-21 | [Value & Pricing Analyst (12m FTC)](https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400102792) | Sainsbury's | London, London, United Kingdom | ✅ |
 | 2026-12-21 | [Group Accountant](https://www.linkedin.com/jobs/view/group-accountant-at-arco-experts-in-safety-4504848395) | Arco: Experts In Safety | Kingston upon Hull, England Metropolitan Area | ❔ |
+
+</details>
+
+<details>
+<summary><b>17:16</b> · hourly scan · <b>11 new</b> → Finance 8 · Credit 1 · Investment 1 · Other 1</summary>
+
+#### Finance (FP&A) CV: 8
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-21 | [Financial Analyst FP&A](https://www.linkedin.com/jobs/view/financial-analyst-fp-a-at-leggett-platt-4504832782) | Leggett & Platt | Ammanford, Wales, United Kingdom | ❔ |
+| 2026-12-21 | [Finance Analyst - Revenue](https://www.linkedin.com/jobs/view/finance-analyst-revenue-at-goodman-masson-4504041669) | Goodman Masson | Maidenhead, England, United Kingdom | ✅ |
+| 2026-12-21 | [Junior Management Accountant](https://www.linkedin.com/jobs/view/junior-management-accountant-at-atlas-copco-group-4504039784) | Atlas Copco Group | Deeside, Wales, United Kingdom | ✅ |
+| 2026-12-21 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-mthree-4503113227) | mthree | London, England, United Kingdom | ✅ |
+| 2026-12-21 | [Management accountant](https://www.linkedin.com/jobs/view/management-accountant-at-sandvik-4503107713) | Sandvik | Tyrone, Northern Ireland, United Kingdom | ✅ |
+| 2026-12-21 | [Value & Pricing Analyst](https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400102788) | Sainsbury's | London, London, United Kingdom | ✅ |
+| 2026-12-21 | [Value & Pricing Analyst (12m FTC)](https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400102792) | Sainsbury's | London, London, United Kingdom | ✅ |
+| 2026-12-21 | [Corporate Accountant](https://www.linkedin.com/jobs/view/corporate-accountant-at-north-east-mayoral-strategic-authority-4503109840) | North East Mayoral Strategic Authority | Newcastle Upon Tyne, England, United Kingdom | ❔ |
+| 2026-12-21 | [Group Accountant](https://www.linkedin.com/jobs/view/group-accountant-at-arco-experts-in-safety-4504848395) | Arco: Experts In Safety | Kingston upon Hull, England Metropolitan Area | ❔ |
+
+<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -2224,9 +2247,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1421)](#finance-fpa-cv-1421) · [Credit (198)](#credit-cv-198) · [Equity (57)](#equity-cv-57) · [Investment (194)](#investment-ib--pe-cv-194) · [Consulting (29)](#consulting-cv-29) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (207)](#other-fits-no-cv-closely-may-still-be-worth-a-look-207)
+Everything matched so far, newest first within each CV: [Finance (1423)](#finance-fpa-cv-1423) · [Credit (198)](#credit-cv-198) · [Equity (57)](#equity-cv-57) · [Investment (194)](#investment-ib--pe-cv-194) · [Consulting (29)](#consulting-cv-29) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (207)](#other-fits-no-cv-closely-may-still-be-worth-a-look-207)
 
-### Finance (FP&A) CV: 1421
+### Finance (FP&A) CV: 1423
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2250,6 +2273,7 @@ Everything matched so far, newest first within each CV: [Finance (1421)](#financ
 | 2026-12-21 | [Assistant Management Accountant](https://www.linkedin.com/jobs/view/assistant-management-accountant-at-tulleys-4504808490) | Tulleys | Turners Hill, England, United Kingdom | ❔ |
 | 2026-12-21 | [Assistant Management Accountant](https://www.linkedin.com/jobs/view/assistant-management-accountant-at-culina-4503102525) | Culina | Sheffield, England, United Kingdom | ❔ |
 | 2026-12-21 | [Finanzbuchhalter / Finance Analyst](https://www.linkedin.com/jobs/view/finanzbuchhalter-finance-analyst-at-ncr-atleos-4504043533) | NCR Atleos | Hatfield, England, United Kingdom | ❔ |
+| 2026-12-21 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-mthree-4503113227) | mthree | London, England, United Kingdom | ✅ |
 | 2026-12-21 | [Finance Business Partner - (9625)](https://www.linkedin.com/jobs/view/finance-business-partner-9625-at-the-manchester-metropolitan-university-4504575001) | The Manchester Metropolitan University | Manchester, England, United Kingdom | ✅ |
 | 2026-12-21 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-c-c-group-4503106235) | C&C Group | Greater Bristol Area, United Kingdom | ✅ |
 | 2026-12-21 | [Management accountant](https://www.linkedin.com/jobs/view/management-accountant-at-sandvik-4503107713) | Sandvik | Tyrone, Northern Ireland, United Kingdom | ✅ |
@@ -2274,6 +2298,7 @@ Everything matched so far, newest first within each CV: [Finance (1421)](#financ
 | 2026-12-21 | [Client Services Accountant](https://www.linkedin.com/jobs/view/client-services-accountant-at-centralis-group-4413037386) | Centralis Group | Didcot, England, United Kingdom | ❔ |
 | — | [Porsche Assistant Accountant](https://www.reed.co.uk/jobs/porsche-assistant-accountant/57703675) | Sytner Group | Solihull, West Midlands (County) | ❔ |
 | 2026-12-21 | [Technical Accountant](https://www.s1jobs.com/job/technical-accountant-127926020) | Rutherford Cross | Falkirk, Scotland | ❔ |
+| 2026-12-21 | [Corporate Accountant](https://www.linkedin.com/jobs/view/corporate-accountant-at-north-east-mayoral-strategic-authority-4503109840) | North East Mayoral Strategic Authority | Newcastle Upon Tyne, England, United Kingdom | ❔ |
 | 2026-12-21 | [Group Accountant](https://www.linkedin.com/jobs/view/group-accountant-at-arco-experts-in-safety-4504848395) | Arco: Experts In Safety | Kingston upon Hull, England Metropolitan Area | ❔ |
 | — | [Accountant (12 month fixed term contract)](https://www.reed.co.uk/jobs/accountant-12-month-fixed-term-contract/57695281) | Willmott Dixon | Letchworth Garden City, Hertfordshire | ✅ |
 | — | [Temporary Part Time Financial Accountant](https://www.reed.co.uk/jobs/temporary-part-time-financial-accountant/57702480) | Robertson Bell | London | ❔ |
@@ -4458,10 +4483,10 @@ Everything matched so far, newest first within each CV: [Finance (1421)](#financ
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Mon 21 Dec, 18:23 | Assistant Management Accountant | Nigel Wright Group |
-| Mon 21 Dec, 18:22 | Accountant Abc14042 | S1Jobs |
-| Mon 21 Dec, 18:19 | Investment Analyst - Alternatives | LGPS Central |
-| Mon 21 Dec, 18:16 | Consumer Credit Underwriter | Ultimate Banking |
+| Mon 21 Dec, 18:48 | Assistant Management Accountant | Nigel Wright Group |
+| Mon 21 Dec, 18:45 | Accountant Abc14042 | S1Jobs |
+| Mon 21 Dec, 18:42 | Investment Analyst - Alternatives | LGPS Central |
+| Mon 21 Dec, 18:39 | Consumer Credit Underwriter | Ultimate Banking |
 | Mon 21 Dec, 17:25 | Emerging Markets Corporate Credit Analyst - Hedge Fund - Selby Jennings | eFinancialCareers |
 | Mon 21 Dec, 17:25 | Finance Analyst - Reporting & Data Analytics | Vitae Financial Recruitment Limited |
 | Mon 21 Dec, 17:20 | Finance Business Partner | Riviera Travel |
