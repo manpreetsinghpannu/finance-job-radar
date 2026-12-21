@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T02:22:27.556Z",
+ "generated_at": "2026-12-21T02:41:42.433Z",
  "order": [
   "finance",
   "credit",
@@ -2041,11 +2041,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://mgpru.wd3.myworkdayjobs.com/mandgprudential/job/London/Investment-Analyst-or-Associate_R20557": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 12
   },
   "https://www.linkedin.com/jobs/view/experienced-analysts-investment-banking-at-financial-technology-partners-ft-partners-4457289463": {
    "id": "investment",

@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Mon 21 Dec, 02:22** (UK time) · **2170 open roles** at 1301 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Mon 21 Dec, 02:41** (UK time) · **2169 open roles** at 1301 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Mon 21 Dec, 02:13** · hourly scan · checked 202 boards · **9 new roles**
+**Mon 21 Dec, 02:34** · hourly scan · checked 202 boards · **9 new roles**
 
 ### Finance (FP&A) CV: 6
 
@@ -82,7 +82,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Monday 21 December
 
 <details>
-<summary><b>02:13</b> · hourly scan · <b>9 new</b> → Finance 6 · Credit 1 · Other 2</summary>
+<summary><b>02:34</b> · hourly scan · <b>9 new</b> → Finance 6 · Credit 1 · Other 2</summary>
 
 #### Finance (FP&A) CV: 6
 
@@ -2156,7 +2156,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1401)](#finance-fpa-cv-1401) · [Credit (200)](#credit-cv-200) · [Equity (57)](#equity-cv-57) · [Investment (195)](#investment-ib--pe-cv-195) · [Consulting (30)](#consulting-cv-30) · [Real Estate (38)](#real-estate-cv-38) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (207)](#other-fits-no-cv-closely-may-still-be-worth-a-look-207)
+Everything matched so far, newest first within each CV: [Finance (1401)](#finance-fpa-cv-1401) · [Credit (200)](#credit-cv-200) · [Equity (56)](#equity-cv-56) · [Investment (195)](#investment-ib--pe-cv-195) · [Consulting (30)](#consulting-cv-30) · [Real Estate (38)](#real-estate-cv-38) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (207)](#other-fits-no-cv-closely-may-still-be-worth-a-look-207)
 
 ### Finance (FP&A) CV: 1401
 
@@ -3769,7 +3769,7 @@ Everything matched so far, newest first within each CV: [Finance (1401)](#financ
 | 2026-10-27 | [Graduate Credit Policy Analyst](https://ayvens.wd3.myworkdayjobs.com/ayvenscareers/job/Bristol-CEC/Credit-Policy-Analyst_JR_10039776-1) | Ayvens | Bristol CEC | ✅ |
 | 2026-10-09 | [Credit Portfolio Group – XVA Pricing & Capital Solutions EMEA - Analyst or Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210798397) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 
-### Equity CV: 57
+### Equity CV: 56
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3810,7 +3810,6 @@ Everything matched so far, newest first within each CV: [Finance (1401)](#financ
 | 2026-11-23 | [Investment Analyst – Public & Private Equities - $5bn Investment Fund](https://www.linkedin.com/jobs/view/investment-analyst-%E2%80%93-public-private-equities-%245bn-investment-fund-at-mondrian-delta-4492617504) | Mondrian Delta | London Area, United Kingdom | ❔ |
 | 2026-11-23 | [2027 Asset Management Investments - Equities - Analyst Training Program - London](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210811189) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 | 2026-11-23 | [Equity Quant Researcher](https://www.linkedin.com/jobs/view/equity-quant-researcher-hedge-fund-london-at-undisclosed-4493615957) | Undisclosed | Hedge Fund, London | ❔ |
-| 2026-11-20 | [Investment Analyst or Associate](https://mgpru.wd3.myworkdayjobs.com/mandgprudential/job/London/Investment-Analyst-or-Associate_R20557) | M&G | London | ✅ |
 | 2026-11-19 | [Portfolio Analyst (HCP Investment Team)](https://hiscox.wd3.myworkdayjobs.com/hiscox_external_site/job/Bermuda/Portfolio-Analyst--HCP-Investment-Team-_R0020554) | Hiscox | Bermuda · London - 22 Bishopsgate | ✅ |
 | 2026-11-19 | [Quantitative Researcher, Systematic Equities](https://www.linkedin.com/jobs/view/quantitative-researcher-systematic-equities-at-millennium-4371171326) | Millennium | London, England, United Kingdom | ✅ |
 | 2026-11-18 | [Equity Research Analyst (Graduate or 1 years' experience buy/sell side)](https://rothschildandco.wd3.myworkdayjobs.com/rothschildandco_lateral/job/London/Equity-Research-Analyst--1-years--experience-buy-or-sell-side-_JR016544) | Rothschild & Co | London | ✅ |
@@ -4371,15 +4370,16 @@ Everything matched so far, newest first within each CV: [Finance (1401)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>548 roles taken off the list because the firm closed the posting</summary>
+<summary>549 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Mon 21 Dec, 02:22 | Finance Analyst (Temporary) | Talentedge |
-| Mon 21 Dec, 02:22 | Assistant Accountant | Reed |
-| Mon 21 Dec, 02:17 | Treasury Accountant | Goodman Masson |
-| Mon 21 Dec, 02:16 | FP&A Analyst | ITRS |
-| Mon 21 Dec, 02:13 | VodafoneThree Graduate Finance Programme - Core Finance | VodafoneThree |
+| Mon 21 Dec, 02:41 | Finance Analyst (Temporary) | Talentedge |
+| Mon 21 Dec, 02:41 | Assistant Accountant | Reed |
+| Mon 21 Dec, 02:39 | Treasury Accountant | Goodman Masson |
+| Mon 21 Dec, 02:38 | FP&A Analyst | ITRS |
+| Mon 21 Dec, 02:35 | VodafoneThree Graduate Finance Programme - Core Finance | VodafoneThree |
+| Mon 21 Dec, 02:34 | Investment Analyst or Associate | M&G |
 | Mon 21 Dec, 01:49 | Management Accountant - Maternity Cover | TheyDo - Journey Management |
 | Mon 21 Dec, 01:23 | Quantitative Research Analyst | Graham Capital Management, L.P. |
 | Mon 21 Dec, 01:23 | Workforce Finance Analyst | BRITISH MEDICAL ASSOCIATION |
