@@ -10877,6 +10877,11 @@
    "register_name": "Trustly UK Limited",
    "match": "exact"
   },
+  "Tulleys": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Turner & Townsend": {
    "licensed": true,
    "register_name": "Turner & Townsend Ltd",

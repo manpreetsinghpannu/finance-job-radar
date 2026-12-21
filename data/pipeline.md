@@ -5015,5 +5015,12 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-jd-com-4504007968 | JD.COM | Finance Business Partner | London Area, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/porsche-assistant-accountant/57703675 | Sytner Group | Porsche Assistant Accountant | Solihull, West Midlands (County) | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/financial-controller/57703630 | Reed | Financial Controller | Derby, Derbyshire | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-c-c-group-4503106235 | C&C Group | Finance Business Partner | Greater Bristol Area, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/high-yield-bond-origination-leveraged-finance-md-at-bbva-4496334552 | BBVA | High Yield Bond Origination & Leveraged Finance, MD | London, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/risk-analyst-%E2%80%93-supervision-at-uk-regulators-%E2%80%8B-network-4503100399 | UK Regulators' Network | Risk Analyst – Supervision | Birmingham, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/wealth-asset-management-fig-m-a-associate-at-alvarez-marsal-4496340338 | Alvarez & Marsal | Wealth & Asset Management FIG M&A - Associate | London, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-tulleys-4504808490 | Tulleys | Assistant Management Accountant | Turners Hill, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/assistant-accountant-german-or-dutch-speaking-remote/57703980 | Reed | Assistant Accountant - German or Dutch Speaking - Remote | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/portfolio-monitoring-consultant-private-equity-contract-marks-sattin-fs/57703884 | eFinancialCareers | Portfolio Monitoring Consultant - Private Equity Contract - Marks Sattin FS | London | note: via Reed
 
 ## Processed
