@@ -1632,6 +1632,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Boots": {
+   "licensed": true,
+   "register_name": "The Boots Group Services Limited",
+   "match": "exact"
+  },
   "Boots UK": {
    "licensed": true,
    "register_name": "The Boots Group Services Limited",
@@ -10411,6 +10416,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "The Manchester Metropolitan University": {
+   "licensed": true,
+   "register_name": "MANCHESTER METROPOLITAN UNIVERSITY",
+   "match": "exact"
   },
   "The Newt in Somerset": {
    "licensed": false,

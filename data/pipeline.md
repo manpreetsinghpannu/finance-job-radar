@@ -4961,5 +4961,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.adzuna.co.uk/jobs/details/6011795478 | Allegion | Credit Adjustment Specialist | UK | posted: 2026-12-20 | note: via Adzuna
 - [ ] https://www.linkedin.com/jobs/view/credit-data-commercial-specialist-new%0Acardiff-london-or-remote-uk-at-monzo9-4503640244 | Monzo9 | Credit Data Commercial Specialist New Cardiff, London or Remote (UK) | Cardiff, Wales, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/spv-accountant-is-at-g4s-4504565035 | G4S | SPV Accountant IS | Tewkesbury, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-graduate-scheme-at-boots-4504568233 | Boots | Finance Graduate Scheme | Nottingham, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-9625-at-the-manchester-metropolitan-university-4504575001 | The Manchester Metropolitan University | Finance Business Partner - (9625) | Manchester, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/spv-financial-accountant-at-g4s-4504556439 | G4S | SPV Financial Accountant | Tewkesbury, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/front-office-quantitative-analyst-quanteam/57700539 | eFinancialCareers | Front Office Quantitative Analyst - Quanteam | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/quant-macro-strategies-london--base-bonus/57700561 | eFinancialCareers | Quant Macro Strategies / London / £ Base Bonus | London | note: via Reed
 
 ## Processed
