@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Tue 22 Dec, 01:23** (UK time) · **2170 open roles** at 1310 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Tue 22 Dec, 01:47** (UK time) · **2170 open roles** at 1310 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Tue 22 Dec, 01:13** · hourly scan · checked 204 boards · **0 new roles**
+**Tue 22 Dec, 01:35** · hourly scan · checked 204 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Tue 22 Dec, 00:16** (4: Finance 4); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Tuesday 22 December
 
-<sub>Nothing new at: 01:13</sub>
+<sub>Nothing new at: 01:35</sub>
 
 <details>
 <summary><b>00:16</b> · hourly scan · <b>4 new</b> → Finance 4</summary>
@@ -2197,9 +2197,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1408)](#finance-fpa-cv-1408) · [Credit (195)](#credit-cv-195) · [Equity (57)](#equity-cv-57) · [Investment (196)](#investment-ib--pe-cv-196) · [Consulting (29)](#consulting-cv-29) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (206)](#other-fits-no-cv-closely-may-still-be-worth-a-look-206)
+Everything matched so far, newest first within each CV: [Finance (1407)](#finance-fpa-cv-1407) · [Credit (196)](#credit-cv-196) · [Equity (57)](#equity-cv-57) · [Investment (196)](#investment-ib--pe-cv-196) · [Consulting (29)](#consulting-cv-29) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (206)](#other-fits-no-cv-closely-may-still-be-worth-a-look-206)
 
-### Finance (FP&A) CV: 1408
+### Finance (FP&A) CV: 1407
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3392,7 +3392,6 @@ Everything matched so far, newest first within each CV: [Finance (1408)](#financ
 | 2026-11-22 | [Commercial Analyst](https://www.linkedin.com/jobs/view/commercial-analyst-at-capital-one-4469104807) | Capital One | London, England, United Kingdom | ✅ |
 | — | [Commercial Analyst Role](https://www.reed.co.uk/jobs/commercial-analyst-role/57590392) | DHL | Slough, Berkshire | ✅ |
 | 2026-11-22 | [Management Accountant - Family Office](https://www.linkedin.com/jobs/view/management-accountant-family-office-at-aria-partners-4490314348) | Aria Partners | London Area, United Kingdom | ❔ |
-| 2026-11-22 | [Finance Business Partner (FTSE 250- multi role campaign)](https://www.linkedin.com/jobs/view/finance-business-partner-ftse-250-multi-role-campaign-at-jss-4492359398) | JSS | Hertfordshire, England, United Kingdom | ❔ |
 | 2026-11-22 | [Management Accountant FTC](https://www.reed.co.uk/jobs/management-accountant-ftc/57599741) | Reed | Bristol, Avon | ❔ |
 | 2026-11-22 | [Division Assistant Accountant](https://www.linkedin.com/jobs/view/division-assistant-accountant-at-lookers-motor-group-limited-4439220813) | Lookers Motor Group Limited | Stoke-On-Trent, England, United Kingdom | ❔ |
 | 2026-11-22 | [Divison Assistant Accountant](https://www.linkedin.com/jobs/view/divison-assistant-accountant-at-lookers-motor-group-limited-4448444862) | Lookers Motor Group Limited | Newcastle Upon Tyne, England, United Kingdom | ❔ |
@@ -4416,8 +4415,8 @@ Everything matched so far, newest first within each CV: [Finance (1408)](#financ
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Tue 22 Dec, 01:21 | Assistant Accountant | Kennedy Pearce Consulting |
-| Tue 22 Dec, 01:13 | Associate - Non-Core & Loan Servicing, CIB Debt Products | Lloyds Banking Group |
+| Tue 22 Dec, 01:45 | Assistant Accountant | Kennedy Pearce Consulting |
+| Tue 22 Dec, 01:44 | Finance Business Partner (FTSE 250- multi role campaign) | JSS |
 | Tue 22 Dec, 00:24 | Assistant Management Accountant | Civic Recruitment Limited |
 | Tue 22 Dec, 00:24 | Group Financial Controller | Pennon Group |
 | Tue 22 Dec, 00:24 | Management Accountant | Hays Accounts and Finance |
