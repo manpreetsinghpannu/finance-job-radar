@@ -392,6 +392,11 @@
    "register_name": "Airwallex (UK) Limited",
    "match": "alias"
   },
+  "Akkodis": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "AlTi Tiedemann Global": {
    "licensed": false,
    "register_name": null,
@@ -3951,6 +3956,11 @@
    "licensed": true,
    "register_name": "Form3 Technology Limited",
    "match": "prefix"
+  },
+  "Formula.": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Fortis Search": {
    "licensed": false,
@@ -8812,6 +8822,11 @@
    "register_name": "Regent College",
    "match": "exact"
   },
+  "Regional & City Airports": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Rehyn": {
    "licensed": false,
    "register_name": null,
@@ -9233,6 +9248,11 @@
    "match": "none"
   },
   "STORMX RECRUITMENT LIMITED": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "STR": {
    "licensed": false,
    "register_name": null,
    "match": "none"

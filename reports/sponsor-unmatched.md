@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2439 firms checked, 1014 matched, 1425 not found.
+Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2443 firms checked, 1014 matched, 1429 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1425)
+## Not found (1429)
 
 - &Dine
 - 01Health
@@ -55,6 +55,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Agility Resourcing
 - Agratas – A Tata Enterprise
 - Aila Recruitment
+- Akkodis
 - AlTi Tiedemann Global
 - Alan Mitchell
 - Aldermore Bank
@@ -489,6 +490,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Foodbuy Group
 - Fordham Talent Partnership
 - Forge Talent
+- Formula.
 - Fortis Search
 - Fortiva
 - Found-U
@@ -1052,6 +1054,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Refresco
 - Regal Brooke Limited
 - Regen Solutions
+- Regional & City Airports
 - Rehyn
 - Rendall & Rittner
 - Renfrewshire Leisure Limited T/A OneRen
@@ -1103,6 +1106,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - STEP Fusion
 - STONEMONT PARTNERS LIMITED
 - STORMX RECRUITMENT LIMITED
+- STR
 - SUEZ
 - Saffron Housing Trust Limited
 - Sailglobal

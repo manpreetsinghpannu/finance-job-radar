@@ -5127,4 +5127,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/assistant-accountant--hybrid-working/57704292 | Harvey John | Assistant Accountant | Hybrid- Working | London | note: via Reed
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-127929343 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
 
+- [ ] https://jobs.ashbyhq.com/oaknorth/3321d6f8-a844-45ce-8914-5f80022a58e8 | OakNorth | Associate - Debt Finance | Birmingham | posted: 2026-12-22
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-str-4503500858 | STR | Finance Business Partner | Aberdeen, Scotland, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-analyst-at-formula-4505421260 | Formula. | Commercial Analyst | London Area, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-analyst-at-regional-city-airports-rca-4503513449 | Regional & City Airports (RCA) | Commercial Analyst | Exeter, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/change-analyst-business-readiness-asset-management/57707337 | Akkodis | Change Analyst - Business Readiness & Asset Management | London | note: via Reed
+
 ## Processed
