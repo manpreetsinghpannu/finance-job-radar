@@ -712,6 +712,11 @@
    "register_name": "Aptura AI UK Ltd.",
    "match": "exact"
   },
+  "Aquaterra Energy": {
+   "licensed": true,
+   "register_name": "Aquaterra Energy Ltd",
+   "match": "exact"
+  },
   "Aquila Talent": {
    "licensed": false,
    "register_name": null,
@@ -5752,6 +5757,11 @@
    "register_name": "KEPLIN GROUP LIMITED",
    "match": "exact"
   },
+  "Kersia UK": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Kersia, inventing a food safe world": {
    "licensed": false,
    "register_name": null,
@@ -8503,6 +8513,11 @@
    "match": "alias"
   },
   "PwC UK": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Pybus Recruitment": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -11513,6 +11528,11 @@
    "match": "exact"
   },
   "W Talent": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "WEALTHLINK RECRUITMENT LTD": {
    "licensed": false,
    "register_name": null,
    "match": "none"

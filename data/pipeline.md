@@ -5093,5 +5093,15 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/syndicate-accountant-at-hfg-insurance-recruitment-4504427969 | HFG Insurance Recruitment | Syndicate Accountant | City Of London, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/fp-a-analyst/57705580 | High Finance (UK) Limited T/A HFG | FP&A Analyst | London | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/investment-analyst-restructuring-special-sits/57705790 | Stonebridge Executive Search | Investment Analyst (Restructuring/Special Sits) | London | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/commercial-finance-business-partner-at-c-c-group-4503106235 | C&C Group | Commercial Finance Business Partner | Greater Bristol Area, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/research-analyst-at-michael-page-4505179635 | Michael Page | Research Analyst | City Of London, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-m-f-at-kersia-uk-4504125575 | Kersia UK | Management Accountant (M/F) | Bury, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-aquaterra-energy-4503189032 | Aquaterra Energy | Management Accountant | Norwich, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-plant-accountant-at-harman-international-4503195251 | HARMAN International | Assistant Plant Accountant | Worthing, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-at-iconic-resourcing-4505184361 | Iconic Resourcing | Accountant | Glasgow, Scotland, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-at-pybus-recruitment-4505193150 | Pybus Recruitment | Accountant | Darlington, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/investment-analyst/57706203 | WEALTHLINK RECRUITMENT LTD | Investment Analyst | Coventry, West Midlands (County) | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/part-qualified-management-accountant/57706181 | Mitchell Adam | Part Qualified Management Accountant | Coventry, West Midlands (County) | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/client-accountant/57706144 | Reed | Client Accountant | London | note: via Reed
 
 ## Processed
