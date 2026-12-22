@@ -5072,5 +5072,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/credit-research-analyst-at-covalent-capital-4504419054 | Covalent Capital | Credit Research Analyst | England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/assistant-accountant-at-vrs-uk-4503138973 | VRS UK | Assistant Accountant | Crewe-By-Farndon, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-ineos-4505146519 | INEOS | Finance Analyst | London Area, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-south-west-water-4504416695 | South West Water | Finance Analyst | Exeter, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-south-west-water-4504428102 | South West Water | Finance Business Partner | Exeter, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/finance-graduate-scheme/57704785 | Boots.com | Finance Graduate Scheme | Nottingham, Nottinghamshire | note: via Reed
+- [ ] https://www.s1jobs.com/job/quantity-surveyor-allan-water-house-102674-499262-127926561 | S1Jobs | Quantity Surveyor Allan Water House 102674 499262 | Scotland | note: via S1Jobs
 
 ## Processed

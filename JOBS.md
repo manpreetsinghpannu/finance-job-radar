@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Tue 22 Dec, 05:26** (UK time) · **2160 open roles** at 1312 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Tue 22 Dec, 06:24** (UK time) · **2163 open roles** at 1313 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,21 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Tue 22 Dec, 05:13** · hourly scan · checked 204 boards · **1 new role**
+**Tue 22 Dec, 06:13** · hourly scan · checked 204 boards · **4 new roles**
 
-### Finance (FP&A) CV: 1
+### Finance (FP&A) CV: 2
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-22 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-ineos-4505146519) | INEOS | London Area, United Kingdom | ❔ |
+| 2026-12-22 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-south-west-water-4504416695) | South West Water | Exeter, England, United Kingdom | ❔ |
+| 2026-12-22 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-south-west-water-4504428102) | South West Water | Exeter, England, United Kingdom | ❔ |
+
+### Other (fits no CV closely, may still be worth a look): 2
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| — | [Finance Graduate Scheme](https://www.reed.co.uk/jobs/finance-graduate-scheme/57704785) | Boots.com | Nottingham, Nottinghamshire | ❔ |
+| — | [Quantity Surveyor Allan Water House 102674 499262](https://www.s1jobs.com/job/quantity-surveyor-allan-water-house-102674-499262-127926561) | S1Jobs | Scotland | ❔ |
 
 ## Top picks for each CV
 
@@ -62,6 +70,25 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Tuesday 22 December
+
+<details>
+<summary><b>06:13</b> · hourly scan · <b>4 new</b> → Finance 2 · Other 2</summary>
+
+#### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-22 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-south-west-water-4504416695) | South West Water | Exeter, England, United Kingdom | ❔ |
+| 2026-12-22 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-south-west-water-4504428102) | South West Water | Exeter, England, United Kingdom | ❔ |
+
+#### Other (fits no CV closely, may still be worth a look): 2
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| — | [Finance Graduate Scheme](https://www.reed.co.uk/jobs/finance-graduate-scheme/57704785) | Boots.com | Nottingham, Nottinghamshire | ❔ |
+| — | [Quantity Surveyor Allan Water House 102674 499262](https://www.s1jobs.com/job/quantity-surveyor-allan-water-house-102674-499262-127926561) | S1Jobs | Scotland | ❔ |
+
+</details>
 
 <details>
 <summary><b>05:13</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -2206,50 +2233,18 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>05:42</b> · hourly scan · <b>7 new</b> → Finance 4 · Credit 1 · Investment 1 · Other 1</summary>
-
-#### Finance (FP&A) CV: 4
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-14 | [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-robert-half-4500345698) | Robert Half | London Area, United Kingdom | ✅ |
-| 2026-12-14 | [Finance Business Partner - FP&A](https://www.reed.co.uk/jobs/finance-business-partner-fp-a/57684149) | Michael Page Finance | Richmond, Surrey, Surrey | ❔ |
-| 2026-12-14 | [Treasury Systems Level 2 Support Analyst – Ideally with FIS Integrity Experience](https://www.linkedin.com/jobs/view/treasury-systems-level-2-support-analyst-%E2%80%93-ideally-with-fis-integrity-experience-at-free-work-uk-4502255412) | Free-Work UK | London, England, United Kingdom | ❔ |
-| 2026-12-14 | [Stock Accountant](https://www.reed.co.uk/jobs/stock-accountant/57682860) | Greenwell Gleeson | Telford, Shropshire | ❔ |
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-15 | [Deckers Brands Credit Analyst 12 Month FTC (Maternity)](https://www.linkedin.com/jobs/view/deckers-brands-credit-analyst-12-month-ftc-maternity-at-bof-careers-4501409960) | BoF Careers | London, England, United Kingdom | ❔ |
-
-#### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-14 | [Investment Banking Associate, Sports, Media & Entertainment](https://www.linkedin.com/jobs/view/investment-banking-associate-sports-media-entertainment-at-william-blair-4500360184) | William Blair | London, England, United Kingdom | ✅ |
-
-#### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-15 | [Future Finance Graduate Programme](https://www.linkedin.com/jobs/view/future-finance-graduate-programme-at-targetjobs-uk-4501426065) | targetjobs UK | Bexhill, England, United Kingdom | ❔ |
-
-<sub>2 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1401)](#finance-fpa-cv-1401) · [Credit (195)](#credit-cv-195) · [Equity (57)](#equity-cv-57) · [Investment (195)](#investment-ib--pe-cv-195) · [Consulting (28)](#consulting-cv-28) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (205)](#other-fits-no-cv-closely-may-still-be-worth-a-look-205)
+Everything matched so far, newest first within each CV: [Finance (1402)](#finance-fpa-cv-1402) · [Credit (195)](#credit-cv-195) · [Equity (57)](#equity-cv-57) · [Investment (195)](#investment-ib--pe-cv-195) · [Consulting (28)](#consulting-cv-28) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (207)](#other-fits-no-cv-closely-may-still-be-worth-a-look-207)
 
-### Finance (FP&A) CV: 1401
+### Finance (FP&A) CV: 1402
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-12-22 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-ineos-4505146519) | INEOS | London Area, United Kingdom | ❔ |
+| 2026-12-22 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-south-west-water-4504416695) | South West Water | Exeter, England, United Kingdom | ❔ |
 | 2026-12-22 | [Assistant Accountant](https://www.linkedin.com/jobs/view/assistant-accountant-at-vrs-uk-4503138973) | VRS UK | Crewe-By-Farndon, England, United Kingdom | ✅ |
+| 2026-12-22 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-south-west-water-4504428102) | South West Water | Exeter, England, United Kingdom | ❔ |
 | 2026-12-22 | [Group Financial Accountant](https://www.adzuna.co.uk/jobs/details/6016470062) | Robert Walters | Penn Fields, Wolverhampton | ✅ |
 | 2026-12-22 | [Revenue Accountant](https://www.adzuna.co.uk/jobs/details/6016478773) | Cammach Bryant Ltd | Aberdeen, Aberdeenshire | ❔ |
 | 2026-12-21 | [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-sowena-group-4504585808) | Sowena Group | Manchester, England, United Kingdom | ❔ |
@@ -3459,7 +3454,6 @@ Everything matched so far, newest first within each CV: [Finance (1401)](#financ
 | 2026-11-21 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-fairbanks-environmental-4475265128) | Fairbanks Environmental | Skelmersdale, England, United Kingdom | ✅ |
 | 2026-11-21 | [Assistant Financial Accountant](https://www.linkedin.com/jobs/view/assistant-financial-accountant-at-csl-4490701998) | CSL | Merseyside, England, United Kingdom | ✅ |
 | 2026-11-21 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-believ-4474895893) | Believ | London Area, United Kingdom | ❔ |
-| 2026-11-21 | [NetSuite Accountant](https://www.linkedin.com/jobs/view/netsuite-accountant-at-goodman-masson-4492875990) | Goodman Masson | London Area, United Kingdom | ✅ |
 | 2026-11-21 | [Interim Accountant - Local Government](https://www.linkedin.com/jobs/view/interim-accountant-local-government-at-grant-thornton-uk-4476829156) | Grant Thornton UK | Edinburgh, Scotland, United Kingdom | ✅ |
 | 2026-11-21 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-ds-smith-4439892855) | DS Smith | Caerphilly, Wales, United Kingdom | ✅ |
 | 2026-11-21 | [Treasury Controller](https://www.linkedin.com/jobs/view/treasury-controller-at-hill-dickinson-llp-4485391409) | Hill Dickinson LLP | Liverpool, England, United Kingdom | ✅ |
@@ -4234,10 +4228,12 @@ Everything matched so far, newest first within each CV: [Finance (1401)](#financ
 | 2026-11-08 | [Investment Operations Analyst](https://www.linkedin.com/jobs/view/investment-operations-analyst-at-lgps-central-4488771441) | LGPS Central | Wolverhampton, England, United Kingdom | ✅ |
 | 2026-11-03 | [UK Product Team – NAV & Valuation Oversight - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210804341) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 
-### Other (fits no CV closely, may still be worth a look): 205
+### Other (fits no CV closely, may still be worth a look): 207
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| — | [Finance Graduate Scheme](https://www.reed.co.uk/jobs/finance-graduate-scheme/57704785) | Boots.com | Nottingham, Nottinghamshire | ❔ |
+| — | [Quantity Surveyor Allan Water House 102674 499262](https://www.s1jobs.com/job/quantity-surveyor-allan-water-house-102674-499262-127926561) | S1Jobs | Scotland | ❔ |
 | 2026-12-21 | [Finance Graduate Scheme](https://www.linkedin.com/jobs/view/finance-graduate-scheme-at-boots-4504568233) | Boots | Nottingham, England, United Kingdom | ✅ |
 | — | [Front Office Quantitative Analyst - Quanteam](https://www.reed.co.uk/jobs/front-office-quantitative-analyst-quanteam/57700539) | eFinancialCareers | London | ✅ |
 | — | [Quant Macro Strategies / London / £ Base Bonus](https://www.reed.co.uk/jobs/quant-macro-strategies-london--base-bonus/57700561) | eFinancialCareers | London | ✅ |
@@ -4447,10 +4443,11 @@ Everything matched so far, newest first within each CV: [Finance (1401)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>635 roles taken off the list because the firm closed the posting</summary>
+<summary>620 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Tue 22 Dec, 06:14 | NetSuite Accountant | Goodman Masson |
 | Tue 22 Dec, 05:20 | Strategy Analyst at Consumer Brands startup (£35-45k) | Jumpstart |
 | Tue 22 Dec, 05:14 | Finance Business Partner | Omexom UK |
 | Tue 22 Dec, 04:16 | Accountant - Gadbrook Manufacturing | Morrisons |
@@ -5070,21 +5067,5 @@ Everything matched so far, newest first within each CV: [Finance (1401)](#financ
 | Tue 15 Dec, 07:24 | Management Accountant | Talent Guardian |
 | Tue 15 Dec, 06:55 | Finance Analyst | Atkinson Moss |
 | Tue 15 Dec, 06:46 | Investment Operations Analyst | Pontoon Solutions |
-| Tue 15 Dec, 05:57 | Commercial Finance Assistant | Sodexo |
-| Tue 15 Dec, 05:57 | Financial Controller | Double Tree by Hilton Newcastle Airport |
-| Tue 15 Dec, 05:57 | Junior Treasury Dealer | Prime Personnel UK |
-| Tue 15 Dec, 05:57 | Financial Accountant | Parkside |
-| Tue 15 Dec, 05:57 | Internal Credit Rating Analyst | Aviva |
-| Tue 15 Dec, 05:57 | Financial Reporting Associate | Morgan Stanley |
-| Tue 15 Dec, 05:57 | Financial Controller | Hypervolt |
-| Tue 15 Dec, 05:57 | Hospital Accountant FTC | Spire Healthcare |
-| Tue 15 Dec, 05:57 | Finance Business Partner | Gleeds |
-| Tue 15 Dec, 05:57 | Financial Accountant | Easterseals |
-| Tue 15 Dec, 05:57 | Management Accountant | North East & North Cumbria ICB |
-| Tue 15 Dec, 05:57 | Client Accounts / Service Charge Accountant | Worth Recruiting |
-| Tue 15 Dec, 05:57 | Treasury & Accounts Receivable | HEI |
-| Tue 15 Dec, 05:57 | Management Accountant | Cummins Mellor |
-| Tue 15 Dec, 05:57 | Interim Accountant | Hays |
-| Tue 15 Dec, 05:57 | Accounts Payable Accountant | JADE RECRUITMENT LIMITED |
 
 </details>
