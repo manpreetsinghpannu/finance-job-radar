@@ -5109,5 +5109,15 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/management-accountant-at-listers-group-4503188723 | Listers Group | Management Accountant | Stratford-Upon-Avon, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/research-analyst-usa/57706212 | Chambers and Partners | Research Analyst - USA | London | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/management-accountant/57706355 | Brewer Morris | Management Accountant | Newcastle Upon Tyne, Tyne and Wear | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/credit-analyst-business-borrowing-at-monzo-4495924728 | Monzo | Credit Analyst, Business Borrowing | London, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quantitative-risk-analyst-at-undisclosed-4505185720 | Undisclosed | Quantitative Risk Analyst | London Area, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/it-risk-analyst-at-collinson-group-4503198271 | Collinson Group | IT Risk Analyst | London Area, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/junior-accountant-at-accountancy-action-a-factotum-company-4505198789 | Accountancy Action - A Factotum Company | Junior Accountant | London, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.s1jobs.com/job/qualified-accountant-127929359 | S1Jobs | Qualified Accountant | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/financial-accountant-127929353 | S1Jobs | Financial Accountant | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/quantity-surveyor-127929347 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/quantity-surveyor-nec-127929341 | S1Jobs | Quantity Surveyor Nec | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/assistant-quantity-surveyor-127929336 | S1Jobs | Assistant Quantity Surveyor | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/assistant-management-accountant-127929314 | S1Jobs | Assistant Management Accountant | Scotland | note: via S1Jobs
 
 ## Processed

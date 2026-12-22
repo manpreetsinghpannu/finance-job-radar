@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T13:23:00.203Z",
+ "generated_at": "2026-12-22T14:22:48.349Z",
  "order": [
   "finance",
   "credit",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 47,
+   "matching": 49,
    "picks": [
     {
      "title": "Wholesale Credit Risk – EMEA Emerging Markets - Associate",
@@ -74,14 +74,14 @@
      "sponsor": true
     },
     {
-     "title": "2027 Banking, Lending & Trading (within Wealth Management) Graduate Programme",
-     "company": "Schroders",
-     "location": "London, United Kingdom",
-     "posted": "2026-12-15",
-     "url": "https://ekbq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2669",
-     "score": 20,
+     "title": "Credit Analyst, Business Borrowing",
+     "company": "Monzo",
+     "location": "London, England, United Kingdom",
+     "posted": "2026-12-22",
+     "url": "https://www.linkedin.com/jobs/view/credit-analyst-business-borrowing-at-monzo-4495924728",
+     "score": 22,
      "why": [
-      "Lending"
+      "Credit Analyst"
      ],
      "sponsor": true
     }
@@ -6226,11 +6226,6 @@
    "cv": "Credit CV",
    "score": 9
   },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-seymour-john-4496470434": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
   "https://www.linkedin.com/jobs/view/finance-analyst-supply-chain-at-lemieux-4488856965": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -7345,11 +7340,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 5
-  },
-  "https://www.linkedin.com/jobs/view/finance-analyst-at-your-golf-travel-4499707604": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 15
   },
   "https://www.linkedin.com/jobs/view/asset-valuation-analyst-at-arval-bnp-paribas-group-4500848115": {
    "id": "investment",
@@ -11125,6 +11115,56 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10
+  },
+  "https://www.linkedin.com/jobs/view/credit-analyst-business-borrowing-at-monzo-4495924728": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 22
+  },
+  "https://www.linkedin.com/jobs/view/quantitative-risk-analyst-at-undisclosed-4505185720": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 13
+  },
+  "https://www.linkedin.com/jobs/view/it-risk-analyst-at-collinson-group-4503198271": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 16
+  },
+  "https://www.linkedin.com/jobs/view/junior-accountant-at-accountancy-action-a-factotum-company-4505198789": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 13
+  },
+  "https://www.s1jobs.com/job/qualified-accountant-127929359": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 4
+  },
+  "https://www.s1jobs.com/job/financial-accountant-127929353": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 4
+  },
+  "https://www.s1jobs.com/job/quantity-surveyor-127929347": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.s1jobs.com/job/quantity-surveyor-nec-127929341": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.s1jobs.com/job/assistant-quantity-surveyor-127929336": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.s1jobs.com/job/assistant-management-accountant-127929314": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
   }
  }
 }
