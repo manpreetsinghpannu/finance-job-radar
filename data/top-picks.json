@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T07:21:48.267Z",
+ "generated_at": "2026-12-22T08:17:47.794Z",
  "order": [
   "finance",
   "credit",
@@ -2092,11 +2092,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 7
   },
-  "https://www.linkedin.com/jobs/view/assistant-financial-accountant-at-acca-careers-4493276444": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 5
-  },
   "https://www.linkedin.com/jobs/view/partnership-accountant-at-ampa-legal-professional-services-4484876306": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -2801,11 +2796,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 9
-  },
-  "https://www.linkedin.com/jobs/view/credit-analyst-high-yield-at-mason-blake-4472529321": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 15
   },
   "https://www.linkedin.com/jobs/view/quantitative-researcher-at-bnp-paribas-4494150826": {
    "id": "other",
