@@ -5120,4 +5120,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/assistant-quantity-surveyor-127929336 | S1Jobs | Assistant Quantity Surveyor | Scotland | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/assistant-management-accountant-127929314 | S1Jobs | Assistant Management Accountant | Scotland | note: via S1Jobs
 
+- [ ] https://ig.wd103.myworkdayjobs.com/EXT_IG/job/City-of-London---United-Kingdom/Credit-Operations-Analyst_R_18294 | IG Group | Credit Operations Analyst | City of London - United Kingdom | posted: 2026-12-22
+- [ ] https://www.linkedin.com/jobs/view/accountant-at-saras-technology-limited-4505419013 | SARAS TECHNOLOGY LIMITED | Accountant | Leeds, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-downey-osborne-4505197899 | Downey Osborne | Financial Accountant | Belfast, Northern Ireland, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/research-analyst-michael-page/57706835 | eFinancialCareers | Research Analyst - Michael Page | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/assistant-accountant--hybrid-working/57704292 | Harvey John | Assistant Accountant | Hybrid- Working | London | note: via Reed
+- [ ] https://www.s1jobs.com/job/quantity-surveyor-127929343 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
+
 ## Processed

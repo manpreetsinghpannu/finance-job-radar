@@ -3277,6 +3277,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Downey Osborne": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Downey Osborne Limited": {
    "licensed": false,
    "register_name": null,
@@ -9091,6 +9096,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "SARAS TECHNOLOGY LIMITED": {
+   "licensed": true,
+   "register_name": "SARAS Technology Limited",
+   "match": "exact"
   },
   "SBFM": {
    "licensed": false,
