@@ -522,6 +522,11 @@
    "register_name": "ABF Grain Products trading as Allied Bakeries",
    "match": "trading name"
   },
+  "Allison Homes": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Allotment Productions Ltd": {
    "licensed": false,
    "register_name": null,
@@ -11100,6 +11105,11 @@
   "UNIQLO": {
    "licensed": true,
    "register_name": "UNIQLO EUROPE LTD",
+   "match": "exact"
+  },
+  "UPS": {
+   "licensed": true,
+   "register_name": "UPS Ltd",
    "match": "exact"
   },
   "USAA": {

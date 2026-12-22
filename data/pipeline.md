@@ -5129,8 +5129,13 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.ashbyhq.com/oaknorth/3321d6f8-a844-45ce-8914-5f80022a58e8 | OakNorth | Associate - Debt Finance | Birmingham | posted: 2026-12-22
 - [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-str-4503500858 | STR | Finance Business Partner | Aberdeen, Scotland, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/regional-management-accountant-at-allison-homes-4504893222 | Allison Homes | Regional Management Accountant | Peterborough, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-resulting-it-4505406869 | Resulting IT | Assistant Management Accountant | Warrington, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/commercial-analyst-at-formula-4505421260 | Formula. | Commercial Analyst | London Area, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/commercial-analyst-at-regional-city-airports-rca-4503513449 | Regional & City Airports (RCA) | Commercial Analyst | Exeter, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-analyst-at-ups-4504481157 | UPS | Treasury Analyst | Woking, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-rosebank-asset-project-at-orion-group-4505412714 | Orion Group | Finance Analyst (Rosebank Asset/Project) | Aberdeen, Scotland, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/change-analyst-business-readiness-asset-management/57707337 | Akkodis | Change Analyst - Business Readiness & Asset Management | London | note: via Reed
+- [ ] https://www.s1jobs.com/job/quantity-surveyor-allan-water-house-102674-499262-127929544 | S1Jobs | Quantity Surveyor Allan Water House 102674 499262 | Scotland | note: via S1Jobs
 
 ## Processed
