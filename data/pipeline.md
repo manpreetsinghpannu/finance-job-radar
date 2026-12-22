@@ -5143,5 +5143,14 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/treasury-analyst-at-ups-4504481157 | UPS | Treasury Analyst | Woking, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-allan-water-house-102674-499262-127929544 | S1Jobs | Quantity Surveyor Allan Water House 102674 499262 | Scotland | note: via S1Jobs
 - [ ] https://www.linkedin.com/jobs/view/commercial-analyst-%E2%80%93-unit-economics-pricing-at-m-kopa-4505421645 | M-KOPA | Commercial Analyst – Unit Economics & Pricing | London, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/underwriting-analyst-at-the-fidelis-partnership-4505428813 | The Fidelis Partnership | Underwriting Analyst | West Wickham, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/conduct-risk-analyst-at-tokio-marine-hcc-international-4504492118 | Tokio Marine HCC International | Conduct Risk Analyst | London Area, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/portfolio-monitoring-valuations-associate-at-walker-hamill-4503529733 | Walker Hamill | Portfolio Monitoring & Valuations Associate | London Area, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-equity-research-analyst-6-month-programme-at-chemanager-international-4504487337 | CHEManager International | Graduate Equity Research Analyst - 6-Month Programme | London, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/strategy-consultant-%E2%80%93-generalist-london-m-f-d-hybrid-arrangement-at-l-e-k-consulting-4503530494 | L.E.K. Consulting | Strategy Consultant – Generalist, London (M, F, D) Hybrid Arrangement | London Area, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/research-associate-credit-project-at-university-of-york-4505424799 | University of York | Research Associate, CREDiT Project | York, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/junior-revenue-accountant-at-genius-sports-4504484771 | Genius Sports | Junior Revenue Accountant | London, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/pricing-analyst-home-based-uk-at-health-partners-group-4504484626 | Health Partners Group | Pricing Analyst - Home-based UK | England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/systems-accountant/57707722 | Volante Associates Ltd | Systems Accountant | London | note: via Reed
 
 ## Processed

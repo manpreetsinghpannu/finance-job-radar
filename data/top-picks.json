@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T17:31:41.160Z",
+ "generated_at": "2026-12-22T18:26:19.145Z",
  "order": [
   "finance",
   "credit",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 51,
+   "matching": 52,
    "picks": [
     {
      "title": "Wholesale Credit Risk – EMEA Emerging Markets - Associate",
@@ -90,7 +90,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 24,
+   "matching": 25,
    "picks": [
     {
      "title": "Research Analyst",
@@ -153,8 +153,20 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 19,
+   "matching": 20,
    "picks": [
+    {
+     "title": "Strategy Consultant – Generalist, London (M, F, D) Hybrid Arrangement",
+     "company": "L.E.K. Consulting",
+     "location": "London Area, United Kingdom",
+     "posted": "2026-12-22",
+     "url": "https://www.linkedin.com/jobs/view/strategy-consultant-%E2%80%93-generalist-london-m-f-d-hybrid-arrangement-at-l-e-k-consulting-4503530494",
+     "score": 18,
+     "why": [
+      "Strategy Consultant"
+     ],
+     "sponsor": true
+    },
     {
      "title": "Strategy Associate",
      "company": "JPMorgan Chase",
@@ -162,18 +174,6 @@
      "posted": "2026-12-17",
      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210815501",
      "score": 17,
-     "why": [
-      "Strategy Associate"
-     ],
-     "sponsor": true
-    },
-    {
-     "title": "Interim Corporate Strategy Associate (12 month FTC)",
-     "company": "Jupiter Asset Management",
-     "location": "London Area, United Kingdom",
-     "posted": "2026-12-04",
-     "url": "https://www.linkedin.com/jobs/view/interim-corporate-strategy-associate-12-month-ftc-at-jupiter-asset-management-4490393031",
-     "score": 15,
      "why": [
       "Strategy Associate"
      ],
@@ -216,7 +216,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 11,
+   "matching": 12,
    "picks": [
     {
      "title": "Finance Analyst – Portfolio Monitoring & Valuations",
@@ -231,14 +231,14 @@
      "sponsor": true
     },
     {
-     "title": "Trainee Fund Accountant",
-     "company": "Aztec Group",
-     "location": "Southampton",
-     "posted": "2026-12-15",
-     "url": "https://aztecgroup.wd103.myworkdayjobs.com/external/job/Southampton/Trainee-Fund-Accountant_R1146",
+     "title": "Portfolio Monitoring & Valuations Associate",
+     "company": "Walker Hamill",
+     "location": "London Area, United Kingdom",
+     "posted": "2026-12-22",
+     "url": "https://www.linkedin.com/jobs/view/portfolio-monitoring-valuations-associate-at-walker-hamill-4503529733",
      "score": 19,
      "why": [
-      "Fund Accountant"
+      "Portfolio Monitoring"
      ],
      "sponsor": true
     }
@@ -6376,11 +6376,6 @@
    "cv": "Credit CV",
    "score": 9
   },
-  "https://www.linkedin.com/jobs/view/deputy-finance-business-partner-at-manchester-university-nhs-foundation-trust-4499260572": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 13
-  },
   "https://www.linkedin.com/jobs/view/the-finance-pathway-of-impact-cipfa-trainee-accountant-at-buckinghamshire-council-4498497257": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -6460,11 +6455,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.reed.co.uk/jobs/assistant-finance-business-partner/57659646": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 17
   },
   "https://www.linkedin.com/jobs/view/treasury-analyst-6-month-ftc-at-reply-4490436042": {
    "id": "finance",
@@ -11205,6 +11195,51 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 16
+  },
+  "https://www.linkedin.com/jobs/view/underwriting-analyst-at-the-fidelis-partnership-4505428813": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/conduct-risk-analyst-at-tokio-marine-hcc-international-4504492118": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 13
+  },
+  "https://www.linkedin.com/jobs/view/portfolio-monitoring-valuations-associate-at-walker-hamill-4503529733": {
+   "id": "fund",
+   "cv": "Fund CV (written for India; tweak the header for UK roles)",
+   "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/graduate-equity-research-analyst-6-month-programme-at-chemanager-international-4504487337": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 29
+  },
+  "https://www.linkedin.com/jobs/view/strategy-consultant-%E2%80%93-generalist-london-m-f-d-hybrid-arrangement-at-l-e-k-consulting-4503530494": {
+   "id": "consulting",
+   "cv": "Consulting CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/research-associate-credit-project-at-university-of-york-4505424799": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/junior-revenue-accountant-at-genius-sports-4504484771": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 16
+  },
+  "https://www.linkedin.com/jobs/view/pricing-analyst-home-based-uk-at-health-partners-group-4504484626": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 15
+  },
+  "https://www.reed.co.uk/jobs/systems-accountant/57707722": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 5
   }
  }
 }

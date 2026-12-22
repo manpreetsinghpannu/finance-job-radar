@@ -4807,6 +4807,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Health Partners Group": {
+   "licensed": true,
+   "register_name": "Health Partners Group Ltd",
+   "match": "exact"
+  },
   "Healy Hunt": {
    "licensed": false,
    "register_name": null,
@@ -10847,6 +10852,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Tokio Marine HCC International": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Tokio Marine Kiln": {
    "licensed": true,
    "register_name": "Tokio Marine Kiln Insurance Services Ltd",
@@ -11563,6 +11573,11 @@
    "match": "none"
   },
   "VoiceAbility": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Volante Associates Ltd": {
    "licensed": false,
    "register_name": null,
    "match": "none"

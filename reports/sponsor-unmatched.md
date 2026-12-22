@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2446 firms checked, 1016 matched, 1430 not found.
+Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2449 firms checked, 1017 matched, 1432 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1430)
+## Not found (1432)
 
 - &Dine
 - 01Health
@@ -1278,6 +1278,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Todd Hayes Ltd
 - Togather
 - Together - loans, mortgages & finance
+- Tokio Marine HCC International
 - Tomra
 - Top investment banking franchise
 - Torfaen County Borough Council
@@ -1355,6 +1356,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Vivid Resourcing Ltd
 - VodafoneThree
 - VoiceAbility
+- Volante Associates Ltd
 - Vonage
 - W Talent
 - WEALTHLINK RECRUITMENT LTD
