@@ -5076,5 +5076,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-south-west-water-4504428102 | South West Water | Finance Business Partner | Exeter, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/finance-graduate-scheme/57704785 | Boots.com | Finance Graduate Scheme | Nottingham, Nottinghamshire | note: via Reed
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-allan-water-house-102674-499262-127926561 | S1Jobs | Quantity Surveyor Allan Water House 102674 499262 | Scotland | note: via S1Jobs
+- [ ] https://www.reed.co.uk/jobs/part-qualified-management-accountant/57705145 | Hays Specialist Recruitment Limited | Part-Qualified Management Accountant | Bristol, Avon | note: via Reed
+- [ ] https://www.s1jobs.com/job/quantity-surveyor-127927501 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/systems-accountant-127926838 | S1Jobs | Systems Accountant | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/transaction-services-executive-scotland-127926781 | S1Jobs | Transaction Services Executive Scotland | Scotland | note: via S1Jobs
 
 ## Processed

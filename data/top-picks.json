@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T08:17:47.794Z",
+ "generated_at": "2026-12-22T08:38:56.698Z",
  "order": [
   "finance",
   "credit",
@@ -8117,11 +8117,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 13
   },
-  "https://www.s1jobs.com/job/asset-management-surveyor-ern06695-127893726": {
-   "id": "real_estate",
-   "cv": "Real Estate CV",
-   "score": 4
-  },
   "https://www.linkedin.com/jobs/view/group-financial-accountant-at-abg-a-b-graphic-international-4501924729": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -10587,11 +10582,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 19
   },
-  "https://www.linkedin.com/jobs/view/mergers-and-acquisitions-associate-at-vwa-ltd-4504562965": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 16
-  },
   "https://www.linkedin.com/jobs/view/assistant-accountant-hybrid-at-yolk-recruitment-ltd-4504588058": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -11036,6 +11026,26 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
+  },
+  "https://www.reed.co.uk/jobs/part-qualified-management-accountant/57705145": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 10
+  },
+  "https://www.s1jobs.com/job/quantity-surveyor-127927501": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.s1jobs.com/job/systems-accountant-127926838": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 4
+  },
+  "https://www.s1jobs.com/job/transaction-services-executive-scotland-127926781": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 14
   }
  }
 }
