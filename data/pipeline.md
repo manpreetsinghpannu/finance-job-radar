@@ -5054,5 +5054,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/finance-graduate-at-ipsum-4503143011 | Ipsum | Finance Graduate | Stoke Prior, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/3rd-level-treasury-systems-support-with-fis-integrity-treasury-application-at-free-work-uk-4505106015 | Free-Work UK | 3rd Level Treasury Systems Support with FIS Integrity Treasury Application | London, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/etf-capital-markets-asset-management-london-efinancialcareers/57701414 | eFinancialCareers | ETF Capital Markets, Asset Management, London - eFinancialCareers | London | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/support-analyst-with-2nd-level-treasury-systems-support-%E2%80%93-fis-integrity-at-free-work-uk-4505101382 | Free-Work UK | Support Analyst with 2nd Level Treasury Systems Support – FIS Integrity | London, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/financial-controller/57704648 | Robertson Bell | Financial Controller | London | posted: 2026-12-21 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/financial-accountant-erp-experience/57700065 | No1 Legal and Professional | Financial Accountant - ERP experience | Manchester, Lancashire | posted: 2026-12-21 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/commercial-accountant/57704140 | Counted Recruitment | Commercial Accountant | Coleshill, Birmingham, West Midlands (County) | posted: 2026-12-21 | note: via Reed
 
 ## Processed
