@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T10:25:23.934Z",
+ "generated_at": "2026-12-22T11:24:40.593Z",
  "order": [
   "finance",
   "credit",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 45,
+   "matching": 46,
    "picks": [
     {
      "title": "Wholesale Credit Risk – EMEA Emerging Markets - Associate",
@@ -121,7 +121,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 53,
+   "matching": 54,
    "picks": [
     {
      "title": "Financial Analyst, Portfolio Valuation and Fund Advisory Services (Structured Products), 2027 Graduate - London",
@@ -601,11 +601,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 1
-  },
-  "https://scotjobsnet.co.uk/job/statutory-reporting-accountant/": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 5
   },
   "https://jobs.smartrecruiters.com/talan/744000151083244-front-office-quant-analyst": {
    "id": "other",
@@ -3732,11 +3727,6 @@
    "cv": "Credit CV",
    "score": 12
   },
-  "https://www.linkedin.com/jobs/view/finance-controller-fp-a-at-group-lotus-4495062009": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 13
-  },
   "https://www.linkedin.com/jobs/view/trader-assistant-at-orla-rose-associates-4495591914": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -6552,11 +6542,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 11
   },
-  "https://www.s1jobs.com/job/financial-accountant-127861389": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
-  },
   "https://www.linkedin.com/jobs/view/financial-planning-analyst-at-vni-finance-4499864051": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -7637,11 +7622,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 8
   },
-  "https://www.linkedin.com/jobs/view/accountant-at-seymour-john-4499139105": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
-  },
   "https://www.linkedin.com/jobs/view/commercial-finance-business-partner-at-hays-4500144126": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -8481,11 +8461,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/treasury-systems-level-2-support-analyst-%E2%80%93-ideally-with-fis-integrity-experience-at-free-work-uk-4502255412": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
   },
   "https://www.linkedin.com/jobs/view/investment-banking-associate-sports-media-entertainment-at-william-blair-4500360184": {
    "id": "investment",
@@ -11086,6 +11061,31 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/associate-corporate-banking-risk-control-mandarin-speaking-at-bank-of-china-4505172560": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 13
+  },
+  "https://www.linkedin.com/jobs/view/finance-business-partner-at-vni-finance-4505175623": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/syndicate-accountant-at-hfg-insurance-recruitment-4504427969": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 9
+  },
+  "https://www.reed.co.uk/jobs/fp-a-analyst/57705580": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 15
+  },
+  "https://www.reed.co.uk/jobs/investment-analyst-restructuring-special-sits/57705790": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 9
   }
  }
 }

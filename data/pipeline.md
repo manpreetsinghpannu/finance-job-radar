@@ -5088,5 +5088,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/management-accountant-at-vargo-group-4494665477 | Vargo Group | Management Accountant | Cardiff, Wales, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/management-accountant-at-mcs-group-your-specialist-recruitment-consultancy-4505156946 | MCS Group | Your Specialist Recruitment Consultancy | Management Accountant | Belfast, Northern Ireland, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/management-accountant-at-gordon-brothers-4496216196 | Gordon Brothers | Management Accountant | London Area, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-corporate-banking-risk-control-mandarin-speaking-at-bank-of-china-4505172560 | Bank of China | Associate Corporate Banking Risk & Control - Mandarin Speaking | London Area, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-vni-finance-4505175623 | VNI Finance | Finance Business Partner | Glasgow, Scotland, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/syndicate-accountant-at-hfg-insurance-recruitment-4504427969 | HFG Insurance Recruitment | Syndicate Accountant | City Of London, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/fp-a-analyst/57705580 | High Finance (UK) Limited T/A HFG | FP&A Analyst | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/investment-analyst-restructuring-special-sits/57705790 | Stonebridge Executive Search | Investment Analyst (Restructuring/Special Sits) | London | note: via Reed
 
 ## Processed
