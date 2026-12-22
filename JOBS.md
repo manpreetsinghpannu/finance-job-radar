@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Tue 22 Dec, 16:46** (UK time) · **2192 open roles** at 1325 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Tue 22 Dec, 17:09** (UK time) · **2194 open roles** at 1326 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,31 +10,23 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Tue 22 Dec, 16:34** · hourly scan · checked 204 boards · **10 new roles**
+**Tue 22 Dec, 16:57** · hourly scan · checked 204 boards · **6 new roles**
 
-### Finance (FP&A) CV: 7
+### Finance (FP&A) CV: 5
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-12-22 | [Finance Analyst (Rosebank Asset/Project)](https://www.linkedin.com/jobs/view/finance-analyst-rosebank-asset-project-at-orion-group-4505412714) | Orion Group | Aberdeen, Scotland, United Kingdom | ✅ |
 | 2026-12-22 | [Assistant Management Accountant](https://www.linkedin.com/jobs/view/assistant-management-accountant-at-resulting-it-4505406869) | Resulting IT | Warrington, England, United Kingdom | ❔ |
+| 2026-12-22 | [Commercial Analyst – Unit Economics & Pricing](https://www.linkedin.com/jobs/view/commercial-analyst-%E2%80%93-unit-economics-pricing-at-m-kopa-4505421645) | M-KOPA | London, England, United Kingdom | ✅ |
 | 2026-12-22 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-ups-4504481157) | UPS | Woking, England, United Kingdom | ✅ |
-| 2026-12-22 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-str-4503500858) | STR | Aberdeen, Scotland, United Kingdom | ❔ |
 | 2026-12-21 | [Regional Management Accountant](https://www.linkedin.com/jobs/view/regional-management-accountant-at-allison-homes-4504893222) | Allison Homes | Peterborough, England, United Kingdom | ❔ |
-| 2026-12-22 | [Commercial Analyst](https://www.linkedin.com/jobs/view/commercial-analyst-at-formula-4505421260) | Formula. | London Area, United Kingdom | ❔ |
-| 2026-12-22 | [Commercial Analyst](https://www.linkedin.com/jobs/view/commercial-analyst-at-regional-city-airports-rca-4503513449) | Regional & City Airports | Exeter, England, United Kingdom | ❔ |
 
-### Credit CV: 1
+### Other (fits no CV closely, may still be worth a look): 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-22 | [Associate - Debt Finance](https://jobs.ashbyhq.com/oaknorth/3321d6f8-a844-45ce-8914-5f80022a58e8) | OakNorth | Birmingham | ✅ |
-
-### Real Estate CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| — | [Change Analyst - Business Readiness & Asset Management](https://www.reed.co.uk/jobs/change-analyst-business-readiness-asset-management/57707337) | Akkodis | London | ❔ |
+| — | [Quantity Surveyor Allan Water House 102674 499262](https://www.s1jobs.com/job/quantity-surveyor-allan-water-house-102674-499262-127929544) | S1Jobs | Scotland | ❔ |
 
 ### Other (fits no CV closely, may still be worth a look): 1
 
@@ -46,7 +38,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 Best two open roles for each CV from the last 21 days at firms with a sponsor licence, ranked on title fit, junior level, how recent, London and sponsor licence. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (345 matching)
+**Finance (FP&A) CV** (346 matching)
 
 1. [Financial Analyst II (FP&A & Commercial Finance)](https://www.linkedin.com/jobs/view/financial-analyst-ii-fp-a-commercial-finance-at-zebra-technologies-4495402547) · Zebra Technologies · Bourne End, England, United Kingdom · posted 2026-12-02 · ✅
 2. [Commercial Finance Analyst - Retail Costs / Shrink](https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400103813) · Sainsbury's · London, London, United Kingdom · posted 2026-12-18 · ✅
@@ -88,7 +80,28 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Tuesday 22 December
 
 <details>
-<summary><b>16:34</b> · hourly scan · <b>10 new</b> → Finance 7 · Credit 1 · Real Estate 1 · Other 1</summary>
+<summary><b>16:57</b> · hourly scan · <b>6 new</b> → Finance 5 · Other 1</summary>
+
+#### Finance (FP&A) CV: 5
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-22 | [Finance Analyst (Rosebank Asset/Project)](https://www.linkedin.com/jobs/view/finance-analyst-rosebank-asset-project-at-orion-group-4505412714) | Orion Group | Aberdeen, Scotland, United Kingdom | ✅ |
+| 2026-12-22 | [Assistant Management Accountant](https://www.linkedin.com/jobs/view/assistant-management-accountant-at-resulting-it-4505406869) | Resulting IT | Warrington, England, United Kingdom | ❔ |
+| 2026-12-22 | [Commercial Analyst – Unit Economics & Pricing](https://www.linkedin.com/jobs/view/commercial-analyst-%E2%80%93-unit-economics-pricing-at-m-kopa-4505421645) | M-KOPA | London, England, United Kingdom | ✅ |
+| 2026-12-22 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-ups-4504481157) | UPS | Woking, England, United Kingdom | ✅ |
+| 2026-12-21 | [Regional Management Accountant](https://www.linkedin.com/jobs/view/regional-management-accountant-at-allison-homes-4504893222) | Allison Homes | Peterborough, England, United Kingdom | ❔ |
+
+#### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| — | [Quantity Surveyor Allan Water House 102674 499262](https://www.s1jobs.com/job/quantity-surveyor-allan-water-house-102674-499262-127929544) | S1Jobs | Scotland | ❔ |
+
+</details>
+
+<details>
+<summary><b>16:12</b> · hourly scan · <b>5 new</b> → Finance 3 · Credit 1 · Real Estate 1</summary>
 
 #### Finance (FP&A) CV: 7
 
@@ -2297,9 +2310,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1418)](#finance-fpa-cv-1418) · [Credit (201)](#credit-cv-201) · [Equity (62)](#equity-cv-62) · [Investment (195)](#investment-ib--pe-cv-195) · [Consulting (28)](#consulting-cv-28) · [Real Estate (38)](#real-estate-cv-38) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (208)](#other-fits-no-cv-closely-may-still-be-worth-a-look-208)
+Everything matched so far, newest first within each CV: [Finance (1420)](#finance-fpa-cv-1420) · [Credit (201)](#credit-cv-201) · [Equity (62)](#equity-cv-62) · [Investment (195)](#investment-ib--pe-cv-195) · [Consulting (28)](#consulting-cv-28) · [Real Estate (38)](#real-estate-cv-38) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (208)](#other-fits-no-cv-closely-may-still-be-worth-a-look-208)
 
-### Finance (FP&A) CV: 1418
+### Finance (FP&A) CV: 1420
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2311,6 +2324,7 @@ Everything matched so far, newest first within each CV: [Finance (1418)](#financ
 | 2026-12-22 | [Assistant Management Accountant](https://www.linkedin.com/jobs/view/assistant-management-accountant-at-resulting-it-4505406869) | Resulting IT | Warrington, England, United Kingdom | ❔ |
 | 2026-12-22 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-aquaterra-energy-4503189032) | Aquaterra Energy | Norwich, England, United Kingdom | ✅ |
 | 2026-12-22 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-listers-group-4503188723) | Listers Group | Stratford-Upon-Avon, England, United Kingdom | ✅ |
+| 2026-12-22 | [Commercial Analyst – Unit Economics & Pricing](https://www.linkedin.com/jobs/view/commercial-analyst-%E2%80%93-unit-economics-pricing-at-m-kopa-4505421645) | M-KOPA | London, England, United Kingdom | ✅ |
 | 2026-12-22 | [Assistant Accountant](https://www.linkedin.com/jobs/view/assistant-accountant-at-vrs-uk-4503138973) | VRS UK | Crewe-By-Farndon, England, United Kingdom | ✅ |
 | — | [FP&A Analyst](https://www.reed.co.uk/jobs/fp-a-analyst/57705580) | High Finance (UK) Limited T/A HFG | London | ❔ |
 | 2026-12-22 | [Assistant Plant Accountant](https://www.linkedin.com/jobs/view/assistant-plant-accountant-at-harman-international-4503195251) | HARMAN International | Worthing, England, United Kingdom | ✅ |
@@ -4318,7 +4332,7 @@ Everything matched so far, newest first within each CV: [Finance (1418)](#financ
 | 2026-11-08 | [Investment Operations Analyst](https://www.linkedin.com/jobs/view/investment-operations-analyst-at-lgps-central-4488771441) | LGPS Central | Wolverhampton, England, United Kingdom | ✅ |
 | 2026-11-03 | [UK Product Team – NAV & Valuation Oversight - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210804341) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 
-### Other (fits no CV closely, may still be worth a look): 207
+### Other (fits no CV closely, may still be worth a look): 208
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -4534,7 +4548,7 @@ Everything matched so far, newest first within each CV: [Finance (1418)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>623 roles taken off the list because the firm closed the posting</summary>
+<summary>622 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|

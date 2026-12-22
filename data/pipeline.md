@@ -5136,6 +5136,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/treasury-analyst-at-ups-4504481157 | UPS | Treasury Analyst | Woking, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-analyst-rosebank-asset-project-at-orion-group-4505412714 | Orion Group | Finance Analyst (Rosebank Asset/Project) | Aberdeen, Scotland, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/change-analyst-business-readiness-asset-management/57707337 | Akkodis | Change Analyst - Business Readiness & Asset Management | London | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/regional-management-accountant-at-allison-homes-4504893222 | Allison Homes | Regional Management Accountant | Peterborough, England, United Kingdom | posted: 2026-12-21 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-rosebank-asset-project-at-orion-group-4505412714 | Orion Group | Finance Analyst (Rosebank Asset/Project) | Aberdeen, Scotland, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-analyst-%E2%80%93-unit-economics-pricing-at-m-kopa-4505421645 | M-KOPA | Commercial Analyst – Unit Economics & Pricing | London, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-resulting-it-4505406869 | Resulting IT | Assistant Management Accountant | Warrington, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-analyst-at-ups-4504481157 | UPS | Treasury Analyst | Woking, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-allan-water-house-102674-499262-127929544 | S1Jobs | Quantity Surveyor Allan Water House 102674 499262 | Scotland | note: via S1Jobs
 
 ## Processed

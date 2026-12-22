@@ -6397,6 +6397,11 @@
    "register_name": null,
    "match": "none"
   },
+  "M-KOPA": {
+   "licensed": true,
+   "register_name": "M-Kopa UK Limited",
+   "match": "exact"
+  },
   "MAC Recruit Group Ltd": {
    "licensed": false,
    "register_name": null,
