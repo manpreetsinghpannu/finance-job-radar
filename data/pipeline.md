@@ -5069,5 +5069,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.adzuna.co.uk/jobs/details/6016185806 | Robert Walters | RTR Accountant | North West England, UK | posted: 2026-12-21 | note: via Adzuna
 - [ ] https://www.adzuna.co.uk/jobs/details/6016119080 | Nexus Jobs Limited | Level 2 Treasury Support Analyst with FIS Quantum or Integrity (IT) | Soho, West London | posted: 2026-12-21 | note: via Adzuna
 - [ ] https://www.adzuna.co.uk/jobs/details/6016103837 | The Dean Trust | Finance Business Partner | UK | posted: 2026-12-21 | note: via Adzuna
+- [ ] https://www.linkedin.com/jobs/view/credit-research-analyst-at-covalent-capital-4504419054 | Covalent Capital | Credit Research Analyst | England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-accountant-at-vrs-uk-4503138973 | VRS UK | Assistant Accountant | Crewe-By-Farndon, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
 
 ## Processed

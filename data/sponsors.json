@@ -2872,6 +2872,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Covalent Capital": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Coventry City Council": {
    "licensed": true,
    "register_name": "Coventry City Council",
@@ -11195,6 +11200,11 @@
   "VP PLC": {
    "licensed": true,
    "register_name": "Vp plc",
+   "match": "exact"
+  },
+  "VRS UK": {
+   "licensed": true,
+   "register_name": "VRS Services Limited",
    "match": "exact"
   },
   "VWA Ltd": {
