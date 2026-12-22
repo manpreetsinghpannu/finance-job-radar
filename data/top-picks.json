@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T04:24:38.407Z",
+ "generated_at": "2026-12-22T05:26:39.401Z",
  "order": [
   "finance",
   "credit",
@@ -8242,11 +8242,6 @@
    "cv": "Equity CV",
    "score": 14
   },
-  "https://www.linkedin.com/jobs/view/strategy-analyst-at-consumer-brands-startup-%C2%A335-45k-at-jumpstart-4501941894": {
-   "id": "consulting",
-   "cv": "Consulting CV",
-   "score": 17
-  },
   "https://www.linkedin.com/jobs/view/investor-relations-analyst-%E2%80%93-private-markets-at-the-green-recruitment-company-4500986256": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -9446,11 +9441,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 4
-  },
-  "https://www.linkedin.com/jobs/view/finance-business-partner-at-omexom-uk-4503469257": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 12
   },
   "https://www.linkedin.com/jobs/view/5050-financial-accountant-fp-a-role-at-altum-consulting-4503474784": {
    "id": "finance",
@@ -11051,6 +11041,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/finance-analyst-at-ineos-4505146519": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 19
   }
  }
 }
