@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T01:47:40.333Z",
+ "generated_at": "2026-12-22T02:24:06.028Z",
  "order": [
   "finance",
   "credit",
@@ -737,11 +737,6 @@
    "cv": "Credit CV",
    "score": 8
   },
-  "https://www.reed.co.uk/jobs/management-accountant/57543746": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
   "https://www.linkedin.com/jobs/view/credit-underwriter-leveraged-finance-at-bank-of-america-4436367629": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -762,25 +757,10 @@
    "cv": "Finance (FP&A) CV",
    "score": 15
   },
-  "https://www.reed.co.uk/jobs/management-accountant/57544356": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
-  },
-  "https://www.reed.co.uk/jobs/management-accountant/57544170": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 13
-  },
   "https://jobs.ashbyhq.com/wayflyer/0f3ac0c0-820f-4e39-ab2c-9a7af490ad93": {
    "id": "credit",
    "cv": "Credit CV",
    "score": 15
-  },
-  "https://www.reed.co.uk/jobs/management-accountant/57544744": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
   },
   "https://www.linkedin.com/jobs/view/graduate-risk-assurance-analyst-ai-digital-controls-it-digital-warwick-at-national-grid-4487149775": {
    "id": "other",
@@ -792,40 +772,10 @@
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
   },
-  "https://www.reed.co.uk/jobs/trade-finance-analyst/57545390": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 18
-  },
-  "https://www.reed.co.uk/jobs/management-accountant/57545445": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
-  },
   "https://www.linkedin.com/jobs/view/associate-commercial-real-estate-debt-london-at-cvc-marathon-4409579927": {
    "id": "real_estate",
    "cv": "Real Estate CV",
    "score": 9
-  },
-  "https://www.reed.co.uk/jobs/finance-analyst/57545720": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 17
-  },
-  "https://www.reed.co.uk/jobs/management-accountant/57545863": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
-  "https://www.reed.co.uk/jobs/management-accountant/57546386": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
-  "https://www.reed.co.uk/jobs/jnr-management-accountant-canterbury-cima-training/57546316": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
   },
   "https://www.myjobscotland.gov.uk/apply?jobId=PXOFK026203F3VBQB798M8MZY-660620": {
    "id": "finance",
@@ -841,21 +791,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 8
-  },
-  "https://www.reed.co.uk/jobs/assistant-management-accountant/57546607": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
-  "https://www.reed.co.uk/jobs/corporate-finance-associate/57546501": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 11
-  },
-  "https://www.reed.co.uk/jobs/finance-business-partner/57546546": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
   },
   "https://www.linkedin.com/jobs/view/management-accountant-at-consumer-additions-and-consumer-exec-4483426750": {
    "id": "finance",
@@ -886,11 +821,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 11
-  },
-  "https://www.reed.co.uk/jobs/group-management-accountant/57544816": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
   },
   "https://www.reed.co.uk/jobs/accountant/57551619": {
    "id": "finance",
@@ -1166,6 +1096,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 6
+  },
+  "https://lbg.wd3.myworkdayjobs.com/lbg_careers/job/Edinburgh/Associate---Non-Core---Loan-Servicing--CIB-Debt-Products_165877-2": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 5
   },
   "https://mufgub.wd3.myworkdayjobs.com/mufg-careers/job/London/Equity-Capital-Markets--Analyst_10079971-WD-1": {
    "id": "equity",
@@ -10656,11 +10591,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 5
-  },
-  "https://www.linkedin.com/jobs/view/credit-data-commercial-specialist-new%0Acardiff-london-or-remote-uk-at-monzo9-4503640244": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 2
   },
   "https://www.linkedin.com/jobs/view/spv-accountant-is-at-g4s-4504565035": {
    "id": "finance",
