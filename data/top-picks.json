@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T00:24:16.036Z",
+ "generated_at": "2026-12-22T01:23:39.032Z",
  "order": [
   "finance",
   "credit",
@@ -1166,11 +1166,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 6
-  },
-  "https://lbg.wd3.myworkdayjobs.com/lbg_careers/job/Edinburgh/Associate---Non-Core---Loan-Servicing--CIB-Debt-Products_165877-2": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 5
   },
   "https://mufgub.wd3.myworkdayjobs.com/mufg-careers/job/London/Equity-Capital-Markets--Analyst_10079971-WD-1": {
    "id": "equity",
@@ -2491,11 +2486,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 6
-  },
-  "https://www.reed.co.uk/jobs/assistant-accountant/57601360": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 9
   },
   "https://www.reed.co.uk/jobs/temporary-assistant-accountant/57601204": {
    "id": "finance",
