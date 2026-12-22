@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Tue 22 Dec, 17:09** (UK time) · **2194 open roles** at 1326 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Tue 22 Dec, 17:31** (UK time) · **2192 open roles** at 1326 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,29 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Tue 22 Dec, 16:57** · hourly scan · checked 204 boards · **6 new roles**
+**Tue 22 Dec, 17:21** · hourly scan · checked 204 boards · **1 new role**
 
-### Finance (FP&A) CV: 5
+### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-22 | [Finance Analyst (Rosebank Asset/Project)](https://www.linkedin.com/jobs/view/finance-analyst-rosebank-asset-project-at-orion-group-4505412714) | Orion Group | Aberdeen, Scotland, United Kingdom | ✅ |
-| 2026-12-22 | [Assistant Management Accountant](https://www.linkedin.com/jobs/view/assistant-management-accountant-at-resulting-it-4505406869) | Resulting IT | Warrington, England, United Kingdom | ❔ |
 | 2026-12-22 | [Commercial Analyst – Unit Economics & Pricing](https://www.linkedin.com/jobs/view/commercial-analyst-%E2%80%93-unit-economics-pricing-at-m-kopa-4505421645) | M-KOPA | London, England, United Kingdom | ✅ |
-| 2026-12-22 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-ups-4504481157) | UPS | Woking, England, United Kingdom | ✅ |
-| 2026-12-21 | [Regional Management Accountant](https://www.linkedin.com/jobs/view/regional-management-accountant-at-allison-homes-4504893222) | Allison Homes | Peterborough, England, United Kingdom | ❔ |
-
-### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| — | [Quantity Surveyor Allan Water House 102674 499262](https://www.s1jobs.com/job/quantity-surveyor-allan-water-house-102674-499262-127929544) | S1Jobs | Scotland | ❔ |
-
-### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| — | [Quantity Surveyor Allan Water House 102674 499262](https://www.s1jobs.com/job/quantity-surveyor-allan-water-house-102674-499262-127929544) | S1Jobs | Scotland | ❔ |
 
 ## Top picks for each CV
 
@@ -80,28 +64,18 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Tuesday 22 December
 
 <details>
-<summary><b>16:57</b> · hourly scan · <b>6 new</b> → Finance 5 · Other 1</summary>
+<summary><b>17:21</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
 
-#### Finance (FP&A) CV: 5
+#### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-22 | [Finance Analyst (Rosebank Asset/Project)](https://www.linkedin.com/jobs/view/finance-analyst-rosebank-asset-project-at-orion-group-4505412714) | Orion Group | Aberdeen, Scotland, United Kingdom | ✅ |
-| 2026-12-22 | [Assistant Management Accountant](https://www.linkedin.com/jobs/view/assistant-management-accountant-at-resulting-it-4505406869) | Resulting IT | Warrington, England, United Kingdom | ❔ |
 | 2026-12-22 | [Commercial Analyst – Unit Economics & Pricing](https://www.linkedin.com/jobs/view/commercial-analyst-%E2%80%93-unit-economics-pricing-at-m-kopa-4505421645) | M-KOPA | London, England, United Kingdom | ✅ |
-| 2026-12-22 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-ups-4504481157) | UPS | Woking, England, United Kingdom | ✅ |
-| 2026-12-21 | [Regional Management Accountant](https://www.linkedin.com/jobs/view/regional-management-accountant-at-allison-homes-4504893222) | Allison Homes | Peterborough, England, United Kingdom | ❔ |
-
-#### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| — | [Quantity Surveyor Allan Water House 102674 499262](https://www.s1jobs.com/job/quantity-surveyor-allan-water-house-102674-499262-127929544) | S1Jobs | Scotland | ❔ |
 
 </details>
 
 <details>
-<summary><b>16:12</b> · hourly scan · <b>5 new</b> → Finance 3 · Credit 1 · Real Estate 1</summary>
+<summary><b>16:34</b> · hourly scan · <b>9 new</b> → Finance 7 · Credit 1 · Real Estate 1</summary>
 
 #### Finance (FP&A) CV: 7
 
@@ -127,11 +101,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 |---|---|---|---|---|
 | — | [Change Analyst - Business Readiness & Asset Management](https://www.reed.co.uk/jobs/change-analyst-business-readiness-asset-management/57707337) | Akkodis | London | ❔ |
 
-#### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| — | [Quantity Surveyor Allan Water House 102674 499262](https://www.s1jobs.com/job/quantity-surveyor-allan-water-house-102674-499262-127929544) | S1Jobs | Scotland | ❔ |
+<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -2277,42 +2247,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>17:18</b> · hourly scan · <b>6 new</b> → Finance 3 · Credit 1 · Equity 1 · Other 1</summary>
-
-#### Finance (FP&A) CV: 3
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-15 | [Finance Analyst, Treasury](https://www.linkedin.com/jobs/view/finance-analyst-treasury-at-heathrow-4500737967) | Heathrow | London, England, United Kingdom | ❔ |
-| 2026-12-15 | [Junior Commercial Management Accountant](https://www.linkedin.com/jobs/view/junior-commercial-management-accountant-at-mitsubishi-heavy-industries-air-conditioning-europe-4502706590) | Mitsubishi Heavy Industries Air-Conditioning Europe | Uxbridge, England, United Kingdom | ❔ |
-| 2026-12-15 | [Assistant Client Accountant](https://www.linkedin.com/jobs/view/assistant-client-accountant-at-savills-4501814092) | Savills | Birmingham, England, United Kingdom | ✅ |
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-15 | [Credit Research Analyst, Investment Grade](https://www.linkedin.com/jobs/view/credit-research-analyst-investment-grade-at-mason-blake-4501493763) | Mason Blake | London Area, United Kingdom | ❔ |
-
-#### Equity CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| — | [Research Analyst](https://www.reed.co.uk/jobs/research-analyst/57687550) | Harris Federation | London | ✅ |
-
-#### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-15 | [Quant Researcher - Alt Data](https://www.linkedin.com/jobs/view/quant-researcher-alt-data-at-selby-jennings-4502681552) | Selby Jennings | City Of London, England, United Kingdom | ❔ |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1420)](#finance-fpa-cv-1420) · [Credit (201)](#credit-cv-201) · [Equity (62)](#equity-cv-62) · [Investment (195)](#investment-ib--pe-cv-195) · [Consulting (28)](#consulting-cv-28) · [Real Estate (38)](#real-estate-cv-38) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (208)](#other-fits-no-cv-closely-may-still-be-worth-a-look-208)
+Everything matched so far, newest first within each CV: [Finance (1419)](#finance-fpa-cv-1419) · [Credit (201)](#credit-cv-201) · [Equity (62)](#equity-cv-62) · [Investment (195)](#investment-ib--pe-cv-195) · [Consulting (28)](#consulting-cv-28) · [Real Estate (38)](#real-estate-cv-38) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (207)](#other-fits-no-cv-closely-may-still-be-worth-a-look-207)
 
-### Finance (FP&A) CV: 1420
+### Finance (FP&A) CV: 1419
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -4342,7 +4281,6 @@ Everything matched so far, newest first within each CV: [Finance (1420)](#financ
 | — | [Quantity Surveyor Nec](https://www.s1jobs.com/job/quantity-surveyor-nec-127929341) | S1Jobs | Scotland | ❔ |
 | — | [Assistant Quantity Surveyor](https://www.s1jobs.com/job/assistant-quantity-surveyor-127929336) | S1Jobs | Scotland | ❔ |
 | — | [Quantity Surveyor](https://www.s1jobs.com/job/quantity-surveyor-127929343) | S1Jobs | Scotland | ❔ |
-| — | [Quantity Surveyor Allan Water House 102674 499262](https://www.s1jobs.com/job/quantity-surveyor-allan-water-house-102674-499262-127929544) | S1Jobs | Scotland | ❔ |
 | 2026-12-21 | [Finance Graduate Scheme](https://www.linkedin.com/jobs/view/finance-graduate-scheme-at-boots-4504568233) | Boots | Nottingham, England, United Kingdom | ✅ |
 | — | [Front Office Quantitative Analyst - Quanteam](https://www.reed.co.uk/jobs/front-office-quantitative-analyst-quanteam/57700539) | eFinancialCareers | London | ✅ |
 | — | [Quant Macro Strategies / London / £ Base Bonus](https://www.reed.co.uk/jobs/quant-macro-strategies-london--base-bonus/57700561) | eFinancialCareers | London | ✅ |
@@ -4548,10 +4486,11 @@ Everything matched so far, newest first within each CV: [Finance (1420)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>622 roles taken off the list because the firm closed the posting</summary>
+<summary>614 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Tue 22 Dec, 17:27 | Quantity Surveyor Allan Water House 102674 499262 | S1Jobs |
 | Tue 22 Dec, 16:45 | Management Accountant | Liddle & Anderson LLP |
 | Tue 22 Dec, 16:45 | Accountant | S1Jobs |
 | Tue 22 Dec, 16:45 | Management Accountant 1 Year Contract Part Time | S1Jobs |
@@ -5165,15 +5104,5 @@ Everything matched so far, newest first within each CV: [Finance (1420)](#financ
 | Tue 15 Dec, 19:19 | Investment Banking Associate – TMT | Dartmouth Partners |
 | Tue 15 Dec, 18:21 | Corporate Credit Analyst - Banking | Market Talent Ltd |
 | Tue 15 Dec, 18:21 | Commercial Finance Analyst | Ascent Recruitment Limited |
-| Tue 15 Dec, 17:29 | Financial Accountant | CAMMACH BRYANT LIMITED |
-| Tue 15 Dec, 17:29 | Assistant Management Accountant | FT Recruitment Group |
-| Tue 15 Dec, 17:29 | Assistant Quantity Surveyor | Doherty & Lafferty Ltd |
-| Tue 15 Dec, 17:29 | Financial Planning Support Assistant | Office Angels Limited |
-| Tue 15 Dec, 17:28 | Management Accountant | Clearwater People Solutions Ltd |
-| Tue 15 Dec, 17:22 | Market Risk Quantitative Analyst | Bonhill Partners |
-| Tue 15 Dec, 17:21 | Commercial Analyst | Capital One UK |
-| Tue 15 Dec, 17:20 | Assistant Management Accountant | Keepmoat |
-| Tue 15 Dec, 17:19 | Management Accountant | AUSTIN MATLEY |
-| Tue 15 Dec, 17:19 | Management Accountant | Morgan McKinley |
 
 </details>
