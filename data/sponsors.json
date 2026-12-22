@@ -2422,6 +2422,11 @@
    "register_name": "Change Grow Live",
    "match": "exact"
   },
+  "Change Recruitment": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Charity Commission for England and Wales": {
    "licensed": false,
    "register_name": null,
@@ -11303,6 +11308,11 @@
    "match": "exact"
   },
   "VWA Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Valeo Foods - UK": {
    "licensed": false,
    "register_name": null,
    "match": "none"

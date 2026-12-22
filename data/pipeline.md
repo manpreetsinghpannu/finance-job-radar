@@ -5152,5 +5152,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/junior-revenue-accountant-at-genius-sports-4504484771 | Genius Sports | Junior Revenue Accountant | London, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/pricing-analyst-home-based-uk-at-health-partners-group-4504484626 | Health Partners Group | Pricing Analyst - Home-based UK | England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/systems-accountant/57707722 | Volante Associates Ltd | Systems Accountant | London | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-operations-at-valeo-foods-uk-4504494403 | Valeo Foods - UK | Finance Business Partner - Operations | Blackburn, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/junior-credit-risk-analyst-business-banking-at-hsbc-4505451328 | HSBC | Junior Credit Risk Analyst - Business Banking | Leeds, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-change-recruitment-4503532799 | Change Recruitment | Management Accountant | Edinburgh, Scotland, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
 
 ## Processed
