@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Tue 22 Dec, 22:02** (UK time) · **2196 open roles** at 1332 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Tue 22 Dec, 22:26** (UK time) · **2196 open roles** at 1332 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Tue 22 Dec, 21:55** · hourly scan · checked 204 boards · **0 new roles**
+**Tue 22 Dec, 22:17** · hourly scan · checked 204 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Tue 22 Dec, 19:16** (3: Finance 2 · Credit 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Tuesday 22 December
 
-<sub>Nothing new at: 21:55, 21:16, 20:13</sub>
+<sub>Nothing new at: 22:17, 21:16, 20:13</sub>
 
 <details>
 <summary><b>19:16</b> · hourly scan · <b>3 new</b> → Finance 2 · Credit 1</summary>
@@ -2213,7 +2213,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Tuesday 15 December
 
-<sub>Nothing new at: 23:12, 22:11</sub>
+<sub>Nothing new at: 23:12</sub>
 
 ## All open roles by CV
 
@@ -4458,11 +4458,11 @@ Everything matched so far, newest first within each CV: [Finance (1418)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>611 roles taken off the list because the firm closed the posting</summary>
+<summary>608 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Tue 22 Dec, 21:57 | Assistant Accountant | Seymour John |
+| Tue 22 Dec, 22:19 | Assistant Accountant | Seymour John |
 | Tue 22 Dec, 21:23 | Debt Capital Transactions Analyst - London | Atrium Workforce Solutions Ltd |
 | Tue 22 Dec, 20:16 | Quantity Surveyor | Persimmon Homes |
 | Tue 22 Dec, 20:13 | Finance Business Partner | Morson Edge |
@@ -5070,8 +5070,5 @@ Everything matched so far, newest first within each CV: [Finance (1418)](#financ
 | Tue 15 Dec, 23:15 | First Line Risk and Controls - Capital Markets | MW Recruitment Limited |
 | Tue 15 Dec, 23:14 | Finance Business Partner | LEGO Digital Play |
 | Tue 15 Dec, 23:13 | Management Accountant - Corporate | Cambridgeshire and Peterborough NHS Foundation Trust |
-| Tue 15 Dec, 22:13 | CASS Reconciliations & Treasury Operations Officer - CASS 6 & 7 - Banking | Rothstein Recruitment |
-| Tue 15 Dec, 22:13 | FP&A Analyst (Revenue & COGS) | MediaKind |
-| Tue 15 Dec, 22:12 | Investment Analyst - Long-Biased Equity Hedge Fund | Edgworth Partners |
 
 </details>
