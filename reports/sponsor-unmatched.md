@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2451 firms checked, 1017 matched, 1434 not found.
+Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2452 firms checked, 1017 matched, 1435 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1434)
+## Not found (1435)
 
 - &Dine
 - 01Health
@@ -1348,6 +1348,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Vestwell
 - Viatris
 - Vickerstock
+- Victorian Plumbing
 - VisionFR Limited
 - VisionFR Ltd
 - Vistry Group

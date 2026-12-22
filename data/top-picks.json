@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T22:26:43.366Z",
+ "generated_at": "2026-12-22T23:22:41.626Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 346,
+   "matching": 345,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -2347,11 +2347,6 @@
    "cv": "Equity CV",
    "score": 5
   },
-  "https://www.linkedin.com/jobs/view/entry-level-commercial-finance-analyst-at-medpace-4432129089": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 28
-  },
   "https://www.linkedin.com/jobs/view/interim-financial-accountant-at-allen-lane-4493619697": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -2941,11 +2936,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 9
-  },
-  "https://www.s1jobs.com/job/assistant-quantity-surveyor-127795811": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
   },
   "https://www.linkedin.com/jobs/view/debt-strategy-and-performance-analyst-at-british-gas-4494737705": {
    "id": "credit",
@@ -5636,11 +5626,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
-  },
-  "https://rbs.wd3.myworkdayjobs.com/rbs/job/Brighton-3-Neptune-Square/Financial-Planning-Specialist_R-00288988-2": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 7
   },
   "https://www.linkedin.com/jobs/view/fp-a-business-partner-at-faculty-4479444717": {
    "id": "finance",
@@ -9117,11 +9102,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 8
   },
-  "https://scotjobsnet.co.uk/job/finance-analyst-uki/": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 16
-  },
   "https://scotjobsnet.co.uk/job/finance-business-partner-group-functions-2/": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -11226,6 +11206,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/assistant-management-accountant-at-victorian-plumbing-4504611370": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
   }
  }
 }

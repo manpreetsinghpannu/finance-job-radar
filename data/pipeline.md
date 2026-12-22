@@ -5155,5 +5155,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/finance-business-partner-operations-at-valeo-foods-uk-4504494403 | Valeo Foods - UK | Finance Business Partner - Operations | Blackburn, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/junior-credit-risk-analyst-business-banking-at-hsbc-4505451328 | HSBC | Junior Credit Risk Analyst - Business Banking | Leeds, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/management-accountant-at-change-recruitment-4503532799 | Change Recruitment | Management Accountant | Edinburgh, Scotland, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-victorian-plumbing-4504611370 | Victorian Plumbing | Assistant Management Accountant | Leyland, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
 
 ## Processed
