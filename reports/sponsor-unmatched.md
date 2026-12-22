@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2422 firms checked, 1009 matched, 1413 not found.
+Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2426 firms checked, 1009 matched, 1417 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1413)
+## Not found (1417)
 
 - &Dine
 - 01Health
@@ -264,6 +264,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Cameron Clarke Associates
 - Cameron James
 - Camino Search
+- Cammach Bryant Ltd
 - Campbell Brown Associates
 - Candidate Source - TEAM
 - Capco
@@ -883,6 +884,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Next Best Move
 - Nexus Jobs
 - Nexus Jobs Limited
+- Nicholl Oil Group
 - Nicholson Glover
 - Nick Buick Associates
 - Nigel Wright Recruitment
@@ -968,6 +970,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Persimmon Homes
 - Pertemps
 - Pertemps Glasgow Perms
+- Pertemps Harrow
 - Pertemps Network Group
 - Pertemps Scotland
 - Pestana Hotel Group
@@ -1222,6 +1225,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - The Automobile Association
 - The British Psychological Society
 - The Business Connection Group
+- The Dean Trust
 - The Economist
 - The Electric Car Scheme
 - The Emerald Group Ltd, Search and Selection

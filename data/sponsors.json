@@ -2157,6 +2157,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Cammach Bryant Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Campbell Brown Associates": {
    "licensed": false,
    "register_name": null,
@@ -7367,6 +7372,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Nicholl Oil Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Nicholson Glover": {
    "licensed": false,
    "register_name": null,
@@ -8158,6 +8168,11 @@
    "match": "none"
   },
   "Pertemps Glasgow Perms": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Pertemps Harrow": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -10446,6 +10461,11 @@
    "licensed": true,
    "register_name": "Curve UK Limited",
    "match": "exact"
+  },
+  "The Dean Trust": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "The Dune Group": {
    "licensed": true,

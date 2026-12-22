@@ -5058,5 +5058,16 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/financial-controller/57704648 | Robertson Bell | Financial Controller | London | posted: 2026-12-21 | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/financial-accountant-erp-experience/57700065 | No1 Legal and Professional | Financial Accountant - ERP experience | Manchester, Lancashire | posted: 2026-12-21 | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/commercial-accountant/57704140 | Counted Recruitment | Commercial Accountant | Coleshill, Birmingham, West Midlands (County) | posted: 2026-12-21 | note: via Reed
+- [ ] https://www.adzuna.co.uk/jobs/details/6016478773 | Cammach Bryant Ltd | Revenue Accountant | Aberdeen, Aberdeenshire | posted: 2026-12-22 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6016470062 | Robert Walters | Group Financial Accountant | Penn Fields, Wolverhampton | posted: 2026-12-22 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/6016374698 | Vermelo RPO | Credit Hire Handler | Chelmsford, Essex | posted: 2026-12-21 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/6016260311 | Pertemps Harrow | Finance Analyst | Harrow, London | posted: 2026-12-21 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/6016257236 | Transaction Recruitment | Commercial Accountant | UK | posted: 2026-12-21 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/6016204516 | Ocho | Financial Accountant | Armagh, Northern Ireland | posted: 2026-12-21 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/6016204532 | Ocho | Group Financial Accountant | Belfast, Northern Ireland | posted: 2026-12-21 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/6016204437 | Nicholl Oil Group | Group Accountant | London, UK | posted: 2026-12-21 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6016185806 | Robert Walters | RTR Accountant | North West England, UK | posted: 2026-12-21 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6016119080 | Nexus Jobs Limited | Level 2 Treasury Support Analyst with FIS Quantum or Integrity (IT) | Soho, West London | posted: 2026-12-21 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6016103837 | The Dean Trust | Finance Business Partner | UK | posted: 2026-12-21 | note: via Adzuna
 
 ## Processed
