@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Tue 22 Dec, 20:21** (UK time) · **2198 open roles** at 1333 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Tue 22 Dec, 21:23** (UK time) · **2197 open roles** at 1332 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Tue 22 Dec, 20:13** · hourly scan · checked 204 boards · **0 new roles**
+**Tue 22 Dec, 21:16** · hourly scan · checked 204 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Tue 22 Dec, 19:16** (3: Finance 2 · Credit 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Tuesday 22 December
 
-<sub>Nothing new at: 20:13</sub>
+<sub>Nothing new at: 21:16, 20:13</sub>
 
 <details>
 <summary><b>19:16</b> · hourly scan · <b>3 new</b> → Finance 2 · Credit 1</summary>
@@ -2215,23 +2215,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 23:12, 22:11</sub>
 
-<details>
-<summary><b>21:14</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
-
-#### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-15 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-rutherford-briant-recruitment-4502717168) | Rutherford Briant Recruitment | Basildon, England, United Kingdom | ❔ |
-| 2026-12-15 | [Operational Accountant, SEO, Perm, Liverpool/Newport](https://www.linkedin.com/jobs/view/operational-accountant-seo-perm-liverpool-newport-at-charity-commission-for-england-and-wales-4502666669) | Charity Commission for England and Wales | Liverpool, England, United Kingdom | ❔ |
-
-<sub>17 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1419)](#finance-fpa-cv-1419) · [Credit (205)](#credit-cv-205) · [Equity (63)](#equity-cv-63) · [Investment (195)](#investment-ib--pe-cv-195) · [Consulting (29)](#consulting-cv-29) · [Real Estate (38)](#real-estate-cv-38) · [Fund (43)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-43) · [Other (206)](#other-fits-no-cv-closely-may-still-be-worth-a-look-206)
+Everything matched so far, newest first within each CV: [Finance (1419)](#finance-fpa-cv-1419) · [Credit (204)](#credit-cv-204) · [Equity (63)](#equity-cv-63) · [Investment (195)](#investment-ib--pe-cv-195) · [Consulting (29)](#consulting-cv-29) · [Real Estate (38)](#real-estate-cv-38) · [Fund (43)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-43) · [Other (206)](#other-fits-no-cv-closely-may-still-be-worth-a-look-206)
 
 ### Finance (FP&A) CV: 1419
 
@@ -3657,7 +3643,7 @@ Everything matched so far, newest first within each CV: [Finance (1419)](#financ
 | — | [Production Accountant - TV/Film](https://www.reed.co.uk/jobs/production-accountant-tv-film/57658610) | Handle Recruitment | London | ✅ |
 | — | [assistant accountant](https://www.reed.co.uk/jobs/assistant-accountant/57658233) | Page Group | Cambridge, Cambridgeshire | ❔ |
 
-### Credit CV: 205
+### Credit CV: 204
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3779,7 +3765,6 @@ Everything matched so far, newest first within each CV: [Finance (1419)](#financ
 | 2026-11-28 | [Risk Officer – Wealth Management Structured Credit](https://www.linkedin.com/jobs/view/risk-officer-%E2%80%93-wealth-management-structured-credit-at-deutsche-bank-4480529518) | Deutsche Bank | London, England, United Kingdom | ❔ |
 | 2026-11-28 | [Credit Specialist – Financial Support Team (Start Date: Monday 1st February 2027)](https://www.linkedin.com/jobs/view/credit-specialist-%E2%80%93-financial-support-team-start-date-monday-1st-february-2027-at-american-express-4487316873) | American Express | East Sussex, England, United Kingdom | ✅ |
 | 2026-11-27 | [Payment Operations & Risk Analyst](https://www.linkedin.com/jobs/view/payment-operations-risk-analyst-at-jd-com-4443791386) | JD.COM | Greater London, England, United Kingdom | ✅ |
-| — | [Debt Capital Transactions Analyst - London](https://www.reed.co.uk/jobs/debt-capital-transactions-analyst-london/57619552) | Atrium Workforce Solutions Ltd | London | ❔ |
 | 2026-11-27 | [Credit Assistant](https://www.linkedin.com/jobs/view/credit-assistant-at-punch-pubs-co-4489942334) | Punch Pubs & Co | Burton Upon Trent, England, United Kingdom | ❔ |
 | 2026-11-26 | [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-aldermore-bank-4493840579) | Aldermore Bank | London Area, United Kingdom | ❔ |
 | 2026-11-26 | [Interim Credit Risk Analyst](https://www.linkedin.com/jobs/view/interim-credit-risk-analyst-at-alexander-lloyd-4493802841) | Alexander Lloyd | Surrey, England, United Kingdom | ❔ |
@@ -4474,10 +4459,11 @@ Everything matched so far, newest first within each CV: [Finance (1419)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>612 roles taken off the list because the firm closed the posting</summary>
+<summary>610 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Tue 22 Dec, 21:23 | Debt Capital Transactions Analyst - London | Atrium Workforce Solutions Ltd |
 | Tue 22 Dec, 20:16 | Quantity Surveyor | Persimmon Homes |
 | Tue 22 Dec, 20:13 | Finance Business Partner | Morson Edge |
 | Tue 22 Dec, 19:29 | Management Accountant | S1Jobs |
@@ -5087,8 +5073,5 @@ Everything matched so far, newest first within each CV: [Finance (1419)](#financ
 | Tue 15 Dec, 22:13 | CASS Reconciliations & Treasury Operations Officer - CASS 6 & 7 - Banking | Rothstein Recruitment |
 | Tue 15 Dec, 22:13 | FP&A Analyst (Revenue & COGS) | MediaKind |
 | Tue 15 Dec, 22:12 | Investment Analyst - Long-Biased Equity Hedge Fund | Edgworth Partners |
-| Tue 15 Dec, 21:22 | Finance Business Partner | Vermelo RPO |
-| Tue 15 Dec, 21:17 | Investment Associate | Moonwalk Recruitment Solutions |
-| Tue 15 Dec, 21:17 | Investment Associate | Moonwalk Recruitment Solutions |
 
 </details>

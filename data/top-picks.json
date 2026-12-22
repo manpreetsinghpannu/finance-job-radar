@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T20:21:27.181Z",
+ "generated_at": "2026-12-22T21:23:52.247Z",
  "order": [
   "finance",
   "credit",
@@ -3756,11 +3756,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 12
-  },
-  "https://www.reed.co.uk/jobs/debt-capital-transactions-analyst-london/57619552": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 9
   },
   "https://www.reed.co.uk/jobs/client-accountant/57619486": {
    "id": "finance",
