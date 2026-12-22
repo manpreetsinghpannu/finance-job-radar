@@ -5084,5 +5084,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/fuel-pricing-analyst/57705281 | ASDA | Fuel Pricing Analyst | Leeds, West Yorkshire | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/interim-management-accountant/57705331 | Mitchell Adam | Interim Management Accountant | Coventry, West Midlands (County) | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/interim-financial-management-accountant-music-events/57705298 | Handle Recruitment | Interim Financial/Management Accountant - Music & Events | London | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/analyst-fig-m-a-investment-bank-acas-considered-at-greenwich-partners-4505177074 | Greenwich Partners | Analyst, FIG M&A, Investment Bank- ACAs considered | London, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-vargo-group-4494665477 | Vargo Group | Management Accountant | Cardiff, Wales, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-mcs-group-your-specialist-recruitment-consultancy-4505156946 | MCS Group | Your Specialist Recruitment Consultancy | Management Accountant | Belfast, Northern Ireland, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-gordon-brothers-4496216196 | Gordon Brothers | Management Accountant | London Area, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
 
 ## Processed

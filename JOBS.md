@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Tue 22 Dec, 09:46** (UK time) · **2165 open roles** at 1312 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Tue 22 Dec, 10:25** (UK time) · **2168 open roles** at 1314 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,22 +10,26 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Tue 22 Dec, 09:35** · hourly scan · checked 204 boards · **4 new roles**
+**Tue 22 Dec, 10:14** · hourly scan · checked 204 boards · **3 new roles**
 
-### Finance (FP&A) CV: 4
+### Finance (FP&A) CV: 2
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-22 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-allwyn-uk-4504440373) | Allwyn UK | Watford, England, United Kingdom | ❔ |
-| — | [Interim Financial/Management Accountant - Music & Events](https://www.reed.co.uk/jobs/interim-financial-management-accountant-music-events/57705298) | Handle Recruitment | London | ✅ |
-| — | [Interim Management Accountant](https://www.reed.co.uk/jobs/interim-management-accountant/57705331) | Mitchell Adam | Coventry, West Midlands (County) | ❔ |
-| — | [Fuel Pricing Analyst](https://www.reed.co.uk/jobs/fuel-pricing-analyst/57705281) | ASDA | Leeds, West Yorkshire | ❔ |
+| 2026-12-22 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-gordon-brothers-4496216196) | Gordon Brothers | London Area, United Kingdom | ✅ |
+| 2026-12-22 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-vargo-group-4494665477) | Vargo Group | Cardiff, Wales, United Kingdom | ❔ |
+
+### Investment (IB / PE) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-22 | [Analyst, FIG M&A, Investment Bank- ACAs considered](https://www.linkedin.com/jobs/view/analyst-fig-m-a-investment-bank-acas-considered-at-greenwich-partners-4505177074) | Greenwich Partners | London, England, United Kingdom | ❔ |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days at firms with a sponsor licence, ranked on title fit, junior level, how recent, London and sponsor licence. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (339 matching)
+**Finance (FP&A) CV** (340 matching)
 
 1. [Financial Analyst II (FP&A & Commercial Finance)](https://www.linkedin.com/jobs/view/financial-analyst-ii-fp-a-commercial-finance-at-zebra-technologies-4495402547) · Zebra Technologies · Bourne End, England, United Kingdom · posted 2026-12-02 · ✅
 2. [Commercial Finance Analyst - Retail Costs / Shrink](https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400103813) · Sainsbury's · London, London, United Kingdom · posted 2026-12-18 · ✅
@@ -65,6 +69,26 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Tuesday 22 December
+
+<details>
+<summary><b>10:14</b> · hourly scan · <b>3 new</b> → Finance 2 · Investment 1</summary>
+
+#### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-22 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-gordon-brothers-4496216196) | Gordon Brothers | London Area, United Kingdom | ✅ |
+| 2026-12-22 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-vargo-group-4494665477) | Vargo Group | Cardiff, Wales, United Kingdom | ❔ |
+
+#### Investment (IB / PE) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-22 | [Analyst, FIG M&A, Investment Bank- ACAs considered](https://www.linkedin.com/jobs/view/analyst-fig-m-a-investment-bank-acas-considered-at-greenwich-partners-4505177074) | Greenwich Partners | London, England, United Kingdom | ❔ |
+
+<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
+
+</details>
 
 <details>
 <summary><b>09:35</b> · hourly scan · <b>4 new</b> → Finance 4</summary>
@@ -2212,58 +2236,22 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>10:16</b> · hourly scan · <b>11 new</b> → Finance 8 · Credit 1 · Equity 1 · Investment 1</summary>
-
-#### Finance (FP&A) CV: 8
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-15 | [Commercial Insights & Finance Analyst](https://www.linkedin.com/jobs/view/commercial-insights-finance-analyst-at-universal-music-group-uk-4502629831) | Universal Music Group UK | London, England, United Kingdom | ✅ |
-| 2026-12-15 | [Commercial Insights & Finance Analyst](https://www.linkedin.com/jobs/view/commercial-insights-finance-analyst-at-universal-music-group-4502643173) | Universal Music Group | London, England, United Kingdom | ✅ |
-| 2026-12-15 | [Finance Analyst – Portfolio Monitoring & Valuations](https://www.linkedin.com/jobs/view/finance-analyst-%E2%80%93-portfolio-monitoring-valuations-at-goodman-masson-4501457680) | Goodman Masson | London Area, United Kingdom | ✅ |
-| 2026-12-15 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-brook-green-supply-4491301486) | Brook Green Supply | London Area, United Kingdom | ✅ |
-| 2026-12-15 | [Assistant Management Accountant](https://www.linkedin.com/jobs/view/assistant-management-accountant-at-in2-consult-4500391734) | IN2 Consult | High Wycombe, England, United Kingdom | ❔ |
-| 2026-12-15 | [Treasury Operations Analyst](https://jobs.ashbyhq.com/allica-bank/a1d32b7a-9b62-4c37-b2c4-08e2c4365bc1) | Allica Bank | London Office · London · United Kingdom | ✅ |
-| 2026-12-15 | [Financial Accountant (Part-Qualified)](https://www.linkedin.com/jobs/view/financial-accountant-part-qualified-at-goodman-masson-4501461404) | Goodman Masson | London Area, United Kingdom | ✅ |
-| 2026-12-15 | [Treasury, Reconciliation & Finance Operations — E-Money & Payments Experience](https://www.linkedin.com/jobs/view/treasury-reconciliation-finance-operations-%E2%80%94-e-money-payments-experience-at-juuli-4502638106) | Juuli | London Area, United Kingdom | ❔ |
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-15 | [2027 Banking, Lending & Trading (within Wealth Management) Graduate Programme](https://ekbq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2669) | Schroders | London, United Kingdom | ✅ |
-
-#### Equity CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| — | [Investment Analyst, Music Rights, London/Hybrid](https://www.reed.co.uk/jobs/investment-analyst-music-rights-london-hybrid/57685787) | Harmonic Group Ltd | London | ✅ |
-
-#### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-15 | [Investment Associate](https://www.linkedin.com/jobs/view/investment-associate-at-medaccess-4502633638) | MedAccess | London Area, United Kingdom | ❔ |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1407)](#finance-fpa-cv-1407) · [Credit (194)](#credit-cv-194) · [Equity (57)](#equity-cv-57) · [Investment (195)](#investment-ib--pe-cv-195) · [Consulting (28)](#consulting-cv-28) · [Real Estate (36)](#real-estate-cv-36) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (206)](#other-fits-no-cv-closely-may-still-be-worth-a-look-206)
+Everything matched so far, newest first within each CV: [Finance (1409)](#finance-fpa-cv-1409) · [Credit (194)](#credit-cv-194) · [Equity (57)](#equity-cv-57) · [Investment (196)](#investment-ib--pe-cv-196) · [Consulting (28)](#consulting-cv-28) · [Real Estate (36)](#real-estate-cv-36) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (206)](#other-fits-no-cv-closely-may-still-be-worth-a-look-206)
 
-### Finance (FP&A) CV: 1407
+### Finance (FP&A) CV: 1409
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-12-22 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-ineos-4505146519) | INEOS | London Area, United Kingdom | ❔ |
 | 2026-12-22 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-south-west-water-4504416695) | South West Water | Exeter, England, United Kingdom | ❔ |
 | 2026-12-22 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-allwyn-uk-4504440373) | Allwyn UK | Watford, England, United Kingdom | ❔ |
+| 2026-12-22 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-gordon-brothers-4496216196) | Gordon Brothers | London Area, United Kingdom | ✅ |
 | 2026-12-22 | [Assistant Accountant](https://www.linkedin.com/jobs/view/assistant-accountant-at-vrs-uk-4503138973) | VRS UK | Crewe-By-Farndon, England, United Kingdom | ✅ |
 | 2026-12-22 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-south-west-water-4504428102) | South West Water | Exeter, England, United Kingdom | ❔ |
 | — | [Interim Financial/Management Accountant - Music & Events](https://www.reed.co.uk/jobs/interim-financial-management-accountant-music-events/57705298) | Handle Recruitment | London | ✅ |
+| 2026-12-22 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-vargo-group-4494665477) | Vargo Group | Cardiff, Wales, United Kingdom | ❔ |
 | 2026-12-22 | [Group Financial Accountant](https://www.adzuna.co.uk/jobs/details/6016470062) | Robert Walters | Penn Fields, Wolverhampton | ✅ |
 | — | [Part-Qualified Management Accountant](https://www.reed.co.uk/jobs/part-qualified-management-accountant/57705145) | Hays Specialist Recruitment Limited | Bristol, Avon | ❔ |
 | — | [Interim Management Accountant](https://www.reed.co.uk/jobs/interim-management-accountant/57705331) | Mitchell Adam | Coventry, West Midlands (County) | ❔ |
@@ -3927,10 +3915,11 @@ Everything matched so far, newest first within each CV: [Finance (1407)](#financ
 | 2026-10-21 | [Quantitative Research Analyst](https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/London-GBR/Quantitative-Research-Analyst_R107074) | PIMCO | London, GBR | ✅ |
 | 2026-10-19 | [Quantitative Investment Analyst - Investment Data Insights](https://troweprice.wd5.myworkdayjobs.com/trowepriceinternational/job/London-Warwick-Court/Quantitative-Investment-Analyst---Investment-Data-Insights_83998-1) | T. Rowe Price | London, Warwick Court | ✅ |
 
-### Investment (IB / PE) CV: 195
+### Investment (IB / PE) CV: 196
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| 2026-12-22 | [Analyst, FIG M&A, Investment Bank- ACAs considered](https://www.linkedin.com/jobs/view/analyst-fig-m-a-investment-bank-acas-considered-at-greenwich-partners-4505177074) | Greenwich Partners | London, England, United Kingdom | ❔ |
 | — | [Transaction Services Executive Scotland](https://www.s1jobs.com/job/transaction-services-executive-scotland-127926781) | S1Jobs | Scotland | ❔ |
 | 2026-12-21 | [Renewable Energy Investment Banking - Associate](https://www.linkedin.com/jobs/view/renewable-energy-investment-banking-associate-at-mizuho-4465587774) | Mizuho | London Area, United Kingdom | ✅ |
 | 2026-12-21 | [Wealth & Asset Management FIG M&A - Associate](https://www.linkedin.com/jobs/view/wealth-asset-management-fig-m-a-associate-at-alvarez-marsal-4496340338) | Alvarez & Marsal | London, England, United Kingdom | ✅ |
@@ -4462,7 +4451,7 @@ Everything matched so far, newest first within each CV: [Finance (1407)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>618 roles taken off the list because the firm closed the posting</summary>
+<summary>617 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -5083,6 +5072,5 @@ Everything matched so far, newest first within each CV: [Finance (1407)](#financ
 | Tue 15 Dec, 11:28 | Management Accountant | RG Consultancy Ltd |
 | Tue 15 Dec, 11:19 | Commercial and Investment Banking - Treasury analyst (MENA) | JPMorganChase |
 | Tue 15 Dec, 10:27 | Financial Analyst | Talentedge |
-| Tue 15 Dec, 10:16 | Management Accountant | Ethos |
 
 </details>

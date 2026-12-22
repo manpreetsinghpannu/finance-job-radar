@@ -4297,6 +4297,11 @@
    "register_name": "Goodman Masson Ltd",
    "match": "exact"
   },
+  "Gordon Brothers": {
+   "licensed": true,
+   "register_name": "Gordon Brothers International, LLC",
+   "match": "exact"
+  },
   "Gowling WLG": {
    "licensed": true,
    "register_name": "Gowling WLG (UK) LLP",
