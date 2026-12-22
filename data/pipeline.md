@@ -5104,4 +5104,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/part-qualified-management-accountant/57706181 | Mitchell Adam | Part Qualified Management Accountant | Coventry, West Midlands (County) | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/client-accountant/57706144 | Reed | Client Accountant | London | note: via Reed
 
+- [ ] https://mgpru.wd3.myworkdayjobs.com/mandgprudential/job/London/Business-Risk-Partner----Private-Markets--Real-Estate_R20998 | M&G | Business Risk Partner - Private Markets, Real Estate | London | posted: 2026-12-22
+- [ ] https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/Corporate-Banking-Associate---Aviation_261018102 | Citi | Corporate Banking Associate - Aviation | London United Kingdom | posted: 2026-12-22
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-listers-group-4503188723 | Listers Group | Management Accountant | Stratford-Upon-Avon, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/research-analyst-usa/57706212 | Chambers and Partners | Research Analyst - USA | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57706355 | Brewer Morris | Management Accountant | Newcastle Upon Tyne, Tyne and Wear | note: via Reed
+
 ## Processed
