@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Wed 23 Dec, 20:23** (UK time) · **2214 open roles** at 1325 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Wed 23 Dec, 21:24** (UK time) · **2213 open roles** at 1324 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Wed 23 Dec, 20:13** · hourly scan · checked 204 boards · **1 new role**
+**Wed 23 Dec, 21:12** · hourly scan · checked 204 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| — | [Treasury Analyst- 6 month Contract](https://www.reed.co.uk/jobs/treasury-analyst-6-month-contract/57710701) | eFinancialCareers | London | ✅ |
+Nothing new this time. The last scan that found something was **Wed 23 Dec, 20:13** (1: Finance 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Wednesday 23 December
+
+<sub>Nothing new at: 21:12</sub>
 
 <details>
 <summary><b>20:13</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -2426,9 +2424,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1434)](#finance-fpa-cv-1434) · [Credit (204)](#credit-cv-204) · [Equity (62)](#equity-cv-62) · [Investment (196)](#investment-ib--pe-cv-196) · [Consulting (30)](#consulting-cv-30) · [Real Estate (38)](#real-estate-cv-38) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (208)](#other-fits-no-cv-closely-may-still-be-worth-a-look-208)
+Everything matched so far, newest first within each CV: [Finance (1433)](#finance-fpa-cv-1433) · [Credit (204)](#credit-cv-204) · [Equity (62)](#equity-cv-62) · [Investment (196)](#investment-ib--pe-cv-196) · [Consulting (30)](#consulting-cv-30) · [Real Estate (38)](#real-estate-cv-38) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (208)](#other-fits-no-cv-closely-may-still-be-worth-a-look-208)
 
-### Finance (FP&A) CV: 1434
+### Finance (FP&A) CV: 1433
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3657,7 +3655,6 @@ Everything matched so far, newest first within each CV: [Finance (1434)](#financ
 | 2026-11-23 | [Commercial Analyst](https://www.linkedin.com/jobs/view/commercial-analyst-at-cdw-4493900152) | CDW | Manchester, England, United Kingdom | ✅ |
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57603951) | Accountancy Action | London | ❔ |
 | 2026-11-23 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-accountable-recruitment-limited-4493618574) | Accountable Recruitment Limited | Liverpool, England, United Kingdom | ❔ |
-| 2026-11-23 | [Management Accountant (Practice)](https://www.linkedin.com/jobs/view/management-accountant-practice-at-the-wow-company-4493749229) | The Wow Company | United Kingdom | ❔ |
 | — | [Finance Business Partner](https://www.reed.co.uk/jobs/finance-business-partner/57602118) | T2M Resourcing Ltd | Birmingham, West Midlands (County) | ❔ |
 | 2026-11-23 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-camino-search-4492633043) | Camino Search | Cardiff, Wales, United Kingdom | ❔ |
 | — | [Assistant Financial Accountant](https://www.reed.co.uk/jobs/assistant-financial-accountant/57601738) | Morgan Law | London | ❔ |
@@ -4685,10 +4682,11 @@ Everything matched so far, newest first within each CV: [Finance (1434)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>642 roles taken off the list because the firm closed the posting</summary>
+<summary>643 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Wed 23 Dec, 21:15 | Management Accountant (Practice) | The Wow Company |
 | Wed 23 Dec, 20:17 | Assistant Accountant | Leicestershire County Council |
 | Wed 23 Dec, 20:16 | Finance Business Partner | T2M Resourcing |
 | Wed 23 Dec, 20:16 | Management Accountant | Campbell Brown Associates |
