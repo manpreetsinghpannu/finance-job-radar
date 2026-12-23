@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Wed 23 Dec, 17:43** (UK time) · **2208 open roles** at 1324 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Wed 23 Dec, 18:19** (UK time) · **2209 open roles** at 1325 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,22 +10,19 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Wed 23 Dec, 17:33** · hourly scan · checked 204 boards · **5 new roles**
-
-### Finance (FP&A) CV: 4
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-23 | [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-marc-daniels-specialist-recruitment-4504905489) | Marc Daniels Specialist Recruitment | London Area, United Kingdom | ❔ |
-| — | [Commercial Finance Analyst](https://www.reed.co.uk/jobs/commercial-finance-analyst/57710539) | Marc Daniels | London | ❔ |
-| 2026-12-23 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-powerverse-4505970288) | Powerverse | London, England, United Kingdom | ❔ |
-| 2026-12-23 | [Broker Dealer Accountant](https://www.linkedin.com/jobs/view/broker-dealer-accountant-at-td-securities-4505973498) | TD Securities | Belfast, Northern Ireland, United Kingdom | ❔ |
+**Wed 23 Dec, 18:11** · hourly scan · checked 204 boards · **2 new roles**
 
 ### Equity CV: 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-23 | [Portfolio Analyst](https://www.linkedin.com/jobs/view/portfolio-analyst-at-ki-4504695729) | Ki | London, England, United Kingdom | ✅ |
+| 2026-12-23 | [Investment Analyst](https://www.linkedin.com/jobs/view/investment-analyst-at-sevet-4503824983) | Sevet | London Area, United Kingdom | ❔ |
+
+### Investment (IB / PE) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-23 | [Transaction Services Executive - Scotland](https://www.linkedin.com/jobs/view/transaction-services-executive-scotland-at-acca-careers-4504913325) | ACCA Careers | Glasgow, Scotland, United Kingdom | ❔ |
 
 ## Top picks for each CV
 
@@ -71,6 +68,23 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Wednesday 23 December
+
+<details>
+<summary><b>18:11</b> · hourly scan · <b>2 new</b> → Equity 1 · Investment 1</summary>
+
+#### Equity CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-23 | [Investment Analyst](https://www.linkedin.com/jobs/view/investment-analyst-at-sevet-4503824983) | Sevet | London Area, United Kingdom | ❔ |
+
+#### Investment (IB / PE) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-23 | [Transaction Services Executive - Scotland](https://www.linkedin.com/jobs/view/transaction-services-executive-scotland-at-acca-careers-4504913325) | ACCA Careers | Glasgow, Scotland, United Kingdom | ❔ |
+
+</details>
 
 <details>
 <summary><b>17:33</b> · hourly scan · <b>5 new</b> → Finance 4 · Equity 1</summary>
@@ -2381,9 +2395,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1428)](#finance-fpa-cv-1428) · [Credit (206)](#credit-cv-206) · [Equity (62)](#equity-cv-62) · [Investment (195)](#investment-ib--pe-cv-195) · [Consulting (30)](#consulting-cv-30) · [Real Estate (38)](#real-estate-cv-38) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (207)](#other-fits-no-cv-closely-may-still-be-worth-a-look-207)
+Everything matched so far, newest first within each CV: [Finance (1427)](#finance-fpa-cv-1427) · [Credit (206)](#credit-cv-206) · [Equity (63)](#equity-cv-63) · [Investment (196)](#investment-ib--pe-cv-196) · [Consulting (30)](#consulting-cv-30) · [Real Estate (38)](#real-estate-cv-38) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (207)](#other-fits-no-cv-closely-may-still-be-worth-a-look-207)
 
-### Finance (FP&A) CV: 1428
+### Finance (FP&A) CV: 1427
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3610,7 +3624,6 @@ Everything matched so far, newest first within each CV: [Finance (1428)](#financ
 | 2026-11-23 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-camino-search-4492633043) | Camino Search | Cardiff, Wales, United Kingdom | ❔ |
 | — | [Assistant Financial Accountant](https://www.reed.co.uk/jobs/assistant-financial-accountant/57601738) | Morgan Law | London | ❔ |
 | 2026-11-23 | [Financial Controller (VC or Hedge Fund- Investment Accountant)](https://www.linkedin.com/jobs/view/financial-controller-vc-or-hedge-fund-investment-accountant-at-tether-io-4492602479) | Tether.io | London Area, United Kingdom | ❔ |
-| 2026-11-23 | [Assistant Accountant](https://www.linkedin.com/jobs/view/assistant-accountant-at-corecruitment-ltd-4493662540) | COREcruitment Ltd | London Area, United Kingdom | ❔ |
 | — | [Temporary Assistant Accountant](https://www.reed.co.uk/jobs/temporary-assistant-accountant/57601204) | CMA Recruitment Group | Poole, Dorset | ❔ |
 | — | [Assistant Revenue Accountant](https://www.reed.co.uk/jobs/assistant-revenue-accountant/57603200) | Wade Macdonald | Epsom, Surrey | ❔ |
 | 2026-11-23 | [Financial & Management Reporting Accountant](https://www.linkedin.com/jobs/view/financial-management-reporting-accountant-at-sharp-europe-4492632352) | Sharp Europe | Uxbridge, England, United Kingdom | ❔ |
@@ -4027,11 +4040,12 @@ Everything matched so far, newest first within each CV: [Finance (1428)](#financ
 | 2026-10-27 | [Graduate Credit Policy Analyst](https://ayvens.wd3.myworkdayjobs.com/ayvenscareers/job/Bristol-CEC/Credit-Policy-Analyst_JR_10039776-1) | Ayvens | Bristol CEC | ✅ |
 | 2026-10-09 | [Credit Portfolio Group – XVA Pricing & Capital Solutions EMEA - Analyst or Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210798397) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 
-### Equity CV: 62
+### Equity CV: 63
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-12-23 | [Portfolio Analyst](https://www.linkedin.com/jobs/view/portfolio-analyst-at-ki-4504695729) | Ki | London, England, United Kingdom | ✅ |
+| 2026-12-23 | [Investment Analyst](https://www.linkedin.com/jobs/view/investment-analyst-at-sevet-4503824983) | Sevet | London Area, United Kingdom | ❔ |
 | 2026-12-22 | [Graduate Equity Research Analyst - 6-Month Programme](https://www.linkedin.com/jobs/view/graduate-equity-research-analyst-6-month-programme-at-chemanager-international-4504487337) | CHEManager International | London, England, United Kingdom | ❔ |
 | 2026-12-22 | [Research Analyst](https://www.linkedin.com/jobs/view/research-analyst-at-michael-page-4505179635) | Michael Page | City Of London, England, United Kingdom | ✅ |
 | — | [Research Analyst - Michael Page](https://www.reed.co.uk/jobs/research-analyst-michael-page/57706835) | eFinancialCareers | London | ✅ |
@@ -4094,12 +4108,13 @@ Everything matched so far, newest first within each CV: [Finance (1428)](#financ
 | 2026-10-21 | [Quantitative Research Analyst](https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/London-GBR/Quantitative-Research-Analyst_R107074) | PIMCO | London, GBR | ✅ |
 | 2026-10-19 | [Quantitative Investment Analyst - Investment Data Insights](https://troweprice.wd5.myworkdayjobs.com/trowepriceinternational/job/London-Warwick-Court/Quantitative-Investment-Analyst---Investment-Data-Insights_83998-1) | T. Rowe Price | London, Warwick Court | ✅ |
 
-### Investment (IB / PE) CV: 195
+### Investment (IB / PE) CV: 196
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-12-23 | [Corporate Finance Graduate – ACA 2027](https://www.linkedin.com/jobs/view/corporate-finance-graduate-%E2%80%93-aca-2027-at-azets-4505937253) | Azets | Ipswich, England, United Kingdom | ✅ |
 | 2026-12-23 | [Investment Banking Division - Media & Communications - Associate](https://www.linkedin.com/jobs/view/investment-banking-division-media-communications-associate-at-morgan-stanley-4496631785) | Morgan Stanley | London, England, United Kingdom | ✅ |
+| 2026-12-23 | [Transaction Services Executive - Scotland](https://www.linkedin.com/jobs/view/transaction-services-executive-scotland-at-acca-careers-4504913325) | ACCA Careers | Glasgow, Scotland, United Kingdom | ❔ |
 | 2026-12-23 | [Fund Accountant - Private Equity](https://www.linkedin.com/jobs/view/fund-accountant-private-equity-at-meraki-talent-4504655981) | Meraki Talent | Edinburgh, Scotland, United Kingdom | ❔ |
 | 2026-12-22 | [Analyst, FIG M&A, Investment Bank- ACAs considered](https://www.linkedin.com/jobs/view/analyst-fig-m-a-investment-bank-acas-considered-at-greenwich-partners-4505177074) | Greenwich Partners | London, England, United Kingdom | ❔ |
 | — | [Transaction Services Executive Scotland](https://www.s1jobs.com/job/transaction-services-executive-scotland-127926781) | S1Jobs | Scotland | ❔ |
@@ -4634,10 +4649,11 @@ Everything matched so far, newest first within each CV: [Finance (1428)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>634 roles taken off the list because the firm closed the posting</summary>
+<summary>635 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Wed 23 Dec, 18:13 | Assistant Accountant | COREcruitment Ltd |
 | Wed 23 Dec, 17:36 | Group Accountant | Investigo |
 | Wed 23 Dec, 16:51 | Systems Accountant | S1Jobs |
 | Wed 23 Dec, 15:15 | Financial Accountant (12-Month Fixed-Term Contract) | Waters Corporation |

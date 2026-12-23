@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T17:43:45.923Z",
+ "generated_at": "2026-12-23T18:19:54.505Z",
  "order": [
   "finance",
   "credit",
@@ -2415,11 +2415,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/assistant-accountant-at-corecruitment-ltd-4493662540": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 9
   },
   "https://www.linkedin.com/jobs/view/stock-accountant-at-nisbets-4492635110": {
    "id": "finance",
@@ -11285,6 +11280,16 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 25
+  },
+  "https://www.linkedin.com/jobs/view/transaction-services-executive-scotland-at-acca-careers-4504913325": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/investment-analyst-at-sevet-4503824983": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 13
   }
  }
 }

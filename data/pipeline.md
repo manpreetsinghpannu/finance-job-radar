@@ -5237,5 +5237,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/portfolio-analyst-at-ki-4504695729 | Ki | Portfolio Analyst | London, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/broker-dealer-accountant-at-td-securities-4505973498 | TD Securities | Broker Dealer Accountant | Belfast, Northern Ireland, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/commercial-finance-analyst/57710539 | Marc Daniels | Commercial Finance Analyst | London | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/transaction-services-executive-scotland-at-acca-careers-4504913325 | ACCA Careers | Transaction Services Executive - Scotland | Glasgow, Scotland, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-analyst-at-sevet-4503824983 | Sevet | Investment Analyst | London Area, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
 
 ## Processed
