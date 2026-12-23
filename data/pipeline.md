@@ -5160,5 +5160,18 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/post-trade-services-risk-associate-at-cme-group-4505498350 | CME Group | Post-Trade Services & Risk Associate | Belfast, Northern Ireland, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/capital-accountant/57702194 | Nigel Wright Group | Capital Accountant | Newcastle Upon Tyne, Tyne and Wear | posted: 2026-12-22 | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/financial-accountant-international-technology-business/57706838 | Hays Specialist Recruitment Limited | Financial Accountant - International Technology Business | London | posted: 2026-12-22 | note: via Reed
+- [ ] https://www.adzuna.co.uk/jobs/details/6017708217 | Health Partners | Pricing Analyst - Home-based UK | UK | posted: 2026-12-23 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6017707220 | Culina | Record to Report Accountant | Warrington, Cheshire | posted: 2026-12-23 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6017601823 | Enbarr Recruitment and Training | Financial Analyst (manufacturing) | UK | posted: 2026-12-22 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6017475275 | Reed Specialist Recruitment | Assistant Accountant | Rusholme, Manchester | posted: 2026-12-22 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6017453556 | SR2 REC LTD | Market Risk Consultant | London, UK | posted: 2026-12-22 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/6017409472 | Artemis Human Capital | Part-Qualified Accountant | Belfast, Northern Ireland | posted: 2026-12-22 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/6017409477 | Artemis Human Capital | Accountant (QBE) | Belfast, Northern Ireland | posted: 2026-12-22 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/6017409466 | Artemis Human Capital | Assistant Accountant | Belfast, Northern Ireland | posted: 2026-12-22 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/6017409437 | Artemis Human Capital | Management Accountant | Belfast, Northern Ireland | posted: 2026-12-22 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/6017409441 | Artemis Human Capital | Management Accountant - 3 Days WFH | Belfast, Northern Ireland | posted: 2026-12-22 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/6017380155 | Hays Specialist Recruitment Limited | Group Financial Accountant | Twickenham, London | posted: 2026-12-22 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/6017379784 | SGN | Group Financial Controller | Horley, Surrey | posted: 2026-12-22 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6017374561 | Redhill Academy Trust | Finance Business Partner | Calverton, Nottingham | posted: 2026-12-22 | note: via Adzuna
 
 ## Processed

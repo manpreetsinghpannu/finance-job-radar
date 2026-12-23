@@ -3532,6 +3532,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Enbarr Recruitment and Training": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Eni": {
    "licensed": true,
    "register_name": "ENI UK Limited",
@@ -4811,6 +4816,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Health Partners": {
+   "licensed": true,
+   "register_name": "Health Partners Group Ltd",
+   "match": "exact"
   },
   "Health Partners Group": {
    "licensed": true,
@@ -8807,6 +8817,11 @@
    "register_name": "INTERNATIONAL RECRUITMENT SOLUTIONS LIMITED",
    "match": "exact"
   },
+  "Redhill Academy Trust": {
+   "licensed": true,
+   "register_name": "Redhill Academy Trust",
+   "match": "exact"
+  },
   "Redress Scotland": {
    "licensed": false,
    "register_name": null,
@@ -8816,6 +8831,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Reed Specialist Recruitment": {
+   "licensed": true,
+   "register_name": "Reed Specialist Recruitment Limited",
+   "match": "exact"
   },
   "Referment": {
    "licensed": false,
@@ -9236,6 +9256,11 @@
    "licensed": true,
    "register_name": "Springfield Properties (Scotland) LTD",
    "match": "exact"
+  },
+  "SR2 REC LTD": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "SRG": {
    "licensed": false,
