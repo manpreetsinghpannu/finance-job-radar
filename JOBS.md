@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Wed 23 Dec, 06:27** (UK time) · **2167 open roles** at 1307 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Wed 23 Dec, 07:23** (UK time) · **2166 open roles** at 1307 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Wed 23 Dec, 06:16** · hourly scan · checked 204 boards · **1 new role**
+**Wed 23 Dec, 07:14** · hourly scan · checked 204 boards · **1 new role**
 
 ### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-22 | [FP&A & Finance Systems Analyst](https://www.linkedin.com/jobs/view/fp-a-finance-systems-analyst-at-raytheon-uk-4505439017) | Raytheon UK | Harlow, England, United Kingdom | ✅ |
+| — | [Accountant](https://www.s1jobs.com/job/accountant-127930108) | S1Jobs | Scotland | ❔ |
 
 ## Top picks for each CV
 
@@ -62,6 +62,17 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Wednesday 23 December
+
+<details>
+<summary><b>07:14</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| — | [Accountant](https://www.s1jobs.com/job/accountant-127930108) | S1Jobs | Scotland | ❔ |
+
+</details>
 
 <details>
 <summary><b>06:16</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -2234,7 +2245,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1397)](#finance-fpa-cv-1397) · [Credit (204)](#credit-cv-204) · [Equity (61)](#equity-cv-61) · [Investment (193)](#investment-ib--pe-cv-193) · [Consulting (29)](#consulting-cv-29) · [Real Estate (36)](#real-estate-cv-36) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (205)](#other-fits-no-cv-closely-may-still-be-worth-a-look-205)
+Everything matched so far, newest first within each CV: [Finance (1397)](#finance-fpa-cv-1397) · [Credit (204)](#credit-cv-204) · [Equity (61)](#equity-cv-61) · [Investment (193)](#investment-ib--pe-cv-193) · [Consulting (29)](#consulting-cv-29) · [Real Estate (36)](#real-estate-cv-36) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (204)](#other-fits-no-cv-closely-may-still-be-worth-a-look-204)
 
 ### Finance (FP&A) CV: 1397
 
@@ -2242,6 +2253,7 @@ Everything matched so far, newest first within each CV: [Finance (1397)](#financ
 |---|---|---|---|---|
 | 2026-12-23 | [Pricing Analyst - Home-based UK](https://www.adzuna.co.uk/jobs/details/6017708217) | Health Partners | UK | ✅ |
 | 2026-12-23 | [Record to Report Accountant](https://www.adzuna.co.uk/jobs/details/6017707220) | Culina | Warrington, Cheshire | ❔ |
+| — | [Accountant](https://www.s1jobs.com/job/accountant-127930108) | S1Jobs | Scotland | ❔ |
 | 2026-12-22 | [Finance Analyst (Rosebank Asset/Project)](https://www.linkedin.com/jobs/view/finance-analyst-rosebank-asset-project-at-orion-group-4505412714) | Orion Group | Aberdeen, Scotland, United Kingdom | ✅ |
 | 2026-12-22 | [FP&A & Finance Systems Analyst](https://www.linkedin.com/jobs/view/fp-a-finance-systems-analyst-at-raytheon-uk-4505439017) | Raytheon UK | Harlow, England, United Kingdom | ✅ |
 | 2026-12-22 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-ineos-4505146519) | INEOS | London Area, United Kingdom | ❔ |
@@ -3444,7 +3456,6 @@ Everything matched so far, newest first within each CV: [Finance (1397)](#financ
 | 2026-11-22 | [Commercial Analyst](https://www.linkedin.com/jobs/view/commercial-analyst-at-capital-one-4469104807) | Capital One | London, England, United Kingdom | ✅ |
 | — | [Commercial Analyst Role](https://www.reed.co.uk/jobs/commercial-analyst-role/57590392) | DHL | Slough, Berkshire | ✅ |
 | 2026-11-22 | [Management Accountant - Family Office](https://www.linkedin.com/jobs/view/management-accountant-family-office-at-aria-partners-4490314348) | Aria Partners | London Area, United Kingdom | ❔ |
-| 2026-11-22 | [Management Accountant FTC](https://www.reed.co.uk/jobs/management-accountant-ftc/57599741) | Reed | Bristol, Avon | ❔ |
 | 2026-11-22 | [Division Assistant Accountant](https://www.linkedin.com/jobs/view/division-assistant-accountant-at-lookers-motor-group-limited-4439220813) | Lookers Motor Group Limited | Stoke-On-Trent, England, United Kingdom | ❔ |
 | 2026-11-22 | [Divison Assistant Accountant](https://www.linkedin.com/jobs/view/divison-assistant-accountant-at-lookers-motor-group-limited-4448444862) | Lookers Motor Group Limited | Newcastle Upon Tyne, England, United Kingdom | ❔ |
 | — | [Interim Financial Accountant](https://www.reed.co.uk/jobs/interim-financial-accountant/57592368) | Grant Thornton | United Kingdom | ✅ |
@@ -4233,7 +4244,7 @@ Everything matched so far, newest first within each CV: [Finance (1397)](#financ
 | 2026-11-08 | [Investment Operations Analyst](https://www.linkedin.com/jobs/view/investment-operations-analyst-at-lgps-central-4488771441) | LGPS Central | Wolverhampton, England, United Kingdom | ✅ |
 | 2026-11-03 | [UK Product Team – NAV & Valuation Oversight - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210804341) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 
-### Other (fits no CV closely, may still be worth a look): 205
+### Other (fits no CV closely, may still be worth a look): 204
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -4297,7 +4308,6 @@ Everything matched so far, newest first within each CV: [Finance (1397)](#financ
 | 2026-12-15 | [Wealth Trainee- Portfolio Management](https://www.linkedin.com/jobs/view/wealth-trainee-portfolio-management-at-rathbones-4500703939) | Rathbones | Bournemouth, England, United Kingdom | ✅ |
 | — | [Trainee / Graduate ESG Investment Adviser](https://www.reed.co.uk/jobs/trainee-graduate-esg-investment-adviser/57686422) | Regal Brooke Limited | London | ❔ |
 | 2026-12-15 | [Commercial Valuations](https://www.linkedin.com/jobs/view/commercial-valuations-at-cobalt-recruitment-4500746164) | Cobalt Recruitment | London Area, United Kingdom | ❔ |
-| — | [Trading Assistant - Poultry](https://www.reed.co.uk/jobs/trading-assistant-poultry/57686923) | ASDA | Leeds, West Yorkshire | ❔ |
 | 2026-12-15 | [Quantity Surveyor - Power Sector](https://www.s1jobs.com/job/quantity-surveyor-power-sector-127896384) | Clarkson Owens Recruitment Limited | Glasgow Area, Scotland | ❔ |
 | 2026-12-15 | [Quant Researcher - Alt Data](https://www.linkedin.com/jobs/view/quant-researcher-alt-data-at-selby-jennings-4502681552) | Selby Jennings | City Of London, England, United Kingdom | ❔ |
 | 2026-12-14 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-core-highways-4499953497) | Core Highways | Newport, Wales, United Kingdom | ❔ |
@@ -4446,10 +4456,12 @@ Everything matched so far, newest first within each CV: [Finance (1397)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>626 roles taken off the list because the firm closed the posting</summary>
+<summary>628 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Wed 23 Dec, 07:22 | Management Accountant FTC | Reed |
+| Wed 23 Dec, 07:22 | Trading Assistant - Poultry | ASDA |
 | Wed 23 Dec, 06:25 | Management Accountant | SNG |
 | Wed 23 Dec, 06:23 | Treasury Dealer | Hays |
 | Wed 23 Dec, 05:18 | Assistant Property Accountant | JLL |

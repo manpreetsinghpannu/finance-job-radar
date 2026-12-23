@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T06:27:55.632Z",
+ "generated_at": "2026-12-23T07:23:42.558Z",
  "order": [
   "finance",
   "credit",
@@ -2215,11 +2215,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 7
-  },
-  "https://www.reed.co.uk/jobs/management-accountant-ftc/57599741": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
   },
   "https://www.reed.co.uk/jobs/trust-accountant-high-profile-team-great-progression/57595625": {
    "id": "finance",
@@ -8481,11 +8476,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 4
   },
-  "https://www.reed.co.uk/jobs/trading-assistant-poultry/57686923": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
   "https://www.reed.co.uk/jobs/finance-assistant-assistant-accountant/57686888": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -11080,6 +11070,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 21
+  },
+  "https://www.s1jobs.com/job/accountant-127930108": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 4
   }
  }
 }

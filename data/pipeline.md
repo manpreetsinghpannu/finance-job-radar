@@ -5174,5 +5174,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.adzuna.co.uk/jobs/land/ad/6017379784 | SGN | Group Financial Controller | Horley, Surrey | posted: 2026-12-22 | note: via Adzuna
 - [ ] https://www.adzuna.co.uk/jobs/details/6017374561 | Redhill Academy Trust | Finance Business Partner | Calverton, Nottingham | posted: 2026-12-22 | note: via Adzuna
 - [ ] https://www.linkedin.com/jobs/view/fp-a-finance-systems-analyst-at-raytheon-uk-4505439017 | Raytheon UK | FP&A & Finance Systems Analyst | Harlow, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.s1jobs.com/job/accountant-127930108 | S1Jobs | Accountant | Scotland | note: via S1Jobs
 
 ## Processed
