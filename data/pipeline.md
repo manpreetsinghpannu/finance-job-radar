@@ -5250,5 +5250,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/treasury-ops-settlements-analyst-at-mizuho-4504910716 | Mizuho | Treasury Ops Settlements - Analyst | London Area, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/treasury-analyst-%E2%80%93-6-month-contract-at-marlin-selection-recruitment-4505969789 | Marlin Selection Recruitment | Treasury Analyst – 6 Month Contract | London Area, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-allan-water-house-102674-501569-127934457 | S1Jobs | Quantity Surveyor Allan Water House 102674 501569 | Scotland | note: via S1Jobs
+- [ ] https://www.reed.co.uk/jobs/treasury-analyst-6-month-contract/57710701 | eFinancialCareers | Treasury Analyst- 6 month Contract | London | note: via Reed
 
 ## Processed
