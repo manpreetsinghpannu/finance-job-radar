@@ -5191,4 +5191,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/assistant-management-accountant/57708860 | Ethos Talent | Assistant Management Accountant | Leicester, Leicestershire | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/financial-accountant/57708738 | Farrer Barnes Limited | Financial Accountant | Folkestone, Kent | note: via Reed
 
+- [ ] https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/XVA-Trader--Cross-Asset_261017058-1 | Citi | XVA Trader, Cross Asset | London United Kingdom | posted: 2026-12-23
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-real-directs-at-partners-group-4505936106 | Partners Group | Financial Analyst REAL Directs | London, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-commercial-projects-at-holland-barrett-4505918632 | Holland & Barrett | Finance Business Partner - Commercial Projects | Nuneaton, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+
 ## Processed
