@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T05:22:05.272Z",
+ "generated_at": "2026-12-23T06:27:55.632Z",
  "order": [
   "finance",
   "credit",
@@ -4686,11 +4686,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 14
   },
-  "https://www.reed.co.uk/jobs/management-accountant/57632883": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
   "https://www.linkedin.com/jobs/view/risk-pricing-analyst-at-policy-expert-4496780395": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -6407,11 +6402,6 @@
    "score": 4
   },
   "https://www.linkedin.com/jobs/view/treasury-%E2%80%93-cff-working-capital-and-risk-at-mace-4499862041": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/treasury-dealer-at-hays-4499862110": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
@@ -11085,6 +11075,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 17
+  },
+  "https://www.linkedin.com/jobs/view/fp-a-finance-systems-analyst-at-raytheon-uk-4505439017": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 21
   }
  }
 }

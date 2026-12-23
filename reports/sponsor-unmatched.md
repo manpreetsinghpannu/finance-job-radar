@@ -1,6 +1,6 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2457 firms checked, 1020 matched, 1437 not found.
+Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2458 firms checked, 1021 matched, 1437 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
@@ -1444,7 +1444,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - via ScotJobsNet
 - Şişecam
 
-## Matched automatically by close name; worth a glance (148)
+## Matched automatically by close name; worth a glance (149)
 
 - 3S Money → 3S Money Club Limited (prefix)
 - AVEVA → AVEVA Solutions Ltd (prefix)
@@ -1558,6 +1558,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Quantum → Quantum Services Management Ltd (prefix)
 - Radius → Radius Systems Limited (prefix)
 - Raymond James → Raymond James Financial International Ltd (prefix)
+- Raytheon UK → Raytheon Systems Limited (prefix)
 - Rider Levett Bucknall RLB → Rider Levett Bucknall UK Limited (similar (0.92))
 - Russell Investments → Russell Investments Systems Limited (prefix)
 - SEI → SEI Investments (Europe) Ltd (prefix)

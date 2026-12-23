@@ -8782,6 +8782,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Raytheon UK": {
+   "licensed": true,
+   "register_name": "Raytheon Systems Limited",
+   "match": "prefix"
+  },
   "Reading Industrial Pertemps": {
    "licensed": false,
    "register_name": null,
