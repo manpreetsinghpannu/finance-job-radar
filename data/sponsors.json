@@ -8297,6 +8297,11 @@
    "register_name": "PERIGUS ENERGY UK LIMITED",
    "match": "exact"
   },
+  "Perkins&Will": {
+   "licensed": true,
+   "register_name": "Perkins and Will UK Limited",
+   "match": "exact"
+  },
   "Pernod Ricard": {
    "licensed": true,
    "register_name": "Pernod Ricard UK Ltd",
@@ -8551,6 +8556,11 @@
    "licensed": true,
    "register_name": "Primer API Limited",
    "match": "alias"
+  },
+  "Princess Alexandra Hospital NHS Trust": {
+   "licensed": true,
+   "register_name": "THE PRINCESS ALEXANDRA HOSPITAL NHS TRUST",
+   "match": "exact"
   },
   "Principality Building Society": {
    "licensed": false,
@@ -9486,6 +9496,11 @@
    "licensed": true,
    "register_name": "Santander UK PLC",
    "match": "alias"
+  },
+  "Santander Consumer (UK) plc": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Santander UK": {
    "licensed": true,

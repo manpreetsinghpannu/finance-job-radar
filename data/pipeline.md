@@ -5239,5 +5239,16 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/commercial-finance-analyst/57710539 | Marc Daniels | Commercial Finance Analyst | London | note: via Reed
 - [ ] https://www.linkedin.com/jobs/view/transaction-services-executive-scotland-at-acca-careers-4504913325 | ACCA Careers | Transaction Services Executive - Scotland | Glasgow, Scotland, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-analyst-at-sevet-4503824983 | Sevet | Investment Analyst | London Area, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-princess-alexandra-hospital-nhs-trust-4505974574 | Princess Alexandra Hospital NHS Trust | Finance Analyst | Harlow, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/site-accountant-at-beckett-s-foods-ltd-4503847201 | Beckett's Foods Ltd | Site Accountant | Coventry, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-perkins-will-4505973870 | Perkins&Will | Management Accountant | London, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/scuk-opex-accountant-at-santander-consumer-uk-plc-4505996247 | Santander Consumer (UK) plc | SCUK OPEX Accountant | Redhill, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-kier-group-4504905959 | Kier Group | Finance Business Partner | Salford, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/project-accountant-london-at-acca-careers-4504911429 | ACCA Careers | Project Accountant - London | London, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/scuk-assistant-financial-accountant-at-santander-consumer-uk-plc-4506100187 | Santander Consumer (UK) plc | SCUK Assistant Financial Accountant | Redhill, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-reporting-accountant-nq-at-equifind-4505982645 | Equifind | Financial Reporting Accountant (NQ) | London Area, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-ops-settlements-analyst-at-mizuho-4504910716 | Mizuho | Treasury Ops Settlements - Analyst | London Area, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-analyst-%E2%80%93-6-month-contract-at-marlin-selection-recruitment-4505969789 | Marlin Selection Recruitment | Treasury Analyst – 6 Month Contract | London Area, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.s1jobs.com/job/quantity-surveyor-allan-water-house-102674-501569-127934457 | S1Jobs | Quantity Surveyor Allan Water House 102674 501569 | Scotland | note: via S1Jobs
 
 ## Processed
