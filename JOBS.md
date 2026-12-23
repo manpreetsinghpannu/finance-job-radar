@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Wed 23 Dec, 02:26** (UK time) · **2164 open roles** at 1307 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Wed 23 Dec, 02:47** (UK time) · **2159 open roles** at 1303 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Wed 23 Dec, 02:18** · hourly scan · checked 204 boards · **0 new roles**
+**Wed 23 Dec, 02:36** · hourly scan · checked 204 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Wed 23 Dec, 01:13** (2: Finance 2); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Wednesday 23 December
 
-<sub>Nothing new at: 02:18</sub>
+<sub>Nothing new at: 02:36, 01:54</sub>
 
 <details>
 <summary><b>01:13</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
@@ -2191,9 +2191,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1394)](#finance-fpa-cv-1394) · [Credit (203)](#credit-cv-203) · [Equity (61)](#equity-cv-61) · [Investment (193)](#investment-ib--pe-cv-193) · [Consulting (29)](#consulting-cv-29) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (205)](#other-fits-no-cv-closely-may-still-be-worth-a-look-205)
+Everything matched so far, newest first within each CV: [Finance (1389)](#finance-fpa-cv-1389) · [Credit (203)](#credit-cv-203) · [Equity (61)](#equity-cv-61) · [Investment (193)](#investment-ib--pe-cv-193) · [Consulting (29)](#consulting-cv-29) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (205)](#other-fits-no-cv-closely-may-still-be-worth-a-look-205)
 
-### Finance (FP&A) CV: 1394
+### Finance (FP&A) CV: 1389
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2585,7 +2585,6 @@ Everything matched so far, newest first within each CV: [Finance (1394)](#financ
 | 2026-12-14 | [Treasury Assistant](https://www.linkedin.com/jobs/view/treasury-assistant-at-bae-systems-4501934054) | BAE Systems | Frimley, England, United Kingdom | ✅ |
 | 2026-12-14 | [Management accountant](https://www.linkedin.com/jobs/view/management-accountant-at-uk-startup-jobs-4500983258) | UK Startup Jobs | London, England, United Kingdom | ❔ |
 | — | [Treasury Assistant](https://www.reed.co.uk/jobs/treasury-assistant/57681998) | Nigel Wright Group | Durham, County Durham | ✅ |
-| 2026-12-14 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-sensibal-recruitment-4499985920) | Sensibal Recruitment | London Area, United Kingdom | ❔ |
 | 2026-12-14 | [Statutory Reporting Accountant](https://www.linkedin.com/jobs/view/statutory-reporting-accountant-at-apleona-uk-4501250618) | Apleona UK | Motherwell, Scotland, United Kingdom | ✅ |
 | 2026-12-14 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-greenwellgleeson-ltd-4501946189) | greenwellgleeson Ltd | Oldbury, England, United Kingdom | ❔ |
 | 2026-12-14 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-sciensus-4499981188) | Sciensus | Burton Upon Trent, England, United Kingdom | ❔ |
@@ -2599,7 +2598,6 @@ Everything matched so far, newest first within each CV: [Finance (1394)](#financ
 | 2026-12-14 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-kick-4501994216) | Kick | Greater Glasgow Area | ❔ |
 | 2026-12-14 | [Treasury Operations Officer](https://www.linkedin.com/jobs/view/treasury-operations-officer-at-cameron-kennedy-4499975256) | Cameron Kennedy | London Area, United Kingdom | ✅ |
 | 2026-12-14 | [Treasury Risk Control Officer](https://www.linkedin.com/jobs/view/treasury-risk-control-officer-at-hays-4501240462) | Hays | City Of London, England, United Kingdom | ✅ |
-| 2026-12-14 | [Assistant Accountant](https://www.linkedin.com/jobs/view/assistant-accountant-at-skills-federation-4500303756) | Skills Federation | Edinburgh, Scotland, United Kingdom | ❔ |
 | — | [Entry-Level Assistant Accountant](https://www.reed.co.uk/jobs/entry-level-assistant-accountant/57682858) | Regal Brooke Limited | Manchester, Lancashire | ❔ |
 | 2026-12-14 | [Commercial Analyst - 6 month FTC](https://www.linkedin.com/jobs/view/commercial-analyst-6-month-ftc-at-msa-talent-4501987124) | MSA Talent | Leicestershire, England, United Kingdom | ❔ |
 | 2026-12-14 | [Managment Accountant - 15063](https://www.linkedin.com/jobs/view/managment-accountant-15063-at-brunel-university-of-london-4500959143) | Brunel University of London | Uxbridge, England, United Kingdom | ✅ |
@@ -3133,7 +3131,6 @@ Everything matched so far, newest first within each CV: [Finance (1394)](#financ
 | 2026-11-30 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-ascent-recruitment-limited-4496352296) | Ascent Recruitment Limited | Stockport, England, United Kingdom | ❔ |
 | 2026-11-30 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-whitetree-4496341321) | Whitetree | South West, England, United Kingdom | ❔ |
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57625113) | Macildowie Recruitment and Retention | Northampton, Northamptonshire | ❔ |
-| 2026-11-30 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-abacus-careers-4496367194) | Abacus Careers | Belfast Metropolitan Area | ❔ |
 | 2026-11-30 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-zigup-4494551486) | ZIGUP | Darlington, England, United Kingdom | ❔ |
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57626173) | BTG Recruitment | Nottingham, Nottinghamshire | ❔ |
 | 2026-11-30 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-driver-and-vehicle-standards-agency-dvsa-4496509454) | Driver and Vehicle Standards Agency | Newcastle Upon Tyne, England, United Kingdom | ❔ |
@@ -3188,7 +3185,6 @@ Everything matched so far, newest first within each CV: [Finance (1394)](#financ
 | 2026-11-27 | [Commercial Finance Broker](https://job-boards.greenhouse.io/tide/jobs/8218239003) | Tide | United Kingdom | ✅ |
 | 2026-11-27 | [Commercial Finance Job Site Solutions, Milwaukee- EMEA](https://www.linkedin.com/jobs/view/commercial-finance-job-site-solutions-milwaukee-emea-at-techtronic-industries-emea-4471465387) | Techtronic Industries EMEA | Maidenhead, England, United Kingdom | ✅ |
 | 2026-11-27 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-balfour-beatty-plc-4494203887) | Balfour Beatty plc | Newcastle Upon Tyne, England, United Kingdom | ✅ |
-| 2026-11-27 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-network-plus-4495817709) | Network Plus | Worsley, England, United Kingdom | ✅ |
 | 2026-11-27 | [Commercial Analyst](https://www.linkedin.com/jobs/view/commercial-analyst-at-universal-music-group-4487782274) | Universal Music Group | London, England, United Kingdom | ✅ |
 | 2026-11-27 | [Commercial Analyst](https://www.linkedin.com/jobs/view/commercial-analyst-at-universal-music-group-uk-4487784227) | Universal Music Group UK | London, England, United Kingdom | ✅ |
 | — | [Assistant Financial Controller](https://www.reed.co.uk/jobs/assistant-financial-controller/57619675) | Nomad Foods | Hammersmith, London, London | ✅ |
@@ -3324,7 +3320,6 @@ Everything matched so far, newest first within each CV: [Finance (1394)](#financ
 | 2026-11-24 | [Treasury Transformation Analyst](https://www.linkedin.com/jobs/view/treasury-transformation-analyst-at-tradeweb-4494141989) | Tradeweb | London, England, United Kingdom | ✅ |
 | 2026-11-24 | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57608780) | KFM | Denmark Hill, London | ❔ |
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57606176) | Bis Henderson | Warrington, Cheshire | ❔ |
-| — | [Management Accountant- Part Time](https://www.reed.co.uk/jobs/management-accountant-part-time/57607006) | PRATAP PARTNERSHIP LTD | York, North Yorkshire | ❔ |
 | 2026-11-24 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-forge-talent-4494150224) | Forge Talent | Newton-Le-Willows, England, United Kingdom | ❔ |
 | 2026-11-24 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-greencore-4399530096) | Greencore | Freiston, England, United Kingdom | ❔ |
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57607942) | Rutherford Briant | Cambridge, Cambridgeshire | ❔ |
@@ -4400,13 +4395,18 @@ Everything matched so far, newest first within each CV: [Finance (1394)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>618 roles taken off the list because the firm closed the posting</summary>
+<summary>623 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Wed 23 Dec, 02:21 | Big 4 Accounting Firm Accountant - Remote | DataCow |
-| Wed 23 Dec, 02:21 | Finance Business Partner | ICAEW |
-| Wed 23 Dec, 02:20 | Equity Research Analyst | MFS Investment Management |
+| Wed 23 Dec, 02:44 | Management Accountant- Part Time | PRATAP PARTNERSHIP LTD |
+| Wed 23 Dec, 02:40 | Finance Business Partner | Network Plus |
+| Wed 23 Dec, 02:39 | Management Accountant | Abacus Careers |
+| Wed 23 Dec, 02:38 | Management Accountant | Sensibal Recruitment |
+| Wed 23 Dec, 02:38 | Assistant Accountant | Skills Federation |
+| Wed 23 Dec, 01:58 | Big 4 Accounting Firm Accountant - Remote | DataCow |
+| Wed 23 Dec, 01:57 | Finance Business Partner | ICAEW |
+| Wed 23 Dec, 01:57 | Equity Research Analyst | MFS Investment Management |
 | Wed 23 Dec, 01:21 | Management Accountant | Harper May Ltd |
 | Wed 23 Dec, 01:16 | Workforce Finance Analyst | BMJ |
 | Wed 23 Dec, 01:15 | Assistant Management Accountant | SportPursuit |

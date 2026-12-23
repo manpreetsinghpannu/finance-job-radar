@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T02:26:30.408Z",
+ "generated_at": "2026-12-23T02:47:42.024Z",
  "order": [
   "finance",
   "credit",
@@ -2696,11 +2696,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 6
   },
-  "https://www.reed.co.uk/jobs/management-accountant-part-time/57607006": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
   "https://www.linkedin.com/jobs/view/financial-planning-analysis-accountant-at-knights-4494390012": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -3926,11 +3921,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 13
   },
-  "https://www.linkedin.com/jobs/view/finance-business-partner-at-network-plus-4495817709": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 13
-  },
   "https://www.linkedin.com/jobs/view/management-accountant-integrations-%E2%80%93-global-business-services-fixed-term-contract-at-ivc-evidensia-4460981986": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -4310,11 +4300,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-abacus-careers-4496367194": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
   },
   "https://www.reed.co.uk/jobs/assistant-accountant/57625515": {
    "id": "finance",
@@ -8165,16 +8150,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 12
-  },
-  "https://www.linkedin.com/jobs/view/assistant-accountant-at-skills-federation-4500303756": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-sensibal-recruitment-4499985920": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
   },
   "https://www.linkedin.com/jobs/view/statutory-reporting-accountant-at-apleona-uk-4501250618": {
    "id": "finance",
