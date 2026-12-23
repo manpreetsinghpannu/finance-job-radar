@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T09:22:25.685Z",
+ "generated_at": "2026-12-23T10:18:03.239Z",
  "order": [
   "finance",
   "credit",
@@ -2245,11 +2245,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 13
-  },
-  "https://www.linkedin.com/jobs/view/customer-master-data-and-credit-risk-analyst-at-safran-4493739611": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 21
   },
   "https://www.linkedin.com/jobs/view/finance-business-partner-at-accountable-recruitment-limited-4493618574": {
    "id": "finance",
@@ -6075,11 +6070,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10
-  },
-  "https://www.reed.co.uk/jobs/management-accountant/57656519": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
   },
   "https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/Corporate-Banking-Associate----Technology--Media---Telecommunications_261009589-1": {
    "id": "credit",
@@ -11085,6 +11075,26 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/quantitative-trader-at-alexander-chapman-4505403693": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/financial-accountant-at-uk-p-i-club-4504650955": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 9
+  },
+  "https://www.reed.co.uk/jobs/financial-accountant/57706300": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 9
+  },
+  "https://www.reed.co.uk/jobs/financial-accountant/57708738": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 4
   }
  }
 }

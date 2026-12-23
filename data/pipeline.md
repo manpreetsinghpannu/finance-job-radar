@@ -5181,5 +5181,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/graduate-assistant-accountant-music-entertainment-at-hyered-4505902943 | Hyered | Graduate Assistant Accountant | Music & Entertainment | London Area, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/commercial-finance-analyst/57708450 | Lord Accounting & Finance | Commercial Finance Analyst | London | note: via Reed
 - [ ] https://www.s1jobs.com/job/managing-quantity-surveyor-1238100-127931820 | S1Jobs | Managing Quantity Surveyor 1238100 | Scotland | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/quantitative-trader-at-alexander-chapman-4505403693 | Alexander Chapman | Quantitative Trader | London Area, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-uk-p-i-club-4504650955 | UK P&I Club | Financial Accountant | London Area, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/financial-accountant/57706300 | Mackie Myers | Financial Accountant | London | posted: 2026-12-22 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/financial-accountant/57708738 | Farrer Barnes Limited | Financial Accountant | Folkestone, Kent | note: via Reed
 
 ## Processed

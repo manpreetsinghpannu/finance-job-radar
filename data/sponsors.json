@@ -11142,6 +11142,11 @@
    "register_name": "Ministry of Defence; Defence Business Services",
    "match": "prefix"
   },
+  "UK P&I Club": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "UK Regulators' Network": {
    "licensed": false,
    "register_name": null,
