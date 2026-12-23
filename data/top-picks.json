@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T15:20:02.513Z",
+ "generated_at": "2026-12-23T16:51:21.487Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 340,
+   "matching": 344,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 52,
+   "matching": 53,
    "picks": [
     {
      "title": "Wholesale Credit Risk – EMEA Emerging Markets - Associate",
@@ -153,8 +153,20 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 18,
+   "matching": 19,
    "picks": [
+    {
+     "title": "Strategy Analyst",
+     "company": "Plentific",
+     "location": "London Area, United Kingdom",
+     "posted": "2026-12-23",
+     "url": "https://www.linkedin.com/jobs/view/strategy-analyst-at-plentific-4503590983",
+     "score": 22,
+     "why": [
+      "Strategy Analyst"
+     ],
+     "sponsor": true
+    },
     {
      "title": "Strategy Consultant – Generalist, London (M, F, D) Hybrid Arrangement",
      "company": "L.E.K. Consulting",
@@ -166,25 +178,13 @@
       "Strategy Consultant"
      ],
      "sponsor": true
-    },
-    {
-     "title": "Strategy Associate",
-     "company": "JPMorgan Chase",
-     "location": "LONDON, LONDON, United Kingdom",
-     "posted": "2026-12-17",
-     "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210815501",
-     "score": 17,
-     "why": [
-      "Strategy Associate"
-     ],
-     "sponsor": true
     }
    ]
   },
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 18,
+   "matching": 19,
    "picks": [
     {
      "title": "Investment Analyst - Social Impact - Real Estate",
@@ -10566,11 +10566,6 @@
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
   },
-  "https://www.s1jobs.com/job/systems-accountant-127926838": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
-  },
   "https://www.s1jobs.com/job/transaction-services-executive-scotland-127926781": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -11202,6 +11197,71 @@
    "score": 19
   },
   "https://www.reed.co.uk/jobs/interim-assistant-accountant/57709909": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/finance-business-partner-car-manufacturing-at-aston-martin-f1-team-4503825409": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/credit-collections-specialist-ar-at-renaissance-learning-4504684918": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 5
+  },
+  "https://www.linkedin.com/jobs/view/group-financial-controller-at-merje-4503826440": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/financial-accountant-at-apleona-uk-4504693556": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 11
+  },
+  "https://www.linkedin.com/jobs/view/assistant-finance-business-partner-at-network-rail-4505972182": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 21
+  },
+  "https://www.linkedin.com/jobs/view/management-accountant-at-anne-corder-recruitment-4505944899": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/assistant-financial-accountant-at-funko-4504905028": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/trainee-accountant-at-citylife-hr-4505922569": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 13
+  },
+  "https://www.linkedin.com/jobs/view/strategy-analyst-at-plentific-4503590983": {
+   "id": "consulting",
+   "cv": "Consulting CV",
+   "score": 22
+  },
+  "https://www.reed.co.uk/jobs/financial-analyst/57710345": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.reed.co.uk/jobs/graduate-finance-assistant/57710201": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.reed.co.uk/jobs/quant-researcher-asset-management-london-efinancialcareers/57710013": {
+   "id": "real_estate",
+   "cv": "Real Estate CV",
+   "score": 8
+  },
+  "https://www.s1jobs.com/job/accountant-financial-control-general-ledger-12m-ftc-127934378": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8

@@ -5219,5 +5219,18 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/assistant-accountant-at-walker-hamill-4503815599 | Walker Hamill | Assistant Accountant | London Area, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-banking-division-media-communications-associate-at-morgan-stanley-4496631785 | Morgan Stanley | Investment Banking Division - Media & Communications - Associate | London, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/interim-assistant-accountant/57709909 | Hays Specialist Recruitment Limited | Interim Assistant Accountant | Bristol, Avon | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-car-manufacturing-at-aston-martin-f1-team-4503825409 | Aston Martin F1 Team | Finance Business Partner - Car Manufacturing | Silverstone, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-collections-specialist-ar-at-renaissance-learning-4504684918 | Renaissance Learning | Credit & Collections Specialist (AR) | Swindon, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/group-financial-controller-at-merje-4503826440 | MERJE | Group Financial Controller | London Area, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-apleona-uk-4504693556 | Apleona UK | Financial Accountant | Motherwell, Scotland, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-finance-business-partner-at-network-rail-4505972182 | Network Rail | Assistant Finance Business Partner | Milton Keynes, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-anne-corder-recruitment-4505944899 | Anne Corder Recruitment | Management Accountant | Peterborough, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-financial-accountant-at-funko-4504905028 | Funko | Assistant Financial Accountant | Coventry, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/trainee-accountant-at-citylife-hr-4505922569 | Citylife HR | Trainee Accountant | London Area, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/strategy-analyst-at-plentific-4503590983 | Plentific | Strategy Analyst | London Area, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/financial-analyst/57710345 | Hays Specialist Recruitment Limited | Financial Analyst | Weybridge, Surrey | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/graduate-finance-assistant/57710201 | Hays Specialist Recruitment Limited | Graduate Finance Assistant | South Croydon, Surrey | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/quant-researcher-asset-management-london-efinancialcareers/57710013 | eFinancialCareers | Quant Researcher, Asset Management, London - eFinancialCareers | London | note: via Reed
+- [ ] https://www.s1jobs.com/job/accountant-financial-control-general-ledger-12m-ftc-127934378 | Wilkinson and Associates | Accountant Financial Control General Ledger 12m Ftc | City of Edinburgh, Scotland | posted: 2026-12-23 | note: via S1Jobs
 
 ## Processed

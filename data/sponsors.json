@@ -2577,6 +2577,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Citylife HR": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Civic Recruitment Limited": {
    "licensed": true,
    "register_name": "Civic Recruitment Limited",
@@ -4125,6 +4130,11 @@
   "Funding Circle UK": {
    "licensed": true,
    "register_name": "FUNDING CIRCLE LTD",
+   "match": "exact"
+  },
+  "Funko": {
+   "licensed": true,
+   "register_name": "Funko UK, Ltd",
    "match": "exact"
   },
   "Futures": {
@@ -8387,6 +8397,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Plentific": {
+   "licensed": true,
+   "register_name": "Plentific",
+   "match": "exact"
+  },
   "Pleo": {
    "licensed": true,
    "register_name": "Pleo Technologies Ltd",
@@ -8926,6 +8941,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Renaissance Learning": {
+   "licensed": true,
+   "register_name": "Renaissance Learning UK Limited",
+   "match": "exact"
   },
   "Rendall & Rittner": {
    "licensed": false,
