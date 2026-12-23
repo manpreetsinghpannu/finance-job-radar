@@ -1432,6 +1432,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Beacon": {
+   "licensed": true,
+   "register_name": "Beacon Platform Limited",
+   "match": "prefix"
+  },
   "Beagle HR - Advice - Compliance - Processes": {
    "licensed": false,
    "register_name": null,
@@ -8752,6 +8757,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Randox": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Randstad": {
    "licensed": true,
    "register_name": "Randstad UK Holding Ltd",
@@ -9721,6 +9731,11 @@
    "licensed": true,
    "register_name": "Sixth Street Europe LLP",
    "match": "exact"
+  },
+  "Skanska Costain STRABAG Joint Venture": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Skillfinder International": {
    "licensed": false,

@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2461 firms checked, 1022 matched, 1439 not found.
+Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2464 firms checked, 1023 matched, 1441 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1439)
+## Not found (1441)
 
 - &Dine
 - 01Health
@@ -1044,6 +1044,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Radley Green
 - Radley James
 - Ramsey Portia
+- Randox
 - Randstad Delivery
 - Randstad Finance
 - Raymond James, Thorpe Park Leeds
@@ -1158,6 +1159,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Singular Recruitment
 - SitusAMC
 - SitusAMC Europe
+- Skanska Costain STRABAG Joint Venture
 - Skillfinder International
 - Skills Federation
 - Small Batch Standard
@@ -1446,7 +1448,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - via ScotJobsNet
 - Şişecam
 
-## Matched automatically by close name; worth a glance (150)
+## Matched automatically by close name; worth a glance (151)
 
 - 3S Money → 3S Money Club Limited (prefix)
 - AVEVA → AVEVA Solutions Ltd (prefix)
@@ -1469,6 +1471,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Bank of America → Bank of America, N.A. (prefix)
 - Barclay Simpson → Barclay Simpson Solutions (prefix)
 - Bauer Media Group → Bauer Media Outdoor International Limited (prefix)
+- Beacon → Beacon Platform Limited (prefix)
 - Beazley → BEAZLEY MANAGEMENT LIMITED (prefix)
 - BlueCrest Capital → BlueCrest Capital Management (UK) LLP (prefix)
 - Brookfield → Brookfield Global Asset Management Limited (prefix)

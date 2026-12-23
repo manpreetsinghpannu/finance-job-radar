@@ -5194,5 +5194,16 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/XVA-Trader--Cross-Asset_261017058-1 | Citi | XVA Trader, Cross Asset | London United Kingdom | posted: 2026-12-23
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-real-directs-at-partners-group-4505936106 | Partners Group | Financial Analyst REAL Directs | London, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-business-partner-commercial-projects-at-holland-barrett-4505918632 | Holland & Barrett | Finance Business Partner - Commercial Projects | Nuneaton, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/marsh-re-risk-analyst-graduate-programme-2027-at-marsh-4505927832 | Marsh | Marsh Re Risk Analyst Graduate Programme 2027 | London, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/operational-risk-analyst-rcsa-at-etra-talent-4503812217 | ETRA Talent | Operational Risk Analyst (RCSA) | London Area, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/corporate-finance-graduate-%E2%80%93-aca-2027-at-azets-4505937253 | Azets | Corporate Finance Graduate – ACA 2027 | Ipswich, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-beacon-4504681104 | Beacon | Financial Accountant | London Area, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-randox-4505926792 | Randox | Management Accountant | Crumlin, Northern Ireland, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-affinia-4447073502 | Affinia | Management Accountant | Cambridge, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-project-accountant-at-skanska-costain-strabag-joint-venture-4505938371 | Skanska Costain STRABAG Joint Venture | Assistant Project Accountant | London, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/mandarin-speaking-treasury-operations-officer-at-abl-recruitment-4505935471 | ABL Recruitment | Mandarin Speaking-Treasury Operations Officer | London Area, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57709284 | Counted Recruitment | Management Accountant | Coventry, West Midlands (County) | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/assistant-accountant/57709315 | Sheridan Maine | Assistant Accountant | Birmingham, West Midlands (County) | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/assistant-accountant-12mnth-ftc/57709260 | Macildowie Recruitment and Retention | Assistant Accountant -12mnth FTC | Nottingham, Nottinghamshire | note: via Reed
 
 ## Processed
