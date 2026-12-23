@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T21:24:20.592Z",
+ "generated_at": "2026-12-23T21:56:32.717Z",
  "order": [
   "finance",
   "credit",
@@ -2241,11 +2241,6 @@
    "cv": "Credit CV",
    "score": 12
   },
-  "https://www.linkedin.com/jobs/view/interim-financial-accountant-at-allen-lane-4493619697": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 7
-  },
   "https://www.linkedin.com/jobs/view/commercial-analyst-at-holland-barrett-4493617712": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -2406,11 +2401,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 13
   },
-  "https://www.linkedin.com/jobs/view/financial-credit-analyst-at-cognitive-credit-4492646339": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 15
-  },
   "https://www.linkedin.com/jobs/view/risk-underwriter-trade-credit-at-swiss-re-4468091960": {
    "id": "credit",
    "cv": "Credit CV",
@@ -2430,11 +2420,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 11
-  },
-  "https://www.reed.co.uk/jobs/fp-a-accountant/57603997": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
   },
   "https://aig.wd1.myworkdayjobs.com/aig/job/London/Capital-Modelling-Risk-Analyst_JR2604773-1": {
    "id": "credit",
@@ -9045,11 +9030,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 17
-  },
-  "https://www.linkedin.com/jobs/view/accountant-commodities-trading-at-handpicked-recruitment-4501362667": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 7
   },
   "https://www.linkedin.com/jobs/view/investment-banking-associate-at-alexa-capital-4503710445": {
    "id": "investment",
