@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T01:22:38.823Z",
+ "generated_at": "2026-12-23T02:04:21.224Z",
  "order": [
   "finance",
   "credit",
@@ -1320,11 +1320,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 9
-  },
-  "https://www.linkedin.com/jobs/view/equity-research-analyst-at-mfs-investment-management-4466316823": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 22
   },
   "https://www.reed.co.uk/jobs/assistant-management-accountant/57576092": {
    "id": "finance",
@@ -5856,11 +5851,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 16
   },
-  "https://www.linkedin.com/jobs/view/finance-business-partner-at-icaew-4498546728": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
   "https://www.linkedin.com/jobs/view/strategy-consultant-m-f-d-at-altman-solon-4471350417": {
    "id": "consulting",
    "cv": "Consulting CV",
@@ -10095,11 +10085,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/big-4-accounting-firm-accountant-remote-at-datacow-4503608197": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
   },
   "https://www.linkedin.com/jobs/view/quantity-surveyor-heathrow-at-mace-4480514822": {
    "id": "other",
