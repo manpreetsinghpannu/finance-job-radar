@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Wed 23 Dec, 02:04** (UK time) · **2164 open roles** at 1307 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Wed 23 Dec, 02:26** (UK time) · **2164 open roles** at 1307 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Wed 23 Dec, 01:54** · hourly scan · checked 204 boards · **0 new roles**
+**Wed 23 Dec, 02:18** · hourly scan · checked 204 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Wed 23 Dec, 01:13** (2: Finance 2); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Wednesday 23 December
 
-<sub>Nothing new at: 01:54</sub>
+<sub>Nothing new at: 02:18</sub>
 
 <details>
 <summary><b>01:13</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
@@ -4400,13 +4400,13 @@ Everything matched so far, newest first within each CV: [Finance (1394)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>620 roles taken off the list because the firm closed the posting</summary>
+<summary>618 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Wed 23 Dec, 01:58 | Big 4 Accounting Firm Accountant - Remote | DataCow |
-| Wed 23 Dec, 01:57 | Finance Business Partner | ICAEW |
-| Wed 23 Dec, 01:57 | Equity Research Analyst | MFS Investment Management |
+| Wed 23 Dec, 02:21 | Big 4 Accounting Firm Accountant - Remote | DataCow |
+| Wed 23 Dec, 02:21 | Finance Business Partner | ICAEW |
+| Wed 23 Dec, 02:20 | Equity Research Analyst | MFS Investment Management |
 | Wed 23 Dec, 01:21 | Management Accountant | Harper May Ltd |
 | Wed 23 Dec, 01:16 | Workforce Finance Analyst | BMJ |
 | Wed 23 Dec, 01:15 | Assistant Management Accountant | SportPursuit |
@@ -5022,7 +5022,5 @@ Everything matched so far, newest first within each CV: [Finance (1394)](#financ
 | Wed 16 Dec, 03:29 | Portfolio Analyst | Appcastenterprise |
 | Wed 16 Dec, 03:26 | Management Accountant / Financial & Project Analyst (12mths FTC) | London Irish Centre |
 | Wed 16 Dec, 03:20 | Management Accountant (LW) | NHS Ayrshire & Arran |
-| Wed 16 Dec, 02:05 | Trainee Equity Research Analyst - Tier One Global Bank - London | Greenwich Partners |
-| Wed 16 Dec, 02:05 | Finance Business Partner | Radius |
 
 </details>
