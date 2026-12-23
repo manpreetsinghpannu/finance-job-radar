@@ -5252,4 +5252,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-allan-water-house-102674-501569-127934457 | S1Jobs | Quantity Surveyor Allan Water House 102674 501569 | Scotland | note: via S1Jobs
 - [ ] https://www.reed.co.uk/jobs/treasury-analyst-6-month-contract/57710701 | eFinancialCareers | Treasury Analyst- 6 month Contract | London | note: via Reed
 
+- [ ] https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/MT-F-In-Business-Market-Risk-Analyst_261015869 | Citi | MT&F In-Business Market Risk Analyst | London United Kingdom | posted: 2026-12-23
+
 ## Processed

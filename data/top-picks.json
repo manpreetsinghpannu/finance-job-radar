@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T21:56:32.717Z",
+ "generated_at": "2026-12-23T22:21:33.287Z",
  "order": [
   "finance",
   "credit",
@@ -58,7 +58,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 53,
+   "matching": 54,
    "picks": [
     {
      "title": "Wholesale Credit Risk – EMEA Emerging Markets - Associate",
@@ -2380,11 +2380,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/stock-accountant-at-nisbets-4492635110": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 7
   },
   "https://www.linkedin.com/jobs/view/financial-accountant-at-the-sterling-choice-4493667406": {
    "id": "finance",
@@ -11290,6 +11285,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 12
+  },
+  "https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/MT-F-In-Business-Market-Risk-Analyst_261015869": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 20
   }
  }
 }
