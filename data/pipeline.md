@@ -5232,5 +5232,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/graduate-finance-assistant/57710201 | Hays Specialist Recruitment Limited | Graduate Finance Assistant | South Croydon, Surrey | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/quant-researcher-asset-management-london-efinancialcareers/57710013 | eFinancialCareers | Quant Researcher, Asset Management, London - eFinancialCareers | London | note: via Reed
 - [ ] https://www.s1jobs.com/job/accountant-financial-control-general-ledger-12m-ftc-127934378 | Wilkinson and Associates | Accountant Financial Control General Ledger 12m Ftc | City of Edinburgh, Scotland | posted: 2026-12-23 | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/portfolio-analyst-at-ki-4504695729 | Ki | Portfolio Analyst | London, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/commercial-finance-analyst/57710539 | Marc Daniels | Commercial Finance Analyst | London | note: via Reed
 
 ## Processed

@@ -5862,6 +5862,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Ki": {
+   "licensed": true,
+   "register_name": "Ki Group Services Limited",
+   "match": "exact"
+  },
   "Kick": {
    "licensed": false,
    "register_name": null,

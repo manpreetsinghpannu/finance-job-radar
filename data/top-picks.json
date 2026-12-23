@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T16:51:21.487Z",
+ "generated_at": "2026-12-23T17:21:53.069Z",
  "order": [
   "finance",
   "credit",
@@ -91,7 +91,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 22,
+   "matching": 23,
    "picks": [
     {
      "title": "Research Analyst",
@@ -3810,11 +3810,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
-  },
-  "https://www.linkedin.com/jobs/view/group-accountant-at-investigo-4495845086": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 7
   },
   "https://www.linkedin.com/jobs/view/investment-operations-analyst-at-london-lgps-civ-limited-4495330963": {
    "id": "fund",
@@ -11265,6 +11260,16 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/portfolio-analyst-at-ki-4504695729": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 16
+  },
+  "https://www.reed.co.uk/jobs/commercial-finance-analyst/57710539": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 25
   }
  }
 }
