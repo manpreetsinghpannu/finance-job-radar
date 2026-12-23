@@ -502,6 +502,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Allianz Global Investors": {
+   "licensed": true,
+   "register_name": "Allianz Global Investors UK Limited",
+   "match": "exact"
+  },
   "Allianz Trade in UK & Ireland": {
    "licensed": false,
    "register_name": null,
@@ -923,6 +928,11 @@
    "match": "none"
   },
   "Aster Group UK": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Aston Martin F1 Team": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -3253,6 +3263,11 @@
    "match": "alias"
   },
   "Diocese of Lincoln": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Disney Experiences": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -9632,6 +9647,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Sheffield Teaching Hospitals NHS Foundation Trust": {
+   "licensed": true,
+   "register_name": "Sheffield Teaching Hospitals NHS Foundation Trust",
+   "match": "exact"
+  },
   "Shell": {
    "licensed": true,
    "register_name": "Shell and Beyond Projects Ltd",
@@ -10265,6 +10285,11 @@
   "Sysco": {
    "licensed": true,
    "register_name": "Sysco GB Ltd",
+   "match": "exact"
+  },
+  "SystemsAccountants": {
+   "licensed": true,
+   "register_name": "SystemsAccountants Limited",
    "match": "exact"
   },
   "Sytner Group": {
@@ -11260,6 +11285,11 @@
   "Universities Superannuation Scheme Limited": {
    "licensed": true,
    "register_name": "Universities Superannuation Scheme Limited",
+   "match": "exact"
+  },
+  "University College London Hospitals NHS Foundation Trust": {
+   "licensed": true,
+   "register_name": "University College London Hospitals NHS Foundation Trust",
    "match": "exact"
   },
   "University Hospitals Plymouth NHS Trust": {

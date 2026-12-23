@@ -5205,5 +5205,12 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/management-accountant/57709284 | Counted Recruitment | Management Accountant | Coventry, West Midlands (County) | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/assistant-accountant/57709315 | Sheridan Maine | Assistant Accountant | Birmingham, West Midlands (County) | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/assistant-accountant-12mnth-ftc/57709260 | Macildowie Recruitment and Retention | Assistant Accountant -12mnth FTC | Nottingham, Nottinghamshire | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-disney-experiences-4505926891 | Disney Experiences | Finance Analyst | London, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-finance-business-partner-operations-at-aston-martin-f1-team-4503819084 | Aston Martin F1 Team | Assistant Finance Business Partner - Operations | Silverstone, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-cost-and-management-accountant-at-university-college-london-hospitals-nhs-foundation-trust-4505956031 | University College London Hospitals NHS Foundation Trust | Assistant Cost and Management Accountant | London, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-capital-accountant-at-sheffield-teaching-hospitals-nhs-foundation-trust-4505936875 | Sheffield Teaching Hospitals NHS Foundation Trust | Assistant Capital Accountant | Sheffield, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-analyst-at-systemsaccountants-4505947097 | SystemsAccountants | Treasury Analyst | England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-%E2%80%93-treasury-finance-9-month-ftc-at-mw-recruitment-limited-4503804776 | MW Recruitment Limited | Financial Accountant – Treasury Finance (9-Month FTC) | London Area, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-private-credit-secondaries-at-allianz-global-investors-4505941306 | Allianz Global Investors | Associate - Private Credit Secondaries | London, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
 
 ## Processed

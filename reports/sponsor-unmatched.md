@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2464 firms checked, 1023 matched, 1441 not found.
+Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2470 firms checked, 1027 matched, 1443 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1441)
+## Not found (1443)
 
 - &Dine
 - 01Health
@@ -123,6 +123,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - AskRose Ltd
 - Aster Group
 - Aster Group UK
+- Aston Martin F1 Team
 - Astute Recruitment Ltd
 - Atari
 - Atkins Clarke
@@ -399,6 +400,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Digital Skills ltd
 - Dignity Group
 - Diocese of Lincoln
+- Disney Experiences
 - Distinct Recruitment
 - DiverseJobsMatter
 - Doherty & Lafferty Ltd
