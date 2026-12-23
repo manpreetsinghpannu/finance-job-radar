@@ -5158,5 +5158,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-victorian-plumbing-4504611370 | Victorian Plumbing | Assistant Management Accountant | Leyland, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/associate-accountant-at-subsea7-4505490504 | Subsea7 | Associate Accountant | Westhill, Scotland, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/post-trade-services-risk-associate-at-cme-group-4505498350 | CME Group | Post-Trade Services & Risk Associate | Belfast, Northern Ireland, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/capital-accountant/57702194 | Nigel Wright Group | Capital Accountant | Newcastle Upon Tyne, Tyne and Wear | posted: 2026-12-22 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/financial-accountant-international-technology-business/57706838 | Hays Specialist Recruitment Limited | Financial Accountant - International Technology Business | London | posted: 2026-12-22 | note: via Reed
 
 ## Processed
