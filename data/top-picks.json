@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T22:21:33.287Z",
+ "generated_at": "2026-12-23T22:47:11.284Z",
  "order": [
   "finance",
   "credit",
@@ -3165,11 +3165,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/finance-business-partner-at-lord-search-selection-4493495890": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
   },
   "https://www.linkedin.com/jobs/view/graduate-finance-programme-at-molson-coors-beverage-company-4476490508": {
    "id": "other",

@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Wed 23 Dec, 22:21** (UK time) · **2209 open roles** at 1320 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Wed 23 Dec, 22:47** (UK time) · **2207 open roles** at 1320 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Wed 23 Dec, 22:09** · hourly scan · checked 204 boards · **1 new role**
+**Wed 23 Dec, 22:34** · hourly scan · checked 204 boards · **0 new roles**
 
 ### Credit CV: 1
 
@@ -63,18 +63,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Wednesday 23 December
 
-<details>
-<summary><b>22:09</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-23 | [MT&F In-Business Market Risk Analyst](https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/MT-F-In-Business-Market-Risk-Analyst_261015869) | Citi | London United Kingdom | ✅ |
-
-</details>
-
-<sub>Nothing new at: 21:46, 21:12</sub>
+<sub>Nothing new at: 22:34, 21:46, 21:12</sub>
 
 <details>
 <summary><b>20:13</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -2440,9 +2429,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1429)](#finance-fpa-cv-1429) · [Credit (204)](#credit-cv-204) · [Equity (62)](#equity-cv-62) · [Investment (196)](#investment-ib--pe-cv-196) · [Consulting (30)](#consulting-cv-30) · [Real Estate (38)](#real-estate-cv-38) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (208)](#other-fits-no-cv-closely-may-still-be-worth-a-look-208)
+Everything matched so far, newest first within each CV: [Finance (1428)](#finance-fpa-cv-1428) · [Credit (203)](#credit-cv-203) · [Equity (62)](#equity-cv-62) · [Investment (196)](#investment-ib--pe-cv-196) · [Consulting (30)](#consulting-cv-30) · [Real Estate (38)](#real-estate-cv-38) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (208)](#other-fits-no-cv-closely-may-still-be-worth-a-look-208)
 
-### Finance (FP&A) CV: 1429
+### Finance (FP&A) CV: 1428
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3535,7 +3524,6 @@ Everything matched so far, newest first within each CV: [Finance (1429)](#financ
 | 2026-11-26 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-jss-4493829313) | JSS | London Area, United Kingdom | ❔ |
 | 2026-11-26 | [Assistant Accountant](https://www.linkedin.com/jobs/view/assistant-accountant-at-productlife-group-4495509455) | ProductLife Group | No Man's Heath, England, United Kingdom | ✅ |
 | 2026-11-26 | [Assistant Project Accountant](https://www.linkedin.com/jobs/view/assistant-project-accountant-at-siemens-4495050060) | Siemens | Manchester, England, United Kingdom | ✅ |
-| 2026-11-26 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-lord-search-selection-4493495890) | Lord Search & Selection | Birmingham, England, United Kingdom | ❔ |
 | 2026-11-26 | [Commercial Management Accountant](https://www.linkedin.com/jobs/view/commercial-management-accountant-at-alexander-daniels-finance-recruitment-4495292284) | Alexander Daniels Finance Recruitment | Burton Upon Trent, England, United Kingdom | ❔ |
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57617124) | Accountable Recruitment | Warrington, Cheshire | ❔ |
 | 2026-11-26 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-infinite-talent-4493830997) | Infinite Talent | West Midlands, England, United Kingdom | ❔ |
@@ -4694,11 +4682,12 @@ Everything matched so far, newest first within each CV: [Finance (1429)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>648 roles taken off the list because the firm closed the posting</summary>
+<summary>649 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Wed 23 Dec, 22:12 | Stock Accountant | Nisbets |
+| Wed 23 Dec, 22:39 | Finance Business Partner | Lord Search & Selection |
+| Wed 23 Dec, 22:38 | Stock Accountant | Nisbets |
 | Wed 23 Dec, 21:56 | FP&A Accountant | Resourcery Group |
 | Wed 23 Dec, 21:48 | Financial Credit Analyst | Cognitive Credit |
 | Wed 23 Dec, 21:48 | Interim Financial Accountant | Allen Lane |
