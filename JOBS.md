@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Wed 23 Dec, 17:21** (UK time) · **2205 open roles** at 1322 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Wed 23 Dec, 17:43** (UK time) · **2208 open roles** at 1324 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,16 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Wed 23 Dec, 17:13** · hourly scan · checked 204 boards · **2 new roles**
+**Wed 23 Dec, 17:33** · hourly scan · checked 204 boards · **5 new roles**
 
-### Finance (FP&A) CV: 1
+### Finance (FP&A) CV: 4
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| 2026-12-23 | [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-marc-daniels-specialist-recruitment-4504905489) | Marc Daniels Specialist Recruitment | London Area, United Kingdom | ❔ |
 | — | [Commercial Finance Analyst](https://www.reed.co.uk/jobs/commercial-finance-analyst/57710539) | Marc Daniels | London | ❔ |
+| 2026-12-23 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-powerverse-4505970288) | Powerverse | London, England, United Kingdom | ❔ |
+| 2026-12-23 | [Broker Dealer Accountant](https://www.linkedin.com/jobs/view/broker-dealer-accountant-at-td-securities-4505973498) | TD Securities | Belfast, Northern Ireland, United Kingdom | ❔ |
 
 ### Equity CV: 1
 
@@ -70,13 +73,16 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Wednesday 23 December
 
 <details>
-<summary><b>17:13</b> · hourly scan · <b>2 new</b> → Finance 1 · Equity 1</summary>
+<summary><b>17:33</b> · hourly scan · <b>5 new</b> → Finance 4 · Equity 1</summary>
 
-#### Finance (FP&A) CV: 1
+#### Finance (FP&A) CV: 4
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| 2026-12-23 | [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-marc-daniels-specialist-recruitment-4504905489) | Marc Daniels Specialist Recruitment | London Area, United Kingdom | ❔ |
 | — | [Commercial Finance Analyst](https://www.reed.co.uk/jobs/commercial-finance-analyst/57710539) | Marc Daniels | London | ❔ |
+| 2026-12-23 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-powerverse-4505970288) | Powerverse | London, England, United Kingdom | ❔ |
+| 2026-12-23 | [Broker Dealer Accountant](https://www.linkedin.com/jobs/view/broker-dealer-accountant-at-td-securities-4505973498) | TD Securities | Belfast, Northern Ireland, United Kingdom | ❔ |
 
 #### Equity CV: 1
 
@@ -2375,12 +2381,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1425)](#finance-fpa-cv-1425) · [Credit (206)](#credit-cv-206) · [Equity (62)](#equity-cv-62) · [Investment (195)](#investment-ib--pe-cv-195) · [Consulting (30)](#consulting-cv-30) · [Real Estate (38)](#real-estate-cv-38) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (207)](#other-fits-no-cv-closely-may-still-be-worth-a-look-207)
+Everything matched so far, newest first within each CV: [Finance (1428)](#finance-fpa-cv-1428) · [Credit (206)](#credit-cv-206) · [Equity (62)](#equity-cv-62) · [Investment (195)](#investment-ib--pe-cv-195) · [Consulting (30)](#consulting-cv-30) · [Real Estate (38)](#real-estate-cv-38) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (207)](#other-fits-no-cv-closely-may-still-be-worth-a-look-207)
 
-### Finance (FP&A) CV: 1425
+### Finance (FP&A) CV: 1428
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| 2026-12-23 | [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-marc-daniels-specialist-recruitment-4504905489) | Marc Daniels Specialist Recruitment | London Area, United Kingdom | ❔ |
 | — | [Commercial Finance Analyst](https://www.reed.co.uk/jobs/commercial-finance-analyst/57708450) | Lord Accounting & Finance | London | ❔ |
 | — | [Commercial Finance Analyst](https://www.reed.co.uk/jobs/commercial-finance-analyst/57710539) | Marc Daniels | London | ❔ |
 | 2026-12-23 | [Financial Analyst REAL Directs](https://www.linkedin.com/jobs/view/financial-analyst-real-directs-at-partners-group-4505936106) | Partners Group | London, England, United Kingdom | ✅ |
@@ -2397,6 +2404,7 @@ Everything matched so far, newest first within each CV: [Finance (1425)](#financ
 | 2026-12-23 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-systemsaccountants-4505947097) | SystemsAccountants | England, United Kingdom | ✅ |
 | 2026-12-23 | [Group Management Accountant](https://www.linkedin.com/jobs/view/group-management-accountant-at-tenzing-search-4503818137) | Tenzing Search | London Area, United Kingdom | ❔ |
 | 2026-12-23 | [Assistant Financial Accountant](https://www.linkedin.com/jobs/view/assistant-financial-accountant-at-funko-4504905028) | Funko | Coventry, England, United Kingdom | ✅ |
+| 2026-12-23 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-powerverse-4505970288) | Powerverse | London, England, United Kingdom | ❔ |
 | — | [Assistant Management Accountant](https://www.reed.co.uk/jobs/assistant-management-accountant/57708860) | Ethos Talent | Leicester, Leicestershire | ❔ |
 | 2026-12-23 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-randox-4505926792) | Randox | Crumlin, Northern Ireland, United Kingdom | ❔ |
 | — | [Assistant Management Accountant](https://www.reed.co.uk/jobs/assistant-management-accountant/57709617) | Flora Partners | Birmingham, West Midlands (County) | ❔ |
@@ -2420,6 +2428,7 @@ Everything matched so far, newest first within each CV: [Finance (1425)](#financ
 | — | [Assistant Accountant -12mnth FTC](https://www.reed.co.uk/jobs/assistant-accountant-12mnth-ftc/57709260) | Macildowie Recruitment and Retention | Nottingham, Nottinghamshire | ❔ |
 | — | [Interim Assistant Accountant](https://www.reed.co.uk/jobs/interim-assistant-accountant/57709909) | Hays Specialist Recruitment Limited | Bristol, Avon | ❔ |
 | 2026-12-23 | [Accountant Financial Control General Ledger 12m Ftc](https://www.s1jobs.com/job/accountant-financial-control-general-ledger-12m-ftc-127934378) | Wilkinson and Associates | City of Edinburgh, Scotland | ❔ |
+| 2026-12-23 | [Broker Dealer Accountant](https://www.linkedin.com/jobs/view/broker-dealer-accountant-at-td-securities-4505973498) | TD Securities | Belfast, Northern Ireland, United Kingdom | ❔ |
 | — | [Accountant](https://www.s1jobs.com/job/accountant-127930108) | S1Jobs | Scotland | ❔ |
 | — | [Financial Controller](https://www.reed.co.uk/jobs/financial-controller/57708790) | Butler Rose | Northampton, Northamptonshire | ❔ |
 | — | [Financial Accountant](https://www.reed.co.uk/jobs/financial-accountant/57708738) | Farrer Barnes Limited | Folkestone, Kent | ❔ |
@@ -4629,7 +4638,7 @@ Everything matched so far, newest first within each CV: [Finance (1425)](#financ
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Wed 23 Dec, 17:16 | Group Accountant | Investigo |
+| Wed 23 Dec, 17:36 | Group Accountant | Investigo |
 | Wed 23 Dec, 16:51 | Systems Accountant | S1Jobs |
 | Wed 23 Dec, 15:15 | Financial Accountant (12-Month Fixed-Term Contract) | Waters Corporation |
 | Wed 23 Dec, 14:21 | Management Accountant | Fairbanks Environmental |

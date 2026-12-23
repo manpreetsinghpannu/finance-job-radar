@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T17:21:53.069Z",
+ "generated_at": "2026-12-23T17:43:45.923Z",
  "order": [
   "finance",
   "credit",
@@ -11261,10 +11261,25 @@
    "cv": "Finance (FP&A) CV",
    "score": 8
   },
+  "https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-marc-daniels-specialist-recruitment-4504905489": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 29
+  },
+  "https://www.linkedin.com/jobs/view/finance-business-partner-at-powerverse-4505970288": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 15
+  },
   "https://www.linkedin.com/jobs/view/portfolio-analyst-at-ki-4504695729": {
    "id": "equity",
    "cv": "Equity CV",
    "score": 16
+  },
+  "https://www.linkedin.com/jobs/view/broker-dealer-accountant-at-td-securities-4505973498": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   },
   "https://www.reed.co.uk/jobs/commercial-finance-analyst/57710539": {
    "id": "finance",
