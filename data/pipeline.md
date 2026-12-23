@@ -5177,5 +5177,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/accountant-127930108 | S1Jobs | Accountant | Scotland | note: via S1Jobs
 - [ ] https://www.linkedin.com/jobs/view/services-specialist-asset-management-at-baker-hughes-4505625242 | Baker Hughes | Services Specialist - Asset Management | Aberdeen, Scotland, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/management-accountant--part-qualified/57708368 | Orka Financial | Management Accountant – Part Qualified | Bracknell, Berkshire | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-shiseido-4504475837 | Shiseido | Finance Business Partner | London Area, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-assistant-accountant-music-entertainment-at-hyered-4505902943 | Hyered | Graduate Assistant Accountant | Music & Entertainment | London Area, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/commercial-finance-analyst/57708450 | Lord Accounting & Finance | Commercial Finance Analyst | London | note: via Reed
+- [ ] https://www.s1jobs.com/job/managing-quantity-surveyor-1238100-127931820 | S1Jobs | Managing Quantity Surveyor 1238100 | Scotland | note: via S1Jobs
 
 ## Processed
