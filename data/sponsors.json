@@ -1337,6 +1337,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Baker Hughes": {
+   "licensed": true,
+   "register_name": "Baker Hughes Energy Technology UK Limited",
+   "match": "prefix"
+  },
   "Balfour Beatty plc": {
    "licensed": true,
    "register_name": "Balfour Beatty Group Employment Limited",
@@ -7866,6 +7871,11 @@
    "licensed": true,
    "register_name": "Orion (GB) Limited",
    "match": "exact"
+  },
+  "Orka Financial": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Orla Rose Associates": {
    "licensed": false,

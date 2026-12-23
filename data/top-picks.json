@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T07:23:42.558Z",
+ "generated_at": "2026-12-23T08:15:11.560Z",
  "order": [
   "finance",
   "credit",
@@ -184,7 +184,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 17,
+   "matching": 18,
    "picks": [
     {
      "title": "Investment Analyst - Social Impact - Real Estate",
@@ -11075,6 +11075,16 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
+  },
+  "https://www.linkedin.com/jobs/view/services-specialist-asset-management-at-baker-hughes-4505625242": {
+   "id": "real_estate",
+   "cv": "Real Estate CV",
+   "score": 5
+  },
+  "https://www.reed.co.uk/jobs/management-accountant--part-qualified/57708368": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 10
   }
  }
 }
