@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T13:21:36.795Z",
+ "generated_at": "2026-12-23T14:24:53.076Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 338,
+   "matching": 339,
    "picks": [
     {
      "title": "Financial Analyst II (FP&A & Commercial Finance)",
@@ -1986,11 +1986,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 7
   },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-fairbanks-environmental-4475265128": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
   "https://www.linkedin.com/jobs/view/management-accountant-junior-financial-controller-at-acca-careers-4493273514": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -2240,11 +2235,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10
-  },
-  "https://www.linkedin.com/jobs/view/mergers-and-acquisitions-associate-at-camino-search-4492385795": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 12
   },
   "https://www.linkedin.com/jobs/view/quantitative-researcher-graduate-2027-at-susquehanna-international-group-4438413580": {
    "id": "other",
@@ -8391,11 +8381,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 5
   },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-cma-recruitment-group-4500728370": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
   "https://www.linkedin.com/jobs/view/aca-2nd-3rd-mover-commercial-accountant-at-hays-4501800060": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -9375,11 +9360,6 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/risk-analyst-at-morson-edge-4503975149": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 10
   },
   "https://www.linkedin.com/jobs/view/graduate-asset-investment-management-asset-operations-warwick-at-targetjobs-uk-4502921178": {
    "id": "other",
@@ -11195,6 +11175,26 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 17
+  },
+  "https://www.linkedin.com/jobs/view/group-management-accountant-at-tenzing-search-4503818137": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/treasury-accountant-at-curo-4504681769": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.reed.co.uk/jobs/finance-analyst/57709647": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.reed.co.uk/jobs/assistant-management-accountant/57709617": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
   }
  }
 }

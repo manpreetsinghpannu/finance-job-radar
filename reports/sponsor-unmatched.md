@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2470 firms checked, 1027 matched, 1443 not found.
+Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2474 firms checked, 1028 matched, 1446 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1443)
+## Not found (1446)
 
 - &Dine
 - 01Health
@@ -370,6 +370,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Cumberland Farms UK
 - Cumming Group UK & Europe
 - Cummins Mellor
+- Curo
 - Curtis Recruitment
 - Curtis Recruitment Limited
 - Cygnet
@@ -491,6 +492,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Fletcher George Recruitment Ltd
 - Flex
 - Fleximize
+- Flora Partners
 - Flynn and Chase
 - Foodbuy Group
 - Fordham Talent Partnership
@@ -1241,6 +1243,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Tate Recruitment
 - Taylor Wimpey plc
 - Tempest Vane Partners
+- Tenzing Search
 - Tether.io
 - The Automobile Association
 - The British Psychological Society
@@ -1450,7 +1453,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - via ScotJobsNet
 - Şişecam
 
-## Matched automatically by close name; worth a glance (151)
+## Matched automatically by close name; worth a glance (152)
 
 - 3S Money → 3S Money Club Limited (prefix)
 - AVEVA → AVEVA Solutions Ltd (prefix)
@@ -1476,6 +1479,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Beacon → Beacon Platform Limited (prefix)
 - Beazley → BEAZLEY MANAGEMENT LIMITED (prefix)
 - BlueCrest Capital → BlueCrest Capital Management (UK) LLP (prefix)
+- Bromley by Bow Health → Bromley by Bow Health Partnership (prefix)
 - Brookfield → Brookfield Global Asset Management Limited (prefix)
 - Brunel University of London → Brunel University London (similar (0.94))
 - Buro Happold → Buro Happold Engineers Limited (prefix)

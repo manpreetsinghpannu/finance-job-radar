@@ -1842,6 +1842,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Bromley by Bow Health": {
+   "licensed": true,
+   "register_name": "Bromley by Bow Health Partnership",
+   "match": "prefix"
+  },
   "Brook Green Supply": {
    "licensed": true,
    "register_name": "Brook Green Supply Limited",
@@ -3017,6 +3022,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Curo": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Currys plc": {
    "licensed": true,
    "register_name": "Currys Group Limited",
@@ -3966,6 +3976,11 @@
    "licensed": true,
    "register_name": "Flock Limited",
    "match": "exact"
+  },
+  "Flora Partners": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Flow Traders": {
    "licensed": true,
@@ -10571,6 +10586,11 @@
    "licensed": true,
    "register_name": "Tennent Caledonian Breweries (UK) Ltd",
    "match": "exact"
+  },
+  "Tenzing Search": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Tether.io": {
    "licensed": false,

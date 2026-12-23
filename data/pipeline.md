@@ -5212,5 +5212,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/treasury-analyst-at-systemsaccountants-4505947097 | SystemsAccountants | Treasury Analyst | England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-accountant-%E2%80%93-treasury-finance-9-month-ftc-at-mw-recruitment-limited-4503804776 | MW Recruitment Limited | Financial Accountant – Treasury Finance (9-Month FTC) | London Area, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/associate-private-credit-secondaries-at-allianz-global-investors-4505941306 | Allianz Global Investors | Associate - Private Credit Secondaries | London, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/group-management-accountant-at-tenzing-search-4503818137 | Tenzing Search | Group Management Accountant | London Area, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-accountant-at-curo-4504681769 | Curo | Treasury Accountant | Bath, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/finance-analyst/57709647 | Bromley by Bow Health | Finance Analyst | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/assistant-management-accountant/57709617 | Flora Partners | Assistant Management Accountant | Birmingham, West Midlands (County) | note: via Reed
 
 ## Processed
