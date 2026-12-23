@@ -5216,5 +5216,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/treasury-accountant-at-curo-4504681769 | Curo | Treasury Accountant | Bath, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/finance-analyst/57709647 | Bromley by Bow Health | Finance Analyst | London | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/assistant-management-accountant/57709617 | Flora Partners | Assistant Management Accountant | Birmingham, West Midlands (County) | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/assistant-accountant-at-walker-hamill-4503815599 | Walker Hamill | Assistant Accountant | London Area, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-division-media-communications-associate-at-morgan-stanley-4496631785 | Morgan Stanley | Investment Banking Division - Media & Communications - Associate | London, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/interim-assistant-accountant/57709909 | Hays Specialist Recruitment Limited | Interim Assistant Accountant | Bristol, Avon | note: via Reed
 
 ## Processed
