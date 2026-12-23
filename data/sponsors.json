@@ -4707,6 +4707,11 @@
    "register_name": "Hargreaves Lansdown Limited",
    "match": "alias"
   },
+  "Haringey Council": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Harley-Davidson Motor Company": {
    "licensed": false,
    "register_name": null,

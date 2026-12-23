@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2485 firms checked, 1034 matched, 1451 not found.
+Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2486 firms checked, 1034 matched, 1452 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1451)
+## Not found (1452)
 
 - &Dine
 - 01Health
@@ -583,6 +583,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Handpicked Recruitment Limited
 - Harcourt Matthews
 - Hargreaves Land
+- Haringey Council
 - Harley-Davidson Motor Company
 - Harnham
 - Harnham - Data & Analytics Recruitment
