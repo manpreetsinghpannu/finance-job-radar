@@ -5183,7 +5183,12 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/managing-quantity-surveyor-1238100-127931820 | S1Jobs | Managing Quantity Surveyor 1238100 | Scotland | note: via S1Jobs
 - [ ] https://www.linkedin.com/jobs/view/quantitative-trader-at-alexander-chapman-4505403693 | Alexander Chapman | Quantitative Trader | London Area, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-uk-p-i-club-4504650955 | UK P&I Club | Financial Accountant | London Area, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/cost-accountant-4-day-working-week-at-ernest-gordon-recruitment-4505919391 | Ernest Gordon Recruitment | Cost Accountant (4 Day Working Week) | Keighley, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/sub-regional-finance-business-partner-at-cbre-4505421775 | CBRE | Sub-regional Finance Business Partner | London, England, United Kingdom | posted: 2026-12-22 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fund-accountant-private-equity-at-meraki-talent-4504655981 | Meraki Talent | Fund Accountant - Private Equity | Edinburgh, Scotland, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/financial-accountant/57706300 | Mackie Myers | Financial Accountant | London | posted: 2026-12-22 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/financial-controller/57708790 | Butler Rose | Financial Controller | Northampton, Northamptonshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/assistant-management-accountant/57708860 | Ethos Talent | Assistant Management Accountant | Leicester, Leicestershire | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/financial-accountant/57708738 | Farrer Barnes Limited | Financial Accountant | Folkestone, Kent | note: via Reed
 
 ## Processed
