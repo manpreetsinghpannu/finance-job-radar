@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Thu 24 Dec, 18:04** (UK time) · **2180 open roles** at 1301 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Thu 24 Dec, 18:26** (UK time) · **2180 open roles** at 1301 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,19 +10,15 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Thu 24 Dec, 17:54** · hourly scan · checked 204 boards · **1 new role**
+**Thu 24 Dec, 18:17** · hourly scan · checked 204 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-24 | [Treasury Analyst - Brokerage (6-Month Contract)](https://www.linkedin.com/jobs/view/treasury-analyst-brokerage-6-month-contract-at-hays-4504998889) | Hays | City Of London, England, United Kingdom | ✅ |
+Nothing new this time. The last scan that found something was **Thu 24 Dec, 17:24** (5: Finance 3 · Credit 1 · Investment 1); open it in the scan log below.
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days at firms with a sponsor licence, ranked on title fit, junior level, how recent, London and sponsor licence. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (337 matching)
+**Finance (FP&A) CV** (336 matching)
 
 1. [Commercial Finance Analyst - Retail Costs / Shrink](https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400103813) · Sainsbury's · London, London, United Kingdom · posted 2026-12-18 · ✅
 2. [Junior Commercial Finance Business Partner SBH](https://diageo.wd3.myworkdayjobs.com/diageo_careers/job/London-England/Junior-Commercial-Finance-Business-Partner-SBH_JR1131384-1) · Diageo · London, England · posted 2026-12-15 · ✅
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Thursday 24 December
+
+<sub>Nothing new at: 18:17</sub>
 
 <details>
 <summary><b>17:54</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -315,9 +313,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 <sub>Nothing new at: 22:34, 21:46, 21:12, 20:13</sub>
 
 <details>
-<summary><b>19:16</b> · hourly scan · <b>10 new</b> → Finance 9 · Other 1</summary>
+<summary><b>19:16</b> · hourly scan · <b>11 new</b> → Finance 10 · Other 1</summary>
 
-#### Finance (FP&A) CV: 9
+#### Finance (FP&A) CV: 10
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2257,17 +2255,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 |---|---|---|---|---|
 | 2026-12-17 | [Fund Accounting Associate](https://www.linkedin.com/jobs/view/fund-accounting-associate-at-standish-management-llc-4502449794) | Standish Management, LLC | London, England, United Kingdom | ✅ |
 | 2026-12-17 | [Fund Accounting Associate](https://www.linkedin.com/jobs/view/fund-accounting-associate-at-standish-management-uk-4502447970) | Standish Management UK | London, England, United Kingdom | ✅ |
-
-</details>
-
-<details>
-<summary><b>18:16</b> · hourly scan · <b>1 new</b> → Investment 1</summary>
-
-#### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-17 | [Global Banking & Markets, Private, Investment Banking, Classic, Consumer Retail, London, Associate](https://www.linkedin.com/jobs/view/global-banking-markets-private-investment-banking-classic-consumer-retail-london-associate-at-goldman-sachs-4392855825) | Goldman Sachs | London, England, United Kingdom | ✅ |
 
 </details>
 
@@ -4498,14 +4485,13 @@ Everything matched so far, newest first within each CV: [Finance (1413)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>643 roles taken off the list because the firm closed the posting</summary>
+<summary>641 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Thu 24 Dec, 18:03 | Treasury Analyst- 6 month Contract | eFinancialCareers |
-| Thu 24 Dec, 18:00 | Investment Associate, Secondaries | Finatal |
-| Thu 24 Dec, 17:57 | Treasury Analyst – 6 Month Contract | Marlin Selection Recruitment |
-| Thu 24 Dec, 17:56 | Commercial Analyst | CDW |
+| Thu 24 Dec, 18:25 | Treasury Analyst- 6 month Contract | eFinancialCareers |
+| Thu 24 Dec, 18:23 | Investment Associate, Secondaries | Finatal |
+| Thu 24 Dec, 18:19 | Commercial Analyst | CDW |
 | Thu 24 Dec, 17:35 | Accountant | P&L Recruitment Ltd |
 | Thu 24 Dec, 17:27 | Financial Planning Analyst | Latus Group |
 | Thu 24 Dec, 17:25 | Commercial Trading Analyst | Currys plc |
@@ -5144,6 +5130,5 @@ Everything matched so far, newest first within each CV: [Finance (1413)](#financ
 | Thu 17 Dec, 21:18 | 3rd Level Treasury Systems Support with FIS Integrity Treasury Management Systems TMS | Free-Work UK |
 | Thu 17 Dec, 21:16 | Credit Analyst | Adecco |
 | Thu 17 Dec, 18:27 | Management Accountant | Dot Partners |
-| Thu 17 Dec, 18:17 | Quantitative Researcher (Systematic Commodities) | Carter Wahlberg |
 
 </details>
