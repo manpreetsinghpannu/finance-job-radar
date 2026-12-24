@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Thu 24 Dec, 03:02** (UK time) · **2190 open roles** at 1308 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Thu 24 Dec, 03:26** (UK time) · **2190 open roles** at 1308 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Thu 24 Dec, 02:53** · hourly scan · checked 204 boards · **0 new roles**
+**Thu 24 Dec, 03:17** · hourly scan · checked 204 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Thu 24 Dec, 02:03** (1: Consulting 1); open it in the scan log below.
 
@@ -59,18 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Thursday 24 December
 
-<sub>Nothing new at: 02:53</sub>
-
-<details>
-<summary><b>02:03</b> · hourly scan · <b>1 new</b> → Consulting 1</summary>
-
-#### Consulting CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-23 | [Business Strategy Analyst](https://www.linkedin.com/jobs/view/business-strategy-analyst-at-fido-tech-4505959069) | FIDO Tech | Wigan, England, United Kingdom | ✅ |
-
-</details>
+<sub>Nothing new at: 03:17, 02:28</sub>
 
 <details>
 <summary><b>00:13</b> · hourly scan · <b>1 new</b> → Other 1</summary>
@@ -4576,8 +4565,8 @@ Everything matched so far, newest first within each CV: [Finance (1415)](#financ
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Thu 24 Dec, 02:58 | Governance Assistant Accountant | BAE Systems |
-| Thu 24 Dec, 02:08 | Technology Risk Graduate, Glasgow or Edinburgh, September 2027 | targetjobs UK |
+| Thu 24 Dec, 03:22 | Governance Assistant Accountant | BAE Systems |
+| Thu 24 Dec, 02:32 | Technology Risk Graduate, Glasgow or Edinburgh, September 2027 | targetjobs UK |
 | Thu 24 Dec, 00:22 | The Finance Pathway of Impact - CIPFA Trainee Accountant | South Buckinghamshire |
 | Thu 24 Dec, 00:22 | Financial Analyst | St Charles |
 | Thu 24 Dec, 00:22 | Research Finance Analyst | UofL Health |
