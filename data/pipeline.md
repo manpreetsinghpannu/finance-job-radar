@@ -5281,5 +5281,12 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/management-accountant-at-mcs-group-your-specialist-recruitment-consultancy-4506155798 | MCS Group | Your Specialist Recruitment Consultancy | Management Accountant | Belfast, Northern Ireland, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/accountant-financial-control-general-ledger-12m-ftc-at-s1jobs-4506164126 | s1jobs | Accountant - Financial Control / General Ledger (12m FTC) | Edinburgh, Scotland, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
 - [ ] https://scotjobsnet.co.uk/job/financial-accountant-practice-accountant/ | via ScotJobsNet | Financial Accountant/Practice Accountant | Stirlingshire Stirling Falkirk Job, Scotland | posted: 2026-12-24 | note: via ScotJobsNet
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-vintage-at-penguin-random-house-uk-4506179004 | Penguin Random House UK | Finance Analyst - Vintage | London Area, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-strategy-analytics-talent-sme-lending-at-harnham-4506160780 | Harnham | Credit Strategy Analytics Talent - SME Lending | London Area, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-imagination-4504215030 | Imagination | Financial Accountant | London, England, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-analyst-at-pets-at-home-4504203703 | Pets at Home | Commercial Analyst | Handforth, England, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-methods-4504215113 | Methods | Finance Business Partner | Farringdon, England, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/financial-controller/57712205 | FD Recruit | Financial Controller | Sittingbourne, Kent | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/pricing-analyst-contract/57712287 | Harnham - Data & Analytics Recruitment | Pricing Analyst (Contract) | London | note: via Reed
 
 ## Processed

@@ -3752,6 +3752,11 @@
    "register_name": null,
    "match": "none"
   },
+  "FD Recruit": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "FEBS": {
    "licensed": false,
    "register_name": null,
@@ -5311,6 +5316,11 @@
    "licensed": true,
    "register_name": "Ikarus Capital Advisory",
    "match": "prefix"
+  },
+  "Imagination": {
+   "licensed": true,
+   "register_name": "The Imagination Group Limited",
+   "match": "exact"
   },
   "Impact Food Group": {
    "licensed": false,
@@ -7042,6 +7052,11 @@
    "register_name": "MetLife Europe Services Limited",
    "match": "exact"
   },
+  "Methods": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Metis Search": {
    "licensed": false,
    "register_name": null,
@@ -8381,6 +8396,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Pets at Home": {
+   "licensed": true,
+   "register_name": "Pets at Home Ltd",
+   "match": "exact"
   },
   "Pfizer": {
    "licensed": true,
