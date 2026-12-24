@@ -5308,5 +5308,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-university-hospitals-plymouth-nhs-trust-4506172684 | University Hospitals Plymouth NHS Trust | Finance Business Partner | Plymouth, England, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-derivatives-and-capital-markets-req39993-at-ifc-international-finance-corporation-4506187878 | IFC - International Finance Corporation | Financial Analyst, Derivatives and Capital Markets - req39993 | London, England, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/assistant-accountant-bookkeeper-at-equifind-4506178951 | Equifind | Assistant Accountant/ Bookkeeper | London Area, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/transactions-and-consolidations-accountant-at-legora-4503800861 | Legora | Transactions and Consolidations Accountant | London, England, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
 
 ## Processed
