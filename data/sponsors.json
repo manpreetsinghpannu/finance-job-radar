@@ -5217,6 +5217,11 @@
    "register_name": "IDX Technology Europe Ltd",
    "match": "prefix"
   },
+  "IFC - International Finance Corporation": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "IFS": {
    "licensed": false,
    "register_name": null,
