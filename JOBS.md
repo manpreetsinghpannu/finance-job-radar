@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Thu 24 Dec, 09:25** (UK time) · **2190 open roles** at 1305 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Thu 24 Dec, 09:50** (UK time) · **2191 open roles** at 1305 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,15 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Thu 24 Dec, 09:14** · hourly scan · checked 204 boards · **1 new role**
+**Thu 24 Dec, 09:37** · hourly scan · checked 204 boards · **3 new roles**
 
-### Finance (FP&A) CV: 1
+### Finance (FP&A) CV: 3
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| 2026-12-24 | [Treasury Analyst - 6 month FTC](https://www.linkedin.com/jobs/view/treasury-analyst-6-month-ftc-at-marlin-selection-recruitment-4506147683) | Marlin Selection Recruitment | London Area, United Kingdom | ❔ |
 | 2026-12-24 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-evri-4506157333) | Evri | Coventry, England, United Kingdom | ✅ |
+| 2026-12-24 | [Vat Accountant](https://www.linkedin.com/jobs/view/vat-accountant-at-bayman-atkinson-smythe-4506155583) | Bayman Atkinson Smythe | Warrington, England, United Kingdom | ❔ |
 
 ## Top picks for each CV
 
@@ -64,13 +66,15 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Thursday 24 December
 
 <details>
-<summary><b>09:14</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+<summary><b>09:37</b> · hourly scan · <b>3 new</b> → Finance 3</summary>
 
-#### Finance (FP&A) CV: 1
+#### Finance (FP&A) CV: 3
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| 2026-12-24 | [Treasury Analyst - 6 month FTC](https://www.linkedin.com/jobs/view/treasury-analyst-6-month-ftc-at-marlin-selection-recruitment-4506147683) | Marlin Selection Recruitment | London Area, United Kingdom | ❔ |
 | 2026-12-24 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-evri-4506157333) | Evri | Coventry, England, United Kingdom | ✅ |
+| 2026-12-24 | [Vat Accountant](https://www.linkedin.com/jobs/view/vat-accountant-at-bayman-atkinson-smythe-4506155583) | Bayman Atkinson Smythe | Warrington, England, United Kingdom | ❔ |
 
 </details>
 
@@ -2335,14 +2339,16 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1416)](#finance-fpa-cv-1416) · [Credit (202)](#credit-cv-202) · [Equity (61)](#equity-cv-61) · [Investment (196)](#investment-ib--pe-cv-196) · [Consulting (31)](#consulting-cv-31) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (205)](#other-fits-no-cv-closely-may-still-be-worth-a-look-205)
+Everything matched so far, newest first within each CV: [Finance (1418)](#finance-fpa-cv-1418) · [Credit (202)](#credit-cv-202) · [Equity (61)](#equity-cv-61) · [Investment (196)](#investment-ib--pe-cv-196) · [Consulting (31)](#consulting-cv-31) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (204)](#other-fits-no-cv-closely-may-still-be-worth-a-look-204)
 
-### Finance (FP&A) CV: 1416
+### Finance (FP&A) CV: 1418
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| 2026-12-24 | [Treasury Analyst - 6 month FTC](https://www.linkedin.com/jobs/view/treasury-analyst-6-month-ftc-at-marlin-selection-recruitment-4506147683) | Marlin Selection Recruitment | London Area, United Kingdom | ❔ |
 | 2026-12-24 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-evri-4506157333) | Evri | Coventry, England, United Kingdom | ✅ |
 | 2026-12-24 | [Financial Controller](https://www.adzuna.co.uk/jobs/details/6019198543) | Kerry Robert Associates Limited | Hulme, Manchester | ❔ |
+| 2026-12-24 | [Vat Accountant](https://www.linkedin.com/jobs/view/vat-accountant-at-bayman-atkinson-smythe-4506155583) | Bayman Atkinson Smythe | Warrington, England, United Kingdom | ❔ |
 | — | [Advisory Accountant](https://www.s1jobs.com/job/advisory-accountant-127936417) | S1Jobs | Scotland | ❔ |
 | 2026-12-23 | [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-marc-daniels-specialist-recruitment-4504905489) | Marc Daniels Specialist Recruitment | London Area, United Kingdom | ❔ |
 | — | [Commercial Finance Analyst](https://www.reed.co.uk/jobs/commercial-finance-analyst/57708450) | Lord Accounting & Finance | London | ❔ |
@@ -4357,7 +4363,7 @@ Everything matched so far, newest first within each CV: [Finance (1416)](#financ
 | 2026-11-08 | [Investment Operations Analyst](https://www.linkedin.com/jobs/view/investment-operations-analyst-at-lgps-central-4488771441) | LGPS Central | Wolverhampton, England, United Kingdom | ✅ |
 | 2026-11-03 | [UK Product Team – NAV & Valuation Oversight - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210804341) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 
-### Other (fits no CV closely, may still be worth a look): 205
+### Other (fits no CV closely, may still be worth a look): 204
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -4420,7 +4426,6 @@ Everything matched so far, newest first within each CV: [Finance (1416)](#financ
 | 2026-12-15 | [Future Finance Graduate Programme](https://www.linkedin.com/jobs/view/future-finance-graduate-programme-at-targetjobs-uk-4501426065) | targetjobs UK | Bexhill, England, United Kingdom | ❔ |
 | 2026-12-15 | [Quantity Surveyor](https://www.s1jobs.com/job/quantity-surveyor-127896369) | Clarkson Owens Recruitment Limited | Glasgow Area, Scotland | ❔ |
 | — | [Graduate Quantity Surveyor Assistant Quantity Surveyor](https://www.s1jobs.com/job/graduate-quantity-surveyor-assistant-quantity-surveyor-127896366) | S1Jobs | Scotland | ❔ |
-| 2026-12-15 | [Wealth Trainee- Portfolio Management](https://www.linkedin.com/jobs/view/wealth-trainee-portfolio-management-at-rathbones-4500703939) | Rathbones | Bournemouth, England, United Kingdom | ✅ |
 | — | [Trainee / Graduate ESG Investment Adviser](https://www.reed.co.uk/jobs/trainee-graduate-esg-investment-adviser/57686422) | Regal Brooke Limited | London | ❔ |
 | 2026-12-15 | [Commercial Valuations](https://www.linkedin.com/jobs/view/commercial-valuations-at-cobalt-recruitment-4500746164) | Cobalt Recruitment | London Area, United Kingdom | ❔ |
 | 2026-12-15 | [Quantity Surveyor - Power Sector](https://www.s1jobs.com/job/quantity-surveyor-power-sector-127896384) | Clarkson Owens Recruitment Limited | Glasgow Area, Scotland | ❔ |
@@ -4574,6 +4579,7 @@ Everything matched so far, newest first within each CV: [Finance (1416)](#financ
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Thu 24 Dec, 09:41 | Wealth Trainee- Portfolio Management | Rathbones |
 | Thu 24 Dec, 08:24 | Service Charge Accountant (Property) | NC Associates |
 | Thu 24 Dec, 07:21 | FP&A Analyst | SF Partners |
 | Thu 24 Dec, 07:17 | Investment Banking Analyst | JEGI LEONIS |
@@ -5211,6 +5217,5 @@ Everything matched so far, newest first within each CV: [Finance (1416)](#financ
 | Thu 17 Dec, 10:36 | Group Management Accountant | Michael Page |
 | Thu 17 Dec, 10:35 | Interim FP&A Specialist | Dartmouth Partners |
 | Thu 17 Dec, 10:34 | Quantitative Analyst | Undisclosed |
-| Thu 17 Dec, 09:28 | Finance Business Partner | Sphere Digital Recruitment |
 
 </details>
