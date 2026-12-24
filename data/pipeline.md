@@ -5265,5 +5265,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.adzuna.co.uk/jobs/land/ad/6018625279 | Educate2trade Ltd | Financial Analyst - Educate2trade Ltd | London, UK | posted: 2026-12-23 | note: via Adzuna
 - [ ] https://www.adzuna.co.uk/jobs/details/6018615805 | Michael Page | Japanese Speaking Accountant - Financial Services | The City, Central London | posted: 2026-12-23 | note: via Adzuna
 - [ ] https://www.linkedin.com/jobs/view/finance-graduate-scheme-at-targetjobs-uk-4504956518 | targetjobs UK | Finance Graduate Scheme | Bristol, England, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.s1jobs.com/job/advisory-accountant-127936417 | S1Jobs | Advisory Accountant | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/transaction-services-executive-scotland-127935647 | S1Jobs | Transaction Services Executive Scotland | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/services-specialist-asset-management-127935090 | S1Jobs | Services Specialist Asset Management | Scotland | note: via S1Jobs
 
 ## Processed

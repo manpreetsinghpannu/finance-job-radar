@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T07:21:49.791Z",
+ "generated_at": "2026-12-24T08:27:00.293Z",
  "order": [
   "finance",
   "credit",
@@ -919,11 +919,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.reed.co.uk/jobs/service-charge-accountant-property/57559835": {
-   "id": "real_estate",
-   "cv": "Real Estate CV",
-   "score": 10
   },
   "https://www.linkedin.com/jobs/view/portfolio-risk-analyst-at-clarc-recruitment-4484285316": {
    "id": "credit",
@@ -11179,6 +11174,21 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
+  },
+  "https://www.s1jobs.com/job/advisory-accountant-127936417": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 4
+  },
+  "https://www.s1jobs.com/job/transaction-services-executive-scotland-127935647": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 14
+  },
+  "https://www.s1jobs.com/job/services-specialist-asset-management-127935090": {
+   "id": "real_estate",
+   "cv": "Real Estate CV",
+   "score": -2
   }
  }
 }
