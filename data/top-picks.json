@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T21:23:36.477Z",
+ "generated_at": "2026-12-24T22:22:54.801Z",
  "order": [
   "finance",
   "credit",
@@ -2924,11 +2924,6 @@
    "id": "consulting",
    "cv": "Consulting CV",
    "score": 11
-  },
-  "https://www.linkedin.com/jobs/view/2027-global-investment-banking-analyst-program-full-time-london-at-jpmorganchase-4470666717": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 15
   },
   "https://www.linkedin.com/jobs/view/emea-product-administration-nav-valuation-oversight-associate-at-jpmorganchase-4487505275": {
    "id": "fund",
@@ -6620,11 +6615,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 7
   },
-  "https://www.linkedin.com/jobs/view/finance-business-partner-operations-at-acca-careers-4500801643": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
   "https://www.linkedin.com/jobs/view/finance-analyst-12-month-ftc-telford-at-kraft-heinz-4491857751": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -7359,11 +7349,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/quantity-surveyor-at-mitchell-maguire-recruitment-ltd-4499562624": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
   },
   "https://www.linkedin.com/jobs/view/self-employed-paraplanner-financial-planning-professional-4501773799": {
    "id": "finance",
