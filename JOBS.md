@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Thu 24 Dec, 19:19** (UK time) · **2181 open roles** at 1301 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Thu 24 Dec, 20:20** (UK time) · **2179 open roles** at 1300 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,16 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Thu 24 Dec, 19:11** · hourly scan · checked 204 boards · **4 new roles**
+**Thu 24 Dec, 20:11** · hourly scan · checked 204 boards · **0 new roles**
 
-### Finance (FP&A) CV: 4
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-24 | [Financial Analyst, Derivatives and Capital Markets - req39993](https://www.linkedin.com/jobs/view/financial-analyst-derivatives-and-capital-markets-req39993-at-ifc-international-finance-corporation-4506187878) | IFC - International Finance Corporation | London, England, United Kingdom | ❔ |
-| 2026-12-24 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-university-hospitals-plymouth-nhs-trust-4506172684) | University Hospitals Plymouth NHS Trust | Plymouth, England, United Kingdom | ✅ |
-| 2026-12-24 | [Management Accountant (12 Month FTC)](https://www.linkedin.com/jobs/view/management-accountant-12-month-ftc-at-zenob%C4%93-4496922738) | Zenobē | London Area, United Kingdom | ❔ |
-| 2026-12-24 | [Assistant Accountant/ Bookkeeper](https://www.linkedin.com/jobs/view/assistant-accountant-bookkeeper-at-equifind-4506178951) | Equifind | London Area, United Kingdom | ❔ |
+Nothing new this time. The last scan that found something was **Thu 24 Dec, 19:11** (4: Finance 4); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -65,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Thursday 24 December
+
+<sub>Nothing new at: 20:11</sub>
 
 <details>
 <summary><b>19:11</b> · hourly scan · <b>4 new</b> → Finance 4</summary>
@@ -2269,9 +2264,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1414)](#finance-fpa-cv-1414) · [Credit (202)](#credit-cv-202) · [Equity (61)](#equity-cv-61) · [Investment (194)](#investment-ib--pe-cv-194) · [Consulting (31)](#consulting-cv-31) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (200)](#other-fits-no-cv-closely-may-still-be-worth-a-look-200)
+Everything matched so far, newest first within each CV: [Finance (1413)](#finance-fpa-cv-1413) · [Credit (202)](#credit-cv-202) · [Equity (61)](#equity-cv-61) · [Investment (193)](#investment-ib--pe-cv-193) · [Consulting (31)](#consulting-cv-31) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (200)](#other-fits-no-cv-closely-may-still-be-worth-a-look-200)
 
-### Finance (FP&A) CV: 1414
+### Finance (FP&A) CV: 1413
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3344,7 +3339,6 @@ Everything matched so far, newest first within each CV: [Finance (1414)](#financ
 | 2026-11-27 | [Assistant Accountant / Bookkeeper](https://www.reed.co.uk/jobs/assistant-accountant-bookkeeper/57617393) | The GK Group Limited | London | ✅ |
 | 2026-11-27 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-hyerhub-4494219077) | Hyerhub | London Area, United Kingdom | ❔ |
 | 2026-11-27 | [Finance Business Partner](https://www.reed.co.uk/jobs/finance-business-partner/57619703) | Next Best Move | West London, London | ❔ |
-| 2026-11-27 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-destination-sport-4493879690) | Destination Sport | Manchester, England, United Kingdom | ❔ |
 | — | [Part Qualified Management Accountant](https://www.reed.co.uk/jobs/part-qualified-management-accountant/57618880) | BRD Search Limited | Berkshire | ❔ |
 | 2026-11-27 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-tiptopjob-4495803942) | TipTopJob | Lincoln, England, United Kingdom | ❔ |
 | — | [Assistant Accountant](https://www.reed.co.uk/jobs/assistant-accountant/57621137) | Arlington Resource Management | London | ❔ |
@@ -3963,7 +3957,7 @@ Everything matched so far, newest first within each CV: [Finance (1414)](#financ
 | 2026-10-21 | [Quantitative Research Analyst](https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/London-GBR/Quantitative-Research-Analyst_R107074) | PIMCO | London, GBR | ✅ |
 | 2026-10-19 | [Quantitative Investment Analyst - Investment Data Insights](https://troweprice.wd5.myworkdayjobs.com/trowepriceinternational/job/London-Warwick-Court/Quantitative-Investment-Analyst---Investment-Data-Insights_83998-1) | T. Rowe Price | London, Warwick Court | ✅ |
 
-### Investment (IB / PE) CV: 194
+### Investment (IB / PE) CV: 193
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -4102,7 +4096,6 @@ Everything matched so far, newest first within each CV: [Finance (1414)](#financ
 | 2026-11-24 | [UK Investment Banking - Investment Companies](https://www.linkedin.com/jobs/view/uk-investment-banking-investment-companies-at-jefferies-4372799889) | Jefferies | London, England, United Kingdom | ✅ |
 | 2026-11-24 | [Business Services Investment Banking Associate – London](https://www.linkedin.com/jobs/view/business-services-investment-banking-associate-%E2%80%93-london-at-tandem-search-4481450688) | Tandem Search | London Area, United Kingdom | ❔ |
 | 2026-11-24 | [Experienced Analyst – Investment Banking, Power, Utilities & Renewables](https://www.linkedin.com/jobs/view/experienced-analyst-%E2%80%93-investment-banking-power-utilities-renewables-at-guggenheim-securities-4424905541) | Guggenheim Securities | London Area, United Kingdom | ✅ |
-| 2026-11-24 | [M&A Financial Accountant](https://www.linkedin.com/jobs/view/m-a-financial-accountant-at-alexander-daniels-finance-recruitment-4494148505) | Alexander Daniels Finance Recruitment | Birmingham, England, United Kingdom | ❔ |
 | 2026-11-24 | [Investment Officer / Investment Associate, Impact Investing, Family Office / Foundation](https://www.linkedin.com/jobs/view/investment-officer-investment-associate-impact-investing-family-office-foundation-at-hedge-impact-headhunting-4223548338) | Hedge Impact headhunting | City Of London, England, United Kingdom | ❔ |
 | 2026-11-23 | [Restructuring Investment Banking Associate](https://www.linkedin.com/jobs/view/restructuring-investment-banking-associate-at-metis-search-4492394707) | Metis Search | London Area, United Kingdom | ❔ |
 | 2026-11-21 | [Investment Banking Associate - Debt Advisory](https://www.linkedin.com/jobs/view/investment-banking-associate-debt-advisory-at-baird-4476857727) | Baird | London, England, United Kingdom | ✅ |
@@ -4495,10 +4488,12 @@ Everything matched so far, newest first within each CV: [Finance (1414)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>644 roles taken off the list because the firm closed the posting</summary>
+<summary>646 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Thu 24 Dec, 20:14 | Management Accountant | Destination Sport |
+| Thu 24 Dec, 20:13 | M&A Financial Accountant | Alexander Daniels Finance Recruitment |
 | Thu 24 Dec, 19:16 | Financial Planning & Analysis Accountant | Knights |
 | Thu 24 Dec, 19:14 | Assistant Accountant | SF Partners |
 | Thu 24 Dec, 19:13 | Finance Business Partner | Forge Talent |
