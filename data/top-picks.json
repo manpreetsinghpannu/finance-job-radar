@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T13:24:57.992Z",
+ "generated_at": "2026-12-24T14:24:04.929Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 334,
+   "matching": 335,
    "picks": [
     {
      "title": "Commercial Finance Analyst - Retail Costs / Shrink",
@@ -215,8 +215,20 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 11,
+   "matching": 12,
    "picks": [
+    {
+     "title": "Investment Operations Analyst",
+     "company": "Jupiter Asset Management",
+     "location": "London Area, United Kingdom",
+     "posted": "2026-12-24",
+     "url": "https://www.linkedin.com/jobs/view/investment-operations-analyst-at-jupiter-asset-management-4454389735",
+     "score": 22,
+     "why": [
+      "Investment Operations"
+     ],
+     "sponsor": true
+    },
     {
      "title": "Portfolio Monitoring & Valuations Associate",
      "company": "Walker Hamill",
@@ -224,18 +236,6 @@
      "posted": "2026-12-22",
      "url": "https://www.linkedin.com/jobs/view/portfolio-monitoring-valuations-associate-at-walker-hamill-4503529733",
      "score": 19,
-     "why": [
-      "Portfolio Monitoring"
-     ],
-     "sponsor": true
-    },
-    {
-     "title": "Finance Analyst – Portfolio Monitoring & Valuations",
-     "company": "Goodman Masson",
-     "location": "London Area, United Kingdom",
-     "posted": "2026-12-15",
-     "url": "https://www.linkedin.com/jobs/view/finance-analyst-%E2%80%93-portfolio-monitoring-valuations-at-goodman-masson-4501457680",
-     "score": 18,
      "why": [
       "Portfolio Monitoring"
      ],
@@ -1224,11 +1224,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 12
-  },
-  "https://www.linkedin.com/jobs/view/treasury-analyst-at-arm-4482656414": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
   },
   "https://www.linkedin.com/jobs/view/project-cost-accountant-project-controls-energy-projects-at-turner-townsend-4438324549": {
    "id": "finance",
@@ -2645,11 +2640,6 @@
    "cv": "Credit CV",
    "score": 11
   },
-  "https://www.linkedin.com/jobs/view/assistant-accountant-at-tiptopjob-4494468281": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 9
-  },
   "https://www.reed.co.uk/jobs/management-accountant/57608780": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -2794,11 +2784,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 6
-  },
-  "https://www.linkedin.com/jobs/view/r2r-accountant-at-sse-plc-4494620706": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 7
   },
   "https://www.linkedin.com/jobs/view/management-accountant-at-diocese-of-lincoln-4494627581": {
    "id": "finance",
@@ -11169,6 +11154,21 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/finance-business-partner-at-kingston-and-richmond-nhs-foundation-trust-4506175652": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 17
+  },
+  "https://www.linkedin.com/jobs/view/assistant-client-accountant-development-plan-at-workman-llp-4506179676": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/investment-operations-analyst-at-jupiter-asset-management-4454389735": {
+   "id": "fund",
+   "cv": "Fund CV (written for India; tweak the header for UK roles)",
+   "score": 22
   }
  }
 }

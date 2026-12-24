@@ -5922,6 +5922,11 @@
    "register_name": "Kingfisher (Eu) Ltd",
    "match": "exact"
   },
+  "Kingston and Richmond NHS Foundation Trust": {
+   "licensed": true,
+   "register_name": "Kingston and Richmond NHS Foundation Trust",
+   "match": "exact"
+  },
   "Kitt": {
    "licensed": true,
    "register_name": "Kitt Technology Ltd",
@@ -12168,6 +12173,11 @@
    "match": "none"
   },
   "Workforce Staffing Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Workman LLP": {
    "licensed": false,
    "register_name": null,
    "match": "none"

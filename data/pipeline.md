@@ -5290,5 +5290,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/pricing-analyst-contract/57712287 | Harnham - Data & Analytics Recruitment | Pricing Analyst (Contract) | London | note: via Reed
 - [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-midland-heart-4504210416 | Midland Heart | Assistant Management Accountant | Birmingham, England, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-trace-expert-accountancy-finance-recruitment-4504210436 | Trace | Expert Accountancy & Finance Recruitment | Assistant Management Accountant | London Area, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-kingston-and-richmond-nhs-foundation-trust-4506175652 | Kingston and Richmond NHS Foundation Trust | Finance Business Partner | Kingston, England, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-client-accountant-development-plan-at-workman-llp-4506179676 | Workman LLP | Assistant Client Accountant - Development Plan | Bristol, England, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-operations-analyst-at-jupiter-asset-management-4454389735 | Jupiter Asset Management | Investment Operations Analyst | London Area, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
 
 ## Processed
