@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Thu 24 Dec, 20:20** (UK time) · **2179 open roles** at 1300 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Thu 24 Dec, 21:23** (UK time) · **2178 open roles** at 1299 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Thu 24 Dec, 20:11** · hourly scan · checked 204 boards · **0 new roles**
+**Thu 24 Dec, 21:11** · hourly scan · checked 204 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Thu 24 Dec, 19:11** (4: Finance 4); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Thursday 24 December
 
-<sub>Nothing new at: 20:11</sub>
+<sub>Nothing new at: 21:11, 20:11</sub>
 
 <details>
 <summary><b>19:11</b> · hourly scan · <b>4 new</b> → Finance 4</summary>
@@ -2241,32 +2241,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>21:16</b> · hourly scan · <b>6 new</b> → Finance 4 · Fund 2</summary>
-
-#### Finance (FP&A) CV: 4
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-17 | [Assistant Finance Business Partner](https://www.linkedin.com/jobs/view/assistant-finance-business-partner-at-ipsos-4503745494) | Ipsos | London, England, United Kingdom | ❔ |
-| 2026-12-17 | [Treasury Supervisor](https://www.linkedin.com/jobs/view/treasury-supervisor-at-ocs-4503757479) | OCS | Ipswich, England, United Kingdom | ✅ |
-| — | [Finance Systems Accountant/Analyst](https://www.reed.co.uk/jobs/finance-systems-accountant-analyst/57695135) | Michael Page Finance | Brighton, East Sussex | ❔ |
-| — | [Company Accountant](https://www.reed.co.uk/jobs/company-accountant/57695136) | Headstar | Bradford, West Yorkshire | ❔ |
-
-#### Fund CV (written for India; tweak the header for UK roles): 2
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-17 | [Fund Accounting Associate](https://www.linkedin.com/jobs/view/fund-accounting-associate-at-standish-management-llc-4502449794) | Standish Management, LLC | London, England, United Kingdom | ✅ |
-| 2026-12-17 | [Fund Accounting Associate](https://www.linkedin.com/jobs/view/fund-accounting-associate-at-standish-management-uk-4502447970) | Standish Management UK | London, England, United Kingdom | ✅ |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1413)](#finance-fpa-cv-1413) · [Credit (202)](#credit-cv-202) · [Equity (61)](#equity-cv-61) · [Investment (193)](#investment-ib--pe-cv-193) · [Consulting (31)](#consulting-cv-31) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (200)](#other-fits-no-cv-closely-may-still-be-worth-a-look-200)
+Everything matched so far, newest first within each CV: [Finance (1412)](#finance-fpa-cv-1412) · [Credit (202)](#credit-cv-202) · [Equity (61)](#equity-cv-61) · [Investment (193)](#investment-ib--pe-cv-193) · [Consulting (31)](#consulting-cv-31) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (200)](#other-fits-no-cv-closely-may-still-be-worth-a-look-200)
 
-### Finance (FP&A) CV: 1413
+### Finance (FP&A) CV: 1412
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3292,7 +3271,6 @@ Everything matched so far, newest first within each CV: [Finance (1413)](#financ
 | — | [Branch Accountant](https://www.reed.co.uk/jobs/branch-accountant/57624938) | Venn Group | London | ✅ |
 | — | [Assistant Accountant](https://www.reed.co.uk/jobs/assistant-accountant/57625515) | Wade Macdonald | Wokingham, Berkshire | ❔ |
 | 2026-11-30 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-investigo-4496368648) | Investigo | London Area, United Kingdom | ✅ |
-| 2026-11-30 | [Assistant Portfolio Accountant](https://www.linkedin.com/jobs/view/assistant-portfolio-accountant-at-rendall-rittner-4496389028) | Rendall & Rittner | England, United Kingdom | ❔ |
 | 2026-11-30 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-marks-sattin-4490440404) | Marks Sattin | London Area, United Kingdom | ❔ |
 | 2026-11-30 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-lutyens-advisory-4496393718) | Lutyens Advisory | London Area, United Kingdom | ❔ |
 | 2026-11-30 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-greentree-advisory-services-pvt-ltd-4494518163) | GreenTree Advisory Services Pvt Ltd | Suffolk, England, United Kingdom | ❔ |
@@ -4488,10 +4466,11 @@ Everything matched so far, newest first within each CV: [Finance (1413)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>646 roles taken off the list because the firm closed the posting</summary>
+<summary>638 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Thu 24 Dec, 21:12 | Assistant Portfolio Accountant | Rendall & Rittner |
 | Thu 24 Dec, 20:14 | Management Accountant | Destination Sport |
 | Thu 24 Dec, 20:13 | M&A Financial Accountant | Alexander Daniels Finance Recruitment |
 | Thu 24 Dec, 19:16 | Financial Planning & Analysis Accountant | Knights |
@@ -5129,14 +5108,5 @@ Everything matched so far, newest first within each CV: [Finance (1413)](#financ
 | Thu 17 Dec, 23:18 | Financial Planning Analyst | Tailored Search Recruitment |
 | Thu 17 Dec, 23:18 | Company Accountant | Regent College London |
 | Thu 17 Dec, 21:24 | Assistant Management Accountant | Empower Family Group |
-| Thu 17 Dec, 21:19 | Assistant Management Accountant | Norfolk and Norwich University Hospitals NHS Foundation Trust |
-| Thu 17 Dec, 21:19 | Financial Accountant | Halliday Marx |
-| Thu 17 Dec, 21:19 | Finance Business Partner | Tailored Search Recruitment |
-| Thu 17 Dec, 21:19 | Assistant Accountant (Fixed Term Maternity Cover 12-18 months) | Almac Group |
-| Thu 17 Dec, 21:19 | Graduate Finance Assistant | Newlon Housing Trust |
-| Thu 17 Dec, 21:18 | Finance Business Partner | Element Recruitment UK |
-| Thu 17 Dec, 21:18 | Location Accountant - Nottingham and Market Rasen Racecourses | Levy |
-| Thu 17 Dec, 21:18 | 3rd Level Treasury Systems Support with FIS Integrity Treasury Management Systems TMS | Free-Work UK |
-| Thu 17 Dec, 21:16 | Credit Analyst | Adecco |
 
 </details>

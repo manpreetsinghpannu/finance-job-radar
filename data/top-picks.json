@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T20:20:25.985Z",
+ "generated_at": "2026-12-24T21:23:36.477Z",
  "order": [
   "finance",
   "credit",
@@ -3979,11 +3979,6 @@
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/assistant-portfolio-accountant-at-rendall-rittner-4496389028": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
   },
   "https://www.reed.co.uk/jobs/management-accountant/57626173": {
    "id": "finance",
