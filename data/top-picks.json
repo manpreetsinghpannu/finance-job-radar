@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T17:37:01.316Z",
+ "generated_at": "2026-12-24T18:04:56.650Z",
  "order": [
   "finance",
   "credit",
@@ -2310,11 +2310,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 12
   },
-  "https://www.linkedin.com/jobs/view/commercial-analyst-at-cdw-4493900152": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
-  },
   "https://aig.wd1.myworkdayjobs.com/aig/job/London/Capital-Modelling-Risk-Analyst_JR2604773-1": {
    "id": "credit",
    "cv": "Credit CV",
@@ -2749,11 +2744,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 5
-  },
-  "https://www.linkedin.com/jobs/view/investment-associate-secondaries-at-finatal-4494627615": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 6
   },
   "https://www.linkedin.com/jobs/view/management-accountant-at-diocese-of-lincoln-4494627581": {
    "id": "finance",
@@ -10915,20 +10905,10 @@
    "cv": "Finance (FP&A) CV",
    "score": 16
   },
-  "https://www.linkedin.com/jobs/view/treasury-analyst-%E2%80%93-6-month-contract-at-marlin-selection-recruitment-4505969789": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 13
-  },
   "https://www.s1jobs.com/job/quantity-surveyor-allan-water-house-102674-501569-127934457": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.reed.co.uk/jobs/treasury-analyst-6-month-contract/57710701": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 12
   },
   "https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/MT-F-In-Business-Market-Risk-Analyst_261015869": {
    "id": "credit",
@@ -11159,6 +11139,11 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/treasury-analyst-brokerage-6-month-contract-at-hays-4504998889": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 16
   }
  }
 }

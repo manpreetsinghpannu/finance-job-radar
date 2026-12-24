@@ -5303,5 +5303,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-finnebrogue-4503894918 | Finnebrogue | Finance Analyst | Downpatrick, Northern Ireland, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/credit-risk-officer-subscription-finance-emea-credit-at-deutsche-bank-4480529518 | Deutsche Bank | Credit Risk officer, Subscription Finance EMEA Credit | London, England, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/buy-side-m-a-consultant-at-biomeq-4506172960 | BiomeQ | Buy-Side M&A Consultant | United Kingdom | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-analyst-brokerage-6-month-contract-at-hays-4504998889 | Hays | Treasury Analyst - Brokerage (6-Month Contract) | City Of London, England, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
 
 ## Processed
