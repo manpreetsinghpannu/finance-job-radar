@@ -5272,4 +5272,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/vat-accountant-at-bayman-atkinson-smythe-4506155583 | Bayman Atkinson Smythe | Vat Accountant | Warrington, England, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/treasury-analyst-6-month-ftc-at-marlin-selection-recruitment-4506147683 | Marlin Selection Recruitment | Treasury Analyst - 6 month FTC | London Area, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
 
+- [ ] https://jobs.smartrecruiters.com/shawbrook/744000168874614-sme-policy-and-credit-risk-analyst | Shawbrook | SME Policy and Credit Risk Analyst | London, England, United Kingdom
+- [ ] https://www.linkedin.com/jobs/view/graduate-finance-consultant-at-grayce-4506157487 | GRAYCE | Graduate Finance Consultant | Manchester Area, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
+
 ## Processed
