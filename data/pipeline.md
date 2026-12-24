@@ -5256,5 +5256,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/commercial-finance-business-partner-at-powerverse-4505970288 | Powerverse | Commercial Finance Business Partner | London, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/accountant-%E2%80%93-banking-income-at-haringey-council-4503851689 | Haringey Council | Accountant – Banking & Income | London, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/graduate-entry-level-investment-management-programme-at-citylife-hr-4505916741 | Citylife HR | Graduate & Entry-Level Investment Management Programme | London Area, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/business-strategy-analyst-at-fido-tech-4505959069 | FIDO Tech | Business Strategy Analyst | Wigan, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
 
 ## Processed

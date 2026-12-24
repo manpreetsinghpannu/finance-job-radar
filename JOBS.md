@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Thu 24 Dec, 00:22** (UK time) · **2191 open roles** at 1307 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Thu 24 Dec, 02:15** (UK time) · **2191 open roles** at 1308 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Thu 24 Dec, 00:13** · hourly scan · checked 204 boards · **1 new role**
+**Thu 24 Dec, 02:03** · hourly scan · checked 204 boards · **1 new role**
 
-### Other (fits no CV closely, may still be worth a look): 1
+### Consulting CV: 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-23 | [Graduate & Entry-Level Investment Management Programme](https://www.linkedin.com/jobs/view/graduate-entry-level-investment-management-programme-at-citylife-hr-4505916741) | Citylife HR | London Area, United Kingdom | ❔ |
+| 2026-12-23 | [Business Strategy Analyst](https://www.linkedin.com/jobs/view/business-strategy-analyst-at-fido-tech-4505959069) | FIDO Tech | Wigan, England, United Kingdom | ✅ |
 
 ## Top picks for each CV
 
@@ -42,10 +42,10 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 1. [Corporate Finance Graduate – ACA 2027](https://www.linkedin.com/jobs/view/corporate-finance-graduate-%E2%80%93-aca-2027-at-azets-4505937253) · Azets · Ipswich, England, United Kingdom · posted 2026-12-23 · ✅
 2. [Financial Analyst, Portfolio Valuation and Fund Advisory Services (Structured Products), 2027 Graduate - London](https://hl.wd1.myworkdayjobs.com/campus/job/London-UK/Financial-Analyst--Portfolio-Valuation-and-Fund-Advisory-Services--Structured-Products---2027-Graduate---London_R3864) · Houlihan Lokey · London, UK · posted 2026-12-19 · ✅
 
-**Consulting CV** (19 matching)
+**Consulting CV** (20 matching)
 
 1. [Strategy Analyst](https://www.linkedin.com/jobs/view/strategy-analyst-at-plentific-4503590983) · Plentific · London Area, United Kingdom · posted 2026-12-23 · ✅
-2. [Strategy Consultant – Generalist, London (M, F, D) Hybrid Arrangement](https://www.linkedin.com/jobs/view/strategy-consultant-%E2%80%93-generalist-london-m-f-d-hybrid-arrangement-at-l-e-k-consulting-4503530494) · L.E.K. Consulting · London Area, United Kingdom · posted 2026-12-22 · ✅
+2. [Business Strategy Analyst](https://www.linkedin.com/jobs/view/business-strategy-analyst-at-fido-tech-4505959069) · FIDO Tech · Wigan, England, United Kingdom · posted 2026-12-23 · ✅
 
 **Real Estate CV** (18 matching)
 
@@ -62,6 +62,17 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Thursday 24 December
+
+<details>
+<summary><b>02:03</b> · hourly scan · <b>1 new</b> → Consulting 1</summary>
+
+#### Consulting CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-23 | [Business Strategy Analyst](https://www.linkedin.com/jobs/view/business-strategy-analyst-at-fido-tech-4505959069) | FIDO Tech | Wigan, England, United Kingdom | ✅ |
+
+</details>
 
 <details>
 <summary><b>00:13</b> · hourly scan · <b>1 new</b> → Other 1</summary>
@@ -2328,22 +2339,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 02:44</sub>
 
-<details>
-<summary><b>01:16</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-17 | [Assistant Accountant](https://www.linkedin.com/jobs/view/assistant-accountant-at-instron-4503299427) | Instron | High Wycombe, England, United Kingdom | ❔ |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1416)](#finance-fpa-cv-1416) · [Credit (202)](#credit-cv-202) · [Equity (62)](#equity-cv-62) · [Investment (196)](#investment-ib--pe-cv-196) · [Consulting (30)](#consulting-cv-30) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (206)](#other-fits-no-cv-closely-may-still-be-worth-a-look-206)
+Everything matched so far, newest first within each CV: [Finance (1416)](#finance-fpa-cv-1416) · [Credit (202)](#credit-cv-202) · [Equity (62)](#equity-cv-62) · [Investment (196)](#investment-ib--pe-cv-196) · [Consulting (31)](#consulting-cv-31) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (205)](#other-fits-no-cv-closely-may-still-be-worth-a-look-205)
 
 ### Finance (FP&A) CV: 1416
 
@@ -4241,11 +4239,12 @@ Everything matched so far, newest first within each CV: [Finance (1416)](#financ
 | 2026-10-20 | [Investment Banking – France & Benelux Corp DCM - Analyst - London](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210801986) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 | — | [Portfolio Monitoring Consultant - Private Equity Contract - Marks Sattin FS](https://www.reed.co.uk/jobs/portfolio-monitoring-consultant-private-equity-contract-marks-sattin-fs/57703884) | eFinancialCareers | London | ✅ |
 
-### Consulting CV: 30
+### Consulting CV: 31
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-12-23 | [Strategy Analyst](https://www.linkedin.com/jobs/view/strategy-analyst-at-plentific-4503590983) | Plentific | London Area, United Kingdom | ✅ |
+| 2026-12-23 | [Business Strategy Analyst](https://www.linkedin.com/jobs/view/business-strategy-analyst-at-fido-tech-4505959069) | FIDO Tech | Wigan, England, United Kingdom | ✅ |
 | 2026-12-22 | [Strategy Consultant – Generalist, London (M, F, D) Hybrid Arrangement](https://www.linkedin.com/jobs/view/strategy-consultant-%E2%80%93-generalist-london-m-f-d-hybrid-arrangement-at-l-e-k-consulting-4503530494) | L.E.K. Consulting | London Area, United Kingdom | ✅ |
 | 2026-12-17 | [Strategy Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210815501) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 | 2026-12-17 | [Corporate Strategy Consultant, Specialist](https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/London-United-Kingdom/Corporate-Strategy-Consultant--Specialist_184674) | Vanguard | London, United Kingdom | ✅ |
@@ -4365,7 +4364,7 @@ Everything matched so far, newest first within each CV: [Finance (1416)](#financ
 | 2026-11-08 | [Investment Operations Analyst](https://www.linkedin.com/jobs/view/investment-operations-analyst-at-lgps-central-4488771441) | LGPS Central | Wolverhampton, England, United Kingdom | ✅ |
 | 2026-11-03 | [UK Product Team – NAV & Valuation Oversight - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210804341) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 
-### Other (fits no CV closely, may still be worth a look): 206
+### Other (fits no CV closely, may still be worth a look): 205
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -4475,7 +4474,6 @@ Everything matched so far, newest first within each CV: [Finance (1416)](#financ
 | — | [FX Options Quantitative Analyst - Python](https://www.reed.co.uk/jobs/fx-options-quantitative-analyst-python/57651635) | Hays Specialist Recruitment Limited | London | ❔ |
 | — | [Graduate Trainee Financial Planner](https://www.reed.co.uk/jobs/graduate-trainee-financial-planner/57650855) | CB3 Associates Ltd | Leeds, West Yorkshire | ❔ |
 | 2026-12-04 | [Quantitative Analyst](https://www.linkedin.com/jobs/view/quantitative-analyst-at-euronext-4497569243) | Euronext | London Area, United Kingdom | ✅ |
-| 2026-12-04 | [Technology Risk Graduate, Glasgow or Edinburgh, September 2027](https://www.linkedin.com/jobs/view/technology-risk-graduate-glasgow-or-edinburgh-september-2027-at-targetjobs-uk-4497529372) | targetjobs UK | Glasgow, Scotland, United Kingdom | ❔ |
 | 2026-12-04 | [Analyst, Global Quantitative Research](https://www.linkedin.com/jobs/view/analyst-global-quantitative-research-at-ice-4428850068) | ICE | London, England, United Kingdom | ✅ |
 | 2026-12-04 | [Prime Finance Trader](https://citi.wd5.myworkdayjobs.com/2/job/Paris--France/Prime-Finance-Trader_261014557) | Citi | Paris France · London United Kingdom | ✅ |
 | 2026-12-03 | [Graduate Risk & Assurance Analyst (AI & Digital Controls), IT & Digital, Warwick](https://www.linkedin.com/jobs/view/graduate-risk-assurance-analyst-ai-digital-controls-it-digital-warwick-at-targetjobs-uk-4496997413) | targetjobs UK | Warwick, England, United Kingdom | ❔ |
@@ -4579,10 +4577,11 @@ Everything matched so far, newest first within each CV: [Finance (1416)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>666 roles taken off the list because the firm closed the posting</summary>
+<summary>654 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Thu 24 Dec, 02:08 | Technology Risk Graduate, Glasgow or Edinburgh, September 2027 | targetjobs UK |
 | Thu 24 Dec, 00:22 | The Finance Pathway of Impact - CIPFA Trainee Accountant | South Buckinghamshire |
 | Thu 24 Dec, 00:22 | Financial Analyst | St Charles |
 | Thu 24 Dec, 00:22 | Research Finance Analyst | UofL Health |
@@ -5236,18 +5235,5 @@ Everything matched so far, newest first within each CV: [Finance (1416)](#financ
 | Thu 17 Dec, 02:47 | Assistant Accountant | Your Recruitment Partner |
 | Thu 17 Dec, 02:46 | Finance Analyst | Pavion |
 | Thu 17 Dec, 02:45 | Graduate Equity Research Analyst - 6-Month Programme | Woozle Research |
-| Thu 17 Dec, 01:28 | Management Accountant | ADAPRO TALENT PARTNERS LTD |
-| Thu 17 Dec, 01:20 | Commercial Finance Analyst | Klipboard |
-| Thu 17 Dec, 01:18 | Assistant Management Accountant | Oxleas NHS Foundation Trust |
-| Thu 17 Dec, 00:30 | Associate, Investment Operations | Vestwell |
-| Thu 17 Dec, 00:30 | Analyst, Mergers & Acquisitions | Authentic Brands Group |
-| Thu 17 Dec, 00:30 | Investment Banking Analyst, EMEA Leveraged Finance (German-Speaking) – London | Global Executive Talent |
-| Thu 17 Dec, 00:30 | Treasury Analyst | Stonehage Fleming |
-| Thu 17 Dec, 00:30 | Finance Analyst | Bright Horizons Family Solutions |
-| Thu 17 Dec, 00:30 | Strategic Finance Business Partner | Riverside |
-| Thu 17 Dec, 00:30 | Credit Analyst | Global Payment Holding Company |
-| Thu 17 Dec, 00:30 | Accountant (6 Month Fixed Term Contract) | Mitek Systems |
-| Thu 17 Dec, 00:30 | FInance Analyst / Business Partner | Insight Recruitment Solutions Ltd |
-| Thu 17 Dec, 00:30 | Banking & Finance Associate 1-4PQE *Magic Circle Firm* | Lewis Hunt |
 
 </details>

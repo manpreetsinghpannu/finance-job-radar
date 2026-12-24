@@ -3752,6 +3752,11 @@
    "register_name": null,
    "match": "none"
   },
+  "FIDO Tech": {
+   "licensed": true,
+   "register_name": "Fido Tech",
+   "match": "exact"
+  },
   "FINVISE": {
    "licensed": false,
    "register_name": null,

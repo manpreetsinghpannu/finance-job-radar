@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T00:22:58.334Z",
+ "generated_at": "2026-12-24T02:15:06.130Z",
  "order": [
   "finance",
   "credit",
@@ -152,7 +152,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 19,
+   "matching": 20,
    "picks": [
     {
      "title": "Strategy Analyst",
@@ -167,14 +167,14 @@
      "sponsor": true
     },
     {
-     "title": "Strategy Consultant – Generalist, London (M, F, D) Hybrid Arrangement",
-     "company": "L.E.K. Consulting",
-     "location": "London Area, United Kingdom",
-     "posted": "2026-12-22",
-     "url": "https://www.linkedin.com/jobs/view/strategy-consultant-%E2%80%93-generalist-london-m-f-d-hybrid-arrangement-at-l-e-k-consulting-4503530494",
-     "score": 18,
+     "title": "Business Strategy Analyst",
+     "company": "FIDO Tech",
+     "location": "Wigan, England, United Kingdom",
+     "posted": "2026-12-23",
+     "url": "https://www.linkedin.com/jobs/view/business-strategy-analyst-at-fido-tech-4505959069",
+     "score": 21,
      "why": [
-      "Strategy Consultant"
+      "Strategy Analyst"
      ],
      "sponsor": true
     }
@@ -5544,11 +5544,6 @@
    "id": "consulting",
    "cv": "Consulting CV",
    "score": 11
-  },
-  "https://www.linkedin.com/jobs/view/technology-risk-graduate-glasgow-or-edinburgh-september-2027-at-targetjobs-uk-4497529372": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
   },
   "https://www.linkedin.com/jobs/view/treasury-analyst-%E2%80%93-reporting-accounting-at-novuna-4497576458": {
    "id": "finance",
@@ -11199,6 +11194,11 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/business-strategy-analyst-at-fido-tech-4505959069": {
+   "id": "consulting",
+   "cv": "Consulting CV",
+   "score": 21
   }
  }
 }
