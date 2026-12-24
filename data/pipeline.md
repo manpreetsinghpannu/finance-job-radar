@@ -5255,5 +5255,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/MT-F-In-Business-Market-Risk-Analyst_261015869 | Citi | MT&F In-Business Market Risk Analyst | London United Kingdom | posted: 2026-12-23
 - [ ] https://www.linkedin.com/jobs/view/commercial-finance-business-partner-at-powerverse-4505970288 | Powerverse | Commercial Finance Business Partner | London, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/accountant-%E2%80%93-banking-income-at-haringey-council-4503851689 | Haringey Council | Accountant – Banking & Income | London, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-entry-level-investment-management-programme-at-citylife-hr-4505916741 | Citylife HR | Graduate & Entry-Level Investment Management Programme | London Area, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
 
 ## Processed
