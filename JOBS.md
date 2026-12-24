@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Thu 24 Dec, 10:21** (UK time) · **2187 open roles** at 1302 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Thu 24 Dec, 10:42** (UK time) · **2187 open roles** at 1303 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Thu 24 Dec, 10:11** · hourly scan · checked 204 boards · **2 new roles**
+**Thu 24 Dec, 10:31** · hourly scan · checked 204 boards · **3 new roles**
+
+### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-24 | [Systems Accountant](https://www.linkedin.com/jobs/view/systems-accountant-at-sharp-uk-4503889800) | Sharp UK | Leeds, England, United Kingdom | ❔ |
 
 ### Credit CV: 1
 
@@ -70,7 +76,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Thursday 24 December
 
 <details>
-<summary><b>10:11</b> · hourly scan · <b>2 new</b> → Credit 1 · Consulting 1</summary>
+<summary><b>10:31</b> · hourly scan · <b>3 new</b> → Finance 1 · Credit 1 · Consulting 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-24 | [Systems Accountant](https://www.linkedin.com/jobs/view/systems-accountant-at-sharp-uk-4503889800) | Sharp UK | Leeds, England, United Kingdom | ❔ |
 
 #### Credit CV: 1
 
@@ -2338,31 +2350,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>10:32</b> · hourly scan · <b>3 new</b> → Finance 2 · Investment 1</summary>
-
-#### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| — | [Commercial Finance Analyst](https://www.reed.co.uk/jobs/commercial-finance-analyst/57692894) | Cygnet | West Malling, Kent | ❔ |
-| 2026-12-17 | [Assistant Management Accountant](https://www.linkedin.com/jobs/view/assistant-management-accountant-at-nigel-wright-recruitment-4503468306) | Nigel Wright Recruitment | Manchester Area, United Kingdom | ❔ |
-
-#### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-17 | [Valuation Analyst](https://www.linkedin.com/jobs/view/valuation-analyst-at-lorien-4503461124) | Lorien | London Area, United Kingdom | ❔ |
-
-<sub>3 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1414)](#finance-fpa-cv-1414) · [Credit (203)](#credit-cv-203) · [Equity (61)](#equity-cv-61) · [Investment (196)](#investment-ib--pe-cv-196) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (202)](#other-fits-no-cv-closely-may-still-be-worth-a-look-202)
+Everything matched so far, newest first within each CV: [Finance (1415)](#finance-fpa-cv-1415) · [Credit (202)](#credit-cv-202) · [Equity (61)](#equity-cv-61) · [Investment (196)](#investment-ib--pe-cv-196) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (202)](#other-fits-no-cv-closely-may-still-be-worth-a-look-202)
 
-### Finance (FP&A) CV: 1414
+### Finance (FP&A) CV: 1415
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2370,6 +2362,7 @@ Everything matched so far, newest first within each CV: [Finance (1414)](#financ
 | 2026-12-24 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-evri-4506157333) | Evri | Coventry, England, United Kingdom | ✅ |
 | 2026-12-24 | [Financial Controller](https://www.adzuna.co.uk/jobs/details/6019198543) | Kerry Robert Associates Limited | Hulme, Manchester | ❔ |
 | 2026-12-24 | [Vat Accountant](https://www.linkedin.com/jobs/view/vat-accountant-at-bayman-atkinson-smythe-4506155583) | Bayman Atkinson Smythe | Warrington, England, United Kingdom | ❔ |
+| 2026-12-24 | [Systems Accountant](https://www.linkedin.com/jobs/view/systems-accountant-at-sharp-uk-4503889800) | Sharp UK | Leeds, England, United Kingdom | ❔ |
 | — | [Advisory Accountant](https://www.s1jobs.com/job/advisory-accountant-127936417) | S1Jobs | Scotland | ❔ |
 | 2026-12-23 | [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-marc-daniels-specialist-recruitment-4504905489) | Marc Daniels Specialist Recruitment | London Area, United Kingdom | ❔ |
 | — | [Commercial Finance Analyst](https://www.reed.co.uk/jobs/commercial-finance-analyst/57708450) | Lord Accounting & Finance | London | ❔ |
@@ -3923,7 +3916,6 @@ Everything matched so far, newest first within each CV: [Finance (1414)](#financ
 | 2026-11-25 | [Trading Market Risk Advisor - EAME Crude](https://www.linkedin.com/jobs/view/trading-market-risk-advisor-eame-crude-at-exxonmobil-4451504983) | ExxonMobil | London, England, United Kingdom | ❔ |
 | 2026-11-24 | [Wholesale Credit Risk - London - 2027 ReEntry Program](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210811157) | JPMorgan Chase | LONDON, United Kingdom | ✅ |
 | — | [Credit Analyst - Front Office](https://www.reed.co.uk/jobs/credit-analyst-front-office/57608370) | Adecco | London | ✅ |
-| 2026-11-24 | [Associate / Senior Associate, Liquid Credit Research](https://www.linkedin.com/jobs/view/associate-senior-associate-liquid-credit-research-at-partners-group-4494328391) | Partners Group | London, England, United Kingdom | ✅ |
 | 2026-11-24 | [Debt Strategy and Performance Analyst](https://centrica.wd3.myworkdayjobs.com/centrica/job/Leicester/Debt-Strategy-and-Performance-Analyst_R0090149-1) | Centrica | Leicester | ✅ |
 | 2026-11-24 | [Credit Risk Modeller - Permanent](https://www.linkedin.com/jobs/view/credit-risk-modeller-permanent-at-collective-work-4494439722) | Collective.work | London, England, United Kingdom | ❔ |
 | 2026-11-24 | [Associate, Credit Solutions, Growth & Middle Market Technology EMEA](https://www.linkedin.com/jobs/view/associate-credit-solutions-growth-middle-market-technology-emea-at-mufg-4494156528) | MUFG | London Area, United Kingdom | ✅ |
@@ -4592,16 +4584,17 @@ Everything matched so far, newest first within each CV: [Finance (1414)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>644 roles taken off the list because the firm closed the posting</summary>
+<summary>640 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Thu 24 Dec, 10:21 | Quantity Surveyor | PFC Careers Limited |
-| Thu 24 Dec, 10:15 | Finance Graduate | Alexander Lloyd |
-| Thu 24 Dec, 10:14 | Service Charge Accountant | Praxis Group |
-| Thu 24 Dec, 10:13 | Management Accountant | RD Financial Recruitment Limited |
-| Thu 24 Dec, 10:12 | Finance Business Partner | Camino Search |
-| Thu 24 Dec, 10:12 | Financial Control Accountant | Coventry University |
+| Thu 24 Dec, 10:41 | Quantity Surveyor | PFC Careers Limited |
+| Thu 24 Dec, 10:35 | Finance Graduate | Alexander Lloyd |
+| Thu 24 Dec, 10:34 | Service Charge Accountant | Praxis Group |
+| Thu 24 Dec, 10:33 | Management Accountant | RD Financial Recruitment Limited |
+| Thu 24 Dec, 10:33 | Associate / Senior Associate, Liquid Credit Research | Partners Group |
+| Thu 24 Dec, 10:33 | Finance Business Partner | Camino Search |
+| Thu 24 Dec, 10:32 | Financial Control Accountant | Coventry University |
 | Thu 24 Dec, 09:41 | Wealth Trainee- Portfolio Management | Rathbones |
 | Thu 24 Dec, 08:24 | Service Charge Accountant (Property) | NC Associates |
 | Thu 24 Dec, 07:21 | FP&A Analyst | SF Partners |
@@ -5235,10 +5228,5 @@ Everything matched so far, newest first within each CV: [Finance (1414)](#financ
 | Thu 17 Dec, 12:16 | Management Accountant | 01Health |
 | Thu 17 Dec, 11:33 | Risk Analyst | AJ FOX COMPLIANCE |
 | Thu 17 Dec, 11:33 | Management Accountant - Operations | Evergreen Garden Care |
-| Thu 17 Dec, 10:41 | Finance Analyst (FP&A) | Element Materials Technology |
-| Thu 17 Dec, 10:36 | Graduate Accountant | Aria Finance |
-| Thu 17 Dec, 10:36 | Group Management Accountant | Michael Page |
-| Thu 17 Dec, 10:35 | Interim FP&A Specialist | Dartmouth Partners |
-| Thu 17 Dec, 10:34 | Quantitative Analyst | Undisclosed |
 
 </details>

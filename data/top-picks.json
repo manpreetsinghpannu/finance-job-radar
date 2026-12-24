@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T10:21:58.784Z",
+ "generated_at": "2026-12-24T10:42:17.609Z",
  "order": [
   "finance",
   "credit",
@@ -2384,11 +2384,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 9
-  },
-  "https://www.linkedin.com/jobs/view/associate-senior-associate-liquid-credit-research-at-partners-group-4494328391": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 15
   },
   "https://www.linkedin.com/jobs/view/regulatory-reporting-accountant-at-fordham-talent-partnership-4489423981": {
    "id": "finance",
@@ -11179,6 +11174,11 @@
    "id": "consulting",
    "cv": "Consulting CV",
    "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/systems-accountant-at-sharp-uk-4503889800": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   }
  }
 }

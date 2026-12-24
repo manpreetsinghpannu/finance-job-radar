@@ -5274,5 +5274,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.smartrecruiters.com/shawbrook/744000168874614-sme-policy-and-credit-risk-analyst | Shawbrook | SME Policy and Credit Risk Analyst | London, England, United Kingdom
 - [ ] https://www.linkedin.com/jobs/view/graduate-finance-consultant-at-grayce-4506157487 | GRAYCE | Graduate Finance Consultant | Manchester Area, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/systems-accountant-at-sharp-uk-4503889800 | Sharp UK | Systems Accountant | Leeds, England, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
 
 ## Processed
