@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Thu 24 Dec, 02:15** (UK time) · **2191 open roles** at 1308 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Thu 24 Dec, 02:39** (UK time) · **2190 open roles** at 1307 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Thu 24 Dec, 02:03** · hourly scan · checked 204 boards · **1 new role**
+**Thu 24 Dec, 02:28** · hourly scan · checked 204 boards · **0 new roles**
 
-### Consulting CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-23 | [Business Strategy Analyst](https://www.linkedin.com/jobs/view/business-strategy-analyst-at-fido-tech-4505959069) | FIDO Tech | Wigan, England, United Kingdom | ✅ |
+Nothing new this time. The last scan that found something was **Thu 24 Dec, 00:13** (1: Other 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Thursday 24 December
+
+<sub>Nothing new at: 02:28</sub>
 
 <details>
 <summary><b>02:03</b> · hourly scan · <b>1 new</b> → Consulting 1</summary>
@@ -2341,7 +2339,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1416)](#finance-fpa-cv-1416) · [Credit (202)](#credit-cv-202) · [Equity (62)](#equity-cv-62) · [Investment (196)](#investment-ib--pe-cv-196) · [Consulting (31)](#consulting-cv-31) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (205)](#other-fits-no-cv-closely-may-still-be-worth-a-look-205)
+Everything matched so far, newest first within each CV: [Finance (1416)](#finance-fpa-cv-1416) · [Credit (202)](#credit-cv-202) · [Equity (62)](#equity-cv-62) · [Investment (196)](#investment-ib--pe-cv-196) · [Consulting (30)](#consulting-cv-30) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (205)](#other-fits-no-cv-closely-may-still-be-worth-a-look-205)
 
 ### Finance (FP&A) CV: 1416
 
@@ -4581,7 +4579,7 @@ Everything matched so far, newest first within each CV: [Finance (1416)](#financ
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Thu 24 Dec, 02:08 | Technology Risk Graduate, Glasgow or Edinburgh, September 2027 | targetjobs UK |
+| Thu 24 Dec, 02:32 | Technology Risk Graduate, Glasgow or Edinburgh, September 2027 | targetjobs UK |
 | Thu 24 Dec, 00:22 | The Finance Pathway of Impact - CIPFA Trainee Accountant | South Buckinghamshire |
 | Thu 24 Dec, 00:22 | Financial Analyst | St Charles |
 | Thu 24 Dec, 00:22 | Research Finance Analyst | UofL Health |
