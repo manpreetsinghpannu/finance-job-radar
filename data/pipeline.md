@@ -5268,5 +5268,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/advisory-accountant-127936417 | S1Jobs | Advisory Accountant | Scotland | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/transaction-services-executive-scotland-127935647 | S1Jobs | Transaction Services Executive Scotland | Scotland | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/services-specialist-asset-management-127935090 | S1Jobs | Services Specialist Asset Management | Scotland | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-evri-4506157333 | Evri | Financial Accountant | Coventry, England, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
 
 ## Processed
