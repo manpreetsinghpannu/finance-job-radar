@@ -5288,5 +5288,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-methods-4504215113 | Methods | Finance Business Partner | Farringdon, England, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/financial-controller/57712205 | FD Recruit | Financial Controller | Sittingbourne, Kent | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/pricing-analyst-contract/57712287 | Harnham - Data & Analytics Recruitment | Pricing Analyst (Contract) | London | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-midland-heart-4504210416 | Midland Heart | Assistant Management Accountant | Birmingham, England, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-trace-expert-accountancy-finance-recruitment-4504210436 | Trace | Expert Accountancy & Finance Recruitment | Assistant Management Accountant | London Area, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
 
 ## Processed
