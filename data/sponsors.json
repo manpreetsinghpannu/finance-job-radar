@@ -3147,6 +3147,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Danish Crown": {
+   "licensed": true,
+   "register_name": "Danish Crown UK Ltd",
+   "match": "exact"
+  },
   "Darktrace": {
    "licensed": true,
    "register_name": "Darktrace Holdings Limited",
