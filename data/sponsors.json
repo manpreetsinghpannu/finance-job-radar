@@ -3517,6 +3517,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Educate2trade Ltd": {
+   "licensed": true,
+   "register_name": "Educate 2 Trade Limited",
+   "match": "exact"
+  },
   "Edward Mann": {
    "licensed": false,
    "register_name": null,
@@ -5862,6 +5867,11 @@
    "register_name": "KEPLIN GROUP LIMITED",
    "match": "exact"
   },
+  "Kerry Robert Associates Limited": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Kersia UK": {
    "licensed": false,
    "register_name": null,
@@ -7396,6 +7406,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "NOTTING HILL GENESIS": {
+   "licensed": true,
+   "register_name": "Notting Hill Genesis",
+   "match": "exact"
   },
   "NUVIA": {
    "licensed": true,
@@ -9196,6 +9211,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Royal Devon University Healthcare NHS Foundation Trust": {
+   "licensed": true,
+   "register_name": "Royal Devon University Healthcare NHS Foundation Trust",
+   "match": "exact"
   },
   "Royal London": {
    "licensed": true,

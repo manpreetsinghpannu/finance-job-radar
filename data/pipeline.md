@@ -5257,5 +5257,13 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/accountant-%E2%80%93-banking-income-at-haringey-council-4503851689 | Haringey Council | Accountant – Banking & Income | London, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/graduate-entry-level-investment-management-programme-at-citylife-hr-4505916741 | Citylife HR | Graduate & Entry-Level Investment Management Programme | London Area, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/business-strategy-analyst-at-fido-tech-4505959069 | FIDO Tech | Business Strategy Analyst | Wigan, England, United Kingdom | posted: 2026-12-23 | note: via LinkedIn
+- [ ] https://www.adzuna.co.uk/jobs/details/6019211335 | Bank of China | Associate - Corporate Banking Risk & Control | London, UK | posted: 2026-12-24 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6019198543 | Kerry Robert Associates Limited | Financial Controller | Hulme, Manchester | posted: 2026-12-24 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6018639844 | NOTTING HILL GENESIS | Financial Accountant - Financial Accounting and Control | UK | posted: 2026-12-23 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6018639576 | Royal Devon University Healthcare NHS Foundation Trust | Assistant Project Accountant | UK | posted: 2026-12-23 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/6018625517 | Michael Page | Japanese Speaking Accountant - Financial Services - Michael Page | London, UK | posted: 2026-12-23 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/6018625279 | Educate2trade Ltd | Financial Analyst - Educate2trade Ltd | London, UK | posted: 2026-12-23 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6018615805 | Michael Page | Japanese Speaking Accountant - Financial Services | The City, Central London | posted: 2026-12-23 | note: via Adzuna
+- [ ] https://www.linkedin.com/jobs/view/finance-graduate-scheme-at-targetjobs-uk-4504956518 | targetjobs UK | Finance Graduate Scheme | Bristol, England, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
 
 ## Processed

@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2487 firms checked, 1035 matched, 1452 not found.
+Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2491 firms checked, 1038 matched, 1453 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1452)
+## Not found (1453)
 
 - &Dine
 - 01Health
@@ -724,6 +724,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Kenny Recruit
 - Kenton Black Finance
 - Keoghs
+- Kerry Robert Associates Limited
 - Kersia UK
 - Kersia, inventing a food safe world
 - Kick
