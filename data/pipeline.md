@@ -5298,6 +5298,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/finance-graduate-programme-at-targetjobs-uk-4504992966 | targetjobs UK | Finance Graduate Programme | Crewe, England, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/structured-trade-finance-graduate-12-month-ftc-at-targetjobs-uk-4505211129 | targetjobs UK | Structured Trade Finance Graduate (12 Month FTC) | London Area, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/mt-f-in-business-market-risk-analyst-citi/57712628 | eFinancialCareers | MT&F In-Business Market Risk Analyst - Citi | London | note: via Reed
-- [ ] https://www.linkedin.com/jobs/view/assistant-accountant-bookkeeper-at-equifind-4506178951 | Equifind | Assistant Accountant/ Bookkeeper | London Area, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/trainee-finance-business-partner-at-stellantis-4505212306 | Stellantis | Trainee Finance Business Partner | Coventry, England, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-d%C5%B5r-cymru-welsh-water-4506300320 | Dŵr Cymru Welsh Water | Finance Business Partner | Cardiff, Wales, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-finnebrogue-4503894918 | Finnebrogue | Finance Analyst | Downpatrick, Northern Ireland, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-risk-officer-subscription-finance-emea-credit-at-deutsche-bank-4480529518 | Deutsche Bank | Credit Risk officer, Subscription Finance EMEA Credit | London, England, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/buy-side-m-a-consultant-at-biomeq-4506172960 | BiomeQ | Buy-Side M&A Consultant | United Kingdom | posted: 2026-12-24 | note: via LinkedIn
 
 ## Processed

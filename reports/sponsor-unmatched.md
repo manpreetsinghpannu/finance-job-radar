@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2502 firms checked, 1043 matched, 1459 not found.
+Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2505 firms checked, 1044 matched, 1461 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1459)
+## Not found (1461)
 
 - &Dine
 - 01Health
@@ -192,6 +192,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Bidwell Accountancy Limited
 - Bield Housing Association
 - Biffa
+- BiomeQ
 - BioticNRG
 - Bis Henderson
 - Blacklock Group
@@ -486,6 +487,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Financial Staffing Solutions
 - Financial Technology Partners / FT Partners
 - Finatal
+- Finnebrogue
 - Finspire Talent
 - Finspire Talent Limited
 - First Western

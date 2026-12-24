@@ -1592,6 +1592,11 @@
    "register_name": "Bio-Techne Ltd",
    "match": "exact"
   },
+  "BiomeQ": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "BioticNRG": {
    "licensed": false,
    "register_name": null,
@@ -3933,6 +3938,11 @@
    "match": "alias"
   },
   "Finatal": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Finnebrogue": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -10220,6 +10230,11 @@
   "Stella McCartney": {
    "licensed": true,
    "register_name": "Stella McCartney Limited",
+   "match": "exact"
+  },
+  "Stellantis": {
+   "licensed": true,
+   "register_name": "Stellantis UK Limited",
    "match": "exact"
   },
   "Stellantis &You": {
