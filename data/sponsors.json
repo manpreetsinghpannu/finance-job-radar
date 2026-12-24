@@ -8287,6 +8287,11 @@
    "register_name": "Pemberton Asset Management Services (UK) Limited",
    "match": "alias"
   },
+  "Penguin Random House UK": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Pennon Group": {
    "licensed": true,
    "register_name": "Pennon Group",
@@ -11941,6 +11946,11 @@
    "licensed": true,
    "register_name": "WaterAid",
    "match": "exact"
+  },
+  "Waterfold Asset Management": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Waterhouse-Kern Associates": {
    "licensed": false,

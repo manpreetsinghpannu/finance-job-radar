@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2493 firms checked, 1039 matched, 1454 not found.
+Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2495 firms checked, 1039 matched, 1456 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1454)
+## Not found (1456)
 
 - &Dine
 - 01Health
@@ -986,6 +986,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Peak Venues
 - Pear Talent - Finance Recruitment
 - Pearse Portfolio
+- Penguin Random House UK
 - Perrigo Company plc
 - Persimmon Homes
 - Pertemps
@@ -1400,6 +1401,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Warwick Employment Group
 - Wasabi Sushi & Bento
 - Water org
+- Waterfold Asset Management
 - Waterhouse-Kern Associates
 - Watson & Colhoun
 - Watson-Marlow Fluid Technology Solutions

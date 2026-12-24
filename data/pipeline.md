@@ -5275,5 +5275,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.smartrecruiters.com/shawbrook/744000168874614-sme-policy-and-credit-risk-analyst | Shawbrook | SME Policy and Credit Risk Analyst | London, England, United Kingdom
 - [ ] https://www.linkedin.com/jobs/view/graduate-finance-consultant-at-grayce-4506157487 | GRAYCE | Graduate Finance Consultant | Manchester Area, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/systems-accountant-at-sharp-uk-4503889800 | Sharp UK | Systems Accountant | Leeds, England, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-children-s-at-penguin-random-house-uk-4506149972 | Penguin Random House UK | Finance Analyst - Children's | London Area, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-waterfold-asset-management-4506170056 | Waterfold Asset Management | Assistant Management Accountant | Bury, England, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/company-accountant-at-mcs-group-your-specialist-recruitment-consultancy-4506163277 | MCS Group | Your Specialist Recruitment Consultancy | Company Accountant | Magherafelt, Northern Ireland, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-mcs-group-your-specialist-recruitment-consultancy-4506155798 | MCS Group | Your Specialist Recruitment Consultancy | Management Accountant | Belfast, Northern Ireland, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-financial-control-general-ledger-12m-ftc-at-s1jobs-4506164126 | s1jobs | Accountant - Financial Control / General Ledger (12m FTC) | Edinburgh, Scotland, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://scotjobsnet.co.uk/job/financial-accountant-practice-accountant/ | via ScotJobsNet | Financial Accountant/Practice Accountant | Stirlingshire Stirling Falkirk Job, Scotland | posted: 2026-12-24 | note: via ScotJobsNet
 
 ## Processed
