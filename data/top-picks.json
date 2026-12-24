@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T02:39:03.899Z",
+ "generated_at": "2026-12-24T03:02:02.692Z",
  "order": [
   "finance",
   "credit",
@@ -2199,11 +2199,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/governance-assistant-accountant-at-bae-systems-4493604991": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
   },
   "https://www.linkedin.com/jobs/view/graduate-finance-programme-at-severn-trent-4493607755": {
    "id": "other",

@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Thu 24 Dec, 02:39** (UK time) · **2190 open roles** at 1307 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Thu 24 Dec, 03:02** (UK time) · **2190 open roles** at 1308 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,9 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Thu 24 Dec, 02:28** · hourly scan · checked 204 boards · **0 new roles**
+**Thu 24 Dec, 02:53** · hourly scan · checked 204 boards · **0 new roles**
 
-Nothing new this time. The last scan that found something was **Thu 24 Dec, 00:13** (1: Other 1); open it in the scan log below.
+Nothing new this time. The last scan that found something was **Thu 24 Dec, 02:03** (1: Consulting 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Thursday 24 December
 
-<sub>Nothing new at: 02:28</sub>
+<sub>Nothing new at: 02:53</sub>
 
 <details>
 <summary><b>02:03</b> · hourly scan · <b>1 new</b> → Consulting 1</summary>
@@ -2335,13 +2335,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 02:44</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1416)](#finance-fpa-cv-1416) · [Credit (202)](#credit-cv-202) · [Equity (62)](#equity-cv-62) · [Investment (196)](#investment-ib--pe-cv-196) · [Consulting (30)](#consulting-cv-30) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (205)](#other-fits-no-cv-closely-may-still-be-worth-a-look-205)
+Everything matched so far, newest first within each CV: [Finance (1415)](#finance-fpa-cv-1415) · [Credit (202)](#credit-cv-202) · [Equity (62)](#equity-cv-62) · [Investment (196)](#investment-ib--pe-cv-196) · [Consulting (31)](#consulting-cv-31) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (205)](#other-fits-no-cv-closely-may-still-be-worth-a-look-205)
 
-### Finance (FP&A) CV: 1416
+### Finance (FP&A) CV: 1415
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3551,7 +3549,6 @@ Everything matched so far, newest first within each CV: [Finance (1416)](#financ
 | 2026-11-23 | [Interim Finance Business Partner](https://www.linkedin.com/jobs/view/interim-finance-business-partner-at-project-people-4492380691) | Project People | Reading, England, United Kingdom | ✅ |
 | — | [Interim Management Accountant](https://www.reed.co.uk/jobs/interim-management-accountant/57603863) | JSS Search Limited | Hemel Hempstead, Hertfordshire | ✅ |
 | 2026-11-23 | [ETPS Management Accountant](https://www.linkedin.com/jobs/view/etps-management-accountant-at-qinetiq-4485457977) | QinetiQ | Amesbury, England, United Kingdom | ✅ |
-| 2026-11-23 | [Governance Assistant Accountant](https://www.linkedin.com/jobs/view/governance-assistant-accountant-at-bae-systems-4493604991) | BAE Systems | Preston, England, United Kingdom | ✅ |
 | 2026-11-23 | [Commercial Analyst](https://www.linkedin.com/jobs/view/commercial-analyst-at-holland-barrett-4493617712) | Holland & Barrett | Nuneaton, England, United Kingdom | ✅ |
 | 2026-11-23 | [Assistant Accountant](https://www.linkedin.com/jobs/view/assistant-accountant-at-harmony-fire-4492608368) | Harmony Fire | Chesterfield, England, United Kingdom | ✅ |
 | 2026-11-23 | [Commercial Analyst - 18 Month FTC](https://www.linkedin.com/jobs/view/commercial-analyst-18-month-ftc-at-holland-barrett-4493617712) | Holland & Barrett | Nuneaton, England, United Kingdom | ✅ |
@@ -4575,11 +4572,12 @@ Everything matched so far, newest first within each CV: [Finance (1416)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>654 roles taken off the list because the firm closed the posting</summary>
+<summary>643 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Thu 24 Dec, 02:32 | Technology Risk Graduate, Glasgow or Edinburgh, September 2027 | targetjobs UK |
+| Thu 24 Dec, 02:58 | Governance Assistant Accountant | BAE Systems |
+| Thu 24 Dec, 02:08 | Technology Risk Graduate, Glasgow or Edinburgh, September 2027 | targetjobs UK |
 | Thu 24 Dec, 00:22 | The Finance Pathway of Impact - CIPFA Trainee Accountant | South Buckinghamshire |
 | Thu 24 Dec, 00:22 | Financial Analyst | St Charles |
 | Thu 24 Dec, 00:22 | Research Finance Analyst | UofL Health |
@@ -5221,17 +5219,5 @@ Everything matched so far, newest first within each CV: [Finance (1416)](#financ
 | Thu 17 Dec, 03:53 | Management Accountant | Platinum Recruitment Group |
 | Thu 17 Dec, 03:47 | Finance Analyst | Culina |
 | Thu 17 Dec, 03:46 | Financial Planning Graduate | targetjobs UK |
-| Thu 17 Dec, 02:55 | Management Accountant | STONEMONT PARTNERS LIMITED |
-| Thu 17 Dec, 02:55 | Management Accountant | Hays Specialist Recruitment Limited |
-| Thu 17 Dec, 02:55 | Finance Business Partner | Signet Resources |
-| Thu 17 Dec, 02:55 | Insurance Finance Analyst | Insight Recruitment Solutions Limited |
-| Thu 17 Dec, 02:54 | Finance Analyst | Distinct Recruitment |
-| Thu 17 Dec, 02:54 | FP&A Analyst | Halliday Marx |
-| Thu 17 Dec, 02:54 | FP&A Analyst | In2 Consult |
-| Thu 17 Dec, 02:48 | Commercial Finance Analyst | Goodman Masson |
-| Thu 17 Dec, 02:47 | Management Accountant | Apointe |
-| Thu 17 Dec, 02:47 | Assistant Accountant | Your Recruitment Partner |
-| Thu 17 Dec, 02:46 | Finance Analyst | Pavion |
-| Thu 17 Dec, 02:45 | Graduate Equity Research Analyst - 6-Month Programme | Woozle Research |
 
 </details>
