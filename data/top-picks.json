@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T00:25:26.050Z",
+ "generated_at": "2026-12-25T01:20:22.598Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 53,
+   "matching": 54,
    "picks": [
     {
      "title": "Wholesale Credit Risk – EMEA Emerging Markets - Associate",
@@ -121,7 +121,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 49,
+   "matching": 50,
    "picks": [
     {
      "title": "Corporate Finance Graduate – ACA 2027",
@@ -2480,11 +2480,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 14
   },
-  "https://www.linkedin.com/jobs/view/treasury-transformation-analyst-at-tradeweb-4494141989": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 12
-  },
   "https://www.linkedin.com/jobs/view/payments-treasury-specialist-at-kelkoo-group-4494397256": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -2599,11 +2594,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/financial-accountant-at-confidential-4494796589": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
   },
   "https://www.linkedin.com/jobs/view/management-accountant-ltpa-at-qinetiq-4494702319": {
    "id": "finance",
@@ -11069,6 +11059,11 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
+  },
+  "https://www.reed.co.uk/jobs/corporate-banking-associate-aviation-citi/57709983": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 13
   }
  }
 }
