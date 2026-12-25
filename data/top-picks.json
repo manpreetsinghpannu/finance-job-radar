@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T21:22:44.679Z",
+ "generated_at": "2026-12-25T22:21:26.289Z",
  "order": [
   "finance",
   "credit",
@@ -2535,20 +2535,10 @@
    "cv": "Finance (FP&A) CV",
    "score": 10
   },
-  "https://www.linkedin.com/jobs/view/assistant-accountant-at-altum-consulting-4494601715": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 9
-  },
   "https://www.linkedin.com/jobs/view/assistant-accountant-at-trelleborg-sealing-solutions-4486071831": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 11
-  },
-  "https://www.linkedin.com/jobs/view/treasury-administration-officer-at-sibanye-stillwater-4494900299": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 5
   },
   "https://www.reed.co.uk/jobs/fund-accountant/57610649": {
    "id": "fund",
@@ -11149,6 +11139,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 15
+  },
+  "https://www.reed.co.uk/jobs/phd-postdoc-quantitative-researcher/57709964": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }
