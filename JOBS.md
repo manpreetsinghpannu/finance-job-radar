@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Fri 25 Dec, 07:21** (UK time) · **2174 open roles** at 1295 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Fri 25 Dec, 08:21** (UK time) · **2173 open roles** at 1294 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,9 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Fri 25 Dec, 07:13** · hourly scan · checked 204 boards · **0 new roles**
+**Fri 25 Dec, 08:12** · hourly scan · checked 204 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Fri 25 Dec, 06:12** (14: Finance 8 · Credit 5 · Other 1); open it in the scan log below.
+### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| — | [Quantity Surveyor](https://www.s1jobs.com/job/quantity-surveyor-127939309) | S1Jobs | Scotland | ❔ |
 
 ## Top picks for each CV
 
@@ -58,6 +62,17 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Friday 25 December
+
+<details>
+<summary><b>08:12</b> · hourly scan · <b>1 new</b> → Other 1</summary>
+
+#### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| — | [Quantity Surveyor](https://www.s1jobs.com/job/quantity-surveyor-127939309) | S1Jobs | Scotland | ❔ |
+
+</details>
 
 <sub>Nothing new at: 07:13</sub>
 
@@ -2269,9 +2284,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1401)](#finance-fpa-cv-1401) · [Credit (209)](#credit-cv-209) · [Equity (60)](#equity-cv-60) · [Investment (194)](#investment-ib--pe-cv-194) · [Consulting (31)](#consulting-cv-31) · [Real Estate (36)](#real-estate-cv-36) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (201)](#other-fits-no-cv-closely-may-still-be-worth-a-look-201)
+Everything matched so far, newest first within each CV: [Finance (1400)](#finance-fpa-cv-1400) · [Credit (209)](#credit-cv-209) · [Equity (60)](#equity-cv-60) · [Investment (194)](#investment-ib--pe-cv-194) · [Consulting (31)](#consulting-cv-31) · [Real Estate (36)](#real-estate-cv-36) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (202)](#other-fits-no-cv-closely-may-still-be-worth-a-look-202)
 
-### Finance (FP&A) CV: 1401
+### Finance (FP&A) CV: 1400
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3357,7 +3372,6 @@ Everything matched so far, newest first within each CV: [Finance (1401)](#financ
 | — | [Client Accountant](https://www.reed.co.uk/jobs/client-accountant/57619486) | Trinity Estates | Manchester, Lancashire | ❔ |
 | — | [Part Qualified Accountant](https://www.reed.co.uk/jobs/part-qualified-accountant/57620585) | Addington Ball Recruitment Ltd | Coventry, West Midlands (County) | ❔ |
 | 2026-11-27 | [Financial Accountant (Part-Qualified)](https://www.linkedin.com/jobs/view/financial-accountant-part-qualified-at-dv8fashion-4495316296) | DV8fashion | Craigavon, Northern Ireland, United Kingdom | ❔ |
-| 2026-11-27 | [Interim Accountant](https://www.linkedin.com/jobs/view/interim-accountant-at-s1jobs-4495821892) | s1jobs | Newbridge, Scotland, United Kingdom | ❔ |
 | 2026-11-26 | [Junior Regulatory Reporting Accountant](https://www.linkedin.com/jobs/view/junior-regulatory-reporting-accountant-at-carey-olsen-4495027639) | Carey Olsen | Southampton, England, United Kingdom | ✅ |
 | 2026-11-26 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-creative-artists-agency-4495565238) | Creative Artists Agency | London, England, United Kingdom | ✅ |
 | 2026-11-26 | [Interim FP&A Analyst](https://www.linkedin.com/jobs/view/interim-fp-a-analyst-at-investigo-4495282735) | Investigo | Luton, England, United Kingdom | ✅ |
@@ -4232,7 +4246,7 @@ Everything matched so far, newest first within each CV: [Finance (1401)](#financ
 | 2026-11-09 | [Associate, Commercial Real Estate Debt (London)](https://www.linkedin.com/jobs/view/associate-commercial-real-estate-debt-london-at-cvc-marathon-4409579927) | CVC Marathon | London, England, United Kingdom | ❔ |
 | — | [Analyst, Real Estate Asset Management](https://aresmgmt.wd1.myworkdayjobs.com/external/job/London-UK/Analyst--Real-Estate-Asset-Management_R7979-1) | Ares Management | London, UK | ✅ |
 
-### Fund CV (written for India; tweak the header for UK roles): 42
+### Fund CV (written for India; tweak the header for UK roles): 41
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -4266,7 +4280,6 @@ Everything matched so far, newest first within each CV: [Finance (1401)](#financ
 | — | [Pension Fund Accountant](https://www.reed.co.uk/jobs/pension-fund-accountant/57616116) | Front Row Recruitment Ltd | Berkshire | ❔ |
 | — | [Pension Fund Accountant](https://www.reed.co.uk/jobs/pension-fund-accountant/57616704) | Wade Macdonald | Reading, Berkshire | ❔ |
 | — | [Fund Accountant](https://www.reed.co.uk/jobs/fund-accountant/57610649) | Wade Macdonald | Basingstoke, Hampshire | ❔ |
-| 2026-11-24 | [Assistant Fund Accountant](https://www.linkedin.com/jobs/view/assistant-fund-accountant-at-langham-hall-4493007443) | Langham Hall | London Area, United Kingdom | ✅ |
 | 2026-11-24 | [Trainee Fund Accountant](https://aztecgroup.wd103.myworkdayjobs.com/external/job/Southampton/Trainee-Fund-Accountant_R1176) | Aztec Group | Southampton | ✅ |
 | 2026-11-21 | [Trader Assistant (FO) – Leading Hedge Fund – up to £200k total comp](https://www.linkedin.com/jobs/view/trader-assistant-fo-%E2%80%93-leading-hedge-fund-%E2%80%93-up-to-%C2%A3200k-total-comp-at-mondrian-alpha-4488298091) | Mondrian Alpha | London Area, United Kingdom | ✅ |
 | 2026-11-20 | [Fund Accountant](https://www.linkedin.com/jobs/view/fund-accountant-at-gen-ii-fund-services-4418775609) | Gen II Fund Services | Whitley, England, United Kingdom | ❔ |
@@ -4279,11 +4292,12 @@ Everything matched so far, newest first within each CV: [Finance (1401)](#financ
 | 2026-11-08 | [Investment Operations Analyst](https://www.linkedin.com/jobs/view/investment-operations-analyst-at-lgps-central-4488771441) | LGPS Central | Wolverhampton, England, United Kingdom | ✅ |
 | 2026-11-03 | [UK Product Team – NAV & Valuation Oversight - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210804341) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 
-### Other (fits no CV closely, may still be worth a look): 201
+### Other (fits no CV closely, may still be worth a look): 202
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-12-25 | [Graduate Finance Development Programme](https://www.linkedin.com/jobs/view/graduate-finance-development-programme-at-targetjobs-uk-4505237153) | targetjobs UK | Crewe, England, United Kingdom | ❔ |
+| — | [Quantity Surveyor](https://www.s1jobs.com/job/quantity-surveyor-127939309) | S1Jobs | Scotland | ❔ |
 | 2026-12-24 | [Finance Graduate Scheme](https://www.linkedin.com/jobs/view/finance-graduate-scheme-at-targetjobs-uk-4504956518) | targetjobs UK | Bristol, England, United Kingdom | ❔ |
 | 2026-12-24 | [Finance Graduate Programme](https://www.linkedin.com/jobs/view/finance-graduate-programme-at-targetjobs-uk-4504992966) | targetjobs UK | Crewe, England, United Kingdom | ❔ |
 | 2026-12-24 | [Structured Trade Finance Graduate (12 Month FTC)](https://www.linkedin.com/jobs/view/structured-trade-finance-graduate-12-month-ftc-at-targetjobs-uk-4505211129) | targetjobs UK | London Area, United Kingdom | ❔ |
@@ -4488,10 +4502,12 @@ Everything matched so far, newest first within each CV: [Finance (1401)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>630 roles taken off the list because the firm closed the posting</summary>
+<summary>626 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Fri 25 Dec, 08:14 | Assistant Fund Accountant | Langham Hall |
+| Fri 25 Dec, 08:13 | Interim Accountant | s1jobs |
 | Fri 25 Dec, 05:21 | Commercial Analyst | Keeler Recruitment |
 | Fri 25 Dec, 04:14 | Quantity Surveyor - Construction | Siemens Energy |
 | Fri 25 Dec, 04:14 | VAT Accountant | Informa |
@@ -5116,11 +5132,5 @@ Everything matched so far, newest first within each CV: [Finance (1401)](#financ
 | Fri 18 Dec, 09:19 | Financial Planning and Reporting Analyst | Babcock International Group |
 | Fri 18 Dec, 09:19 | Assistant Accountant | Collins Aerospace |
 | Fri 18 Dec, 09:19 | Financial Analyst | Social Care Locums |
-| Fri 18 Dec, 07:27 | Management Accountant | Michael Page Finance |
-| Fri 18 Dec, 07:26 | Management Accountant | Kennedy Pearce Consulting |
-| Fri 18 Dec, 07:26 | Service Charge Accountant | PARALLEL RECRUITMENT LTD |
-| Fri 18 Dec, 07:26 | Treasury Accountant | Handpicked Recruitment Limited |
-| Fri 18 Dec, 07:26 | Finance Business Partner | Atom Bank |
-| Fri 18 Dec, 07:26 | Accounts Assistant (Progression to Chartered Accountant) | Ernest Gordon Recruitment Limited |
 
 </details>

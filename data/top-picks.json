@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T07:21:21.419Z",
+ "generated_at": "2026-12-25T08:21:33.536Z",
  "order": [
   "finance",
   "credit",
@@ -2360,11 +2360,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 12
   },
-  "https://www.linkedin.com/jobs/view/assistant-fund-accountant-at-langham-hall-4493007443": {
-   "id": "fund",
-   "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 18
-  },
   "https://www.reed.co.uk/jobs/assistant-property-accountant/57606286": {
    "id": "real_estate",
    "cv": "Real Estate CV",
@@ -3439,11 +3434,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 9
-  },
-  "https://www.linkedin.com/jobs/view/interim-accountant-at-s1jobs-4495821892": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
   },
   "https://www.linkedin.com/jobs/view/investment-operations-analyst-at-london-lgps-civ-limited-4495330963": {
    "id": "fund",
@@ -11111,6 +11101,11 @@
    "score": 25
   },
   "https://www.linkedin.com/jobs/view/commodities-model-validation-quantitative-analyst-at-deutsche-bank-4489637193": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.s1jobs.com/job/quantity-surveyor-127939309": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0

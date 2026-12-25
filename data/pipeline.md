@@ -5331,5 +5331,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.adzuna.co.uk/jobs/details/6019766726 | Imperial Brands | Customer Finance Business Partner Analyst (hybrid) | Bristol, South West England | posted: 2026-12-24 | note: via Adzuna
 - [ ] https://www.adzuna.co.uk/jobs/details/6019766558 | Chambers and Partners | Commercial Finance Business Partner | London, UK | posted: 2026-12-24 | note: via Adzuna
 - [ ] https://www.linkedin.com/jobs/view/commodities-model-validation-quantitative-analyst-at-deutsche-bank-4489637193 | Deutsche Bank | Commodities Model Validation Quantitative Analyst | London, England, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.s1jobs.com/job/quantity-surveyor-127939309 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
 
 ## Processed
