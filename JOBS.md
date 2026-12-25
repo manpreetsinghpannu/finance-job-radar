@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Fri 25 Dec, 17:36** (UK time) · **2181 open roles** at 1299 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Fri 25 Dec, 18:06** (UK time) · **2179 open roles** at 1297 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,28 +10,15 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Fri 25 Dec, 17:25** · hourly scan · checked 204 boards · **5 new roles**
+**Fri 25 Dec, 17:54** · hourly scan · checked 204 boards · **0 new roles**
 
-### Finance (FP&A) CV: 4
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-25 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-the-church-of-england-4490547770) | The Church of England | Lincoln, England, United Kingdom | ✅ |
-| 2026-12-25 | [Divisional Reporting Accountant](https://www.linkedin.com/jobs/view/divisional-reporting-accountant-at-rsk-group-4497513834) | RSK Group | Helsby, England, United Kingdom | ✅ |
-| 2026-12-25 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-zapp-4505261152) | Zapp | London, England, United Kingdom | ✅ |
-| 2026-12-25 | [Billing and Revenue Accountant](https://www.linkedin.com/jobs/view/billing-and-revenue-accountant-at-scileads-4495498750) | SciLeads | Northern Ireland, United Kingdom | ❔ |
-
-### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-25 | [Graduate Asset Investment Management, Asset Operations, Warwick](https://www.linkedin.com/jobs/view/graduate-asset-investment-management-asset-operations-warwick-at-national-grid-4495761279) | National Grid | Warwick, England, United Kingdom | ✅ |
+Nothing new this time. The last scan that found something was **Fri 25 Dec, 17:25** (5: Finance 4 · Other 1); open it in the scan log below.
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days at firms with a sponsor licence, ranked on title fit, junior level, how recent, London and sponsor licence. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (330 matching)
+**Finance (FP&A) CV** (329 matching)
 
 1. [Commercial Finance Analyst - Retail Costs / Shrink](https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400103813) · Sainsbury's · London, London, United Kingdom · posted 2026-12-18 · ✅
 2. [Junior Commercial Finance Business Partner SBH](https://diageo.wd3.myworkdayjobs.com/diageo_careers/job/London-England/Junior-Commercial-Finance-Business-Partner-SBH_JR1131384-1) · Diageo · London, England · posted 2026-12-15 · ✅
@@ -71,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Friday 25 December
+
+<sub>Nothing new at: 17:54</sub>
 
 <details>
 <summary><b>17:25</b> · hourly scan · <b>5 new</b> → Finance 4 · Other 1</summary>
@@ -2230,9 +2219,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1405)](#finance-fpa-cv-1405) · [Credit (208)](#credit-cv-208) · [Equity (60)](#equity-cv-60) · [Investment (196)](#investment-ib--pe-cv-196) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (202)](#other-fits-no-cv-closely-may-still-be-worth-a-look-202)
+Everything matched so far, newest first within each CV: [Finance (1403)](#finance-fpa-cv-1403) · [Credit (208)](#credit-cv-208) · [Equity (60)](#equity-cv-60) · [Investment (196)](#investment-ib--pe-cv-196) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (202)](#other-fits-no-cv-closely-may-still-be-worth-a-look-202)
 
-### Finance (FP&A) CV: 1405
+### Finance (FP&A) CV: 1403
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2784,7 +2773,6 @@ Everything matched so far, newest first within each CV: [Finance (1405)](#financ
 | — | [Finance Analyst](https://www.reed.co.uk/jobs/finance-analyst/57679786) | Bright Horizons | Northampton, Northamptonshire | ✅ |
 | — | [Assistant Management Accountant](https://www.reed.co.uk/jobs/assistant-management-accountant/57680029) | JANE GORSE RECRUITMENT LIMITED | Manchester, Lancashire | ❔ |
 | 2026-12-12 | [Qualified Management Accountant](https://www.linkedin.com/jobs/view/qualified-management-accountant-at-ethos-4500544053) | Ethos | Kettering, England, United Kingdom | ✅ |
-| 2026-12-12 | [Regional Finance Business Partner](https://www.linkedin.com/jobs/view/regional-finance-business-partner-at-dpd-4499518871) | DPD | Bristol, England, United Kingdom | ✅ |
 | 2026-12-12 | [Finance Business Partner](https://www.reed.co.uk/jobs/finance-business-partner/57677376) | LHH Recruitment Solutions | Bristol, Avon | ✅ |
 | 2026-12-12 | [Finance Business Partner - RMS](https://www.linkedin.com/jobs/view/finance-business-partner-rms-at-eddyfi-technologies-4492902597) | Eddyfi Technologies | Milton Keynes, England, United Kingdom | ❔ |
 | 2026-12-12 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-wmjobs-4500550299) | WMJobs | Tamworth, England, United Kingdom | ❔ |
@@ -3303,7 +3291,6 @@ Everything matched so far, newest first within each CV: [Finance (1405)](#financ
 | 2026-11-27 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-agratas-%E2%80%93-a-tata-enterprise-4479840446) | Agratas – A Tata Enterprise | Bridgwater, England, United Kingdom | ❔ |
 | 2026-11-27 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-acca-careers-4496022637) | ACCA Careers | East Sussex, England, United Kingdom | ❔ |
 | 2026-11-27 | [Commercial Finance Broker](https://job-boards.greenhouse.io/tide/jobs/8218239003) | Tide | United Kingdom | ✅ |
-| 2026-11-27 | [Commercial Finance Job Site Solutions, Milwaukee- EMEA](https://www.linkedin.com/jobs/view/commercial-finance-job-site-solutions-milwaukee-emea-at-techtronic-industries-emea-4471465387) | Techtronic Industries EMEA | Maidenhead, England, United Kingdom | ✅ |
 | 2026-11-27 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-balfour-beatty-plc-4494203887) | Balfour Beatty plc | Newcastle Upon Tyne, England, United Kingdom | ✅ |
 | 2026-11-27 | [Commercial Analyst](https://www.linkedin.com/jobs/view/commercial-analyst-at-universal-music-group-4487782274) | Universal Music Group | London, England, United Kingdom | ✅ |
 | 2026-11-27 | [Commercial Analyst](https://www.linkedin.com/jobs/view/commercial-analyst-at-universal-music-group-uk-4487784227) | Universal Music Group UK | London, England, United Kingdom | ✅ |
@@ -4246,7 +4233,7 @@ Everything matched so far, newest first within each CV: [Finance (1405)](#financ
 | 2026-11-08 | [Investment Operations Analyst](https://www.linkedin.com/jobs/view/investment-operations-analyst-at-lgps-central-4488771441) | LGPS Central | Wolverhampton, England, United Kingdom | ✅ |
 | 2026-11-03 | [UK Product Team – NAV & Valuation Oversight - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210804341) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 
-### Other (fits no CV closely, may still be worth a look): 203
+### Other (fits no CV closely, may still be worth a look): 202
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -4456,10 +4443,12 @@ Everything matched so far, newest first within each CV: [Finance (1405)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>596 roles taken off the list because the firm closed the posting</summary>
+<summary>598 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Fri 25 Dec, 18:01 | Regional Finance Business Partner | DPD |
+| Fri 25 Dec, 17:56 | Commercial Finance Job Site Solutions, Milwaukee- EMEA | Techtronic Industries EMEA |
 | Fri 25 Dec, 17:26 | Graduate Finance Programme | targetjobs UK |
 | Fri 25 Dec, 16:16 | Quantity Surveyor | Mitchell Maguire Recruitment Ltd |
 | Fri 25 Dec, 15:16 | Junior Commercial Analyst | Booker |
