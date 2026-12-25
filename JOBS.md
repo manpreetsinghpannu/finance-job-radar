@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Fri 25 Dec, 20:20** (UK time) · **2182 open roles** at 1299 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Fri 25 Dec, 21:22** (UK time) · **2181 open roles** at 1298 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Fri 25 Dec, 20:11** · hourly scan · checked 204 boards · **0 new roles**
+**Fri 25 Dec, 21:11** · hourly scan · checked 204 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Fri 25 Dec, 19:12** (2: Finance 2); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Friday 25 December
 
-<sub>Nothing new at: 20:11</sub>
+<sub>Nothing new at: 21:11, 20:11</sub>
 
 <details>
 <summary><b>19:12</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
@@ -2215,11 +2215,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 22:15, 21:14</sub>
+<sub>Nothing new at: 22:15</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1405)](#finance-fpa-cv-1405) · [Credit (208)](#credit-cv-208) · [Equity (60)](#equity-cv-60) · [Investment (196)](#investment-ib--pe-cv-196) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (203)](#other-fits-no-cv-closely-may-still-be-worth-a-look-203)
+Everything matched so far, newest first within each CV: [Finance (1405)](#finance-fpa-cv-1405) · [Credit (208)](#credit-cv-208) · [Equity (60)](#equity-cv-60) · [Investment (196)](#investment-ib--pe-cv-196) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (202)](#other-fits-no-cv-closely-may-still-be-worth-a-look-202)
 
 ### Finance (FP&A) CV: 1405
 
@@ -4235,7 +4235,7 @@ Everything matched so far, newest first within each CV: [Finance (1405)](#financ
 | 2026-11-08 | [Investment Operations Analyst](https://www.linkedin.com/jobs/view/investment-operations-analyst-at-lgps-central-4488771441) | LGPS Central | Wolverhampton, England, United Kingdom | ✅ |
 | 2026-11-03 | [UK Product Team – NAV & Valuation Oversight - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210804341) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 
-### Other (fits no CV closely, may still be worth a look): 203
+### Other (fits no CV closely, may still be worth a look): 202
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -4410,7 +4410,6 @@ Everything matched so far, newest first within each CV: [Finance (1405)](#financ
 | 2026-11-21 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-amentum-4468819638) | Amentum | Kingston Upon Hull, England, United Kingdom | ✅ |
 | 2026-11-20 | [Trainee Financial Adviser (Graduate)](https://www.linkedin.com/jobs/view/trainee-financial-adviser-graduate-at-raymond-james-thorpe-park-leeds-4491297946) | Raymond James, Thorpe Park Leeds | Leeds, England, United Kingdom | ❔ |
 | 2026-11-19 | [Graduate Finance Trainee](https://www.linkedin.com/jobs/view/graduate-finance-trainee-at-sanctuary-graduates-apprentices-4492168599) | Sanctuary Graduates & Apprentices | Newcastle Upon Tyne, England, United Kingdom | ❔ |
-| 2026-11-18 | [Global Graduate Programme 2027: Finance](https://www.linkedin.com/jobs/view/global-graduate-programme-2027-finance-at-bat-4483851925) | BAT | London, England, United Kingdom | ❔ |
 | — | [Finance Graduate](https://www.reed.co.uk/jobs/finance-graduate/57587897) | Marks Sattin | Leeds, West Yorkshire | ❔ |
 | 2026-11-17 | [Finance Graduate](https://www.linkedin.com/jobs/view/finance-graduate-at-harbour-energy-4491136603) | Harbour Energy | London, England, United Kingdom | ✅ |
 | — | [Graduate Finance Assistant](https://www.reed.co.uk/jobs/graduate-finance-assistant/57584419) | Reed | Cambridge, Cambridgeshire | ❔ |
@@ -4446,10 +4445,11 @@ Everything matched so far, newest first within each CV: [Finance (1405)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>593 roles taken off the list because the firm closed the posting</summary>
+<summary>590 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Fri 25 Dec, 21:15 | Global Graduate Programme 2027: Finance | BAT |
 | Fri 25 Dec, 18:22 | Regional Finance Business Partner | DPD |
 | Fri 25 Dec, 18:18 | Commercial Finance Job Site Solutions, Milwaukee- EMEA | Techtronic Industries EMEA |
 | Fri 25 Dec, 17:26 | Graduate Finance Programme | targetjobs UK |
@@ -5039,9 +5039,5 @@ Everything matched so far, newest first within each CV: [Finance (1405)](#financ
 | Fri 18 Dec, 22:17 | Credit Research Analyst - Commodities Sector - Hedge Fund | Selby Jennings |
 | Fri 18 Dec, 22:17 | Analyst, Financial Planning & Analysis | E.L.F. BEAUTY |
 | Fri 18 Dec, 22:17 | Pension Fund Accountant | Michael Page |
-| Fri 18 Dec, 21:21 | Graduate Financial Analyst | CityGrad |
-| Fri 18 Dec, 21:17 | Finance Business Partner - Wellness & Projects | Holland & Barrett |
-| Fri 18 Dec, 21:16 | Research Analyst - Credit Investments Group | UBS |
-| Fri 18 Dec, 21:15 | Shipping Accountant | Richard James Recruitment Specialists Ltd |
 
 </details>

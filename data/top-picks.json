@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T20:20:36.542Z",
+ "generated_at": "2026-12-25T21:22:44.679Z",
  "order": [
   "finance",
   "credit",
@@ -1509,11 +1509,6 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 5
-  },
-  "https://www.linkedin.com/jobs/view/global-graduate-programme-2027-finance-at-bat-4483851925": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
   },
   "https://www.reed.co.uk/jobs/finance-graduate/57587897": {
    "id": "other",
