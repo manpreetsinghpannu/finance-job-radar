@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Fri 25 Dec, 03:04** (UK time) · **2162 open roles** at 1290 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Fri 25 Dec, 03:24** (UK time) · **2161 open roles** at 1289 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Fri 25 Dec, 02:56** · hourly scan · checked 204 boards · **1 new role**
+**Fri 25 Dec, 03:16** · hourly scan · checked 204 boards · **0 new roles**
 
 ### Investment (IB / PE) CV: 1
 
@@ -63,18 +63,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Friday 25 December
 
-<details>
-<summary><b>02:56</b> · hourly scan · <b>1 new</b> → Investment 1</summary>
-
-#### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-25 | [Investment Banking Expert (Remote)](https://www.linkedin.com/jobs/view/investment-banking-expert-remote-at-crewlia-4504979171) | Crewlia | United Kingdom | ❔ |
-
-</details>
-
-<sub>Nothing new at: 02:21</sub>
+<sub>Nothing new at: 03:16, 02:21</sub>
 
 <details>
 <summary><b>01:11</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
@@ -2243,7 +2232,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1396)](#finance-fpa-cv-1396) · [Credit (204)](#credit-cv-204) · [Equity (60)](#equity-cv-60) · [Investment (193)](#investment-ib--pe-cv-193) · [Consulting (31)](#consulting-cv-31) · [Real Estate (36)](#real-estate-cv-36) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (200)](#other-fits-no-cv-closely-may-still-be-worth-a-look-200)
+Everything matched so far, newest first within each CV: [Finance (1396)](#finance-fpa-cv-1396) · [Credit (204)](#credit-cv-204) · [Equity (60)](#equity-cv-60) · [Investment (192)](#investment-ib--pe-cv-192) · [Consulting (31)](#consulting-cv-31) · [Real Estate (36)](#real-estate-cv-36) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (200)](#other-fits-no-cv-closely-may-still-be-worth-a-look-200)
 
 ### Finance (FP&A) CV: 1396
 
@@ -4454,9 +4443,9 @@ Everything matched so far, newest first within each CV: [Finance (1396)](#financ
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Fri 25 Dec, 03:03 | Treasury Assistant | Resourcery Group |
-| Fri 25 Dec, 03:00 | Management Accountant | QS Recruitment |
-| Fri 25 Dec, 02:57 | FP&A Analyst | Goodman Masson |
+| Fri 25 Dec, 03:23 | Treasury Assistant | Resourcery Group |
+| Fri 25 Dec, 03:21 | Management Accountant | QS Recruitment |
+| Fri 25 Dec, 03:17 | FP&A Analyst | Goodman Masson |
 | Fri 25 Dec, 01:17 | Treasury Transformation Analyst | Tradeweb |
 | Fri 25 Dec, 01:16 | Financial Accountant | Confidential |
 | Fri 25 Dec, 00:25 | Credit Hire Handler | Vermelo RPO |
