@@ -5351,5 +5351,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/management-accountant-at-rse-4495711773 | RSE | Management Accountant | Leeds, England, United Kingdom | posted: 2026-12-25 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-analyst-purchase-to-pay-at-boots-4506339207 | Boots | Finance Analyst - Purchase to Pay | Nottingham, England, United Kingdom | posted: 2026-12-25 | note: via LinkedIn
 - [ ] https://scotjobsnet.co.uk/job/associate-accountant/ | via ScotJobsNet | Associate Accountant | Aberdeenshire, Scotland | posted: 2026-12-25 | note: via ScotJobsNet
+- [ ] https://www.linkedin.com/jobs/view/valuations-analyst-graduate-scheme-aca-at-targetjobs-uk-4505261113 | targetjobs UK | Valuations Analyst (Graduate Scheme) ACA | Guildford, England, United Kingdom | posted: 2026-12-25 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-pricing-analyst-2027-at-targetjobs-uk-4505262018 | targetjobs UK | Graduate Pricing Analyst 2027 | Manchester, England, United Kingdom | posted: 2026-12-25 | note: via LinkedIn
 
 ## Processed
