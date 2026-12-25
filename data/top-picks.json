@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T09:52:55.597Z",
+ "generated_at": "2026-12-25T10:21:04.612Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 321,
+   "matching": 320,
    "picks": [
     {
      "title": "Commercial Finance Analyst - Retail Costs / Shrink",
@@ -2529,11 +2529,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 9
-  },
-  "https://www.linkedin.com/jobs/view/credit-risk-modeller-permanent-at-collective-work-4494439722": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 11
   },
   "https://www.reed.co.uk/jobs/management-accountant/57608780": {
    "id": "finance",
@@ -7209,11 +7204,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/financial-accountant-at-the-travel-corporation-4500595904": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 7
   },
   "https://www.linkedin.com/jobs/view/credit-portfolio-group-xva-pricing-capital-solutions-emea-associate-at-jpmorganchase-4477860979": {
    "id": "credit",
