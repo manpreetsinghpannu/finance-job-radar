@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T22:42:09.390Z",
+ "generated_at": "2026-12-25T23:18:48.810Z",
  "order": [
   "finance",
   "credit",
@@ -3599,11 +3599,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 5
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-debenhams-group-4495931319": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
   },
   "https://www.linkedin.com/jobs/view/wmam-fig-m-a-associate-at-alvarez-marsal-4494512877": {
    "id": "investment",
@@ -11144,6 +11139,11 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
+  },
+  "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/London/Data-Management-Consultant_R00362747": {
+   "id": "consulting",
+   "cv": "Consulting CV",
+   "score": 15
   }
  }
 }

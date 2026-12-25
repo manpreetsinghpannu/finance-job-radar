@@ -5363,4 +5363,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/assistant-group-accountant-at-sophos-4489251859 | Sophos | Assistant Group Accountant | United Kingdom | posted: 2026-12-25 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/phd-postdoc-quantitative-researcher/57709964 | eFinancialCareers | PhD/Postdoc Quantitative Researcher | London | note: via Reed
 
+- [ ] https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/London/Data-Management-Consultant_R00362747 | Accenture | Data Management Consultant | London | posted: 2026-12-23
+
 ## Processed
