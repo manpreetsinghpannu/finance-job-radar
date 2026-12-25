@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Fri 25 Dec, 01:20** (UK time) · **2164 open roles** at 1291 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Fri 25 Dec, 02:29** (UK time) · **2164 open roles** at 1291 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Fri 25 Dec, 01:11** · hourly scan · checked 204 boards · **1 new role**
+**Fri 25 Dec, 02:21** · hourly scan · checked 204 boards · **0 new roles**
 
-### Credit CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-24 | [Corporate Banking Associate - Aviation - Citi](https://www.reed.co.uk/jobs/corporate-banking-associate-aviation-citi/57709983) | eFinancialCareers | London | ✅ |
+Nothing new this time. The last scan that found something was **Fri 25 Dec, 01:11** (1: Credit 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Friday 25 December
+
+<sub>Nothing new at: 02:21</sub>
 
 <details>
 <summary><b>01:11</b> · hourly scan · <b>1 new</b> → Credit 1</summary>
@@ -2227,26 +2225,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <sub>Nothing new at: 05:15, 04:14</sub>
-
-<details>
-<summary><b>02:09</b> · hourly scan · <b>5 new</b> → Finance 4 · Investment 1</summary>
-
-#### Finance (FP&A) CV: 4
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-17 | [Commercial Finance Business Partner (FTC)](https://www.linkedin.com/jobs/view/commercial-finance-business-partner-ftc-at-the-economist-4493804846) | The Economist | London, England, United Kingdom | ❔ |
-| 2026-12-17 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-computacenter-4503721230) | Computacenter | Hatfield, England, United Kingdom | ✅ |
-| 2026-12-17 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-le-monde-b%C3%A9ryl-4503733220) | Le Monde Béryl | London Area, United Kingdom | ❔ |
-| 2026-12-17 | [General Ledger Accountant](https://www.linkedin.com/jobs/view/general-ledger-accountant-at-rose-biosolutions-4502011569) | Rose BioSolutions | Keele, England, United Kingdom | ❔ |
-
-#### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-18 | [Associate Front Office Quantitative Analyst - Commodities, Capital Markets (London)](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/London-United-Kingdom-of-Great-Britain-and-Northern-Ireland/Associate-Front-Office-Quantitative-Analyst---Commodities--Capital-Markets--London-_R-0000195529-2) | RBC | London, United Kingdom of Great Britain and Northe | ✅ |
-
-</details>
 
 ## All open roles by CV
 
@@ -4459,7 +4437,7 @@ Everything matched so far, newest first within each CV: [Finance (1399)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>633 roles taken off the list because the firm closed the posting</summary>
+<summary>630 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -5093,8 +5071,5 @@ Everything matched so far, newest first within each CV: [Finance (1399)](#financ
 | Fri 18 Dec, 05:16 | Management Accountant | United Infrastructure Ltd |
 | Fri 18 Dec, 05:16 | Group Finance Analyst | C&C Group |
 | Fri 18 Dec, 05:15 | Investment Accountant - NGED | National Grid |
-| Fri 18 Dec, 02:13 | Credit Specialist - Nottingham | E.ON Next |
-| Fri 18 Dec, 02:12 | Assistant Accountant | Element - creators of Matrix |
-| Fri 18 Dec, 02:12 | Allianz UK Graduate Finance Scheme 2027 | Allianz UK |
 
 </details>
