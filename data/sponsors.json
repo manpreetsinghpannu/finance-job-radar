@@ -552,6 +552,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Alternative Networks": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Altman Solon": {
    "licensed": true,
    "register_name": "Altman Solon LLP",
@@ -7770,6 +7775,11 @@
   "Nottinghamshire County Council": {
    "licensed": true,
    "register_name": "Nottinghamshire County Council",
+   "match": "exact"
+  },
+  "Nottinghamshire Healthcare NHS Foundation Trust": {
+   "licensed": true,
+   "register_name": "Nottinghamshire Healthcare NHS Foundation Trust",
    "match": "exact"
   },
   "Nottinghamshire Police": {

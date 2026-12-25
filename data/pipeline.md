@@ -5340,5 +5340,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/accounting-financial-reporting-supervisor-at-rsm-uk-4497142270 | RSM UK | Accounting & Financial Reporting Supervisor | Newcastle Upon Tyne, England, United Kingdom | posted: 2026-12-25 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/partnership-accountant-at-withers-4478688892 | Withers | Partnership Accountant | London Area, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/group-accountant-at-thg-4489029324 | THG | Group Accountant | Manchester, England, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-nottinghamshire-healthcare-nhs-foundation-trust-4506359173 | Nottinghamshire Healthcare NHS Foundation Trust | Management Accountant | Nottinghamshire, England, United Kingdom | posted: 2026-12-25 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-mujv-at-alternative-networks-now-part-of-daisy-group-4506351800 | Alternative Networks (now part of Daisy Group) | Management Accountant (MUJV) | Tidworth, England, United Kingdom | posted: 2026-12-25 | note: via LinkedIn
 
 ## Processed
