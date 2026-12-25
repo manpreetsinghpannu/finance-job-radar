@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T02:29:42.378Z",
+ "generated_at": "2026-12-25T03:04:42.104Z",
  "order": [
   "finance",
   "credit",
@@ -2325,11 +2325,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 14
   },
-  "https://www.linkedin.com/jobs/view/fp-a-analyst-at-goodman-masson-4494308715": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 18
-  },
   "https://www.reed.co.uk/jobs/assistant-accountant/57605153": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -2519,11 +2514,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 9
-  },
-  "https://www.reed.co.uk/jobs/treasury-assistant/57608728": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
   },
   "https://www.linkedin.com/jobs/view/financial-analyst-incentives-at-waters-corporation-4494190357": {
    "id": "finance",
@@ -7000,11 +6990,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 13
   },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-qs-recruitment-4501388850": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
   "https://www.linkedin.com/jobs/view/treasury-executive-at-instant-impact-4499180423": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -11064,6 +11049,11 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 13
+  },
+  "https://www.linkedin.com/jobs/view/investment-banking-expert-remote-at-crewlia-4504979171": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 8
   }
  }
 }

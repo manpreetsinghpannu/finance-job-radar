@@ -5313,5 +5313,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/leveraged-finance-credit-risk-2lod-michael-page/57712594 | eFinancialCareers | Leveraged Finance Credit Risk 2LoD - Michael Page | London | posted: 2026-12-24 | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/quant-researcher-macro-futures-fx-man-group-plc/57710700 | eFinancialCareers | Quant Researcher - Macro; Futures / FX - Man Group plc | London | posted: 2026-12-24 | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/corporate-banking-associate-aviation-citi/57709983 | eFinancialCareers | Corporate Banking Associate - Aviation - Citi | London | posted: 2026-12-24 | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-expert-remote-at-crewlia-4504979171 | Crewlia | Investment Banking Expert (Remote) | United Kingdom | posted: 2026-12-25 | note: via LinkedIn
 
 ## Processed
