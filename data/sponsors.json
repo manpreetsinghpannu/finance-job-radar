@@ -12432,6 +12432,11 @@
    "register_name": null,
    "match": "none"
   },
+  "bk plus": {
+   "licensed": true,
+   "register_name": "BK PLUS LIMITED",
+   "match": "exact"
+  },
   "dLocal": {
    "licensed": false,
    "register_name": null,
