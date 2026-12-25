@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Fri 25 Dec, 22:21** (UK time) · **2180 open roles** at 1297 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Fri 25 Dec, 22:42** (UK time) · **2179 open roles** at 1297 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Fri 25 Dec, 22:12** · hourly scan · checked 204 boards · **1 new role**
+**Fri 25 Dec, 22:32** · hourly scan · checked 204 boards · **0 new roles**
 
 ### Other (fits no CV closely, may still be worth a look): 1
 
@@ -63,18 +63,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Friday 25 December
 
-<details>
-<summary><b>22:12</b> · hourly scan · <b>1 new</b> → Other 1</summary>
-
-#### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| — | [PhD/Postdoc Quantitative Researcher](https://www.reed.co.uk/jobs/phd-postdoc-quantitative-researcher/57709964) | eFinancialCareers | London | ✅ |
-
-</details>
-
-<sub>Nothing new at: 21:11, 20:11</sub>
+<sub>Nothing new at: 22:32, 21:11, 20:11</sub>
 
 <details>
 <summary><b>19:12</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
@@ -2232,7 +2221,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1403)](#finance-fpa-cv-1403) · [Credit (208)](#credit-cv-208) · [Equity (60)](#equity-cv-60) · [Investment (196)](#investment-ib--pe-cv-196) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (203)](#other-fits-no-cv-closely-may-still-be-worth-a-look-203)
+Everything matched so far, newest first within each CV: [Finance (1403)](#finance-fpa-cv-1403) · [Credit (208)](#credit-cv-208) · [Equity (60)](#equity-cv-60) · [Investment (196)](#investment-ib--pe-cv-196) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (202)](#other-fits-no-cv-closely-may-still-be-worth-a-look-202)
 
 ### Finance (FP&A) CV: 1403
 
@@ -4457,12 +4446,12 @@ Everything matched so far, newest first within each CV: [Finance (1403)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>585 roles taken off the list because the firm closed the posting</summary>
+<summary>584 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Fri 25 Dec, 22:16 | Treasury Administration Officer | Sibanye-Stillwater |
-| Fri 25 Dec, 22:16 | Assistant Accountant | Altum Consulting |
+| Fri 25 Dec, 22:36 | Treasury Administration Officer | Sibanye-Stillwater |
+| Fri 25 Dec, 22:36 | Assistant Accountant | Altum Consulting |
 | Fri 25 Dec, 21:15 | Global Graduate Programme 2027: Finance | BAT |
 | Fri 25 Dec, 18:22 | Regional Finance Business Partner | DPD |
 | Fri 25 Dec, 18:18 | Commercial Finance Job Site Solutions, Milwaukee- EMEA | Techtronic Industries EMEA |
@@ -5045,6 +5034,5 @@ Everything matched so far, newest first within each CV: [Finance (1403)](#financ
 | Fri 18 Dec, 23:26 | Commercial Finance Associate | Artscapy |
 | Fri 18 Dec, 23:24 | Associate, Corporate Banking | TD Securities |
 | Fri 18 Dec, 23:23 | Assistant Financial Accountant | Bayman Atkinson Smythe |
-| Fri 18 Dec, 22:24 | Broker Credit and Political Risk | WTW |
 
 </details>
