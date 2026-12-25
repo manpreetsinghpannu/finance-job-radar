@@ -5359,5 +5359,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-zapp-4505261152 | Zapp | Financial Accountant | London, England, United Kingdom | posted: 2026-12-25 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/billing-and-revenue-accountant-at-scileads-4495498750 | SciLeads | Billing and Revenue Accountant | Northern Ireland, United Kingdom | posted: 2026-12-25 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-mep-specialist-at-tetra-tech-europe-4473284006 | Tetra Tech Europe | Quantity Surveyor MEP Specialist | London, England, United Kingdom | posted: 2026-12-25 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-controller-at-atkinsclarke-4506336949 | AtkinsClarke | Financial Controller | Manchester Area, United Kingdom | posted: 2026-12-25 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-group-accountant-at-sophos-4489251859 | Sophos | Assistant Group Accountant | United Kingdom | posted: 2026-12-25 | note: via LinkedIn
 
 ## Processed

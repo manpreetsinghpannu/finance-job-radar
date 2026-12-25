@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Fri 25 Dec, 18:26** (UK time) · **2180 open roles** at 1298 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Fri 25 Dec, 19:21** (UK time) · **2182 open roles** at 1299 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,19 +10,20 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Fri 25 Dec, 18:16** · hourly scan · checked 204 boards · **1 new role**
+**Fri 25 Dec, 19:12** · hourly scan · checked 204 boards · **2 new roles**
 
-### Other (fits no CV closely, may still be worth a look): 1
+### Finance (FP&A) CV: 2
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-25 | [Quantity Surveyor MEP Specialist](https://www.linkedin.com/jobs/view/quantity-surveyor-mep-specialist-at-tetra-tech-europe-4473284006) | Tetra Tech Europe | London, England, United Kingdom | ✅ |
+| 2026-12-25 | [Assistant Group Accountant](https://www.linkedin.com/jobs/view/assistant-group-accountant-at-sophos-4489251859) | Sophos | United Kingdom | ✅ |
+| 2026-12-25 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-atkinsclarke-4506336949) | AtkinsClarke | Manchester Area, United Kingdom | ❔ |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days at firms with a sponsor licence, ranked on title fit, junior level, how recent, London and sponsor licence. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (329 matching)
+**Finance (FP&A) CV** (330 matching)
 
 1. [Commercial Finance Analyst - Retail Costs / Shrink](https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400103813) · Sainsbury's · London, London, United Kingdom · posted 2026-12-18 · ✅
 2. [Junior Commercial Finance Business Partner SBH](https://diageo.wd3.myworkdayjobs.com/diageo_careers/job/London-England/Junior-Commercial-Finance-Business-Partner-SBH_JR1131384-1) · Diageo · London, England · posted 2026-12-15 · ✅
@@ -63,7 +64,17 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Friday 25 December
 
-<sub>Nothing new at: 17:54</sub>
+<details>
+<summary><b>19:12</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
+
+#### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-25 | [Assistant Group Accountant](https://www.linkedin.com/jobs/view/assistant-group-accountant-at-sophos-4489251859) | Sophos | United Kingdom | ✅ |
+| 2026-12-25 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-atkinsclarke-4506336949) | AtkinsClarke | Manchester Area, United Kingdom | ❔ |
+
+</details>
 
 <details>
 <summary><b>18:16</b> · hourly scan · <b>1 new</b> → Other 1</summary>
@@ -2234,9 +2245,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1403)](#finance-fpa-cv-1403) · [Credit (208)](#credit-cv-208) · [Equity (60)](#equity-cv-60) · [Investment (196)](#investment-ib--pe-cv-196) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (203)](#other-fits-no-cv-closely-may-still-be-worth-a-look-203)
+Everything matched so far, newest first within each CV: [Finance (1405)](#finance-fpa-cv-1405) · [Credit (208)](#credit-cv-208) · [Equity (60)](#equity-cv-60) · [Investment (196)](#investment-ib--pe-cv-196) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (203)](#other-fits-no-cv-closely-may-still-be-worth-a-look-203)
 
-### Finance (FP&A) CV: 1403
+### Finance (FP&A) CV: 1405
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2245,6 +2256,7 @@ Everything matched so far, newest first within each CV: [Finance (1403)](#financ
 | 2026-12-25 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-the-church-of-england-4490547770) | The Church of England | Lincoln, England, United Kingdom | ✅ |
 | 2026-12-25 | [Non-Commodity Pricing Analyst](https://www.adzuna.co.uk/jobs/details/6020425235) | Brook Green Supply | Hammersmith, West London | ✅ |
 | 2026-12-25 | [Divisional Reporting Accountant](https://www.linkedin.com/jobs/view/divisional-reporting-accountant-at-rsk-group-4497513834) | RSK Group | Helsby, England, United Kingdom | ✅ |
+| 2026-12-25 | [Assistant Group Accountant](https://www.linkedin.com/jobs/view/assistant-group-accountant-at-sophos-4489251859) | Sophos | United Kingdom | ✅ |
 | 2026-12-25 | [Management Accountant (MUJV)](https://www.linkedin.com/jobs/view/management-accountant-mujv-at-alternative-networks-now-part-of-daisy-group-4506351800) | Alternative Networks | Tidworth, England, United Kingdom | ❔ |
 | 2026-12-25 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-rse-4495711773) | RSE | Leeds, England, United Kingdom | ❔ |
 | 2026-12-25 | [Graduate Pricing Analyst 2027](https://www.linkedin.com/jobs/view/graduate-pricing-analyst-2027-at-targetjobs-uk-4505262018) | targetjobs UK | Manchester, England, United Kingdom | ❔ |
@@ -2257,6 +2269,7 @@ Everything matched so far, newest first within each CV: [Finance (1403)](#financ
 | 2026-12-25 | [Broker Dealer Accountant](https://www.adzuna.co.uk/jobs/details/6020358454) | TD Bank | Belfast, Northern Ireland | ❔ |
 | 2026-12-25 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-atkinsclarke-4506351591) | AtkinsClarke | Manchester Area, United Kingdom | ❔ |
 | 2026-12-25 | [Billing and Revenue Accountant](https://www.linkedin.com/jobs/view/billing-and-revenue-accountant-at-scileads-4495498750) | SciLeads | Northern Ireland, United Kingdom | ❔ |
+| 2026-12-25 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-atkinsclarke-4506336949) | AtkinsClarke | Manchester Area, United Kingdom | ❔ |
 | 2026-12-24 | [Commercial Finance Business Partner](https://www.adzuna.co.uk/jobs/details/6019766558) | Chambers and Partners | London, UK | ❔ |
 | 2026-12-24 | [Trainee Finance Business Partner](https://www.linkedin.com/jobs/view/trainee-finance-business-partner-at-stellantis-4505212306) | Stellantis | Coventry, England, United Kingdom | ✅ |
 | 2026-12-24 | [Financial Analyst - Planning & Forecasting](https://www.adzuna.co.uk/jobs/details/6020000904) | CAE | UK | ✅ |
@@ -4248,7 +4261,7 @@ Everything matched so far, newest first within each CV: [Finance (1403)](#financ
 | 2026-11-08 | [Investment Operations Analyst](https://www.linkedin.com/jobs/view/investment-operations-analyst-at-lgps-central-4488771441) | LGPS Central | Wolverhampton, England, United Kingdom | ✅ |
 | 2026-11-03 | [UK Product Team – NAV & Valuation Oversight - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210804341) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 
-### Other (fits no CV closely, may still be worth a look): 202
+### Other (fits no CV closely, may still be worth a look): 203
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
