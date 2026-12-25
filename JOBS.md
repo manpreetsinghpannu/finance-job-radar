@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Fri 25 Dec, 19:21** (UK time) · **2182 open roles** at 1299 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Fri 25 Dec, 20:20** (UK time) · **2182 open roles** at 1299 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,14 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Fri 25 Dec, 19:12** · hourly scan · checked 204 boards · **2 new roles**
+**Fri 25 Dec, 20:11** · hourly scan · checked 204 boards · **0 new roles**
 
-### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-25 | [Assistant Group Accountant](https://www.linkedin.com/jobs/view/assistant-group-accountant-at-sophos-4489251859) | Sophos | United Kingdom | ✅ |
-| 2026-12-25 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-atkinsclarke-4506336949) | AtkinsClarke | Manchester Area, United Kingdom | ❔ |
+Nothing new this time. The last scan that found something was **Fri 25 Dec, 19:12** (2: Finance 2); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -63,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Friday 25 December
+
+<sub>Nothing new at: 20:11</sub>
 
 <details>
 <summary><b>19:12</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
@@ -2219,29 +2216,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <sub>Nothing new at: 22:15, 21:14</sub>
-
-<details>
-<summary><b>19:34</b> · hourly scan · <b>8 new</b> → Finance 7 · Real Estate 1</summary>
-
-#### Finance (FP&A) CV: 7
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-18 | [Commercial Finance Business Partner](https://www.linkedin.com/jobs/view/commercial-finance-business-partner-at-cgp-books-4502555226) | CGP Books | Broughton In Furness, England, United Kingdom | ❔ |
-| 2026-12-18 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-bank-of-america-4504138384) | Bank of America | Chester, England, United Kingdom | ✅ |
-| 2026-12-18 | [Navy Command - Assistant Finance Business Partner](https://www.linkedin.com/jobs/view/navy-command-assistant-finance-business-partner-at-defence-infrastructure-organisation-dio-4504126985) | Defence Infrastructure Organisation | Faslane Port, Scotland, United Kingdom | ❔ |
-| 2026-12-18 | [Assistant Financial Accountant](https://www.linkedin.com/jobs/view/assistant-financial-accountant-at-the-university-of-edinburgh-4502560473) | The University of Edinburgh | Edinburgh, Scotland, United Kingdom | ✅ |
-| 2026-12-18 | [Festival Finance Business Partner](https://www.linkedin.com/jobs/view/festival-finance-business-partner-at-togather-4504127948) | Togather | London, England, United Kingdom | ❔ |
-| 2026-12-18 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-perrigo-company-plc-4502553080) | Perrigo Company plc | Wrafton, England, United Kingdom | ❔ |
-| — | [Accountant Hscp Finance Resources Wdn06880](https://www.s1jobs.com/job/accountant-hscp-finance-resources-wdn06880-127912990) | S1Jobs | Scotland | ❔ |
-
-#### Real Estate CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-18 | [Real Estate Valuation](https://www.linkedin.com/jobs/view/real-estate-valuation-at-deutsche-bank-4504136924) | Deutsche Bank | London, England, United Kingdom | ❔ |
-
-</details>
 
 ## All open roles by CV
 
@@ -4472,7 +4446,7 @@ Everything matched so far, newest first within each CV: [Finance (1405)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>598 roles taken off the list because the firm closed the posting</summary>
+<summary>593 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -5069,10 +5043,5 @@ Everything matched so far, newest first within each CV: [Finance (1405)](#financ
 | Fri 18 Dec, 21:17 | Finance Business Partner - Wellness & Projects | Holland & Barrett |
 | Fri 18 Dec, 21:16 | Research Analyst - Credit Investments Group | UBS |
 | Fri 18 Dec, 21:15 | Shipping Accountant | Richard James Recruitment Specialists Ltd |
-| Fri 18 Dec, 19:45 | Quantity Surveyor | WHEATLEY GROUP |
-| Fri 18 Dec, 19:44 | Revenue Accountant | CAMMACH BRYANT LIMITED |
-| Fri 18 Dec, 19:38 | Finance Business Partner | Markerstudy Group |
-| Fri 18 Dec, 19:38 | Commercial Accountant | Michael Page |
-| Fri 18 Dec, 19:36 | Corporate Financial Analyst | The Global Institute for Health and Human Rights |
 
 </details>
