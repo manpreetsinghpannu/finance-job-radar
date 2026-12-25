@@ -3287,6 +3287,11 @@
    "register_name": "Diageo plc",
    "match": "alias"
   },
+  "Diamond & Co": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Digital Appointments": {
    "licensed": false,
    "register_name": null,

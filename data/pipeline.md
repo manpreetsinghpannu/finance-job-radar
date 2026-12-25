@@ -5344,5 +5344,12 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/management-accountant-mujv-at-alternative-networks-now-part-of-daisy-group-4506351800 | Alternative Networks (now part of Daisy Group) | Management Accountant (MUJV) | Tidworth, England, United Kingdom | posted: 2026-12-25 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/interim-enterprise-architect-m-a-at-grant-thornton-uk-4505238128 | Grant Thornton UK | Interim Enterprise Architect - M&A | Reading, England, United Kingdom | posted: 2026-12-25 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/accountant-6-months-ftc-at-ds-smith-4497196809 | DS Smith | Accountant - 6 months FTC | Caerphilly, Wales, United Kingdom | posted: 2026-12-25 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-asset-management-plan-price-control-asset-operations-asset-operations-warwick-at-national-grid-4495767138 | National Grid | Graduate Asset Management Plan & Price Control Asset Operations, Asset Operations, Warwick | Warwick, England, United Kingdom | posted: 2026-12-25 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-atkinsclarke-4506351591 | AtkinsClarke | Financial Accountant | Manchester Area, United Kingdom | posted: 2026-12-25 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/group-accountant-at-gleeds-4498540144 | Gleeds | Group Accountant | Bristol, England, United Kingdom | posted: 2026-12-25 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-controller-at-diamond-co-4504216674 | Diamond & Co | Financial Controller | Glasgow, Scotland, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-rse-4495711773 | RSE | Management Accountant | Leeds, England, United Kingdom | posted: 2026-12-25 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-purchase-to-pay-at-boots-4506339207 | Boots | Finance Analyst - Purchase to Pay | Nottingham, England, United Kingdom | posted: 2026-12-25 | note: via LinkedIn
+- [ ] https://scotjobsnet.co.uk/job/associate-accountant/ | via ScotJobsNet | Associate Accountant | Aberdeenshire, Scotland | posted: 2026-12-25 | note: via ScotJobsNet
 
 ## Processed

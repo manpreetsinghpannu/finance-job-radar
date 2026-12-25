@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T14:21:57.235Z",
+ "generated_at": "2026-12-25T15:22:05.290Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 325,
+   "matching": 327,
    "picks": [
     {
      "title": "Commercial Finance Analyst - Retail Costs / Shrink",
@@ -183,7 +183,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 17,
+   "matching": 18,
    "picks": [
     {
      "title": "Property Valuation Consultant",
@@ -1960,11 +1960,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 2
   },
-  "https://www.linkedin.com/jobs/view/finance-business-partner-at-believ-4474895893": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
-  },
   "https://www.linkedin.com/jobs/view/investment-banking-associate-debt-advisory-at-baird-4476857727": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -2385,11 +2380,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 7
   },
-  "https://www.linkedin.com/jobs/view/junior-commercial-analyst-at-booker-4494367989": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 5
-  },
   "https://www.linkedin.com/jobs/view/strategic-finance-associate-uk-at-prima-4478502563": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -2744,11 +2734,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-wolseley-group-4494681271": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 13
   },
   "https://www.linkedin.com/jobs/view/global-banking-markets-investment-banking-classic-consumer-retail-london-associate-at-goldman-sachs-4392855825": {
    "id": "investment",
@@ -11104,6 +11089,41 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 11
+  },
+  "https://www.linkedin.com/jobs/view/graduate-asset-management-plan-price-control-asset-operations-asset-operations-warwick-at-national-grid-4495767138": {
+   "id": "real_estate",
+   "cv": "Real Estate CV",
+   "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/financial-accountant-at-atkinsclarke-4506351591": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/group-accountant-at-gleeds-4498540144": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 11
+  },
+  "https://www.linkedin.com/jobs/view/financial-controller-at-diamond-co-4504216674": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/management-accountant-at-rse-4495711773": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/finance-analyst-purchase-to-pay-at-boots-4506339207": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 21
+  },
+  "https://scotjobsnet.co.uk/job/associate-accountant/": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 9
   }
  }
 }
