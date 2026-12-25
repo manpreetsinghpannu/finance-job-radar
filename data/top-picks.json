@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T03:24:01.101Z",
+ "generated_at": "2026-12-25T04:24:45.286Z",
  "order": [
   "finance",
   "credit",
@@ -2470,11 +2470,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 18
   },
-  "https://www.linkedin.com/jobs/view/fp-a-analyst-at-s1jobs-4494159732": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
   "https://www.linkedin.com/jobs/view/payments-treasury-specialist-at-kelkoo-group-4494397256": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -3265,11 +3260,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 15
   },
-  "https://www.linkedin.com/jobs/view/assistant-management-accountant-at-nfu-national-farmers-%E2%80%8B-union-4495098462": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
   "https://www.linkedin.com/jobs/view/level-7-chartered-pathway-programme-start-ahead-trainee-accountant-at-armstrong-watson-4460334218": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -3564,11 +3554,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
-  },
-  "https://www.linkedin.com/jobs/view/quantity-surveyor-construction-at-siemens-energy-4434331685": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
   },
   "https://www.reed.co.uk/jobs/finance-business-partner/57619703": {
    "id": "finance",
@@ -4389,11 +4374,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
-  },
-  "https://jobs.smartrecruiters.com/InformaGroupPlc/744000164797829-vat-accountant": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 7
   },
   "https://www.linkedin.com/jobs/view/financial-planning-analyst-at-lhh-4495189733": {
    "id": "finance",
@@ -11054,6 +11034,21 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/investment-banking-m-a-expert-remote-at-crewlia-4504976261": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/graduate-finance-development-programme-at-targetjobs-uk-4505237153": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/finance-business-partner-at-hilti-great-britain-4493832499": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
   }
  }
 }

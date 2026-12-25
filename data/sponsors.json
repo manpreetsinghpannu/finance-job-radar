@@ -5017,6 +5017,11 @@
    "register_name": "Hilti (Gt. Britain) Limited",
    "match": "exact"
   },
+  "Hilti Great Britain": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Hire Rightt - Executive Search & HR Advisory": {
    "licensed": false,
    "register_name": null,

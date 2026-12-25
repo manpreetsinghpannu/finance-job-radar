@@ -5314,5 +5314,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/quant-researcher-macro-futures-fx-man-group-plc/57710700 | eFinancialCareers | Quant Researcher - Macro; Futures / FX - Man Group plc | London | posted: 2026-12-24 | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/corporate-banking-associate-aviation-citi/57709983 | eFinancialCareers | Corporate Banking Associate - Aviation - Citi | London | posted: 2026-12-24 | note: via Reed
 - [ ] https://www.linkedin.com/jobs/view/investment-banking-expert-remote-at-crewlia-4504979171 | Crewlia | Investment Banking Expert (Remote) | United Kingdom | posted: 2026-12-25 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-banking-m-a-expert-remote-at-crewlia-4504976261 | Crewlia | Investment Banking & M&A Expert (Remote) | United Kingdom | posted: 2026-12-25 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-finance-development-programme-at-targetjobs-uk-4505237153 | targetjobs UK | Graduate Finance Development Programme | Crewe, England, United Kingdom | posted: 2026-12-25 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-hilti-great-britain-4493832499 | Hilti Great Britain | Finance Business Partner | Manchester, England, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
 
 ## Processed
