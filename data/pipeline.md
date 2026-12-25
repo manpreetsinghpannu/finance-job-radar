@@ -5358,5 +5358,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/graduate-asset-investment-management-asset-operations-warwick-at-national-grid-4495761279 | National Grid | Graduate Asset Investment Management, Asset Operations, Warwick | Warwick, England, United Kingdom | posted: 2026-12-25 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-zapp-4505261152 | Zapp | Financial Accountant | London, England, United Kingdom | posted: 2026-12-25 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/billing-and-revenue-accountant-at-scileads-4495498750 | SciLeads | Billing and Revenue Accountant | Northern Ireland, United Kingdom | posted: 2026-12-25 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-mep-specialist-at-tetra-tech-europe-4473284006 | Tetra Tech Europe | Quantity Surveyor MEP Specialist | London, England, United Kingdom | posted: 2026-12-25 | note: via LinkedIn
 
 ## Processed

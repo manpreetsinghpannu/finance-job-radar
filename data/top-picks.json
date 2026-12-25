@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T18:06:08.140Z",
+ "generated_at": "2026-12-25T18:26:37.317Z",
  "order": [
   "finance",
   "credit",
@@ -11139,6 +11139,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/quantity-surveyor-mep-specialist-at-tetra-tech-europe-4473284006": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }

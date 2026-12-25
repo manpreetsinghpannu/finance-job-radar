@@ -10812,6 +10812,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Tetra Tech Europe": {
+   "licensed": true,
+   "register_name": "Tetra Tech Group Limited",
+   "match": "exact"
+  },
   "Teya": {
    "licensed": true,
    "register_name": "Teya Europe Ltd",
