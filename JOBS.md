@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Fri 25 Dec, 16:22** (UK time) · **2177 open roles** at 1295 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Fri 25 Dec, 17:14** (UK time) · **2182 open roles** at 1299 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,25 +10,28 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Fri 25 Dec, 16:13** · hourly scan · checked 204 boards · **2 new roles**
+**Fri 25 Dec, 17:01** · hourly scan · checked 204 boards · **5 new roles**
 
-### Finance (FP&A) CV: 1
+### Finance (FP&A) CV: 4
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-25 | [Graduate Pricing Analyst 2027](https://www.linkedin.com/jobs/view/graduate-pricing-analyst-2027-at-targetjobs-uk-4505262018) | targetjobs UK | Manchester, England, United Kingdom | ❔ |
+| 2026-12-25 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-the-church-of-england-4490547770) | The Church of England | Lincoln, England, United Kingdom | ✅ |
+| 2026-12-25 | [Divisional Reporting Accountant](https://www.linkedin.com/jobs/view/divisional-reporting-accountant-at-rsk-group-4497513834) | RSK Group | Helsby, England, United Kingdom | ✅ |
+| 2026-12-25 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-zapp-4505261152) | Zapp | London, England, United Kingdom | ✅ |
+| 2026-12-25 | [Billing and Revenue Accountant](https://www.linkedin.com/jobs/view/billing-and-revenue-accountant-at-scileads-4495498750) | SciLeads | Northern Ireland, United Kingdom | ❔ |
 
 ### Other (fits no CV closely, may still be worth a look): 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-25 | [Valuations Analyst (Graduate Scheme) ACA](https://www.linkedin.com/jobs/view/valuations-analyst-graduate-scheme-aca-at-targetjobs-uk-4505261113) | targetjobs UK | Guildford, England, United Kingdom | ❔ |
+| 2026-12-25 | [Graduate Asset Investment Management, Asset Operations, Warwick](https://www.linkedin.com/jobs/view/graduate-asset-investment-management-asset-operations-warwick-at-national-grid-4495761279) | National Grid | Warwick, England, United Kingdom | ✅ |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days at firms with a sponsor licence, ranked on title fit, junior level, how recent, London and sponsor licence. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (327 matching)
+**Finance (FP&A) CV** (330 matching)
 
 1. [Commercial Finance Analyst - Retail Costs / Shrink](https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400103813) · Sainsbury's · London, London, United Kingdom · posted 2026-12-18 · ✅
 2. [Junior Commercial Finance Business Partner SBH](https://diageo.wd3.myworkdayjobs.com/diageo_careers/job/London-England/Junior-Commercial-Finance-Business-Partner-SBH_JR1131384-1) · Diageo · London, England · posted 2026-12-15 · ✅
@@ -68,6 +71,26 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Friday 25 December
+
+<details>
+<summary><b>17:01</b> · hourly scan · <b>5 new</b> → Finance 4 · Other 1</summary>
+
+#### Finance (FP&A) CV: 4
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-25 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-the-church-of-england-4490547770) | The Church of England | Lincoln, England, United Kingdom | ✅ |
+| 2026-12-25 | [Divisional Reporting Accountant](https://www.linkedin.com/jobs/view/divisional-reporting-accountant-at-rsk-group-4497513834) | RSK Group | Helsby, England, United Kingdom | ✅ |
+| 2026-12-25 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-zapp-4505261152) | Zapp | London, England, United Kingdom | ✅ |
+| 2026-12-25 | [Billing and Revenue Accountant](https://www.linkedin.com/jobs/view/billing-and-revenue-accountant-at-scileads-4495498750) | SciLeads | Northern Ireland, United Kingdom | ❔ |
+
+#### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-25 | [Graduate Asset Investment Management, Asset Operations, Warwick](https://www.linkedin.com/jobs/view/graduate-asset-investment-management-asset-operations-warwick-at-national-grid-4495761279) | National Grid | Warwick, England, United Kingdom | ✅ |
+
+</details>
 
 <details>
 <summary><b>16:13</b> · hourly scan · <b>2 new</b> → Finance 1 · Other 1</summary>
@@ -2246,18 +2269,21 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1401)](#finance-fpa-cv-1401) · [Credit (208)](#credit-cv-208) · [Equity (60)](#equity-cv-60) · [Investment (196)](#investment-ib--pe-cv-196) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (202)](#other-fits-no-cv-closely-may-still-be-worth-a-look-202)
+Everything matched so far, newest first within each CV: [Finance (1405)](#finance-fpa-cv-1405) · [Credit (208)](#credit-cv-208) · [Equity (60)](#equity-cv-60) · [Investment (196)](#investment-ib--pe-cv-196) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (203)](#other-fits-no-cv-closely-may-still-be-worth-a-look-203)
 
-### Finance (FP&A) CV: 1401
+### Finance (FP&A) CV: 1405
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-12-25 | [Finance Analyst - Purchase to Pay](https://www.linkedin.com/jobs/view/finance-analyst-purchase-to-pay-at-boots-4506339207) | Boots | Nottingham, England, United Kingdom | ✅ |
 | 2026-12-25 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-nottinghamshire-healthcare-nhs-foundation-trust-4506359173) | Nottinghamshire Healthcare NHS Foundation Trust | Nottinghamshire, England, United Kingdom | ✅ |
+| 2026-12-25 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-the-church-of-england-4490547770) | The Church of England | Lincoln, England, United Kingdom | ✅ |
 | 2026-12-25 | [Non-Commodity Pricing Analyst](https://www.adzuna.co.uk/jobs/details/6020425235) | Brook Green Supply | Hammersmith, West London | ✅ |
+| 2026-12-25 | [Divisional Reporting Accountant](https://www.linkedin.com/jobs/view/divisional-reporting-accountant-at-rsk-group-4497513834) | RSK Group | Helsby, England, United Kingdom | ✅ |
 | 2026-12-25 | [Management Accountant (MUJV)](https://www.linkedin.com/jobs/view/management-accountant-mujv-at-alternative-networks-now-part-of-daisy-group-4506351800) | Alternative Networks | Tidworth, England, United Kingdom | ❔ |
 | 2026-12-25 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-rse-4495711773) | RSE | Leeds, England, United Kingdom | ❔ |
 | 2026-12-25 | [Graduate Pricing Analyst 2027](https://www.linkedin.com/jobs/view/graduate-pricing-analyst-2027-at-targetjobs-uk-4505262018) | targetjobs UK | Manchester, England, United Kingdom | ❔ |
+| 2026-12-25 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-zapp-4505261152) | Zapp | London, England, United Kingdom | ✅ |
 | 2026-12-25 | [Accounting & Financial Reporting Supervisor](https://www.linkedin.com/jobs/view/accounting-financial-reporting-supervisor-at-rsm-uk-4497142270) | RSM UK | Newcastle Upon Tyne, England, United Kingdom | ✅ |
 | 2026-12-25 | [Accountant - 6 months FTC](https://www.linkedin.com/jobs/view/accountant-6-months-ftc-at-ds-smith-4497196809) | DS Smith | Caerphilly, Wales, United Kingdom | ✅ |
 | 2026-12-25 | [Group Accountant](https://www.linkedin.com/jobs/view/group-accountant-at-gleeds-4498540144) | Gleeds | Bristol, England, United Kingdom | ✅ |
@@ -2265,6 +2291,7 @@ Everything matched so far, newest first within each CV: [Finance (1401)](#financ
 | 2026-12-25 | [Practice Accountant](https://www.adzuna.co.uk/jobs/details/6020419724) | TPF Recruitment | Beddington, Croydon | ❔ |
 | 2026-12-25 | [Broker Dealer Accountant](https://www.adzuna.co.uk/jobs/details/6020358454) | TD Bank | Belfast, Northern Ireland | ❔ |
 | 2026-12-25 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-atkinsclarke-4506351591) | AtkinsClarke | Manchester Area, United Kingdom | ❔ |
+| 2026-12-25 | [Billing and Revenue Accountant](https://www.linkedin.com/jobs/view/billing-and-revenue-accountant-at-scileads-4495498750) | SciLeads | Northern Ireland, United Kingdom | ❔ |
 | 2026-12-24 | [Commercial Finance Business Partner](https://www.adzuna.co.uk/jobs/details/6019766558) | Chambers and Partners | London, UK | ❔ |
 | 2026-12-24 | [Trainee Finance Business Partner](https://www.linkedin.com/jobs/view/trainee-finance-business-partner-at-stellantis-4505212306) | Stellantis | Coventry, England, United Kingdom | ✅ |
 | 2026-12-24 | [Financial Analyst - Planning & Forecasting](https://www.adzuna.co.uk/jobs/details/6020000904) | CAE | UK | ✅ |
@@ -4258,13 +4285,14 @@ Everything matched so far, newest first within each CV: [Finance (1401)](#financ
 | 2026-11-08 | [Investment Operations Analyst](https://www.linkedin.com/jobs/view/investment-operations-analyst-at-lgps-central-4488771441) | LGPS Central | Wolverhampton, England, United Kingdom | ✅ |
 | 2026-11-03 | [UK Product Team – NAV & Valuation Oversight - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210804341) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 
-### Other (fits no CV closely, may still be worth a look): 202
+### Other (fits no CV closely, may still be worth a look): 203
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-12-25 | [Graduate Finance Development Programme](https://www.linkedin.com/jobs/view/graduate-finance-development-programme-at-targetjobs-uk-4505237153) | targetjobs UK | Crewe, England, United Kingdom | ❔ |
 | — | [Quantity Surveyor](https://www.s1jobs.com/job/quantity-surveyor-127939309) | S1Jobs | Scotland | ❔ |
 | 2026-12-25 | [Valuations Analyst (Graduate Scheme) ACA](https://www.linkedin.com/jobs/view/valuations-analyst-graduate-scheme-aca-at-targetjobs-uk-4505261113) | targetjobs UK | Guildford, England, United Kingdom | ❔ |
+| 2026-12-25 | [Graduate Asset Investment Management, Asset Operations, Warwick](https://www.linkedin.com/jobs/view/graduate-asset-investment-management-asset-operations-warwick-at-national-grid-4495761279) | National Grid | Warwick, England, United Kingdom | ✅ |
 | 2026-12-24 | [Finance Graduate Scheme](https://www.linkedin.com/jobs/view/finance-graduate-scheme-at-targetjobs-uk-4504956518) | targetjobs UK | Bristol, England, United Kingdom | ❔ |
 | 2026-12-24 | [Finance Graduate Programme](https://www.linkedin.com/jobs/view/finance-graduate-programme-at-targetjobs-uk-4504992966) | targetjobs UK | Crewe, England, United Kingdom | ❔ |
 | 2026-12-24 | [Structured Trade Finance Graduate (12 Month FTC)](https://www.linkedin.com/jobs/view/structured-trade-finance-graduate-12-month-ftc-at-targetjobs-uk-4505211129) | targetjobs UK | London Area, United Kingdom | ❔ |
@@ -4468,7 +4496,7 @@ Everything matched so far, newest first within each CV: [Finance (1401)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>601 roles taken off the list because the firm closed the posting</summary>
+<summary>600 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -5072,6 +5100,5 @@ Everything matched so far, newest first within each CV: [Finance (1401)](#financ
 | Fri 18 Dec, 17:19 | Graduate - Finance | Balfour Beatty plc |
 | Fri 18 Dec, 17:19 | Graduate - Finance | Balfour Beatty plc |
 | Fri 18 Dec, 17:17 | M&A Partner | BP |
-| Fri 18 Dec, 16:22 | FP&A Analyst | Ingram Micro |
 
 </details>

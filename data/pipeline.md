@@ -5353,5 +5353,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://scotjobsnet.co.uk/job/associate-accountant/ | via ScotJobsNet | Associate Accountant | Aberdeenshire, Scotland | posted: 2026-12-25 | note: via ScotJobsNet
 - [ ] https://www.linkedin.com/jobs/view/valuations-analyst-graduate-scheme-aca-at-targetjobs-uk-4505261113 | targetjobs UK | Valuations Analyst (Graduate Scheme) ACA | Guildford, England, United Kingdom | posted: 2026-12-25 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/graduate-pricing-analyst-2027-at-targetjobs-uk-4505262018 | targetjobs UK | Graduate Pricing Analyst 2027 | Manchester, England, United Kingdom | posted: 2026-12-25 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-the-church-of-england-4490547770 | The Church of England | Management Accountant | Lincoln, England, United Kingdom | posted: 2026-12-25 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/divisional-reporting-accountant-at-rsk-group-4497513834 | RSK Group | Divisional Reporting Accountant | Helsby, England, United Kingdom | posted: 2026-12-25 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-zapp-4505261152 | Zapp | Financial Accountant | London, England, United Kingdom | posted: 2026-12-25 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-asset-investment-management-asset-operations-warwick-at-national-grid-4495761279 | National Grid | Graduate Asset Investment Management, Asset Operations, Warwick | Warwick, England, United Kingdom | posted: 2026-12-25 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/billing-and-revenue-accountant-at-scileads-4495498750 | SciLeads | Billing and Revenue Accountant | Northern Ireland, United Kingdom | posted: 2026-12-25 | note: via LinkedIn
 
 ## Processed

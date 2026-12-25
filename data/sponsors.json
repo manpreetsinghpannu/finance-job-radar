@@ -8922,6 +8922,11 @@
    "register_name": null,
    "match": "none"
   },
+  "RSK Group": {
+   "licensed": true,
+   "register_name": "RSK Group Limited",
+   "match": "exact"
+  },
   "RSM UK": {
    "licensed": true,
    "register_name": "RSM International Limited",
@@ -9686,6 +9691,11 @@
    "licensed": true,
    "register_name": "Schroder Investment Management Limited",
    "match": "alias"
+  },
+  "SciLeads": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Sciensus": {
    "licensed": false,
@@ -10836,6 +10846,11 @@
    "licensed": true,
    "register_name": "THE CAKE CREW LTD",
    "match": "exact"
+  },
+  "The Church of England": {
+   "licensed": true,
+   "register_name": "Church of England Central Services",
+   "match": "prefix"
   },
   "The Citco Group": {
    "licensed": true,
@@ -12391,6 +12406,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Zapp": {
+   "licensed": true,
+   "register_name": "Zapp Group Limited",
+   "match": "exact"
   },
   "Zaz Ventures": {
    "licensed": false,

@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2520 firms checked, 1051 matched, 1469 not found.
+Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2524 firms checked, 1054 matched, 1470 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1469)
+## Not found (1470)
 
 - &Dine
 - 01Health
@@ -1145,6 +1145,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Satispay
 - Saxton Leigh
 - Scanlans Property Management
+- SciLeads
 - Sciensus
 - Scot Lewis Associates
 - ScotRail
@@ -1476,7 +1477,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - via ScotJobsNet
 - Şişecam
 
-## Matched automatically by close name; worth a glance (152)
+## Matched automatically by close name; worth a glance (153)
 
 - 3S Money → 3S Money Club Limited (prefix)
 - AVEVA → AVEVA Solutions Ltd (prefix)
@@ -1607,6 +1608,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - TALA → Tala Energy Ltd (prefix)
 - TMF Group → TMF Global Services (UK) Limited (prefix)
 - Tarmac → Tarmac Trading Limited (prefix)
+- The Church of England → Church of England Central Services (prefix)
 - The Dune Group → Dune Advisors Limited (prefix)
 - The Hyde Group → Hyde Global Ltd (prefix)
 - The ONE Group Ltd → One Retail Group Limited (prefix)
