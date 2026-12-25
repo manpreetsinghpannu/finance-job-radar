@@ -1117,6 +1117,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Axos": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Ayvens": {
    "licensed": true,
    "register_name": "LeasePlan UK Ltd",
@@ -1196,6 +1201,11 @@
    "licensed": true,
    "register_name": "BDO LLP",
    "match": "alias"
+  },
+  "BDO in Australia": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "BEAUTY BAY": {
    "licensed": false,
@@ -1971,6 +1981,11 @@
    "licensed": true,
    "register_name": "C & C ALPHA GROUP LIMITED",
    "match": "prefix"
+  },
+  "CAE": {
+   "licensed": true,
+   "register_name": "CAE (UK) plc",
+   "match": "exact"
   },
   "CAMMACH BRYANT LIMITED": {
    "licensed": false,
@@ -5356,6 +5371,11 @@
    "licensed": true,
    "register_name": "Impax Asset Management Group plc",
    "match": "exact"
+  },
+  "Imperial Brands": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Imperial College London": {
    "licensed": true,

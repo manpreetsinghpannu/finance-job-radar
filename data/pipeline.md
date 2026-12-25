@@ -5317,5 +5317,19 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/investment-banking-m-a-expert-remote-at-crewlia-4504976261 | Crewlia | Investment Banking & M&A Expert (Remote) | United Kingdom | posted: 2026-12-25 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/graduate-finance-development-programme-at-targetjobs-uk-4505237153 | targetjobs UK | Graduate Finance Development Programme | Crewe, England, United Kingdom | posted: 2026-12-25 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-hilti-great-britain-4493832499 | Hilti Great Britain | Finance Business Partner | Manchester, England, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
+- [ ] https://www.adzuna.co.uk/jobs/details/6020425235 | Brook Green Supply | Non-Commodity Pricing Analyst | Hammersmith, West London | posted: 2026-12-25 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6020419724 | TPF Recruitment | Practice Accountant | Beddington, Croydon | posted: 2026-12-25 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6020358454 | TD Bank | Broker Dealer Accountant | Belfast, Northern Ireland | posted: 2026-12-25 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6020356370 | Citigroup | XVA Trader, Cross Asset | London, UK | posted: 2026-12-25 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6020356342 | Citigroup | MT&F In-Business Market Risk Analyst | London, UK | posted: 2026-12-25 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6020356141 | Citigroup | Systematic Credit Trader | London, UK | posted: 2026-12-25 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6020325085 | Axos | Credit Associate | UK | posted: 2026-12-25 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6020099468 | Sanctuary Group | Management Accountant | UK | posted: 2026-12-24 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6020000839 | BDO in Australia | Accountant, Business Services | UK | posted: 2026-12-24 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6020000904 | CAE | Financial Analyst - Planning & Forecasting | UK | posted: 2026-12-24 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/6019857722 | Citi | MT&F In-Business Market Risk Analyst - Citi | London, UK | posted: 2026-12-24 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6019766726 | Imperial Brands | Customer Finance Business Partner Analyst (hybrid) | Bristol, South West England | posted: 2026-12-24 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6019766558 | Chambers and Partners | Commercial Finance Business Partner | London, UK | posted: 2026-12-24 | note: via Adzuna
+- [ ] https://www.linkedin.com/jobs/view/commodities-model-validation-quantitative-analyst-at-deutsche-bank-4489637193 | Deutsche Bank | Commodities Model Validation Quantitative Analyst | London, England, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
 
 ## Processed
