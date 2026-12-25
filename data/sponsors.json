@@ -8907,6 +8907,11 @@
    "register_name": null,
    "match": "none"
   },
+  "RSM UK": {
+   "licensed": true,
+   "register_name": "RSM International Limited",
+   "match": "exact"
+  },
   "RSPB": {
    "licensed": false,
    "register_name": null,
@@ -12195,6 +12200,11 @@
   "Wise": {
    "licensed": true,
    "register_name": "UK Wise Group Ltd",
+   "match": "exact"
+  },
+  "Withers": {
+   "licensed": true,
+   "register_name": "Withers LLP",
    "match": "exact"
   },
   "Wolseley Group": {
