@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T13:23:32.145Z",
+ "generated_at": "2026-12-25T14:21:57.235Z",
  "order": [
   "finance",
   "credit",
@@ -121,7 +121,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 51,
+   "matching": 52,
    "picks": [
     {
      "title": "Graduate Programme 2027 - ACA Deal Advisory",
@@ -2065,11 +2065,6 @@
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
   },
-  "https://www.linkedin.com/jobs/view/quantity-surveyor-at-onsite-central-limited-4439903348": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
   "https://www.linkedin.com/jobs/view/quantity-surveyor-at-amentum-4468819638": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -2420,11 +2415,6 @@
    "cv": "Consulting CV",
    "score": 14
   },
-  "https://www.linkedin.com/jobs/view/reporting-performance-accountant-at-investigo-4494129161": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
-  },
   "https://www.reed.co.uk/jobs/credit-analyst-front-office/57608370": {
    "id": "credit",
    "cv": "Credit CV",
@@ -2644,11 +2634,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 24
-  },
-  "https://www.linkedin.com/jobs/view/fp-a-analyst-at-notemachine-uk-ltd-4493420536": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/trading-market-risk-advisor-eame-crude-at-exxonmobil-4451504983": {
    "id": "credit",
@@ -5149,11 +5134,6 @@
    "id": "real_estate",
    "cv": "Real Estate CV",
    "score": 4
-  },
-  "https://www.linkedin.com/jobs/view/commercial-finance-analyst-global-travel-retail-at-william-grant-sons-4497544637": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 27
   },
   "https://www.linkedin.com/jobs/view/graduate-credit-analyst-octane-capital-at-aldermore-bank-4496126902": {
    "id": "credit",
@@ -11114,6 +11094,16 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/interim-enterprise-architect-m-a-at-grant-thornton-uk-4505238128": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 17
+  },
+  "https://www.linkedin.com/jobs/view/accountant-6-months-ftc-at-ds-smith-4497196809": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 11
   }
  }
 }

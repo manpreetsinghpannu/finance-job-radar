@@ -5342,5 +5342,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/group-accountant-at-thg-4489029324 | THG | Group Accountant | Manchester, England, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/management-accountant-at-nottinghamshire-healthcare-nhs-foundation-trust-4506359173 | Nottinghamshire Healthcare NHS Foundation Trust | Management Accountant | Nottinghamshire, England, United Kingdom | posted: 2026-12-25 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/management-accountant-mujv-at-alternative-networks-now-part-of-daisy-group-4506351800 | Alternative Networks (now part of Daisy Group) | Management Accountant (MUJV) | Tidworth, England, United Kingdom | posted: 2026-12-25 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/interim-enterprise-architect-m-a-at-grant-thornton-uk-4505238128 | Grant Thornton UK | Interim Enterprise Architect - M&A | Reading, England, United Kingdom | posted: 2026-12-25 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-6-months-ftc-at-ds-smith-4497196809 | DS Smith | Accountant - 6 months FTC | Caerphilly, Wales, United Kingdom | posted: 2026-12-25 | note: via LinkedIn
 
 ## Processed
