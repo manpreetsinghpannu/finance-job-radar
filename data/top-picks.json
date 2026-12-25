@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T04:24:45.286Z",
+ "generated_at": "2026-12-25T05:24:50.651Z",
  "order": [
   "finance",
   "credit",
@@ -1049,11 +1049,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 1
-  },
-  "https://www.reed.co.uk/jobs/commercial-analyst/57562782": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 5
   },
   "https://careers.ey.com/ey/job/Barcelona-Consultora-Asesoramiento-Financiero-Corporate-Treasury-08017/1382166733/": {
    "id": "finance",

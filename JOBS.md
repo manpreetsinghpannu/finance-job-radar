@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Fri 25 Dec, 04:24** (UK time) · **2161 open roles** at 1288 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Fri 25 Dec, 05:24** (UK time) · **2160 open roles** at 1288 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,25 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Fri 25 Dec, 04:12** · hourly scan · checked 204 boards · **3 new roles**
+**Fri 25 Dec, 05:13** · hourly scan · checked 204 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-24 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-hilti-great-britain-4493832499) | Hilti Great Britain | Manchester, England, United Kingdom | ❔ |
-
-### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-25 | [Investment Banking & M&A Expert (Remote)](https://www.linkedin.com/jobs/view/investment-banking-m-a-expert-remote-at-crewlia-4504976261) | Crewlia | United Kingdom | ❔ |
-
-### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-25 | [Graduate Finance Development Programme](https://www.linkedin.com/jobs/view/graduate-finance-development-programme-at-targetjobs-uk-4505237153) | targetjobs UK | Crewe, England, United Kingdom | ❔ |
+Nothing new this time. The last scan that found something was **Fri 25 Dec, 04:12** (3: Finance 1 · Investment 1 · Other 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -74,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Friday 25 December
+
+<sub>Nothing new at: 05:13</sub>
 
 <details>
 <summary><b>04:12</b> · hourly scan · <b>3 new</b> → Finance 1 · Investment 1 · Other 1</summary>
@@ -2263,13 +2249,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 05:15</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1394)](#finance-fpa-cv-1394) · [Credit (204)](#credit-cv-204) · [Equity (60)](#equity-cv-60) · [Investment (194)](#investment-ib--pe-cv-194) · [Consulting (31)](#consulting-cv-31) · [Real Estate (36)](#real-estate-cv-36) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (200)](#other-fits-no-cv-closely-may-still-be-worth-a-look-200)
+Everything matched so far, newest first within each CV: [Finance (1393)](#finance-fpa-cv-1393) · [Credit (204)](#credit-cv-204) · [Equity (60)](#equity-cv-60) · [Investment (194)](#investment-ib--pe-cv-194) · [Consulting (31)](#consulting-cv-31) · [Real Estate (36)](#real-estate-cv-36) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (200)](#other-fits-no-cv-closely-may-still-be-worth-a-look-200)
 
-### Finance (FP&A) CV: 1394
+### Finance (FP&A) CV: 1393
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3606,7 +3590,6 @@ Everything matched so far, newest first within each CV: [Finance (1394)](#financ
 | 2026-11-12 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-cms-uk-4482137543) | CMS UK | Greater London, England, United Kingdom | ❔ |
 | 2026-11-12 | [Commercial Finance Partner](https://gsk.wd5.myworkdayjobs.com/gskcareers/job/Durham-Blackwell-Street/Commercial-Finance-Partner_451127-1) | GSK | Durham Blackwell Street | ✅ |
 | 2026-11-12 | [Commercial & Investment Bank GF&BM – Global Commodities Group – Product Control – Associate – London](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210767645) | JPMorgan Chase | LONDON, United Kingdom | ✅ |
-| 2026-11-12 | [Commercial Analyst](https://www.reed.co.uk/jobs/commercial-analyst/57562782) | Keeler Recruitment | Norwich, Norfolk | ❔ |
 | 2026-11-12 | [Financial Controller (12 Months Fixed Term Contract)](https://www.linkedin.com/jobs/view/financial-controller-12-months-fixed-term-contract-at-bnp-paribas-asset-management-4490381210) | BNP Paribas Asset Management | London, England, United Kingdom | ✅ |
 | 2026-11-12 | [Commercial Planning & Forecasting Accountant](https://www.linkedin.com/jobs/view/commercial-planning-forecasting-accountant-at-hargreaves-land-4489283547) | Hargreaves Land | Newcastle Upon Tyne, England, United Kingdom | ❔ |
 | — | [Financial Analyst](https://www.reed.co.uk/jobs/financial-analyst/57558031) | Morgan McKinley | London | ✅ |
@@ -4473,10 +4456,11 @@ Everything matched so far, newest first within each CV: [Finance (1394)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>637 roles taken off the list because the firm closed the posting</summary>
+<summary>633 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Fri 25 Dec, 05:21 | Commercial Analyst | Keeler Recruitment |
 | Fri 25 Dec, 04:14 | Quantity Surveyor - Construction | Siemens Energy |
 | Fri 25 Dec, 04:14 | VAT Accountant | Informa |
 | Fri 25 Dec, 04:13 | FP&A Analyst | s1jobs |
@@ -5109,10 +5093,5 @@ Everything matched so far, newest first within each CV: [Finance (1394)](#financ
 | Fri 18 Dec, 07:18 | Portfolio Analyst MMH261117-4 | Momentum |
 | Fri 18 Dec, 05:27 | Finance Analyst | Robert Walters |
 | Fri 18 Dec, 05:27 | Finance Analyst | Harper May Ltd |
-| Fri 18 Dec, 05:18 | Quant Researcher - Multi Strat | Man Group |
-| Fri 18 Dec, 05:17 | Financial Analyst | HiJob.work |
-| Fri 18 Dec, 05:16 | Management Accountant | United Infrastructure Ltd |
-| Fri 18 Dec, 05:16 | Group Finance Analyst | C&C Group |
-| Fri 18 Dec, 05:15 | Investment Accountant - NGED | National Grid |
 
 </details>
