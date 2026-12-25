@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T17:14:01.786Z",
+ "generated_at": "2026-12-25T17:36:48.499Z",
  "order": [
   "finance",
   "credit",
@@ -1769,11 +1769,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 7
-  },
-  "https://www.linkedin.com/jobs/view/graduate-finance-programme-at-targetjobs-uk-4492551053": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
   },
   "https://www.reed.co.uk/jobs/assistant-accountant/57595279": {
    "id": "finance",
@@ -11140,15 +11135,15 @@
    "cv": "Finance (FP&A) CV",
    "score": 15
   },
-  "https://www.linkedin.com/jobs/view/financial-accountant-at-zapp-4505261152": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 12
-  },
   "https://www.linkedin.com/jobs/view/graduate-asset-investment-management-asset-operations-warwick-at-national-grid-4495761279": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/financial-accountant-at-zapp-4505261152": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
   },
   "https://www.linkedin.com/jobs/view/billing-and-revenue-accountant-at-scileads-4495498750": {
    "id": "finance",
