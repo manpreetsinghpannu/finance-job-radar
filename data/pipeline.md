@@ -5332,5 +5332,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.adzuna.co.uk/jobs/details/6019766558 | Chambers and Partners | Commercial Finance Business Partner | London, UK | posted: 2026-12-24 | note: via Adzuna
 - [ ] https://www.linkedin.com/jobs/view/commodities-model-validation-quantitative-analyst-at-deutsche-bank-4489637193 | Deutsche Bank | Commodities Model Validation Quantitative Analyst | London, England, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-127939309 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/graduate-programme-2027-acca-cia-risk-assurance-and-advisory-at-menzies-llp-4465616985 | Menzies LLP | Graduate Programme 2027 - ACCA / CIA - Risk Assurance and Advisory | London, England, United Kingdom | posted: 2026-12-25 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-programme-2027-aca-deal-advisory-at-menzies-llp-4465627187 | Menzies LLP | Graduate Programme 2027 - ACA Deal Advisory | Manchester, England, United Kingdom | posted: 2026-12-25 | note: via LinkedIn
 
 ## Processed

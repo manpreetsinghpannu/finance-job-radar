@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T08:21:33.536Z",
+ "generated_at": "2026-12-25T09:25:07.927Z",
  "order": [
   "finance",
   "credit",
@@ -121,8 +121,20 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 50,
+   "matching": 51,
    "picks": [
+    {
+     "title": "Graduate Programme 2027 - ACA Deal Advisory",
+     "company": "Menzies LLP",
+     "location": "Manchester, England, United Kingdom",
+     "posted": "2026-12-25",
+     "url": "https://www.linkedin.com/jobs/view/graduate-programme-2027-aca-deal-advisory-at-menzies-llp-4465627187",
+     "score": 21,
+     "why": [
+      "Deal Advisory"
+     ],
+     "sponsor": true
+    },
     {
      "title": "Corporate Finance Graduate – ACA 2027",
      "company": "Azets",
@@ -134,25 +146,13 @@
       "Corporate Finance"
      ],
      "sponsor": true
-    },
-    {
-     "title": "Financial Analyst, Portfolio Valuation and Fund Advisory Services (Structured Products), 2027 Graduate - London",
-     "company": "Houlihan Lokey",
-     "location": "London, UK",
-     "posted": "2026-12-19",
-     "url": "https://hl.wd1.myworkdayjobs.com/campus/job/London-UK/Financial-Analyst--Portfolio-Valuation-and-Fund-Advisory-Services--Structured-Products---2027-Graduate---London_R3864",
-     "score": 20,
-     "why": [
-      "Valuation"
-     ],
-     "sponsor": true
     }
    ]
   },
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 19,
+   "matching": 21,
    "picks": [
     {
      "title": "Strategy Analyst",
@@ -11109,6 +11109,16 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/graduate-programme-2027-acca-cia-risk-assurance-and-advisory-at-menzies-llp-4465616985": {
+   "id": "consulting",
+   "cv": "Consulting CV",
+   "score": 16
+  },
+  "https://www.linkedin.com/jobs/view/graduate-programme-2027-aca-deal-advisory-at-menzies-llp-4465627187": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 21
   }
  }
 }

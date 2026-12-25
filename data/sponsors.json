@@ -7067,6 +7067,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Menzies LLP": {
+   "licensed": true,
+   "register_name": "Menzies LLP",
+   "match": "exact"
+  },
   "Meraki Talent": {
    "licensed": false,
    "register_name": null,
