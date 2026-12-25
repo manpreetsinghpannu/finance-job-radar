@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Fri 25 Dec, 23:18** (UK time) · **2180 open roles** at 1296 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Fri 25 Dec, 23:39** (UK time) · **2179 open roles** at 1296 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Fri 25 Dec, 23:09** · hourly scan · checked 204 boards · **1 new role**
+**Fri 25 Dec, 23:29** · hourly scan · checked 204 boards · **1 new role**
 
 ### Consulting CV: 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-23 | [Data Management Consultant](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/London/Data-Management-Consultant_R00362747) | Accenture | London | ❔ |
+| 2026-12-25 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-tiptopjob-4506361082) | TipTopJob | Basingstoke, England, United Kingdom | ❔ |
 
 ## Top picks for each CV
 
@@ -64,13 +64,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Friday 25 December
 
 <details>
-<summary><b>23:09</b> · hourly scan · <b>1 new</b> → Consulting 1</summary>
+<summary><b>23:29</b> · hourly scan · <b>1 new</b> → Other 1</summary>
 
-#### Consulting CV: 1
+#### Other (fits no CV closely, may still be worth a look): 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-23 | [Data Management Consultant](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/London/Data-Management-Consultant_R00362747) | Accenture | London | ❔ |
+| 2026-12-25 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-tiptopjob-4506361082) | TipTopJob | Basingstoke, England, United Kingdom | ❔ |
 
 </details>
 
@@ -2217,22 +2217,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-### Friday 18 December
-
-<details>
-<summary><b>23:21</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-18 | [Financial Analyst, Portfolio Valuation and Fund Advisory Services (Structured Products), 2027 Graduate - London](https://www.linkedin.com/jobs/view/financial-analyst-portfolio-valuation-and-fund-advisory-services-structured-products-2027-graduate-london-at-houlihan-lokey-4504170703) | Houlihan Lokey | London, England, United Kingdom | ✅ |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1402)](#finance-fpa-cv-1402) · [Credit (208)](#credit-cv-208) · [Equity (60)](#equity-cv-60) · [Investment (196)](#investment-ib--pe-cv-196) · [Consulting (33)](#consulting-cv-33) · [Real Estate (37)](#real-estate-cv-37) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (203)](#other-fits-no-cv-closely-may-still-be-worth-a-look-203)
+Everything matched so far, newest first within each CV: [Finance (1402)](#finance-fpa-cv-1402) · [Credit (208)](#credit-cv-208) · [Equity (60)](#equity-cv-60) · [Investment (195)](#investment-ib--pe-cv-195) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (204)](#other-fits-no-cv-closely-may-still-be-worth-a-look-204)
 
 ### Finance (FP&A) CV: 1402
 
@@ -3919,14 +3906,13 @@ Everything matched so far, newest first within each CV: [Finance (1402)](#financ
 | 2026-10-21 | [Quantitative Research Analyst](https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/London-GBR/Quantitative-Research-Analyst_R107074) | PIMCO | London, GBR | ✅ |
 | 2026-10-19 | [Quantitative Investment Analyst - Investment Data Insights](https://troweprice.wd5.myworkdayjobs.com/trowepriceinternational/job/London-Warwick-Court/Quantitative-Investment-Analyst---Investment-Data-Insights_83998-1) | T. Rowe Price | London, Warwick Court | ✅ |
 
-### Investment (IB / PE) CV: 196
+### Investment (IB / PE) CV: 195
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-12-25 | [Graduate Programme 2027 - ACA Deal Advisory](https://www.linkedin.com/jobs/view/graduate-programme-2027-aca-deal-advisory-at-menzies-llp-4465627187) | Menzies LLP | Manchester, England, United Kingdom | ✅ |
 | 2026-12-25 | [Investment Banking & M&A Expert (Remote)](https://www.linkedin.com/jobs/view/investment-banking-m-a-expert-remote-at-crewlia-4504976261) | Crewlia | United Kingdom | ❔ |
 | 2026-12-25 | [Interim Enterprise Architect - M&A](https://www.linkedin.com/jobs/view/interim-enterprise-architect-m-a-at-grant-thornton-uk-4505238128) | Grant Thornton UK | Reading, England, United Kingdom | ✅ |
-| 2026-12-25 | [Investment Banking Expert (Remote)](https://www.linkedin.com/jobs/view/investment-banking-expert-remote-at-crewlia-4504979171) | Crewlia | United Kingdom | ❔ |
 | — | [Transaction Services Executive Scotland](https://www.s1jobs.com/job/transaction-services-executive-scotland-127935647) | S1Jobs | Scotland | ❔ |
 | 2026-12-24 | [Buy-Side M&A Consultant](https://www.linkedin.com/jobs/view/buy-side-m-a-consultant-at-biomeq-4506172960) | BiomeQ | United Kingdom | ❔ |
 | 2026-12-23 | [Corporate Finance Graduate – ACA 2027](https://www.linkedin.com/jobs/view/corporate-finance-graduate-%E2%80%93-aca-2027-at-azets-4505937253) | Azets | Ipswich, England, United Kingdom | ✅ |
@@ -4246,7 +4232,7 @@ Everything matched so far, newest first within each CV: [Finance (1402)](#financ
 | 2026-11-08 | [Investment Operations Analyst](https://www.linkedin.com/jobs/view/investment-operations-analyst-at-lgps-central-4488771441) | LGPS Central | Wolverhampton, England, United Kingdom | ✅ |
 | 2026-11-03 | [UK Product Team – NAV & Valuation Oversight - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210804341) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 
-### Other (fits no CV closely, may still be worth a look): 203
+### Other (fits no CV closely, may still be worth a look): 204
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -4255,6 +4241,7 @@ Everything matched so far, newest first within each CV: [Finance (1402)](#financ
 | 2026-12-25 | [Valuations Analyst (Graduate Scheme) ACA](https://www.linkedin.com/jobs/view/valuations-analyst-graduate-scheme-aca-at-targetjobs-uk-4505261113) | targetjobs UK | Guildford, England, United Kingdom | ❔ |
 | 2026-12-25 | [Graduate Asset Investment Management, Asset Operations, Warwick](https://www.linkedin.com/jobs/view/graduate-asset-investment-management-asset-operations-warwick-at-national-grid-4495761279) | National Grid | Warwick, England, United Kingdom | ✅ |
 | 2026-12-25 | [Quantity Surveyor MEP Specialist](https://www.linkedin.com/jobs/view/quantity-surveyor-mep-specialist-at-tetra-tech-europe-4473284006) | Tetra Tech Europe | London, England, United Kingdom | ✅ |
+| 2026-12-25 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-tiptopjob-4506361082) | TipTopJob | Basingstoke, England, United Kingdom | ❔ |
 | 2026-12-24 | [Finance Graduate Scheme](https://www.linkedin.com/jobs/view/finance-graduate-scheme-at-targetjobs-uk-4504956518) | targetjobs UK | Bristol, England, United Kingdom | ❔ |
 | 2026-12-24 | [Finance Graduate Programme](https://www.linkedin.com/jobs/view/finance-graduate-programme-at-targetjobs-uk-4504992966) | targetjobs UK | Crewe, England, United Kingdom | ❔ |
 | 2026-12-24 | [Structured Trade Finance Graduate (12 Month FTC)](https://www.linkedin.com/jobs/view/structured-trade-finance-graduate-12-month-ftc-at-targetjobs-uk-4505211129) | targetjobs UK | London Area, United Kingdom | ❔ |
@@ -4457,11 +4444,12 @@ Everything matched so far, newest first within each CV: [Finance (1402)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>585 roles taken off the list because the firm closed the posting</summary>
+<summary>576 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Fri 25 Dec, 23:12 | Management Accountant | Debenhams Group |
+| Fri 25 Dec, 23:36 | Investment Banking Expert (Remote) | Crewlia |
+| Fri 25 Dec, 23:33 | Management Accountant | Debenhams Group |
 | Fri 25 Dec, 22:36 | Treasury Administration Officer | Sibanye-Stillwater |
 | Fri 25 Dec, 22:36 | Assistant Accountant | Altum Consulting |
 | Fri 25 Dec, 21:15 | Global Graduate Programme 2027: Finance | BAT |
@@ -5036,15 +5024,5 @@ Everything matched so far, newest first within each CV: [Finance (1402)](#financ
 | Sat 19 Dec, 00:20 | Management Accountant | MacGregor Black |
 | Sat 19 Dec, 00:20 | Leveraged Finance Analyst - AI Trainer | DataAnnotation |
 | Sat 19 Dec, 00:20 | Equity Research Associate - AI Trainer | DataAnnotation |
-| Fri 18 Dec, 23:33 | Finance Associate | via ScotJobsNet |
-| Fri 18 Dec, 23:32 | Regional Accountant Americas | via ScotJobsNet |
-| Fri 18 Dec, 23:32 | Accountant – UK Fuels | via ScotJobsNet |
-| Fri 18 Dec, 23:31 | Investment Operations Analyst | via ScotJobsNet |
-| Fri 18 Dec, 23:31 | Group Finance Analyst | via ScotJobsNet |
-| Fri 18 Dec, 23:31 | Associate Accountant / Finance Associate | via ScotJobsNet |
-| Fri 18 Dec, 23:31 | Financial Analyst – Glasgow | via ScotJobsNet |
-| Fri 18 Dec, 23:26 | Commercial Finance Associate | Artscapy |
-| Fri 18 Dec, 23:24 | Associate, Corporate Banking | TD Securities |
-| Fri 18 Dec, 23:23 | Assistant Financial Accountant | Bayman Atkinson Smythe |
 
 </details>

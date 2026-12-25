@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T23:18:48.810Z",
+ "generated_at": "2026-12-25T23:39:46.251Z",
  "order": [
   "finance",
   "credit",
@@ -10895,11 +10895,6 @@
    "cv": "Credit CV",
    "score": 13
   },
-  "https://www.linkedin.com/jobs/view/investment-banking-expert-remote-at-crewlia-4504979171": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 8
-  },
   "https://www.linkedin.com/jobs/view/investment-banking-m-a-expert-remote-at-crewlia-4504976261": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -11140,10 +11135,10 @@
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
   },
-  "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/London/Data-Management-Consultant_R00362747": {
-   "id": "consulting",
-   "cv": "Consulting CV",
-   "score": 15
+  "https://www.linkedin.com/jobs/view/quantity-surveyor-at-tiptopjob-4506361082": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }
