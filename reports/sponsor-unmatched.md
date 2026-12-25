@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2513 firms checked, 1047 matched, 1466 not found.
+Register: downloaded 2026-12-19 from https://assets.publishing.service.gov.uk/media/6b24f791e5a4867a05ed28e4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-18.csv. 2514 firms checked, 1047 matched, 1467 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1466)
+## Not found (1467)
 
 - &Dine
 - 01Health
@@ -1392,6 +1392,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Vonage
 - W Talent
 - WEALTHLINK RECRUITMENT LTD
+- WGM Engineering Ltd
 - WH Finance Ltd
 - WH Scott
 - WILDERNESS WAY

@@ -5334,5 +5334,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-127939309 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
 - [ ] https://www.linkedin.com/jobs/view/graduate-programme-2027-acca-cia-risk-assurance-and-advisory-at-menzies-llp-4465616985 | Menzies LLP | Graduate Programme 2027 - ACCA / CIA - Risk Assurance and Advisory | London, England, United Kingdom | posted: 2026-12-25 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/graduate-programme-2027-aca-deal-advisory-at-menzies-llp-4465627187 | Menzies LLP | Graduate Programme 2027 - ACA Deal Advisory | Manchester, England, United Kingdom | posted: 2026-12-25 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/credit-est-operations-specialist-ii-at-moody-s-corporation-4498212061 | Moody's Corporation | Credit Est Operations Specialist II | London, England, United Kingdom | posted: 2026-12-25 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-at-wgm-engineering-ltd-4506192351 | WGM Engineering Ltd | Quantity Surveyor | Glasgow, Scotland, United Kingdom | posted: 2026-12-24 | note: via LinkedIn
 
 ## Processed

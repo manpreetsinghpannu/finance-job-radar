@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T10:21:04.612Z",
+ "generated_at": "2026-12-25T10:47:32.911Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 55,
+   "matching": 56,
    "picks": [
     {
      "title": "Wholesale Credit Risk – EMEA Emerging Markets - Associate",
@@ -4979,11 +4979,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 12
-  },
-  "https://www.linkedin.com/jobs/view/accountant-at-acca-careers-4498515863": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
   },
   "https://www.reed.co.uk/jobs/trainee-graduate-finance-assistant/57650096": {
    "id": "other",
@@ -11099,6 +11094,16 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 21
+  },
+  "https://www.linkedin.com/jobs/view/credit-est-operations-specialist-ii-at-moody-s-corporation-4498212061": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 6
+  },
+  "https://www.linkedin.com/jobs/view/quantity-surveyor-at-wgm-engineering-ltd-4506192351": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }

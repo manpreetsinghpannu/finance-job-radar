@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Fri 25 Dec, 10:21** (UK time) · **2171 open roles** at 1292 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Fri 25 Dec, 10:47** (UK time) · **2172 open roles** at 1293 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,9 +10,19 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Fri 25 Dec, 10:12** · hourly scan · checked 204 boards · **0 new roles**
+**Fri 25 Dec, 10:39** · hourly scan · checked 204 boards · **2 new roles**
 
-Nothing new this time. The last scan that found something was **Fri 25 Dec, 09:12** (2: Investment 1 · Consulting 1); open it in the scan log below.
+### Credit CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-25 | [Credit Est Operations Specialist II](https://www.linkedin.com/jobs/view/credit-est-operations-specialist-ii-at-moody-s-corporation-4498212061) | Moody's Corporation | London, England, United Kingdom | ✅ |
+
+### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-24 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-wgm-engineering-ltd-4506192351) | WGM Engineering Ltd | Glasgow, Scotland, United Kingdom | ❔ |
 
 ## Top picks for each CV
 
@@ -23,7 +33,7 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 1. [Commercial Finance Analyst - Retail Costs / Shrink](https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400103813) · Sainsbury's · London, London, United Kingdom · posted 2026-12-18 · ✅
 2. [Junior Commercial Finance Business Partner SBH](https://diageo.wd3.myworkdayjobs.com/diageo_careers/job/London-England/Junior-Commercial-Finance-Business-Partner-SBH_JR1131384-1) · Diageo · London, England · posted 2026-12-15 · ✅
 
-**Credit CV** (55 matching)
+**Credit CV** (56 matching)
 
 1. [Wholesale Credit Risk – EMEA Emerging Markets - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210817814) · JPMorgan Chase · LONDON, United Kingdom · posted 2026-12-18 · ✅
 2. [Junior Credit Risk Analyst - Business Banking](https://www.linkedin.com/jobs/view/junior-credit-risk-analyst-business-banking-at-hsbc-4505451328) · HSBC · Leeds, England, United Kingdom · posted 2026-12-22 · ✅
@@ -58,6 +68,23 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Friday 25 December
+
+<details>
+<summary><b>10:39</b> · hourly scan · <b>2 new</b> → Credit 1 · Other 1</summary>
+
+#### Credit CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-25 | [Credit Est Operations Specialist II](https://www.linkedin.com/jobs/view/credit-est-operations-specialist-ii-at-moody-s-corporation-4498212061) | Moody's Corporation | London, England, United Kingdom | ✅ |
+
+#### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-24 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-wgm-engineering-ltd-4506192351) | WGM Engineering Ltd | Glasgow, Scotland, United Kingdom | ❔ |
+
+</details>
 
 <sub>Nothing new at: 10:12, 09:43</sub>
 
@@ -2263,9 +2290,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1397)](#finance-fpa-cv-1397) · [Credit (208)](#credit-cv-208) · [Equity (60)](#equity-cv-60) · [Investment (195)](#investment-ib--pe-cv-195) · [Consulting (32)](#consulting-cv-32) · [Real Estate (36)](#real-estate-cv-36) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (202)](#other-fits-no-cv-closely-may-still-be-worth-a-look-202)
+Everything matched so far, newest first within each CV: [Finance (1396)](#finance-fpa-cv-1396) · [Credit (209)](#credit-cv-209) · [Equity (60)](#equity-cv-60) · [Investment (195)](#investment-ib--pe-cv-195) · [Consulting (32)](#consulting-cv-32) · [Real Estate (36)](#real-estate-cv-36) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (203)](#other-fits-no-cv-closely-may-still-be-worth-a-look-203)
 
-### Finance (FP&A) CV: 1397
+### Finance (FP&A) CV: 1396
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3156,7 +3183,6 @@ Everything matched so far, newest first within each CV: [Finance (1397)](#financ
 | — | [Client Accountant](https://www.reed.co.uk/jobs/client-accountant/57646675) | Scanlans Property Management | Manchester, Lancashire | ❔ |
 | — | [Qualified Accountant](https://www.reed.co.uk/jobs/qualified-accountant/57646496) | Maple Tree Accountants | Goring, Reading, Berkshire | ❔ |
 | 2026-12-03 | [Operations Accountant](https://www.linkedin.com/jobs/view/operations-accountant-at-the-hain-celestial-group-4489083932) | The Hain Celestial Group | Histon, England, United Kingdom | ❔ |
-| 2026-12-03 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-acca-careers-4498515863) | ACCA Careers | West Sussex, England, United Kingdom | ❔ |
 | 2026-12-03 | [Treasury Specialist - 12 Month FTC](https://www.linkedin.com/jobs/view/treasury-specialist-12-month-ftc-at-beazley-4471918258) | Beazley | London, England, United Kingdom | ✅ |
 | 2026-12-03 | [Treasury Specialist](https://www.linkedin.com/jobs/view/treasury-specialist-at-cooper-parry-finance-recruitment-4498142750) | Cooper Parry Finance Recruitment | Aberdeen, Scotland, United Kingdom | ❔ |
 | 2026-12-02 | [Financial Analyst II (FP&A & Commercial Finance)](https://www.linkedin.com/jobs/view/financial-analyst-ii-fp-a-commercial-finance-at-zebra-technologies-4495402547) | Zebra Technologies | Bourne End, England, United Kingdom | ✅ |
@@ -3667,7 +3693,7 @@ Everything matched so far, newest first within each CV: [Finance (1397)](#financ
 | — | [Production Accountant - TV/Film](https://www.reed.co.uk/jobs/production-accountant-tv-film/57658610) | Handle Recruitment | London | ✅ |
 | — | [assistant accountant](https://www.reed.co.uk/jobs/assistant-accountant/57658233) | Page Group | Cambridge, Cambridgeshire | ❔ |
 
-### Credit CV: 208
+### Credit CV: 209
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3675,6 +3701,7 @@ Everything matched so far, newest first within each CV: [Finance (1397)](#financ
 | 2026-12-25 | [XVA Trader, Cross Asset](https://www.adzuna.co.uk/jobs/details/6020356370) | Citigroup | London, UK | ❔ |
 | 2026-12-25 | [Systematic Credit Trader](https://www.adzuna.co.uk/jobs/details/6020356141) | Citigroup | London, UK | ❔ |
 | 2026-12-25 | [Credit Associate](https://www.adzuna.co.uk/jobs/details/6020325085) | Axos | UK | ❔ |
+| 2026-12-25 | [Credit Est Operations Specialist II](https://www.linkedin.com/jobs/view/credit-est-operations-specialist-ii-at-moody-s-corporation-4498212061) | Moody's Corporation | London, England, United Kingdom | ✅ |
 | — | [SME Policy and Credit Risk Analyst](https://jobs.smartrecruiters.com/shawbrook/744000168874614-sme-policy-and-credit-risk-analyst) | Shawbrook | London, England, United Kingdom | ✅ |
 | 2026-12-24 | [Leveraged Finance Credit Risk 2LoD - Michael Page](https://www.reed.co.uk/jobs/leveraged-finance-credit-risk-2lod-michael-page/57712594) | eFinancialCareers | London | ✅ |
 | 2026-12-24 | [MT&F In-Business Market Risk Analyst - Citi](https://www.adzuna.co.uk/jobs/land/ad/6019857722) | Citi | London, UK | ✅ |
@@ -4269,7 +4296,7 @@ Everything matched so far, newest first within each CV: [Finance (1397)](#financ
 | 2026-11-08 | [Investment Operations Analyst](https://www.linkedin.com/jobs/view/investment-operations-analyst-at-lgps-central-4488771441) | LGPS Central | Wolverhampton, England, United Kingdom | ✅ |
 | 2026-11-03 | [UK Product Team – NAV & Valuation Oversight - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210804341) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 
-### Other (fits no CV closely, may still be worth a look): 202
+### Other (fits no CV closely, may still be worth a look): 203
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -4280,6 +4307,7 @@ Everything matched so far, newest first within each CV: [Finance (1397)](#financ
 | 2026-12-24 | [Structured Trade Finance Graduate (12 Month FTC)](https://www.linkedin.com/jobs/view/structured-trade-finance-graduate-12-month-ftc-at-targetjobs-uk-4505211129) | targetjobs UK | London Area, United Kingdom | ❔ |
 | 2026-12-24 | [Quant Researcher - Macro; Futures / FX - Man Group plc](https://www.reed.co.uk/jobs/quant-researcher-macro-futures-fx-man-group-plc/57710700) | eFinancialCareers | London | ✅ |
 | 2026-12-24 | [Commodities Model Validation Quantitative Analyst](https://www.linkedin.com/jobs/view/commodities-model-validation-quantitative-analyst-at-deutsche-bank-4489637193) | Deutsche Bank | London, England, United Kingdom | ❔ |
+| 2026-12-24 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-wgm-engineering-ltd-4506192351) | WGM Engineering Ltd | Glasgow, Scotland, United Kingdom | ❔ |
 | — | [Managing Quantity Surveyor 1238100](https://www.s1jobs.com/job/managing-quantity-surveyor-1238100-127931820) | S1Jobs | Scotland | ❔ |
 | — | [Graduate Finance Assistant](https://www.reed.co.uk/jobs/graduate-finance-assistant/57710201) | Hays Specialist Recruitment Limited | South Croydon, Surrey | ❔ |
 | — | [Quantity Surveyor Allan Water House 102674 501569](https://www.s1jobs.com/job/quantity-surveyor-allan-water-house-102674-501569-127934457) | S1Jobs | Scotland | ❔ |
@@ -4479,10 +4507,11 @@ Everything matched so far, newest first within each CV: [Finance (1397)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>620 roles taken off the list because the firm closed the posting</summary>
+<summary>619 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Fri 25 Dec, 10:42 | Accountant | ACCA Careers |
 | Fri 25 Dec, 10:19 | Financial Accountant | The Travel Corporation |
 | Fri 25 Dec, 10:13 | Credit Risk Modeller - Permanent | Collective.work |
 | Fri 25 Dec, 09:52 | Statutory Accountant Part Qualified | S1Jobs |
@@ -5101,7 +5130,5 @@ Everything matched so far, newest first within each CV: [Finance (1397)](#financ
 | Fri 18 Dec, 11:19 | Inventory Accountant - Airbus Belfast Ltd | Airbus |
 | Fri 18 Dec, 11:17 | Corporate Finance Specialist | Eden Scott |
 | Fri 18 Dec, 11:16 | Group Financial Controller | Kennedy Pearce Consulting |
-| Fri 18 Dec, 10:25 | Application Configuration Specialist (eFront/Private Markets) | Hays Specialist Recruitment Limited |
-| Fri 18 Dec, 10:23 | Management Accountant - Welsh Desirable | ACCA Careers |
 
 </details>

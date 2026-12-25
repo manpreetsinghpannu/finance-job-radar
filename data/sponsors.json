@@ -11917,6 +11917,11 @@
    "register_name": "WEX Europe Limited",
    "match": "exact"
   },
+  "WGM Engineering Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "WH Finance Ltd": {
    "licensed": false,
    "register_name": null,
