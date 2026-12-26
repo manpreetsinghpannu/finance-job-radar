@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sat 26 Dec, 16:13** (UK time) · **2161 open roles** at 1277 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sat 26 Dec, 16:37** (UK time) · **2163 open roles** at 1277 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,15 +10,25 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sat 26 Dec, 16:04** · hourly scan · checked 204 boards · **0 new roles**
+**Sat 26 Dec, 16:26** · hourly scan · checked 204 boards · **2 new roles**
 
-Nothing new this time. The last scan that found something was **Sat 26 Dec, 15:12** (1: Fund 1); open it in the scan log below.
+### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-26 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-lockheed-martin-4504708391) | Lockheed Martin | Ampthill, England, United Kingdom | ✅ |
+
+### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-26 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-skanska-costain-strabag-joint-venture-4498582192) | Skanska Costain STRABAG Joint Venture | London, England, United Kingdom | ❔ |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days at firms with a sponsor licence, ranked on title fit, junior level, how recent, London and sponsor licence. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (311 matching)
+**Finance (FP&A) CV** (312 matching)
 
 1. [Commercial Finance Analyst - Retail Costs / Shrink](https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400103813) · Sainsbury's · London, London, United Kingdom · posted 2026-12-18 · ✅
 2. [Junior Commercial Finance Business Partner SBH](https://diageo.wd3.myworkdayjobs.com/diageo_careers/job/London-England/Junior-Commercial-Finance-Business-Partner-SBH_JR1131384-1) · Diageo · London, England · posted 2026-12-15 · ✅
@@ -60,6 +70,23 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Saturday 26 December
 
 <sub>Nothing new at: 16:04</sub>
+
+<details>
+<summary><b>16:26</b> · hourly scan · <b>2 new</b> → Finance 1 · Other 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-26 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-lockheed-martin-4504708391) | Lockheed Martin | Ampthill, England, United Kingdom | ✅ |
+
+#### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-26 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-skanska-costain-strabag-joint-venture-4498582192) | Skanska Costain STRABAG Joint Venture | London, England, United Kingdom | ❔ |
+
+</details>
 
 <details>
 <summary><b>15:12</b> · hourly scan · <b>1 new</b> → Fund 1</summary>
@@ -2103,12 +2130,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1391)](#finance-fpa-cv-1391) · [Credit (208)](#credit-cv-208) · [Equity (59)](#equity-cv-59) · [Investment (193)](#investment-ib--pe-cv-193) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (199)](#other-fits-no-cv-closely-may-still-be-worth-a-look-199)
+Everything matched so far, newest first within each CV: [Finance (1392)](#finance-fpa-cv-1392) · [Credit (208)](#credit-cv-208) · [Equity (59)](#equity-cv-59) · [Investment (193)](#investment-ib--pe-cv-193) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (200)](#other-fits-no-cv-closely-may-still-be-worth-a-look-200)
 
-### Finance (FP&A) CV: 1391
+### Finance (FP&A) CV: 1392
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| 2026-12-26 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-lockheed-martin-4504708391) | Lockheed Martin | Ampthill, England, United Kingdom | ✅ |
 | 2026-12-26 | [Operations Finance Analyst](https://www.adzuna.co.uk/jobs/details/6021380469) | Thermo Fisher Scientific | UK | ❔ |
 | 2026-12-26 | [Junior Location Accountant- NEC](https://www.linkedin.com/jobs/view/junior-location-accountant-nec-at-levy-4506394208) | Levy | Birmingham, England, United Kingdom | ✅ |
 | 2026-12-26 | [Group Management Accountant](https://www.adzuna.co.uk/jobs/land/ad/6021350453) | Lumi Global | London, UK | ❔ |
@@ -4107,6 +4135,7 @@ Everything matched so far, newest first within each CV: [Finance (1391)](#financ
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-12-26 | [Graduate Inward Investment Officer](https://www.linkedin.com/jobs/view/graduate-inward-investment-officer-at-targetjobs-uk-4505283002) | targetjobs UK | Huddersfield, England, United Kingdom | ❔ |
+| 2026-12-26 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-skanska-costain-strabag-joint-venture-4498582192) | Skanska Costain STRABAG Joint Venture | London, England, United Kingdom | ❔ |
 | 2026-12-25 | [Graduate Finance Development Programme](https://www.linkedin.com/jobs/view/graduate-finance-development-programme-at-targetjobs-uk-4505237153) | targetjobs UK | Crewe, England, United Kingdom | ❔ |
 | — | [Quantity Surveyor](https://www.s1jobs.com/job/quantity-surveyor-127939309) | S1Jobs | Scotland | ❔ |
 | 2026-12-25 | [Valuations Analyst (Graduate Scheme) ACA](https://www.linkedin.com/jobs/view/valuations-analyst-graduate-scheme-aca-at-targetjobs-uk-4505261113) | targetjobs UK | Guildford, England, United Kingdom | ❔ |
@@ -4313,8 +4342,8 @@ Everything matched so far, newest first within each CV: [Finance (1391)](#financ
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Sat 26 Dec, 16:07 | PE Secondaries, Investment Analyst | Arkesden Partners |
-| Sat 26 Dec, 16:07 | Quantitative Finance Forecasting Analyst | Alignerr |
+| Sat 26 Dec, 16:29 | PE Secondaries, Investment Analyst | Arkesden Partners |
+| Sat 26 Dec, 16:29 | Quantitative Finance Forecasting Analyst | Alignerr |
 | Sat 26 Dec, 14:14 | Treasury Analyst | Paragon Banking Group PLC |
 | Sat 26 Dec, 14:14 | Graduate Development Programme – Finance | Sanctuary |
 | Sat 26 Dec, 14:13 | Assistant Management Accountant | SF Search Partners |

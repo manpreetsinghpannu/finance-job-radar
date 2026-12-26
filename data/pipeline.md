@@ -5391,5 +5391,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-ballymore-4498564908 | Ballymore | Financial Accountant | London, England, United Kingdom | posted: 2026-12-26 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-controller-tv-production-%E2%80%93-12-month-ftc-at-absolute-recruit-4497553434 | Absolute Recruit | Financial Controller | TV Production – 12 Month FTC | London Area, United Kingdom | posted: 2026-12-26 | note: via LinkedIn
 - [ ] https://scotjobsnet.co.uk/job/msfs-fund-accountant-analyst/ | via ScotJobsNet | MSFS Fund Accountant – Analyst | Glasgow, Scotland | posted: 2026-12-26 | note: via ScotJobsNet
+- [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-lockheed-martin-4504708391 | Lockheed Martin | Finance Analyst | Ampthill, England, United Kingdom | posted: 2026-12-26 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-at-skanska-costain-strabag-joint-venture-4498582192 | Skanska Costain STRABAG Joint Venture | Quantity Surveyor | London, England, United Kingdom | posted: 2026-12-26 | note: via LinkedIn
 
 ## Processed
