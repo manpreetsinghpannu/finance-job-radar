@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sat 26 Dec, 02:58** (UK time) · **2164 open roles** at 1285 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sat 26 Dec, 03:17** (UK time) · **2163 open roles** at 1285 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sat 26 Dec, 02:48** · hourly scan · checked 204 boards · **0 new roles**
+**Sat 26 Dec, 03:09** · hourly scan · checked 204 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sat 26 Dec, 00:12** (5: Finance 5); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Saturday 26 December
 
-<sub>Nothing new at: 02:48, 02:13, 01:11</sub>
+<sub>Nothing new at: 03:09, 02:48, 02:13, 01:11</sub>
 
 <details>
 <summary><b>00:12</b> · hourly scan · <b>5 new</b> → Finance 5</summary>
@@ -2166,9 +2166,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1392)](#finance-fpa-cv-1392) · [Credit (207)](#credit-cv-207) · [Equity (60)](#equity-cv-60) · [Investment (193)](#investment-ib--pe-cv-193) · [Consulting (33)](#consulting-cv-33) · [Real Estate (37)](#real-estate-cv-37) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (201)](#other-fits-no-cv-closely-may-still-be-worth-a-look-201)
+Everything matched so far, newest first within each CV: [Finance (1391)](#finance-fpa-cv-1391) · [Credit (207)](#credit-cv-207) · [Equity (60)](#equity-cv-60) · [Investment (193)](#investment-ib--pe-cv-193) · [Consulting (33)](#consulting-cv-33) · [Real Estate (37)](#real-estate-cv-37) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (201)](#other-fits-no-cv-closely-may-still-be-worth-a-look-201)
 
-### Finance (FP&A) CV: 1392
+### Finance (FP&A) CV: 1391
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3504,7 +3504,6 @@ Everything matched so far, newest first within each CV: [Finance (1392)](#financ
 | 2026-11-12 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-cms-uk-4482137543) | CMS UK | Greater London, England, United Kingdom | ❔ |
 | 2026-11-12 | [Commercial Finance Partner](https://gsk.wd5.myworkdayjobs.com/gskcareers/job/Durham-Blackwell-Street/Commercial-Finance-Partner_451127-1) | GSK | Durham Blackwell Street | ✅ |
 | 2026-11-12 | [Commercial & Investment Bank GF&BM – Global Commodities Group – Product Control – Associate – London](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210767645) | JPMorgan Chase | LONDON, United Kingdom | ✅ |
-| 2026-11-12 | [Financial Controller (12 Months Fixed Term Contract)](https://www.linkedin.com/jobs/view/financial-controller-12-months-fixed-term-contract-at-bnp-paribas-asset-management-4490381210) | BNP Paribas Asset Management | London, England, United Kingdom | ✅ |
 | 2026-11-12 | [Commercial Planning & Forecasting Accountant](https://www.linkedin.com/jobs/view/commercial-planning-forecasting-accountant-at-hargreaves-land-4489283547) | Hargreaves Land | Newcastle Upon Tyne, England, United Kingdom | ❔ |
 | — | [Financial Analyst](https://www.reed.co.uk/jobs/financial-analyst/57558031) | Morgan McKinley | London | ✅ |
 | 2026-11-11 | [Commercial Finance Graduate](https://www.linkedin.com/jobs/view/commercial-finance-graduate-at-colgate-palmolive-4488699009) | Colgate-Palmolive | Surrey, England, United Kingdom | ✅ |
@@ -4375,10 +4374,11 @@ Everything matched so far, newest first within each CV: [Finance (1392)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>569 roles taken off the list because the firm closed the posting</summary>
+<summary>566 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sat 26 Dec, 03:10 | Financial Controller (12 Months Fixed Term Contract) | BNP Paribas Asset Management |
 | Sat 26 Dec, 02:52 | Business Services Investment Banking Associate – London | Tandem Search |
 | Sat 26 Dec, 02:50 | Commercial Finance Analyst | Autotrader |
 | Sat 26 Dec, 02:49 | Finance Executive (FTC [Graduates welcome]) | Bruntwood |
@@ -4944,9 +4944,5 @@ Everything matched so far, newest first within each CV: [Finance (1392)](#financ
 | Sat 19 Dec, 03:35 | Leveraged Finance Credit Analyst | Bear Consulting (UK) Ltd |
 | Sat 19 Dec, 03:18 | Financial Services Accountant | Lochead Sandford Recruitment |
 | Sat 19 Dec, 03:17 | Finance Business Partner | S1Jobs |
-| Sat 19 Dec, 03:15 | Private Credit Investment Specialist | Macquarie Group |
-| Sat 19 Dec, 03:10 | Finance Analyst (12 Month Fixed Term Contract) | Women in Data® |
-| Sat 19 Dec, 03:10 | Finance Graduate | Harrods |
-| Sat 19 Dec, 03:10 | Corporate Finance Exec M&A | Austin Rose Associates |
 
 </details>
