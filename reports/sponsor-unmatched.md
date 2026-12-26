@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-26 from https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv. 2526 firms checked, 1054 matched, 1472 not found.
+Register: downloaded 2026-12-26 from https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv. 2532 firms checked, 1058 matched, 1474 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1472)
+## Not found (1474)
 
 - &Dine
 - 01Health
@@ -790,6 +790,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Lucy Developments
 - Lucy Group
 - Lucy Group Ltd
+- Lumi Global
 - Lusona Consultancy
 - Lutyens Advisory
 - Luxe Recruitment
@@ -1404,6 +1405,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - WINGSTOP UK
 - WINGSTOP UK&I
 - WM Morrisons
+- WM Trains
 - WMJobs
 - WPR
 - WPS
@@ -1479,7 +1481,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - via ScotJobsNet
 - Şişecam
 
-## Matched automatically by close name; worth a glance (153)
+## Matched automatically by close name; worth a glance (154)
 
 - 3S Money → 3S Money Club Limited (prefix)
 - AVEVA → AVEVA Solutions Ltd (prefix)
@@ -1558,6 +1560,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Ledger → Ledger Technologies UK LTD (prefix)
 - Legal & General → Legal & General Resources Ltd (prefix)
 - Levy → LEVY + PARTNERS LIMITED (prefix)
+- Life Services Group → Life Trading UK Limited (prefix)
 - Lightfoot → Lightfoot Advisors (prefix)
 - MediaKind → MediaKind Systems UK Limited (prefix)
 - Mercury → Mercury Capital (W12) LTD (prefix)

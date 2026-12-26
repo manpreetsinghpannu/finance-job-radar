@@ -1737,6 +1737,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Booz Allen Hamilton": {
+   "licensed": true,
+   "register_name": "BOOZ ALLEN HAMILTON INTERNATIONAL (U.K.) LTD",
+   "match": "exact"
+  },
   "Boston Consulting Group": {
    "licensed": true,
    "register_name": "The Boston Consulting Group UK LLP",
@@ -2970,6 +2975,11 @@
   "Coventry City Council": {
    "licensed": true,
    "register_name": "Coventry City Council",
+   "match": "exact"
+  },
+  "Coventry College": {
+   "licensed": true,
+   "register_name": "Coventry College",
    "match": "exact"
   },
   "Coventry University": {
@@ -6297,6 +6307,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Life Services Group": {
+   "licensed": true,
+   "register_name": "Life Trading UK Limited",
+   "match": "prefix"
+  },
   "LifeScan": {
    "licensed": true,
    "register_name": "Lifescan U.K. Limited",
@@ -6513,6 +6528,11 @@
    "match": "none"
   },
   "Lucy Group Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Lumi Global": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -10127,6 +10147,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Southampton City Council": {
+   "licensed": true,
+   "register_name": "Southampton City Council",
+   "match": "exact"
+  },
   "Sovereign Network Group": {
    "licensed": false,
    "register_name": null,
@@ -11998,6 +12023,11 @@
    "match": "none"
   },
   "WM Morrisons": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "WM Trains": {
    "licensed": false,
    "register_name": null,
    "match": "none"

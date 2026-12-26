@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T06:21:56.487Z",
+ "generated_at": "2026-12-26T07:20:53.897Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 305,
+   "matching": 310,
    "picks": [
     {
      "title": "Commercial Finance Analyst - Retail Costs / Shrink",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 55,
+   "matching": 58,
    "picks": [
     {
      "title": "Wholesale Credit Risk – EMEA Emerging Markets - Associate",
@@ -183,8 +183,20 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 17,
+   "matching": 18,
    "picks": [
+    {
+     "title": "Credit Analyst II/Credit Underwriter I, Commercial Real Estate Credit",
+     "company": "Bank of America",
+     "location": "UK",
+     "posted": "2026-12-25",
+     "url": "https://www.adzuna.co.uk/jobs/details/6020911061",
+     "score": 21,
+     "why": [
+      "Real Estate"
+     ],
+     "sponsor": true
+    },
     {
      "title": "Business Risk Partner - Private Markets, Real Estate",
      "company": "M&G",
@@ -194,18 +206,6 @@
      "score": 16,
      "why": [
       "Real Estate"
-     ],
-     "sponsor": true
-    },
-    {
-     "title": "Graduate Asset Management Plan & Price Control Asset Operations, Asset Operations, Warwick",
-     "company": "National Grid",
-     "location": "Warwick, England, United Kingdom",
-     "posted": "2026-12-25",
-     "url": "https://www.linkedin.com/jobs/view/graduate-asset-management-plan-price-control-asset-operations-asset-operations-warwick-at-national-grid-4495767138",
-     "score": 15,
-     "why": [
-      "Asset Management"
      ],
      "sponsor": true
     }
@@ -2554,11 +2554,6 @@
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
   },
-  "https://www.linkedin.com/jobs/view/manufacturing-accountant-at-meridian-business-support-4493425036": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 7
-  },
   "https://www.linkedin.com/jobs/view/m-a-executive-at-buzzacott-4484050836": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -2613,11 +2608,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/financial-planning-analyst-at-bms-group-4494672223": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 18
   },
   "https://www.linkedin.com/jobs/view/finance-analyst-supply-chain-capital-equipment-uk-at-agratas-%E2%80%93-a-tata-enterprise-4479072913": {
    "id": "finance",
@@ -4884,11 +4874,6 @@
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
   },
-  "https://www.linkedin.com/jobs/view/assistant-accountant-accountant-at-hays-4498525568": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
-  },
   "https://www.linkedin.com/jobs/view/finance-business-partner-at-tiptopjob-4498535518": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5133,11 +5118,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.s1jobs.com/job/finance-analyst-uk-i-127851620": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/analyst-utilities-and-renewbles-equity-research-at-archer-4498892089": {
    "id": "equity",
@@ -11053,6 +11033,66 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 15
+  },
+  "https://www.adzuna.co.uk/jobs/details/6021380469": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.adzuna.co.uk/jobs/land/ad/6021350453": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 15
+  },
+  "https://www.adzuna.co.uk/jobs/land/ad/6021179954": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.adzuna.co.uk/jobs/details/6021042979": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 11
+  },
+  "https://www.adzuna.co.uk/jobs/details/6020911061": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 21
+  },
+  "https://www.adzuna.co.uk/jobs/details/6020911060": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 21
+  },
+  "https://www.adzuna.co.uk/jobs/details/6020910887": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 21
+  },
+  "https://www.adzuna.co.uk/jobs/details/6020906846": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 11
+  },
+  "https://www.adzuna.co.uk/jobs/details/6020906845": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 11
+  },
+  "https://www.adzuna.co.uk/jobs/details/6020669228": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.adzuna.co.uk/jobs/details/6020666278": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 11
+  },
+  "https://www.adzuna.co.uk/jobs/details/6020414222": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 17
   }
  }
 }

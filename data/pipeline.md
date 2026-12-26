@@ -5373,5 +5373,17 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/corporate-finance-financial-modeling-expert-remote-at-crewlia-4504970596 | Crewlia | Corporate Finance & Financial Modeling Expert (Remote) | United Kingdom | posted: 2026-12-26 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/graduate-inward-investment-officer-at-targetjobs-uk-4505283002 | targetjobs UK | Graduate Inward Investment Officer | Huddersfield, England, United Kingdom | posted: 2026-12-26 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/junior-location-accountant-nec-at-levy-4506394208 | Levy | Junior Location Accountant- NEC | Birmingham, England, United Kingdom | posted: 2026-12-26 | note: via LinkedIn
+- [ ] https://www.adzuna.co.uk/jobs/details/6021380469 | Thermo Fisher Scientific | Operations Finance Analyst | UK | posted: 2026-12-26 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/6021350453 | Lumi Global | Group Management Accountant | London, UK | posted: 2026-12-26 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/6021179954 | Reed | Product Controller | London, UK | posted: 2026-12-25 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6021042979 | Coventry College | Financial Controller | UK | posted: 2026-12-25 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6020911061 | Bank of America | Credit Analyst II/Credit Underwriter I, Commercial Real Estate Credit | UK | posted: 2026-12-25 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6020911060 | Booz Allen Hamilton | Financial Analyst | UK | posted: 2026-12-25 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6020910887 | Booz Allen Hamilton | FMS Financial Analyst | UK | posted: 2026-12-25 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6020906846 | Bank of America | Credit UW I, II or Senior | UK | posted: 2026-12-25 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6020906845 | Bank of America | Credit Underwriter | UK | posted: 2026-12-25 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6020669228 | WM Trains | Assistant Finance Business Partner | Birmingham, West Midlands | posted: 2026-12-25 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6020666278 | Life Services Group | Financial Accountant - 9 month FTC | Birmingham, West Midlands | posted: 2026-12-25 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6020414222 | Southampton City Council | Finance Business Partner (17456) | UK | posted: 2026-12-25 | note: via Adzuna
 
 ## Processed
