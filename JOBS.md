@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sat 26 Dec, 21:10** (UK time) · **2152 open roles** at 1275 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sat 26 Dec, 21:35** (UK time) · **2152 open roles** at 1275 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sat 26 Dec, 21:02** · hourly scan · checked 204 boards · **0 new roles**
+**Sat 26 Dec, 21:25** · hourly scan · checked 204 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sat 26 Dec, 18:13** (1: Finance 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Saturday 26 December
 
-<sub>Nothing new at: 21:02, 20:36, 20:12, 19:11</sub>
+<sub>Nothing new at: 21:25, 20:36, 20:12, 19:11</sub>
 
 <details>
 <summary><b>18:13</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -2042,17 +2042,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 23:23, 22:33</sub>
 
-<details>
-<summary><b>21:11</b> · hourly scan · <b>1 new</b> → Other 1</summary>
-
-#### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-18 | [Finance Systems Graduate](https://www.linkedin.com/jobs/view/finance-systems-graduate-at-aggreko-4504169808) | Aggreko | Glasgow, Scotland, United Kingdom | ✅ |
-
-</details>
-
 ## All open roles by CV
 
 Everything matched so far, newest first within each CV: [Finance (1385)](#finance-fpa-cv-1385) · [Credit (206)](#credit-cv-206) · [Equity (59)](#equity-cv-59) · [Investment (192)](#investment-ib--pe-cv-192) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (199)](#other-fits-no-cv-closely-may-still-be-worth-a-look-199)
@@ -3153,7 +3142,6 @@ Everything matched so far, newest first within each CV: [Finance (1385)](#financ
 | 2026-11-27 | [Financial Accountant (Part-Qualified)](https://www.linkedin.com/jobs/view/financial-accountant-part-qualified-at-dv8fashion-4495316296) | DV8fashion | Craigavon, Northern Ireland, United Kingdom | ❔ |
 | 2026-11-26 | [Junior Regulatory Reporting Accountant](https://www.linkedin.com/jobs/view/junior-regulatory-reporting-accountant-at-carey-olsen-4495027639) | Carey Olsen | Southampton, England, United Kingdom | ✅ |
 | 2026-11-26 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-creative-artists-agency-4495565238) | Creative Artists Agency | London, England, United Kingdom | ✅ |
-| 2026-11-26 | [Interim FP&A Analyst](https://www.linkedin.com/jobs/view/interim-fp-a-analyst-at-investigo-4495282735) | Investigo | Luton, England, United Kingdom | ✅ |
 | 2026-11-26 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-control-risks-4495284787) | Control Risks | Cardiff, Wales, United Kingdom | ✅ |
 | 2026-11-26 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-abbvie-4495035628) | AbbVie | Marlow, England, United Kingdom | ✅ |
 | 2026-11-26 | [Portfolio Finance Analyst – Renewables](https://www.linkedin.com/jobs/view/portfolio-finance-analyst-%E2%80%93-renewables-at-buckley-prichard-4493812295) | Buckley Prichard | London Area, United Kingdom | ❔ |
@@ -4252,11 +4240,11 @@ Everything matched so far, newest first within each CV: [Finance (1385)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>541 roles taken off the list because the firm closed the posting</summary>
+<summary>536 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Sat 26 Dec, 21:05 | Company Accountant | Ardeta Search |
+| Sat 26 Dec, 21:26 | Interim FP&A Analyst | Investigo |
 | Sat 26 Dec, 20:40 | Qualified Management Accountant | Ethos |
 | Sat 26 Dec, 20:21 | Investment Banking & M&A Expert (Remote) | Crewlia |
 | Sat 26 Dec, 20:16 | Finance Analyst / Specialist | NHS National Services Scotland |
@@ -4792,10 +4780,5 @@ Everything matched so far, newest first within each CV: [Finance (1385)](#financ
 | Sat 19 Dec, 23:25 | Junior Finance Business Partner | Camino Search |
 | Sat 19 Dec, 22:36 | Trade Support role with Quant Hedge Fund (STEM background required) | OCR Alpha |
 | Sat 19 Dec, 22:34 | Junior Finance Analyst | Robert Walters |
-| Sat 19 Dec, 21:18 | Investment Executive, Financial Services, Debt | British International Investment |
-| Sat 19 Dec, 21:16 | Operational Risk Associate | Barclay Simpson |
-| Sat 19 Dec, 21:15 | IT Support Analyst with 2nd Level Treasury Management Systems TMS Support – FIS Integrity | Free-Work UK |
-| Sat 19 Dec, 21:15 | Cash & Working Capital FP&A Accountant | Grafton Banks Finance Ltd |
-| Sat 19 Dec, 21:14 | Pensions Financial Controller | Transport for London |
 
 </details>
