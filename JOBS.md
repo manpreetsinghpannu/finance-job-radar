@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sat 26 Dec, 17:24** (UK time) · **2161 open roles** at 1276 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sat 26 Dec, 18:24** (UK time) · **2160 open roles** at 1277 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,9 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sat 26 Dec, 17:15** · hourly scan · checked 204 boards · **0 new roles**
+**Sat 26 Dec, 18:13** · hourly scan · checked 204 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Sat 26 Dec, 16:26** (2: Finance 1 · Other 1); open it in the scan log below.
+### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-25 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-atkore-4481350636) | Atkore | West Bromwich, England, United Kingdom | ❔ |
 
 ## Top picks for each CV
 
@@ -58,6 +62,17 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Saturday 26 December
+
+<details>
+<summary><b>18:13</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-25 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-atkore-4481350636) | Atkore | West Bromwich, England, United Kingdom | ❔ |
+
+</details>
 
 <sub>Nothing new at: 17:15</sub>
 
@@ -2085,9 +2100,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1391)](#finance-fpa-cv-1391) · [Credit (208)](#credit-cv-208) · [Equity (59)](#equity-cv-59) · [Investment (193)](#investment-ib--pe-cv-193) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (199)](#other-fits-no-cv-closely-may-still-be-worth-a-look-199)
+Everything matched so far, newest first within each CV: [Finance (1390)](#finance-fpa-cv-1390) · [Credit (208)](#credit-cv-208) · [Equity (59)](#equity-cv-59) · [Investment (193)](#investment-ib--pe-cv-193) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (199)](#other-fits-no-cv-closely-may-still-be-worth-a-look-199)
 
-### Finance (FP&A) CV: 1391
+### Finance (FP&A) CV: 1390
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2129,6 +2144,7 @@ Everything matched so far, newest first within each CV: [Finance (1391)](#financ
 | 2026-12-25 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-atkinsclarke-4506351591) | AtkinsClarke | Manchester Area, United Kingdom | ❔ |
 | 2026-12-25 | [Billing and Revenue Accountant](https://www.linkedin.com/jobs/view/billing-and-revenue-accountant-at-scileads-4495498750) | SciLeads | Northern Ireland, United Kingdom | ❔ |
 | 2026-12-25 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-atkinsclarke-4506336949) | AtkinsClarke | Manchester Area, United Kingdom | ❔ |
+| 2026-12-25 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-atkore-4481350636) | Atkore | West Bromwich, England, United Kingdom | ❔ |
 | 2026-12-24 | [Commercial Finance Business Partner](https://www.adzuna.co.uk/jobs/details/6019766558) | Chambers and Partners | London, UK | ❔ |
 | 2026-12-24 | [Trainee Finance Business Partner](https://www.linkedin.com/jobs/view/trainee-finance-business-partner-at-stellantis-4505212306) | Stellantis | Coventry, England, United Kingdom | ✅ |
 | 2026-12-24 | [Financial Analyst - Planning & Forecasting](https://www.adzuna.co.uk/jobs/details/6020000904) | CAE | UK | ✅ |
@@ -3209,7 +3225,6 @@ Everything matched so far, newest first within each CV: [Finance (1391)](#financ
 | 2026-11-26 | [Finance Business Partner - 12 month FTC](https://www.linkedin.com/jobs/view/finance-business-partner-12-month-ftc-at-next-wholly-owned-brands-4495544980) | NEXT Wholly Owned Brands | Leicester, England, United Kingdom | ❔ |
 | 2026-11-26 | [part time management accountant](https://www.reed.co.uk/jobs/part-time-management-accountant/57614715) | Reed | Bath, Avon | ❔ |
 | 2026-11-26 | [Finance Business Partner - Commercial](https://www.linkedin.com/jobs/view/finance-business-partner-commercial-at-molson-coors-beverage-company-4493846575) | Molson Coors Beverage Company | Burton Upon Trent, England, United Kingdom | ❔ |
-| — | [Assistant Accountant 12m FTC](https://www.reed.co.uk/jobs/assistant-accountant-12m-ftc/57616559) | Finspire Talent Limited | London | ❔ |
 | 2026-11-26 | [Treasury Finance Assistant (f/m)](https://www.linkedin.com/jobs/view/treasury-finance-assistant-f-m-at-pestana-hotel-group-4493836340) | Pestana Hotel Group | London Area, United Kingdom | ❔ |
 | 2026-11-26 | [Assistant Accountant 12m FTC](https://www.linkedin.com/jobs/view/assistant-accountant-12m-ftc-at-finspire-talent-4495520340) | Finspire Talent | London Area, United Kingdom | ❔ |
 | 2026-11-26 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-jss-4493824916) | JSS | Greater London, England, United Kingdom | ❔ |
@@ -3450,7 +3465,6 @@ Everything matched so far, newest first within each CV: [Finance (1391)](#financ
 | 2026-11-07 | [Revenue Finance Business Partner](https://www.reed.co.uk/jobs/revenue-finance-business-partner/57537707) | Handle Recruitment | London | ✅ |
 | 2026-11-07 | [Management Accountant, Integrations – Global Business Services - 12 Month Fixed Term Contract](https://www.linkedin.com/jobs/view/management-accountant-integrations-%E2%80%93-global-business-services-12-month-fixed-term-contract-at-ivc-evidensia-4460981986) | IVC Evidensia | Bristol, England, United Kingdom | ❔ |
 | 2026-11-07 | [Graduate / Chartered Accountant](https://www.linkedin.com/jobs/view/graduate-chartered-accountant-at-armstrong-watson-4460345110) | Armstrong Watson | Skipton, England, United Kingdom | ❔ |
-| 2026-11-07 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-assa-abloy-group-4477708680) | ASSA ABLOY Group | Carlisle, England, United Kingdom | ✅ |
 | 2026-11-07 | [Project Accountant](https://www.linkedin.com/jobs/view/project-accountant-at-leonardo-4479378893) | Leonardo | Yeovil, England, United Kingdom | ✅ |
 | 2026-11-07 | [Divisional Accountant](https://www.linkedin.com/jobs/view/divisional-accountant-at-lookers-motor-group-limited-4469737810) | Lookers Motor Group Limited | Chester, England, United Kingdom | ❔ |
 | 2026-11-06 | [V.I.E. - 12 months - Financial Planning &amp; Analysis F/M - London](https://www.linkedin.com/jobs/view/v-i-e-12-months-financial-planning-amp-analysis-f-m-london-at-natixis-investment-managers-4401611824) | Natixis Investment Managers | London, England, United Kingdom | ✅ |
@@ -4295,6 +4309,8 @@ Everything matched so far, newest first within each CV: [Finance (1391)](#financ
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sat 26 Dec, 18:22 | Assistant Accountant 12m FTC | Finspire Talent Limited |
+| Sat 26 Dec, 18:16 | Financial Accountant | ASSA ABLOY Group |
 | Sat 26 Dec, 17:20 | FP&A Reporting Accountant | BMSI |
 | Sat 26 Dec, 17:16 | Portfolio Management Analyst - Graduate | targetjobs UK |
 | Sat 26 Dec, 16:29 | PE Secondaries, Investment Analyst | Arkesden Partners |

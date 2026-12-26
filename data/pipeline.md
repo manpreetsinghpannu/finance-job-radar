@@ -5393,5 +5393,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://scotjobsnet.co.uk/job/msfs-fund-accountant-analyst/ | via ScotJobsNet | MSFS Fund Accountant – Analyst | Glasgow, Scotland | posted: 2026-12-26 | note: via ScotJobsNet
 - [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-lockheed-martin-4504708391 | Lockheed Martin | Finance Analyst | Ampthill, England, United Kingdom | posted: 2026-12-26 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-at-skanska-costain-strabag-joint-venture-4498582192 | Skanska Costain STRABAG Joint Venture | Quantity Surveyor | London, England, United Kingdom | posted: 2026-12-26 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-controller-at-atkore-4481350636 | Atkore | Financial Controller | West Bromwich, England, United Kingdom | posted: 2026-12-25 | note: via LinkedIn
 
 ## Processed

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T17:24:59.904Z",
+ "generated_at": "2026-12-26T18:24:00.430Z",
  "order": [
   "finance",
   "credit",
@@ -658,11 +658,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 7
-  },
-  "https://www.linkedin.com/jobs/view/financial-accountant-at-assa-abloy-group-4477708680": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
   },
   "https://www.reed.co.uk/jobs/revenue-finance-business-partner/57537707": {
    "id": "finance",
@@ -2863,11 +2858,6 @@
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 11
-  },
-  "https://www.reed.co.uk/jobs/assistant-accountant-12m-ftc/57616559": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 9
   },
   "https://www.reed.co.uk/jobs/pension-fund-accountant/57616704": {
    "id": "fund",
@@ -11048,6 +11038,11 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/financial-controller-at-atkore-4481350636": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   }
  }
 }
