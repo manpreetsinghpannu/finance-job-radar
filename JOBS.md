@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sat 26 Dec, 09:53** (UK time) · **2170 open roles** at 1284 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sat 26 Dec, 10:17** (UK time) · **2169 open roles** at 1284 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sat 26 Dec, 09:41** · hourly scan · checked 204 boards · **1 new role**
+**Sat 26 Dec, 10:08** · hourly scan · checked 204 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-26 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-universal-music-group-4498805448) | Universal Music Group | London, England, United Kingdom | ✅ |
+Nothing new this time. The last scan that found something was **Sat 26 Dec, 09:41** (1: Finance 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Saturday 26 December
+
+<sub>Nothing new at: 10:08</sub>
 
 <details>
 <summary><b>09:41</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -2161,28 +2159,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>10:11</b> · hourly scan · <b>2 new</b> → Finance 1 · Other 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| — | [Finance Associate](https://www.s1jobs.com/job/finance-associate-127916555) | S1Jobs | Scotland | ❔ |
-
-#### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| — | [Quantity Surveyor](https://www.s1jobs.com/job/quantity-surveyor-127916260) | S1Jobs | Scotland | ❔ |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1394)](#finance-fpa-cv-1394) · [Credit (209)](#credit-cv-209) · [Equity (60)](#equity-cv-60) · [Investment (194)](#investment-ib--pe-cv-194) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (203)](#other-fits-no-cv-closely-may-still-be-worth-a-look-203)
+Everything matched so far, newest first within each CV: [Finance (1393)](#finance-fpa-cv-1393) · [Credit (209)](#credit-cv-209) · [Equity (60)](#equity-cv-60) · [Investment (194)](#investment-ib--pe-cv-194) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (203)](#other-fits-no-cv-closely-may-still-be-worth-a-look-203)
 
-### Finance (FP&A) CV: 1394
+### Finance (FP&A) CV: 1393
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3346,7 +3327,6 @@ Everything matched so far, newest first within each CV: [Finance (1394)](#financ
 | — | [Financial Controller](https://www.reed.co.uk/jobs/financial-controller/57610914) | Equals One | Southampton, Hampshire | ❔ |
 | 2026-11-25 | [Royalty and Production Accountant](https://www.linkedin.com/jobs/view/royalty-and-production-accountant-at-allotment-productions-ltd-4494658207) | Allotment Productions Ltd | Reading, England, United Kingdom | ❔ |
 | — | [Part Time Accountant](https://www.reed.co.uk/jobs/part-time-accountant/57612531) | Fletcher George Recruitment Ltd | Weybridge, Surrey | ❔ |
-| 2026-11-25 | [Financial Control Accountant](https://www.linkedin.com/jobs/view/financial-control-accountant-at-acca-careers-4494936673) | ACCA Careers | Coventry, England, United Kingdom | ❔ |
 | 2026-11-25 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-go-off-road-powersports-4495213283) | Go Off Road Powersports | Wakefield, England, United Kingdom | ❔ |
 | 2026-11-25 | [Service Charge Accountant](https://www.linkedin.com/jobs/view/service-charge-accountant-at-premier-estates-limited-4494931480) | Premier Estates Limited | Macclesfield, England, United Kingdom | ❔ |
 | — | [Interim FP&A Analyst](https://www.reed.co.uk/jobs/interim-fp-a-analyst/57608584) | Mitchell Adam | Birmingham, West Midlands (County) | ❔ |
@@ -4395,10 +4375,11 @@ Everything matched so far, newest first within each CV: [Finance (1394)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>541 roles taken off the list because the firm closed the posting</summary>
+<summary>536 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sat 26 Dec, 10:12 | Financial Control Accountant | ACCA Careers |
 | Sat 26 Dec, 08:20 | Pricing Analyst | Vermelo RPO |
 | Sat 26 Dec, 08:17 | Management Accountant | Ashley Kate HR & Finance |
 | Sat 26 Dec, 07:20 | Finance Analyst Uk I | S1Jobs |
@@ -4934,11 +4915,5 @@ Everything matched so far, newest first within each CV: [Finance (1394)](#financ
 | Sat 19 Dec, 11:24 | Management Accountant | BrightPath HR |
 | Sat 19 Dec, 11:16 | Assistant Accountant | Vertu Motors plc |
 | Sat 19 Dec, 10:17 | Financial Analyst | Surrey County Council |
-| Sat 19 Dec, 10:14 | Assistant Management Accountant | Tandem Bank |
-| Sat 19 Dec, 10:14 | Finance Analyst – Cost Insights & Performance | Landsec |
-| Sat 19 Dec, 10:14 | Client Accountant (Client Finance - Birmingham) | BNP Paribas |
-| Sat 19 Dec, 10:13 | INVESTMENT ASSOCIATE | Liverpool City Region Combined Authority |
-| Sat 19 Dec, 10:12 | Catastrophe Portfolio Analyst | The Fidelis Partnership |
-| Sat 19 Dec, 10:12 | Financial Accountant | White Swan Data |
 
 </details>
