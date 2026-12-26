@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T15:21:19.118Z",
+ "generated_at": "2026-12-26T16:13:55.351Z",
  "order": [
   "finance",
   "credit",
@@ -2803,16 +2803,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 5
-  },
-  "https://www.linkedin.com/jobs/view/quantitative-finance-forecasting-analyst-at-alignerr-4495251221": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/pe-secondaries-investment-analyst-at-arkesden-partners-4493831129": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 9
   },
   "https://www.linkedin.com/jobs/view/financial-accountant-at-ellison-institute-of-technology-oxford-4495292571": {
    "id": "finance",
