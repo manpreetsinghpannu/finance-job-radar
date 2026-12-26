@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sat 26 Dec, 18:24** (UK time) · **2160 open roles** at 1277 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sat 26 Dec, 19:22** (UK time) · **2158 open roles** at 1277 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sat 26 Dec, 18:13** · hourly scan · checked 204 boards · **1 new role**
+**Sat 26 Dec, 19:11** · hourly scan · checked 204 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-25 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-atkore-4481350636) | Atkore | West Bromwich, England, United Kingdom | ❔ |
+Nothing new this time. The last scan that found something was **Sat 26 Dec, 18:13** (1: Finance 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Saturday 26 December
+
+<sub>Nothing new at: 19:11</sub>
 
 <details>
 <summary><b>18:13</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -2061,48 +2059,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 20:12</sub>
 
-<details>
-<summary><b>19:21</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-18 | [Shared Services Accountant](https://www.linkedin.com/jobs/view/shared-services-accountant-at-bromford-4502992822) | Bromford | Wolverhampton, England, United Kingdom | ❔ |
-
-</details>
-
-<details>
-<summary><b>18:37</b> · hourly scan · <b>4 new</b> → Finance 2 · Credit 1 · Other 1</summary>
-
-#### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-19 | [Finance Associate](https://www.linkedin.com/jobs/view/finance-associate-at-intact-insurance-uk-4504325825) | Intact Insurance UK | Liverpool, England, United Kingdom | ❔ |
-| 2026-12-18 | [Divisional Financial Controller](https://www.linkedin.com/jobs/view/divisional-financial-controller-at-atkinsclarke-4504187157) | AtkinsClarke | Oxfordshire, England, United Kingdom | ❔ |
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-19 | [Corporate Banking Associate - Metals & Mining (UK Industrials)](https://www.linkedin.com/jobs/view/corporate-banking-associate-metals-mining-uk-industrials-at-citi-4486907860) | Citi | London, England, United Kingdom | ✅ |
-
-#### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-19 | [Assistant Quantity Surveyor](https://www.linkedin.com/jobs/view/assistant-quantity-surveyor-at-m-group-4504103959) | M Group | St Ives, England, United Kingdom | ✅ |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1390)](#finance-fpa-cv-1390) · [Credit (208)](#credit-cv-208) · [Equity (59)](#equity-cv-59) · [Investment (193)](#investment-ib--pe-cv-193) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (199)](#other-fits-no-cv-closely-may-still-be-worth-a-look-199)
+Everything matched so far, newest first within each CV: [Finance (1389)](#finance-fpa-cv-1389) · [Credit (207)](#credit-cv-207) · [Equity (59)](#equity-cv-59) · [Investment (193)](#investment-ib--pe-cv-193) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (199)](#other-fits-no-cv-closely-may-still-be-worth-a-look-199)
 
-### Finance (FP&A) CV: 1390
+### Finance (FP&A) CV: 1389
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2704,7 +2665,6 @@ Everything matched so far, newest first within each CV: [Finance (1390)](#financ
 | 2026-12-11 | [Commercial Analyst](https://www.linkedin.com/jobs/view/commercial-analyst-at-sunbelt-rentals-uk-ireland-4499180323) | Sunbelt Rentals UK & Ireland | Warrington, England, United Kingdom | ❔ |
 | — | [Assistant Accountant - Windsor](https://www.reed.co.uk/jobs/assistant-accountant-windsor/57679127) | RD Financial Recruitment | Windsor, Berkshire | ❔ |
 | 2026-12-11 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-imperial-college-london-4501368891) | Imperial College London | London Area, United Kingdom | ✅ |
-| 2026-12-11 | [Finance Analyst / Specialist](https://www.linkedin.com/jobs/view/finance-analyst-specialist-at-nhs-scotland-4500509270) | NHS Scotland | Edinburgh, Scotland, United Kingdom | ❔ |
 | 2026-12-11 | [Interim Transactions Accountant](https://www.linkedin.com/jobs/view/interim-transactions-accountant-at-grant-thornton-uk-4500117954) | Grant Thornton UK | Bristol, England, United Kingdom | ✅ |
 | 2026-12-11 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-the-one-group-ltd-4499182803) | The ONE Group Ltd | Spalding, England, United Kingdom | ✅ |
 | 2026-12-11 | [Client Accountant](https://www.linkedin.com/jobs/view/client-accountant-leeds-at-knight-frank-4501351321) | Knight Frank | Leeds | ✅ |
@@ -3497,7 +3457,7 @@ Everything matched so far, newest first within each CV: [Finance (1390)](#financ
 | — | [Production Accountant - TV/Film](https://www.reed.co.uk/jobs/production-accountant-tv-film/57658610) | Handle Recruitment | London | ✅ |
 | — | [assistant accountant](https://www.reed.co.uk/jobs/assistant-accountant/57658233) | Page Group | Cambridge, Cambridgeshire | ❔ |
 
-### Credit CV: 208
+### Credit CV: 207
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3639,7 +3599,6 @@ Everything matched so far, newest first within each CV: [Finance (1390)](#financ
 | 2026-11-27 | [Payment Operations & Risk Analyst](https://www.linkedin.com/jobs/view/payment-operations-risk-analyst-at-jd-com-4443791386) | JD.COM | Greater London, England, United Kingdom | ✅ |
 | 2026-11-27 | [Credit Assistant](https://www.linkedin.com/jobs/view/credit-assistant-at-punch-pubs-co-4489942334) | Punch Pubs & Co | Burton Upon Trent, England, United Kingdom | ❔ |
 | 2026-11-26 | [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-aldermore-bank-4493840579) | Aldermore Bank | London Area, United Kingdom | ❔ |
-| 2026-11-26 | [Interim Credit Risk Analyst](https://www.linkedin.com/jobs/view/interim-credit-risk-analyst-at-alexander-lloyd-4493802841) | Alexander Lloyd | Surrey, England, United Kingdom | ❔ |
 | 2026-11-26 | [Risk Associate](https://www.linkedin.com/jobs/view/risk-associate-at-raylo-4495014178) | Raylo | Belfast, Northern Ireland, United Kingdom | ✅ |
 | — | [Credit structuring, asset side](https://careers.nomura.com/Nomura/job/London-Credit-structuring%2C-asset-side-Lond-EC4R-3AB/1454017900/) | Nomura | London | ✅ |
 | 2026-11-26 | [Credit Officer](https://www.linkedin.com/jobs/view/credit-officer-at-radius-4487745097) | Radius | Crewe, England, United Kingdom | ✅ |
@@ -4305,10 +4264,12 @@ Everything matched so far, newest first within each CV: [Finance (1390)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>540 roles taken off the list because the firm closed the posting</summary>
+<summary>539 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sat 26 Dec, 19:14 | Finance Analyst / Specialist | NHS Scotland |
+| Sat 26 Dec, 19:12 | Interim Credit Risk Analyst | Alexander Lloyd |
 | Sat 26 Dec, 18:22 | Assistant Accountant 12m FTC | Finspire Talent Limited |
 | Sat 26 Dec, 18:16 | Financial Accountant | ASSA ABLOY Group |
 | Sat 26 Dec, 17:20 | FP&A Reporting Accountant | BMSI |
@@ -4846,8 +4807,5 @@ Everything matched so far, newest first within each CV: [Finance (1390)](#financ
 | Sat 19 Dec, 19:27 | Assistant Management Accountant | Alexander Daniels Finance Recruitment |
 | Sat 19 Dec, 19:25 | Management Accountant | Fox's Burton's Companies (FBC) UK |
 | Sat 19 Dec, 19:24 | Project Financial Analyst I/II (UK/Serbia) | Worldwide Clinical Trials |
-| Sat 19 Dec, 18:39 | Commercial Finance Business Partner | CityFibre |
-| Sat 19 Dec, 18:39 | Client Accountant | CSC |
-| Sat 19 Dec, 18:38 | Technology Risk Graduate Programme - Northern Ireland - September 2027 intake | EY |
 
 </details>

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T18:24:00.430Z",
+ "generated_at": "2026-12-26T19:22:28.170Z",
  "order": [
   "finance",
   "credit",
@@ -2743,11 +2743,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 17
-  },
-  "https://www.linkedin.com/jobs/view/interim-credit-risk-analyst-at-alexander-lloyd-4493802841": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 18
   },
   "https://www.linkedin.com/jobs/view/global-banking-markets-investment-banking-classic-tmt-analyst-london-at-goldman-sachs-4495019503": {
    "id": "investment",
@@ -6758,11 +6753,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 5
-  },
-  "https://www.linkedin.com/jobs/view/finance-analyst-specialist-at-nhs-scotland-4500509270": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
   },
   "https://www.linkedin.com/jobs/view/investor-relations-analyst-real-assets-private-equity-at-belmont-search-ltd-4500500463": {
    "id": "investment",
