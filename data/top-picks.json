@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T12:19:28.197Z",
+ "generated_at": "2026-12-26T13:26:01.300Z",
  "order": [
   "finance",
   "credit",
@@ -1783,11 +1783,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 7
-  },
-  "https://www.linkedin.com/jobs/view/trainee-accountant-at-acca-careers-4492906822": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 5
   },
   "https://www.reed.co.uk/jobs/management-accountant-9m-ftc/57596203": {
    "id": "finance",
@@ -11078,6 +11073,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/financial-accountant-at-ballymore-4498564908": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 9
   }
  }
 }
