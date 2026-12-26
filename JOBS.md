@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sat 26 Dec, 17:03** (UK time) · **2161 open roles** at 1276 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sat 26 Dec, 17:24** (UK time) · **2161 open roles** at 1276 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,19 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sat 26 Dec, 16:52** · hourly scan · checked 204 boards · **2 new roles**
+**Sat 26 Dec, 17:15** · hourly scan · checked 204 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-26 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-lockheed-martin-4504708391) | Lockheed Martin | Ampthill, England, United Kingdom | ✅ |
-
-### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-26 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-skanska-costain-strabag-joint-venture-4498582192) | Skanska Costain STRABAG Joint Venture | London, England, United Kingdom | ❔ |
+Nothing new this time. The last scan that found something was **Sat 26 Dec, 16:26** (2: Finance 1 · Other 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -69,24 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Saturday 26 December
 
-<details>
-<summary><b>16:52</b> · hourly scan · <b>2 new</b> → Finance 1 · Other 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-26 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-lockheed-martin-4504708391) | Lockheed Martin | Ampthill, England, United Kingdom | ✅ |
-
-#### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-26 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-skanska-costain-strabag-joint-venture-4498582192) | Skanska Costain STRABAG Joint Venture | London, England, United Kingdom | ❔ |
-
-</details>
-
-<sub>Nothing new at: 16:04</sub>
+<sub>Nothing new at: 17:15</sub>
 
 <details>
 <summary><b>16:26</b> · hourly scan · <b>2 new</b> → Finance 1 · Other 1</summary>
@@ -2110,46 +2083,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>17:12</b> · hourly scan · <b>8 new</b> → Finance 2 · Credit 2 · Equity 2 · Investment 2</summary>
-
-#### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-18 | [Management Accountant - Grants](https://www.linkedin.com/jobs/view/management-accountant-grants-at-hays-4502958713) | Hays | Harpenden, England, United Kingdom | ✅ |
-| 2026-12-19 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-corporate-travel-management-ctm-group-4495312339) | Corporate Travel Management (CTM) Group | London, England, United Kingdom | ✅ |
-
-#### Credit CV: 2
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-19 | [Global Corporate Banking- Mid Cap Sponsors Coverage - Senior Analyst/Junior Associate - London](https://www.linkedin.com/jobs/view/global-corporate-banking-mid-cap-sponsors-coverage-senior-analyst-junior-associate-london-at-jpmorganchase-4504364423) | JPMorganChase | Greater London, England, United Kingdom | ❔ |
-| 2026-12-19 | [Market Risk Coverage Associate - Equities](https://www.linkedin.com/jobs/view/market-risk-coverage-associate-equities-at-jpmorganchase-4504355808) | JPMorganChase | Greater London, England, United Kingdom | ❔ |
-
-#### Equity CV: 2
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-19 | [Macro Research Analyst](https://www.linkedin.com/jobs/view/macro-research-analyst-at-binance-4479336874) | Binance | London, England, United Kingdom | ✅ |
-| 2026-12-19 | [EMEA Equity Research - Aerospace & Defence - Analyst or Associate](https://www.linkedin.com/jobs/view/emea-equity-research-aerospace-defence-analyst-or-associate-at-jpmorganchase-4504361578) | JPMorganChase | Greater London, England, United Kingdom | ❔ |
-
-#### Investment (IB / PE) CV: 2
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-19 | [Investment Banking - EMEA Business Services - Analyst - London](https://www.linkedin.com/jobs/view/investment-banking-emea-business-services-analyst-london-at-jpmorganchase-4504376048) | JPMorganChase | Greater London, England, United Kingdom | ❔ |
-| 2026-12-19 | [Investment Banking - France & BeNeLux ECM - Analyst - London](https://www.linkedin.com/jobs/view/investment-banking-france-benelux-ecm-analyst-london-at-jpmorganchase-4504356827) | JPMorganChase | Greater London, England, United Kingdom | ❔ |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1392)](#finance-fpa-cv-1392) · [Credit (208)](#credit-cv-208) · [Equity (59)](#equity-cv-59) · [Investment (193)](#investment-ib--pe-cv-193) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (200)](#other-fits-no-cv-closely-may-still-be-worth-a-look-200)
+Everything matched so far, newest first within each CV: [Finance (1391)](#finance-fpa-cv-1391) · [Credit (208)](#credit-cv-208) · [Equity (59)](#equity-cv-59) · [Investment (193)](#investment-ib--pe-cv-193) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (199)](#other-fits-no-cv-closely-may-still-be-worth-a-look-199)
 
-### Finance (FP&A) CV: 1392
+### Finance (FP&A) CV: 1391
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -4357,10 +4295,10 @@ Everything matched so far, newest first within each CV: [Finance (1392)](#financ
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Sat 26 Dec, 16:57 | FP&A Reporting Accountant | BMSI |
-| Sat 26 Dec, 16:53 | Portfolio Management Analyst - Graduate | targetjobs UK |
-| Sat 26 Dec, 16:07 | PE Secondaries, Investment Analyst | Arkesden Partners |
-| Sat 26 Dec, 16:07 | Quantitative Finance Forecasting Analyst | Alignerr |
+| Sat 26 Dec, 17:20 | FP&A Reporting Accountant | BMSI |
+| Sat 26 Dec, 17:16 | Portfolio Management Analyst - Graduate | targetjobs UK |
+| Sat 26 Dec, 16:29 | PE Secondaries, Investment Analyst | Arkesden Partners |
+| Sat 26 Dec, 16:29 | Quantitative Finance Forecasting Analyst | Alignerr |
 | Sat 26 Dec, 14:14 | Treasury Analyst | Paragon Banking Group PLC |
 | Sat 26 Dec, 14:14 | Graduate Development Programme – Finance | Sanctuary |
 | Sat 26 Dec, 14:13 | Assistant Management Accountant | SF Search Partners |
@@ -4895,7 +4833,5 @@ Everything matched so far, newest first within each CV: [Finance (1392)](#financ
 | Sat 19 Dec, 18:39 | Commercial Finance Business Partner | CityFibre |
 | Sat 19 Dec, 18:39 | Client Accountant | CSC |
 | Sat 19 Dec, 18:38 | Technology Risk Graduate Programme - Northern Ireland - September 2027 intake | EY |
-| Sat 19 Dec, 17:14 | Junior Finance Business Partner | Fera Science Ltd. |
-| Sat 19 Dec, 17:14 | Commercial Finance Analyst | ACCA Careers |
 
 </details>
