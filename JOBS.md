@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sat 26 Dec, 16:37** (UK time) · **2163 open roles** at 1277 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sat 26 Dec, 17:03** (UK time) · **2161 open roles** at 1276 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sat 26 Dec, 16:26** · hourly scan · checked 204 boards · **2 new roles**
+**Sat 26 Dec, 16:52** · hourly scan · checked 204 boards · **2 new roles**
 
 ### Finance (FP&A) CV: 1
 
@@ -68,6 +68,23 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Saturday 26 December
+
+<details>
+<summary><b>16:52</b> · hourly scan · <b>2 new</b> → Finance 1 · Other 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-26 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-lockheed-martin-4504708391) | Lockheed Martin | Ampthill, England, United Kingdom | ✅ |
+
+#### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-26 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-skanska-costain-strabag-joint-venture-4498582192) | Skanska Costain STRABAG Joint Venture | London, England, United Kingdom | ❔ |
+
+</details>
 
 <sub>Nothing new at: 16:04</sub>
 
@@ -3274,7 +3291,6 @@ Everything matched so far, newest first within each CV: [Finance (1392)](#financ
 | 2026-11-25 | [Financial Analyst - Product](https://www.linkedin.com/jobs/view/financial-analyst-product-at-global-payments-inc-4487062052) | Global Payments Inc. | London, England, United Kingdom | ✅ |
 | 2026-11-25 | [Assistant Management Accountant](https://www.linkedin.com/jobs/view/assistant-management-accountant-at-xeinadin-4485077755) | Xeinadin | London, England, United Kingdom | ✅ |
 | 2026-11-25 | [Financial Planning and Analysis Analyst](https://www.linkedin.com/jobs/view/financial-planning-and-analysis-analyst-at-epsilon-4486303553) | Epsilon | London, England, United Kingdom | ✅ |
-| 2026-11-25 | [FP&A Reporting Accountant](https://www.linkedin.com/jobs/view/fp-a-reporting-accountant-at-bmsi-4494964354) | BMSI | Warrington, England, United Kingdom | ❔ |
 | 2026-11-25 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-aggreko-4479208285) | Aggreko | Dumbarton, Scotland, United Kingdom | ✅ |
 | — | [Assistant Management Accountant](https://www.reed.co.uk/jobs/assistant-management-accountant/57612917) | SF Partners | Leicester, Leicestershire | ❔ |
 | 2026-11-25 | [Assistant Management Accountant](https://www.linkedin.com/jobs/view/assistant-management-accountant-at-vervlife-4493421050) | VervLife | Harrogate, England, United Kingdom | ❔ |
@@ -4175,7 +4191,6 @@ Everything matched so far, newest first within each CV: [Finance (1392)](#financ
 | 2026-12-20 | [Quantity Surveyor - Heathrow](https://www.linkedin.com/jobs/view/quantity-surveyor-heathrow-at-mace-4480514822) | Mace | London, England, United Kingdom | ✅ |
 | 2026-12-20 | [FS Business Risk Services Graduate Programme](https://www.linkedin.com/jobs/view/fs-business-risk-services-graduate-programme-at-targetjobs-uk-4503606703) | targetjobs UK | London Area, United Kingdom | ❔ |
 | 2026-12-20 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-regen-solutions-4504511685) | Regen Solutions | Southgate, England, United Kingdom | ❔ |
-| 2026-12-19 | [Portfolio Management Analyst - Graduate](https://www.linkedin.com/jobs/view/portfolio-management-analyst-graduate-at-targetjobs-uk-4503316968) | targetjobs UK | London Area, United Kingdom | ❔ |
 | — | [Trainee Quantity Surveyor](https://www.s1jobs.com/job/trainee-quantity-surveyor-127913729) | S1Jobs | Scotland | ❔ |
 | — | [Quantity Surveyor](https://www.s1jobs.com/job/quantity-surveyor-127916260) | S1Jobs | Scotland | ❔ |
 | — | [Quantity Surveyor](https://www.s1jobs.com/job/quantity-surveyor-127919195) | S1Jobs | Scotland | ❔ |
@@ -4338,12 +4353,14 @@ Everything matched so far, newest first within each CV: [Finance (1392)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>538 roles taken off the list because the firm closed the posting</summary>
+<summary>540 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Sat 26 Dec, 16:29 | PE Secondaries, Investment Analyst | Arkesden Partners |
-| Sat 26 Dec, 16:29 | Quantitative Finance Forecasting Analyst | Alignerr |
+| Sat 26 Dec, 16:57 | FP&A Reporting Accountant | BMSI |
+| Sat 26 Dec, 16:53 | Portfolio Management Analyst - Graduate | targetjobs UK |
+| Sat 26 Dec, 16:07 | PE Secondaries, Investment Analyst | Arkesden Partners |
+| Sat 26 Dec, 16:07 | Quantitative Finance Forecasting Analyst | Alignerr |
 | Sat 26 Dec, 14:14 | Treasury Analyst | Paragon Banking Group PLC |
 | Sat 26 Dec, 14:14 | Graduate Development Programme – Finance | Sanctuary |
 | Sat 26 Dec, 14:13 | Assistant Management Accountant | SF Search Partners |
