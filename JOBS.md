@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sat 26 Dec, 20:45** (UK time) · **2153 open roles** at 1275 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sat 26 Dec, 21:10** (UK time) · **2152 open roles** at 1275 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sat 26 Dec, 20:36** · hourly scan · checked 204 boards · **0 new roles**
+**Sat 26 Dec, 21:02** · hourly scan · checked 204 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sat 26 Dec, 18:13** (1: Finance 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Saturday 26 December
 
-<sub>Nothing new at: 20:36, 20:12, 19:11</sub>
+<sub>Nothing new at: 21:02, 20:36, 20:12, 19:11</sub>
 
 <details>
 <summary><b>18:13</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -2055,9 +2055,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1386)](#finance-fpa-cv-1386) · [Credit (206)](#credit-cv-206) · [Equity (59)](#equity-cv-59) · [Investment (192)](#investment-ib--pe-cv-192) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (199)](#other-fits-no-cv-closely-may-still-be-worth-a-look-199)
+Everything matched so far, newest first within each CV: [Finance (1385)](#finance-fpa-cv-1385) · [Credit (206)](#credit-cv-206) · [Equity (59)](#equity-cv-59) · [Investment (192)](#investment-ib--pe-cv-192) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (199)](#other-fits-no-cv-closely-may-still-be-worth-a-look-199)
 
-### Finance (FP&A) CV: 1386
+### Finance (FP&A) CV: 1385
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3190,7 +3190,6 @@ Everything matched so far, newest first within each CV: [Finance (1386)](#financ
 | 2026-11-26 | [Commercial & Operations Accountant](https://www.linkedin.com/jobs/view/commercial-operations-accountant-at-hw-finance-4493810493) | HW Finance | Doncaster, England, United Kingdom | ❔ |
 | 2026-11-26 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-equifind-4495289359) | Equifind | Glasgow, Scotland, United Kingdom | ❔ |
 | 2026-11-26 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-cumming-group-uk-europe-4495015857) | Cumming Group UK & Europe | Cardiff, Wales, United Kingdom | ❔ |
-| 2026-11-26 | [Company Accountant](https://www.linkedin.com/jobs/view/company-accountant-at-ardeta-search-4495511382) | Ardeta Search | Barnsley, England, United Kingdom | ❔ |
 | 2026-11-26 | [Financial Accountant](https://www.reed.co.uk/jobs/financial-accountant/57613340) | Chalk Hill Group | Newbury, Berkshire | ❔ |
 | — | [Commercial Finance Analyst](https://www.reed.co.uk/jobs/commercial-finance-analyst/57611307) | Michael Page Finance | Manchester, Lancashire | ❔ |
 | 2026-11-25 | [Financial Analyst - Product](https://www.linkedin.com/jobs/view/financial-analyst-product-at-global-payments-inc-4487062052) | Global Payments Inc. | London, England, United Kingdom | ✅ |
@@ -4253,10 +4252,11 @@ Everything matched so far, newest first within each CV: [Finance (1386)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>540 roles taken off the list because the firm closed the posting</summary>
+<summary>541 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sat 26 Dec, 21:05 | Company Accountant | Ardeta Search |
 | Sat 26 Dec, 20:40 | Qualified Management Accountant | Ethos |
 | Sat 26 Dec, 20:21 | Investment Banking & M&A Expert (Remote) | Crewlia |
 | Sat 26 Dec, 20:16 | Finance Analyst / Specialist | NHS National Services Scotland |
