@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sat 26 Dec, 19:22** (UK time) · **2158 open roles** at 1277 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sat 26 Dec, 20:25** (UK time) · **2154 open roles** at 1276 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sat 26 Dec, 19:11** · hourly scan · checked 204 boards · **0 new roles**
+**Sat 26 Dec, 20:12** · hourly scan · checked 204 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sat 26 Dec, 18:13** (1: Finance 1); open it in the scan log below.
 
@@ -18,7 +18,7 @@ Nothing new this time. The last scan that found something was **Sat 26 Dec, 18:1
 
 Best two open roles for each CV from the last 21 days at firms with a sponsor licence, ranked on title fit, junior level, how recent, London and sponsor licence. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (312 matching)
+**Finance (FP&A) CV** (311 matching)
 
 1. [Commercial Finance Analyst - Retail Costs / Shrink](https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400103813) · Sainsbury's · London, London, United Kingdom · posted 2026-12-18 · ✅
 2. [Junior Commercial Finance Business Partner SBH](https://diageo.wd3.myworkdayjobs.com/diageo_careers/job/London-England/Junior-Commercial-Finance-Business-Partner-SBH_JR1131384-1) · Diageo · London, England · posted 2026-12-15 · ✅
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Saturday 26 December
 
-<sub>Nothing new at: 19:11</sub>
+<sub>Nothing new at: 20:12, 19:11</sub>
 
 <details>
 <summary><b>18:13</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -467,7 +467,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 <sub>Nothing new at: 05:13</sub>
 
 <details>
-<summary><b>04:12</b> · hourly scan · <b>3 new</b> → Finance 1 · Investment 1 · Other 1</summary>
+<summary><b>04:12</b> · hourly scan · <b>2 new</b> → Finance 1 · Other 1</summary>
 
 #### Finance (FP&A) CV: 1
 
@@ -475,17 +475,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 |---|---|---|---|---|
 | 2026-12-24 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-hilti-great-britain-4493832499) | Hilti Great Britain | Manchester, England, United Kingdom | ❔ |
 
-#### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-25 | [Investment Banking & M&A Expert (Remote)](https://www.linkedin.com/jobs/view/investment-banking-m-a-expert-remote-at-crewlia-4504976261) | Crewlia | United Kingdom | ❔ |
-
 #### Other (fits no CV closely, may still be worth a look): 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-12-25 | [Graduate Finance Development Programme](https://www.linkedin.com/jobs/view/graduate-finance-development-programme-at-targetjobs-uk-4505237153) | targetjobs UK | Crewe, England, United Kingdom | ❔ |
+
+<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -2057,13 +2053,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 20:12</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1389)](#finance-fpa-cv-1389) · [Credit (207)](#credit-cv-207) · [Equity (59)](#equity-cv-59) · [Investment (193)](#investment-ib--pe-cv-193) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (199)](#other-fits-no-cv-closely-may-still-be-worth-a-look-199)
+Everything matched so far, newest first within each CV: [Finance (1387)](#finance-fpa-cv-1387) · [Credit (206)](#credit-cv-206) · [Equity (59)](#equity-cv-59) · [Investment (192)](#investment-ib--pe-cv-192) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (199)](#other-fits-no-cv-closely-may-still-be-worth-a-look-199)
 
-### Finance (FP&A) CV: 1389
+### Finance (FP&A) CV: 1387
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2649,7 +2643,6 @@ Everything matched so far, newest first within each CV: [Finance (1389)](#financ
 | 2026-12-11 | [Treasury Executive](https://www.linkedin.com/jobs/view/treasury-executive-at-instant-impact-4499180423) | Instant Impact | London Area, United Kingdom | ✅ |
 | 2026-12-11 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-stephenson-executive-search-4499156407) | Stephenson Executive Search | London Area, United Kingdom | ❔ |
 | 2026-12-11 | [Financial Reporting & Analysis Analyst](https://www.linkedin.com/jobs/view/financial-reporting-analysis-analyst-at-gowling-wlg-4501364956) | Gowling WLG | Birmingham, England, United Kingdom | ✅ |
-| 2026-12-11 | [Finance Analyst / Specialist](https://www.linkedin.com/jobs/view/finance-analyst-specialist-at-nhs-national-services-scotland-4501560092) | NHS National Services Scotland | Edinburgh, Scotland, United Kingdom | ✅ |
 | — | [FP&A / Data Modeller](https://www.reed.co.uk/jobs/fp-a-data-modeller/57677119) | HW Finance | Manchester Airport, Cheshire | ❔ |
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57677096) | RD Financial Recruitment | Windsor, Berkshire | ❔ |
 | 2026-12-11 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-acuity-associates-4501372025) | Acuity Associates | Manchester, England, United Kingdom | ❔ |
@@ -3280,7 +3273,6 @@ Everything matched so far, newest first within each CV: [Finance (1389)](#financ
 | — | [Interim Financial Accountant](https://www.reed.co.uk/jobs/interim-financial-accountant/57592368) | Grant Thornton | United Kingdom | ✅ |
 | 2026-11-22 | [Division Assistant Accountant](https://www.linkedin.com/jobs/view/division-assistant-accountant-at-lookers-motor-group-limited-4439220813) | Lookers Motor Group Limited | Stoke-On-Trent, England, United Kingdom | ❔ |
 | 2026-11-22 | [Divison Assistant Accountant](https://www.linkedin.com/jobs/view/divison-assistant-accountant-at-lookers-motor-group-limited-4448444862) | Lookers Motor Group Limited | Newcastle Upon Tyne, England, United Kingdom | ❔ |
-| 2026-11-22 | [Interim Syndicate Accountant](https://www.linkedin.com/jobs/view/interim-syndicate-accountant-at-grant-thornton-uk-4476814846) | Grant Thornton UK | Birmingham, England, United Kingdom | ✅ |
 | 2026-11-22 | [Project Accountant](https://www.linkedin.com/jobs/view/project-accountant-at-l3harris-technologies-4469513908) | L3Harris Technologies | Brighton, England, United Kingdom | ❔ |
 | 2026-11-21 | [Commercial Finance Graduate](https://www.linkedin.com/jobs/view/commercial-finance-graduate-at-targetjobs-uk-4492876180) | targetjobs UK | Surrey, England, United Kingdom | ❔ |
 | 2026-11-21 | [Interim Finance Business Partner](https://www.linkedin.com/jobs/view/interim-finance-business-partner-at-investigo-4487287716) | Investigo | London Area, United Kingdom | ✅ |
@@ -3457,7 +3449,7 @@ Everything matched so far, newest first within each CV: [Finance (1389)](#financ
 | — | [Production Accountant - TV/Film](https://www.reed.co.uk/jobs/production-accountant-tv-film/57658610) | Handle Recruitment | London | ✅ |
 | — | [assistant accountant](https://www.reed.co.uk/jobs/assistant-accountant/57658233) | Page Group | Cambridge, Cambridgeshire | ❔ |
 
-### Credit CV: 207
+### Credit CV: 206
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3584,7 +3576,6 @@ Everything matched so far, newest first within each CV: [Finance (1389)](#financ
 | 2026-12-02 | [Global Banking & Markets, Credit Exotic Desk Strats, Analyst / Associate, London](https://www.linkedin.com/jobs/view/global-banking-markets-credit-exotic-desk-strats-analyst-associate-london-at-goldman-sachs-4480487780) | Goldman Sachs | London, England, United Kingdom | ✅ |
 | 2026-12-02 | [Risk Analyst](https://www.linkedin.com/jobs/view/risk-analyst-at-rwe-4497680733) | RWE | Swindon, England, United Kingdom | ❔ |
 | 2026-12-02 | [Debt Advisory Associate (German Speaker)](https://www.linkedin.com/jobs/view/debt-advisory-associate-german-speaker-at-venture-search-4495179629) | Venture Search | London Area, United Kingdom | ❔ |
-| 2026-12-01 | [Credit Analyst](https://www.linkedin.com/jobs/view/credit-analyst-at-hsbc-4496565290) | HSBC | Birmingham, England, United Kingdom | ✅ |
 | 2026-12-01 | [Risk Analyst](https://www.linkedin.com/jobs/view/risk-analyst-at-diversejobsmatter-4496754283) | DiverseJobsMatter | London Area, United Kingdom | ❔ |
 | 2026-12-01 | [Group Risk Analyst](https://www.linkedin.com/jobs/view/group-risk-analyst-at-iga-talent-solutions-4497029674) | IGA Talent Solutions | United Kingdom | ❔ |
 | — | [Group Risk Associate Consultant](https://www.reed.co.uk/jobs/group-risk-associate-consultant/57629632) | Ashe Consulting | London | ❔ |
@@ -3733,13 +3724,12 @@ Everything matched so far, newest first within each CV: [Finance (1389)](#financ
 | 2026-10-21 | [Quantitative Research Analyst](https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/London-GBR/Quantitative-Research-Analyst_R107074) | PIMCO | London, GBR | ✅ |
 | 2026-10-19 | [Quantitative Investment Analyst - Investment Data Insights](https://troweprice.wd5.myworkdayjobs.com/trowepriceinternational/job/London-Warwick-Court/Quantitative-Investment-Analyst---Investment-Data-Insights_83998-1) | T. Rowe Price | London, Warwick Court | ✅ |
 
-### Investment (IB / PE) CV: 193
+### Investment (IB / PE) CV: 192
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-12-26 | [Corporate Finance & Financial Modeling Expert (Remote)](https://www.linkedin.com/jobs/view/corporate-finance-financial-modeling-expert-remote-at-crewlia-4504970596) | Crewlia | United Kingdom | ❔ |
 | 2026-12-25 | [Graduate Programme 2027 - ACA Deal Advisory](https://www.linkedin.com/jobs/view/graduate-programme-2027-aca-deal-advisory-at-menzies-llp-4465627187) | Menzies LLP | Manchester, England, United Kingdom | ✅ |
-| 2026-12-25 | [Investment Banking & M&A Expert (Remote)](https://www.linkedin.com/jobs/view/investment-banking-m-a-expert-remote-at-crewlia-4504976261) | Crewlia | United Kingdom | ❔ |
 | 2026-12-25 | [Interim Enterprise Architect - M&A](https://www.linkedin.com/jobs/view/interim-enterprise-architect-m-a-at-grant-thornton-uk-4505238128) | Grant Thornton UK | Reading, England, United Kingdom | ✅ |
 | — | [Transaction Services Executive Scotland](https://www.s1jobs.com/job/transaction-services-executive-scotland-127935647) | S1Jobs | Scotland | ❔ |
 | 2026-12-24 | [Buy-Side M&A Consultant](https://www.linkedin.com/jobs/view/buy-side-m-a-consultant-at-biomeq-4506172960) | BiomeQ | United Kingdom | ❔ |
@@ -4268,6 +4258,10 @@ Everything matched so far, newest first within each CV: [Finance (1389)](#financ
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sat 26 Dec, 20:21 | Investment Banking & M&A Expert (Remote) | Crewlia |
+| Sat 26 Dec, 20:16 | Finance Analyst / Specialist | NHS National Services Scotland |
+| Sat 26 Dec, 20:15 | Credit Analyst | HSBC |
+| Sat 26 Dec, 20:14 | Interim Syndicate Accountant | Grant Thornton UK |
 | Sat 26 Dec, 19:14 | Finance Analyst / Specialist | NHS Scotland |
 | Sat 26 Dec, 19:12 | Interim Credit Risk Analyst | Alexander Lloyd |
 | Sat 26 Dec, 18:22 | Assistant Accountant 12m FTC | Finspire Talent Limited |
@@ -4803,9 +4797,5 @@ Everything matched so far, newest first within each CV: [Finance (1389)](#financ
 | Sat 19 Dec, 21:15 | IT Support Analyst with 2nd Level Treasury Management Systems TMS Support – FIS Integrity | Free-Work UK |
 | Sat 19 Dec, 21:15 | Cash & Working Capital FP&A Accountant | Grafton Banks Finance Ltd |
 | Sat 19 Dec, 21:14 | Pensions Financial Controller | Transport for London |
-| Sat 19 Dec, 20:15 | Finance Business Partner - Supported Housing | CIH Scotland |
-| Sat 19 Dec, 19:27 | Assistant Management Accountant | Alexander Daniels Finance Recruitment |
-| Sat 19 Dec, 19:25 | Management Accountant | Fox's Burton's Companies (FBC) UK |
-| Sat 19 Dec, 19:24 | Project Financial Analyst I/II (UK/Serbia) | Worldwide Clinical Trials |
 
 </details>
