@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T13:26:01.300Z",
+ "generated_at": "2026-12-26T14:21:53.324Z",
  "order": [
   "finance",
   "credit",
@@ -1684,11 +1684,6 @@
    "cv": "Consulting CV",
    "score": 9
   },
-  "https://www.linkedin.com/jobs/view/eic-leeds-residential-valuation-advisory-graduate-programme-immediate-start-at-cushman-wakefield-4484479592": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 14
-  },
   "https://www.reed.co.uk/jobs/assistant-accountant/57582364": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -2744,16 +2739,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 15
   },
-  "https://www.linkedin.com/jobs/view/graduate-development-programme-%E2%80%93-finance-at-sanctuary-4495289194": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/treasury-analyst-at-paragon-banking-group-plc-4493801606": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 9
-  },
   "https://www.linkedin.com/jobs/view/finance-analyst-trading-at-superdrug-4495277781": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -3153,11 +3138,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/assistant-management-accountant-at-sf-search-partners-4493893435": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/instant-product-pricing-analyst-at-scientific-games-4441051233": {
    "id": "finance",
@@ -3848,11 +3828,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/finance-graduate-at-jd-sports-fashion-4496708924": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
   },
   "https://www.linkedin.com/jobs/view/surveyor-valuation-at-avison-young-%E2%94%82-uk-4436590941": {
    "id": "investment",
