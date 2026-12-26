@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sat 26 Dec, 00:21** (UK time) · **2171 open roles** at 1290 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sat 26 Dec, 01:22** (UK time) · **2170 open roles** at 1290 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,17 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sat 26 Dec, 00:12** · hourly scan · checked 204 boards · **5 new roles**
+**Sat 26 Dec, 01:11** · hourly scan · checked 204 boards · **0 new roles**
 
-### Finance (FP&A) CV: 5
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-25 | [Temporary Management Accountant needed ASAP!](https://www.reed.co.uk/jobs/temporary-management-accountant-needed-asap/57712218) | Reed | Hungerford, Berkshire | ❔ |
-| — | [Management Accountant - Flexible](https://www.reed.co.uk/jobs/management-accountant-flexible/57709143) | RG Consultancy Ltd | Bradford, West Yorkshire | ❔ |
-| — | [8 Month FTC - Management Accountant (AAT Qual)](https://www.reed.co.uk/jobs/8-month-ftc-management-accountant-aat-qual/57708575) | Hays Specialist Recruitment Limited | Bristol, Avon | ❔ |
-| — | [Accountant](https://www.reed.co.uk/jobs/accountant/57709218) | Cripps Recruitment | Wokingham, Berkshire | ❔ |
-| — | [Project Fixed Asset Accountant](https://www.reed.co.uk/jobs/project-fixed-asset-accountant/57710600) | Axon Moore Group Ltd | Greater Manchester, Lancashire | ❔ |
+Nothing new this time. The last scan that found something was **Sat 26 Dec, 00:12** (5: Finance 5); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -66,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Saturday 26 December
+
+<sub>Nothing new at: 01:11</sub>
 
 <details>
 <summary><b>00:12</b> · hourly scan · <b>5 new</b> → Finance 5</summary>
@@ -2181,25 +2175,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>01:14</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
-
-#### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-19 | [Project Finance Analyst](https://www.linkedin.com/jobs/view/project-finance-analyst-at-bae-systems-4504184948) | BAE Systems | Portsmouth, England, United Kingdom | ✅ |
-| 2026-12-19 | [Accountant, International](https://www.linkedin.com/jobs/view/accountant-international-at-magnite-4503312396) | Magnite | London, England, United Kingdom | ✅ |
-
-<sub>14 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1395)](#finance-fpa-cv-1395) · [Credit (207)](#credit-cv-207) · [Equity (60)](#equity-cv-60) · [Investment (195)](#investment-ib--pe-cv-195) · [Consulting (33)](#consulting-cv-33) · [Real Estate (37)](#real-estate-cv-37) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (203)](#other-fits-no-cv-closely-may-still-be-worth-a-look-203)
+Everything matched so far, newest first within each CV: [Finance (1394)](#finance-fpa-cv-1394) · [Credit (207)](#credit-cv-207) · [Equity (60)](#equity-cv-60) · [Investment (195)](#investment-ib--pe-cv-195) · [Consulting (33)](#consulting-cv-33) · [Real Estate (37)](#real-estate-cv-37) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (203)](#other-fits-no-cv-closely-may-still-be-worth-a-look-203)
 
-### Finance (FP&A) CV: 1395
+### Finance (FP&A) CV: 1394
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3208,7 +3188,6 @@ Everything matched so far, newest first within each CV: [Finance (1395)](#financ
 | 2026-11-30 | [Accountant - Financial Reporting & Strategy](https://www.linkedin.com/jobs/view/accountant-financial-reporting-strategy-at-nottingham-city-council-4494564096) | Nottingham City Council | Nottinghamshire, England, United Kingdom | ✅ |
 | 2026-11-30 | [Assistant Accountant, Part-Qualified](https://www.linkedin.com/jobs/view/assistant-accountant-part-qualified-at-haven-4491155301) | Haven | Hemel Hempstead, England, United Kingdom | ✅ |
 | — | [Finance Business Partner](https://www.reed.co.uk/jobs/finance-business-partner/57620157) | Axon Moore Group Ltd | Liverpool, Merseyside | ❔ |
-| — | [Group Management Accountant](https://www.reed.co.uk/jobs/group-management-accountant/57620695) | Otto James Consulting | Manchester, Lancashire | ❔ |
 | 2026-11-30 | [FP&A Partner](https://www.linkedin.com/jobs/view/fp-a-partner-at-sf-partners-4494501996) | SF Partners | Leeds, England, United Kingdom | ❔ |
 | 2026-11-30 | [Group Management Accountant](https://www.linkedin.com/jobs/view/group-management-accountant-at-fleximize-4494510898) | Fleximize | Ipswich, England, United Kingdom | ❔ |
 | 2026-11-30 | [Management Accountant (Productions)](https://www.linkedin.com/jobs/view/management-accountant-productions-at-ivy-rock-partners-4496336474) | Ivy Rock Partners | Surrey, England, United Kingdom | ❔ |
@@ -4413,10 +4392,11 @@ Everything matched so far, newest first within each CV: [Finance (1395)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>587 roles taken off the list because the firm closed the posting</summary>
+<summary>564 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sat 26 Dec, 01:19 | Group Management Accountant | Otto James Consulting |
 | Sat 26 Dec, 00:21 | Revenue Accountant | Cammach Bryant Ltd |
 | Sat 26 Dec, 00:21 | Group Financial Accountant | Robert Walters |
 | Sat 26 Dec, 00:21 | Financial Analyst (manufacturing) | Enbarr Recruitment and Training |
@@ -4980,29 +4960,5 @@ Everything matched so far, newest first within each CV: [Finance (1395)](#financ
 | Sat 19 Dec, 03:10 | Finance Graduate | Harrods |
 | Sat 19 Dec, 03:10 | Corporate Finance Exec M&A | Austin Rose Associates |
 | Sat 19 Dec, 01:23 | Finance Business Partner | The Niche Partnership |
-| Sat 19 Dec, 01:18 | Portfolio Analyst | Apply Recruitment |
-| Sat 19 Dec, 01:16 | Assistant Finance Business Partner | Ipsos in the UK |
-| Sat 19 Dec, 01:16 | Assistant Finance Business Partner | Ipsos in the UK |
-| Sat 19 Dec, 00:27 | Assistant Operations Finance Business Partner | Atkinson Moss |
-| Sat 19 Dec, 00:27 | Commercial Finance Analyst | Ascent Recruitment Ltd |
-| Sat 19 Dec, 00:27 | Management Accountant | Veolia |
-| Sat 19 Dec, 00:27 | Assistant Accountant | Totalis Solutions |
-| Sat 19 Dec, 00:27 | Management Accountant - Flexible | RG Consultancy |
-| Sat 19 Dec, 00:27 | Junior MD365 F&O Systems Accountant | Arora Group Head Office |
-| Sat 19 Dec, 00:27 | Commercial Financial Controller | Network Plus |
-| Sat 19 Dec, 00:27 | Quantitative Trader | Fasanara |
-| Sat 19 Dec, 00:27 | Finance Business Partner | Accountable Recruitment |
-| Sat 19 Dec, 00:27 | Investment Analyst | Optimus E2E |
-| Sat 19 Dec, 00:27 | High Yield Credit Sector Specialist - Citi | Citi |
-| Sat 19 Dec, 00:27 | Analyst, Private Debt | BCI |
-| Sat 19 Dec, 00:27 | Financial Analyst | Tri Mach Group Inc |
-| Sat 19 Dec, 00:27 | Associate / Senior Associate - Middle Market Credit Delivery | Truist |
-| Sat 19 Dec, 00:27 | Junior MD365 F&O Systems Accountant | Arora Group |
-| Sat 19 Dec, 00:27 | Company Accountant | VANRATH |
-| Sat 19 Dec, 00:27 | Company Accountant | HireIQ |
-| Sat 19 Dec, 00:27 | Part time Management Accountant | Resourcery Group |
-| Sat 19 Dec, 00:26 | Assistant Financial Accountant | Reed |
-| Sat 19 Dec, 00:23 | Management Accountant (M/F) | Kersia, inventing a food safe world |
-| Sat 19 Dec, 00:23 | Investment Banking Associate, Secondary Advisory | William Blair |
 
 </details>
