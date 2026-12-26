@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sat 26 Dec, 03:17** (UK time) · **2163 open roles** at 1285 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sat 26 Dec, 03:37** (UK time) · **2165 open roles** at 1285 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,9 +10,19 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sat 26 Dec, 03:09** · hourly scan · checked 204 boards · **0 new roles**
+**Sat 26 Dec, 03:28** · hourly scan · checked 204 boards · **2 new roles**
 
-Nothing new this time. The last scan that found something was **Sat 26 Dec, 00:12** (5: Finance 5); open it in the scan log below.
+### Investment (IB / PE) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-26 | [Corporate Finance & Financial Modeling Expert (Remote)](https://www.linkedin.com/jobs/view/corporate-finance-financial-modeling-expert-remote-at-crewlia-4504970596) | Crewlia | United Kingdom | ❔ |
+
+### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-26 | [Graduate Inward Investment Officer](https://www.linkedin.com/jobs/view/graduate-inward-investment-officer-at-targetjobs-uk-4505283002) | targetjobs UK | Huddersfield, England, United Kingdom | ❔ |
 
 ## Top picks for each CV
 
@@ -59,7 +69,24 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Saturday 26 December
 
-<sub>Nothing new at: 03:09, 02:48, 02:13, 01:11</sub>
+<details>
+<summary><b>03:28</b> · hourly scan · <b>2 new</b> → Investment 1 · Other 1</summary>
+
+#### Investment (IB / PE) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-26 | [Corporate Finance & Financial Modeling Expert (Remote)](https://www.linkedin.com/jobs/view/corporate-finance-financial-modeling-expert-remote-at-crewlia-4504970596) | Crewlia | United Kingdom | ❔ |
+
+#### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-26 | [Graduate Inward Investment Officer](https://www.linkedin.com/jobs/view/graduate-inward-investment-officer-at-targetjobs-uk-4505283002) | targetjobs UK | Huddersfield, England, United Kingdom | ❔ |
+
+</details>
+
+<sub>Nothing new at: 02:48, 02:13, 01:11</sub>
 
 <details>
 <summary><b>00:12</b> · hourly scan · <b>5 new</b> → Finance 5</summary>
@@ -2153,20 +2180,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>03:33</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-19 | [Financial Analyst, Portfolio Valuation and Fund Advisory Services (Structured Products), 2027 Graduate - London](https://hl.wd1.myworkdayjobs.com/campus/job/London-UK/Financial-Analyst--Portfolio-Valuation-and-Fund-Advisory-Services--Structured-Products---2027-Graduate---London_R3864) | Houlihan Lokey | London, UK | ✅ |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1391)](#finance-fpa-cv-1391) · [Credit (207)](#credit-cv-207) · [Equity (60)](#equity-cv-60) · [Investment (193)](#investment-ib--pe-cv-193) · [Consulting (33)](#consulting-cv-33) · [Real Estate (37)](#real-estate-cv-37) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (201)](#other-fits-no-cv-closely-may-still-be-worth-a-look-201)
+Everything matched so far, newest first within each CV: [Finance (1391)](#finance-fpa-cv-1391) · [Credit (207)](#credit-cv-207) · [Equity (60)](#equity-cv-60) · [Investment (194)](#investment-ib--pe-cv-194) · [Consulting (33)](#consulting-cv-33) · [Real Estate (37)](#real-estate-cv-37) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (202)](#other-fits-no-cv-closely-may-still-be-worth-a-look-202)
 
 ### Finance (FP&A) CV: 1391
 
@@ -3841,10 +3857,11 @@ Everything matched so far, newest first within each CV: [Finance (1391)](#financ
 | 2026-10-21 | [Quantitative Research Analyst](https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/London-GBR/Quantitative-Research-Analyst_R107074) | PIMCO | London, GBR | ✅ |
 | 2026-10-19 | [Quantitative Investment Analyst - Investment Data Insights](https://troweprice.wd5.myworkdayjobs.com/trowepriceinternational/job/London-Warwick-Court/Quantitative-Investment-Analyst---Investment-Data-Insights_83998-1) | T. Rowe Price | London, Warwick Court | ✅ |
 
-### Investment (IB / PE) CV: 193
+### Investment (IB / PE) CV: 194
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| 2026-12-26 | [Corporate Finance & Financial Modeling Expert (Remote)](https://www.linkedin.com/jobs/view/corporate-finance-financial-modeling-expert-remote-at-crewlia-4504970596) | Crewlia | United Kingdom | ❔ |
 | 2026-12-25 | [Graduate Programme 2027 - ACA Deal Advisory](https://www.linkedin.com/jobs/view/graduate-programme-2027-aca-deal-advisory-at-menzies-llp-4465627187) | Menzies LLP | Manchester, England, United Kingdom | ✅ |
 | 2026-12-25 | [Investment Banking & M&A Expert (Remote)](https://www.linkedin.com/jobs/view/investment-banking-m-a-expert-remote-at-crewlia-4504976261) | Crewlia | United Kingdom | ❔ |
 | 2026-12-25 | [Interim Enterprise Architect - M&A](https://www.linkedin.com/jobs/view/interim-enterprise-architect-m-a-at-grant-thornton-uk-4505238128) | Grant Thornton UK | Reading, England, United Kingdom | ✅ |
@@ -4165,10 +4182,11 @@ Everything matched so far, newest first within each CV: [Finance (1391)](#financ
 | 2026-11-08 | [Investment Operations Analyst](https://www.linkedin.com/jobs/view/investment-operations-analyst-at-lgps-central-4488771441) | LGPS Central | Wolverhampton, England, United Kingdom | ✅ |
 | 2026-11-03 | [UK Product Team – NAV & Valuation Oversight - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210804341) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 
-### Other (fits no CV closely, may still be worth a look): 201
+### Other (fits no CV closely, may still be worth a look): 202
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| 2026-12-26 | [Graduate Inward Investment Officer](https://www.linkedin.com/jobs/view/graduate-inward-investment-officer-at-targetjobs-uk-4505283002) | targetjobs UK | Huddersfield, England, United Kingdom | ❔ |
 | 2026-12-25 | [Graduate Finance Development Programme](https://www.linkedin.com/jobs/view/graduate-finance-development-programme-at-targetjobs-uk-4505237153) | targetjobs UK | Crewe, England, United Kingdom | ❔ |
 | — | [Quantity Surveyor](https://www.s1jobs.com/job/quantity-surveyor-127939309) | S1Jobs | Scotland | ❔ |
 | 2026-12-25 | [Valuations Analyst (Graduate Scheme) ACA](https://www.linkedin.com/jobs/view/valuations-analyst-graduate-scheme-aca-at-targetjobs-uk-4505261113) | targetjobs UK | Guildford, England, United Kingdom | ❔ |
@@ -4374,11 +4392,11 @@ Everything matched so far, newest first within each CV: [Finance (1391)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>566 roles taken off the list because the firm closed the posting</summary>
+<summary>563 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Sat 26 Dec, 03:10 | Financial Controller (12 Months Fixed Term Contract) | BNP Paribas Asset Management |
+| Sat 26 Dec, 03:29 | Financial Controller (12 Months Fixed Term Contract) | BNP Paribas Asset Management |
 | Sat 26 Dec, 02:52 | Business Services Investment Banking Associate – London | Tandem Search |
 | Sat 26 Dec, 02:50 | Commercial Finance Analyst | Autotrader |
 | Sat 26 Dec, 02:49 | Finance Executive (FTC [Graduates welcome]) | Bruntwood |
@@ -4941,8 +4959,5 @@ Everything matched so far, newest first within each CV: [Finance (1391)](#financ
 | Sat 19 Dec, 03:42 | Commercial Analyst | Pavilion Recruitment Solutions |
 | Sat 19 Dec, 03:42 | Graduate Financial Accountant | Robert Walters |
 | Sat 19 Dec, 03:37 | Credit Analyst | Octus |
-| Sat 19 Dec, 03:35 | Leveraged Finance Credit Analyst | Bear Consulting (UK) Ltd |
-| Sat 19 Dec, 03:18 | Financial Services Accountant | Lochead Sandford Recruitment |
-| Sat 19 Dec, 03:17 | Finance Business Partner | S1Jobs |
 
 </details>

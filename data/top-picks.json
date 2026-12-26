@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T03:17:43.106Z",
+ "generated_at": "2026-12-26T03:37:24.711Z",
  "order": [
   "finance",
   "credit",
@@ -11058,6 +11058,16 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
+  },
+  "https://www.linkedin.com/jobs/view/corporate-finance-financial-modeling-expert-remote-at-crewlia-4504970596": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/graduate-inward-investment-officer-at-targetjobs-uk-4505283002": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }

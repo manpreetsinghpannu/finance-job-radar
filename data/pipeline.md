@@ -5370,5 +5370,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/8-month-ftc-management-accountant-aat-qual/57708575 | Hays Specialist Recruitment Limited | 8 Month FTC - Management Accountant (AAT Qual) | Bristol, Avon | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/accountant/57709218 | Cripps Recruitment | Accountant | Wokingham, Berkshire | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/project-fixed-asset-accountant/57710600 | Axon Moore Group Ltd | Project Fixed Asset Accountant | Greater Manchester, Lancashire | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/corporate-finance-financial-modeling-expert-remote-at-crewlia-4504970596 | Crewlia | Corporate Finance & Financial Modeling Expert (Remote) | United Kingdom | posted: 2026-12-26 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-inward-investment-officer-at-targetjobs-uk-4505283002 | targetjobs UK | Graduate Inward Investment Officer | Huddersfield, England, United Kingdom | posted: 2026-12-26 | note: via LinkedIn
 
 ## Processed
