@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T02:25:03.944Z",
+ "generated_at": "2026-12-26T02:58:33.861Z",
  "order": [
   "finance",
   "credit",
@@ -2324,11 +2324,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 5
   },
-  "https://www.linkedin.com/jobs/view/business-services-investment-banking-associate-%E2%80%93-london-at-tandem-search-4481450688": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 9
-  },
   "https://www.reed.co.uk/jobs/assistant-property-accountant/57606286": {
    "id": "real_estate",
    "cv": "Real Estate CV",
@@ -2569,11 +2564,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 18
   },
-  "https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-autotrader-4494905507": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 27
-  },
   "https://www.linkedin.com/jobs/view/finance-graduate-trainee%E2%80%AF-at-sanctuary-graduates-apprentices-4493417096": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -2748,11 +2738,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 13
-  },
-  "https://www.linkedin.com/jobs/view/finance-executive-ftc-graduates-welcome-at-bruntwood-4494963480": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
   },
   "https://www.linkedin.com/jobs/view/fp-a-reporting-accountant-at-bmsi-4494964354": {
    "id": "finance",
