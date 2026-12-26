@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T22:25:49.246Z",
+ "generated_at": "2026-12-26T23:19:23.753Z",
  "order": [
   "finance",
   "credit",
@@ -2829,11 +2829,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 5
   },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-jss-4493829313": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
-  },
   "https://www.reed.co.uk/jobs/fund-accountant/57616180": {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
@@ -2844,25 +2839,10 @@
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 10
   },
-  "https://www.linkedin.com/jobs/view/quantitative-analyst-%E2%80%93-portfolio-optimization-at-centalion-4495507763": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
   "https://www.linkedin.com/jobs/view/junior-regulatory-reporting-accountant-at-carey-olsen-4495027639": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 19
-  },
-  "https://www.linkedin.com/jobs/view/fp-a-analyst-at-abbvie-4495035628": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 17
-  },
-  "https://www.linkedin.com/jobs/view/treasury-finance-assistant-f-m-at-pestana-hotel-group-4493836340": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 9
   },
   "https://www.linkedin.com/jobs/view/assistant-accountant-at-productlife-group-4495509455": {
    "id": "finance",
