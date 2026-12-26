@@ -5387,5 +5387,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.adzuna.co.uk/jobs/details/6020414222 | Southampton City Council | Finance Business Partner (17456) | UK | posted: 2026-12-25 | note: via Adzuna
 - [ ] https://www.s1jobs.com/job/financial-analyst-glasgow-127943258 | S1Jobs | Financial Analyst Glasgow | Scotland | note: via S1Jobs
 - [ ] https://www.linkedin.com/jobs/view/financial-controller-at-universal-music-group-4498805448 | Universal Music Group | Financial Controller | London, England, United Kingdom | posted: 2026-12-26 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-controller-at-universal-music-group-uk-4498805459 | Universal Music Group UK | Financial Controller | London, England, United Kingdom | posted: 2026-12-26 | note: via LinkedIn
 
 ## Processed
