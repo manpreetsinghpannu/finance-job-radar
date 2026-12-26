@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T14:21:53.324Z",
+ "generated_at": "2026-12-26T15:21:19.118Z",
  "order": [
   "finance",
   "credit",
@@ -11053,6 +11053,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 9
+  },
+  "https://scotjobsnet.co.uk/job/msfs-fund-accountant-analyst/": {
+   "id": "fund",
+   "cv": "Fund CV (written for India; tweak the header for UK roles)",
+   "score": 18
   }
  }
 }
