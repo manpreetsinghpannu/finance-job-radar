@@ -5365,5 +5365,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-at-tiptopjob-4506361082 | TipTopJob | Quantity Surveyor | Basingstoke, England, United Kingdom | posted: 2026-12-25 | note: via LinkedIn
 
 - [ ] https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/London/Data-Management-Consultant_R00362747 | Accenture | Data Management Consultant | London | posted: 2026-12-23
+- [ ] https://www.reed.co.uk/jobs/management-accountant-flexible/57709143 | RG Consultancy Ltd | Management Accountant - Flexible | Bradford, West Yorkshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/temporary-management-accountant-needed-asap/57712218 | Reed | Temporary Management Accountant needed ASAP! | Hungerford, Berkshire | posted: 2026-12-25 | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/8-month-ftc-management-accountant-aat-qual/57708575 | Hays Specialist Recruitment Limited | 8 Month FTC - Management Accountant (AAT Qual) | Bristol, Avon | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/accountant/57709218 | Cripps Recruitment | Accountant | Wokingham, Berkshire | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/project-fixed-asset-accountant/57710600 | Axon Moore Group Ltd | Project Fixed Asset Accountant | Greater Manchester, Lancashire | note: via Reed
 
 ## Processed
