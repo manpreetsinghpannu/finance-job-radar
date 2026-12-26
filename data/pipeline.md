@@ -5385,5 +5385,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.adzuna.co.uk/jobs/details/6020669228 | WM Trains | Assistant Finance Business Partner | Birmingham, West Midlands | posted: 2026-12-25 | note: via Adzuna
 - [ ] https://www.adzuna.co.uk/jobs/details/6020666278 | Life Services Group | Financial Accountant - 9 month FTC | Birmingham, West Midlands | posted: 2026-12-25 | note: via Adzuna
 - [ ] https://www.adzuna.co.uk/jobs/details/6020414222 | Southampton City Council | Finance Business Partner (17456) | UK | posted: 2026-12-25 | note: via Adzuna
+- [ ] https://www.s1jobs.com/job/financial-analyst-glasgow-127943258 | S1Jobs | Financial Analyst Glasgow | Scotland | note: via S1Jobs
 
 ## Processed

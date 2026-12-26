@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T07:20:53.897Z",
+ "generated_at": "2026-12-26T08:22:12.829Z",
  "order": [
   "finance",
   "credit",
@@ -2599,11 +2599,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 5
   },
-  "https://www.reed.co.uk/jobs/pricing-analyst/57612141": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
-  },
   "https://www.linkedin.com/jobs/view/finance-analyst-at-euro-car-parts-ltd-4479249437": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -2628,11 +2623,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 18
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-ashley-kate-hr-finance-4494647634": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
   },
   "https://www.linkedin.com/jobs/view/finance-associate-procure-to-pay-at-aveva-4486040689": {
    "id": "finance",
@@ -11093,6 +11083,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 17
+  },
+  "https://www.s1jobs.com/job/financial-analyst-glasgow-127943258": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
   }
  }
 }
