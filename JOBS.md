@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sat 26 Dec, 08:22** (UK time) · **2169 open roles** at 1284 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sat 26 Dec, 09:28** (UK time) · **2170 open roles** at 1284 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,19 +10,19 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sat 26 Dec, 08:14** · hourly scan · checked 204 boards · **1 new role**
+**Sat 26 Dec, 09:19** · hourly scan · checked 204 boards · **1 new role**
 
 ### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| — | [Financial Analyst Glasgow](https://www.s1jobs.com/job/financial-analyst-glasgow-127943258) | S1Jobs | Scotland | ❔ |
+| 2026-12-26 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-universal-music-group-4498805448) | Universal Music Group | London, England, United Kingdom | ✅ |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days at firms with a sponsor licence, ranked on title fit, junior level, how recent, London and sponsor licence. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (310 matching)
+**Finance (FP&A) CV** (311 matching)
 
 1. [Commercial Finance Analyst - Retail Costs / Shrink](https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400103813) · Sainsbury's · London, London, United Kingdom · posted 2026-12-18 · ✅
 2. [Junior Commercial Finance Business Partner SBH](https://diageo.wd3.myworkdayjobs.com/diageo_careers/job/London-England/Junior-Commercial-Finance-Business-Partner-SBH_JR1131384-1) · Diageo · London, England · posted 2026-12-15 · ✅
@@ -62,6 +62,17 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Saturday 26 December
+
+<details>
+<summary><b>09:19</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-26 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-universal-music-group-4498805448) | Universal Music Group | London, England, United Kingdom | ✅ |
+
+</details>
 
 <details>
 <summary><b>08:14</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -2167,13 +2178,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 09:12, 08:43</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1393)](#finance-fpa-cv-1393) · [Credit (209)](#credit-cv-209) · [Equity (60)](#equity-cv-60) · [Investment (194)](#investment-ib--pe-cv-194) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (203)](#other-fits-no-cv-closely-may-still-be-worth-a-look-203)
+Everything matched so far, newest first within each CV: [Finance (1394)](#finance-fpa-cv-1394) · [Credit (209)](#credit-cv-209) · [Equity (60)](#equity-cv-60) · [Investment (194)](#investment-ib--pe-cv-194) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (203)](#other-fits-no-cv-closely-may-still-be-worth-a-look-203)
 
-### Finance (FP&A) CV: 1393
+### Finance (FP&A) CV: 1394
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2181,6 +2190,7 @@ Everything matched so far, newest first within each CV: [Finance (1393)](#financ
 | 2026-12-26 | [Junior Location Accountant- NEC](https://www.linkedin.com/jobs/view/junior-location-accountant-nec-at-levy-4506394208) | Levy | Birmingham, England, United Kingdom | ✅ |
 | 2026-12-26 | [Group Management Accountant](https://www.adzuna.co.uk/jobs/land/ad/6021350453) | Lumi Global | London, UK | ❔ |
 | — | [Financial Analyst Glasgow](https://www.s1jobs.com/job/financial-analyst-glasgow-127943258) | S1Jobs | Scotland | ❔ |
+| 2026-12-26 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-universal-music-group-4498805448) | Universal Music Group | London, England, United Kingdom | ✅ |
 | — | [Management Accountant - Flexible](https://www.reed.co.uk/jobs/management-accountant-flexible/57709143) | RG Consultancy Ltd | Bradford, West Yorkshire | ❔ |
 | — | [8 Month FTC - Management Accountant (AAT Qual)](https://www.reed.co.uk/jobs/8-month-ftc-management-accountant-aat-qual/57708575) | Hays Specialist Recruitment Limited | Bristol, Avon | ❔ |
 | — | [Accountant](https://www.reed.co.uk/jobs/accountant/57709218) | Cripps Recruitment | Wokingham, Berkshire | ❔ |
@@ -4385,7 +4395,7 @@ Everything matched so far, newest first within each CV: [Finance (1393)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>551 roles taken off the list because the firm closed the posting</summary>
+<summary>541 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -4930,15 +4940,5 @@ Everything matched so far, newest first within each CV: [Finance (1393)](#financ
 | Sat 19 Dec, 10:13 | INVESTMENT ASSOCIATE | Liverpool City Region Combined Authority |
 | Sat 19 Dec, 10:12 | Catastrophe Portfolio Analyst | The Fidelis Partnership |
 | Sat 19 Dec, 10:12 | Financial Accountant | White Swan Data |
-| Sat 19 Dec, 09:18 | Finance Analyst | Boots UK |
-| Sat 19 Dec, 09:15 | Management Accountant | COREcruitment Ltd |
-| Sat 19 Dec, 08:52 | Finance Business Partner | Robertson Bell |
-| Sat 19 Dec, 08:47 | Finance Business Partner | Breedon Group plc |
-| Sat 19 Dec, 08:44 | FINSIGHT - European CreditFlow Market Analyst | CreditFlow |
-| Sat 19 Dec, 08:25 | Finance Analyst | Surrey County Council |
-| Sat 19 Dec, 08:24 | Corporate Credit Associate | Quantum Search Group |
-| Sat 19 Dec, 08:24 | FP&A Specialist, AI Expert (Remote, EMEA) | Weekday AI |
-| Sat 19 Dec, 08:23 | Corporate Finance (Oil & Gas) | Hays |
-| Sat 19 Dec, 08:23 | Management Accountant | Rushlift GSE |
 
 </details>
