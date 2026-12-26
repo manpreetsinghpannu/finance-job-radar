@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T21:35:54.340Z",
+ "generated_at": "2026-12-26T22:25:49.246Z",
  "order": [
   "finance",
   "credit",
@@ -2794,11 +2794,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 11
   },
-  "https://www.linkedin.com/jobs/view/accountant-at-cumming-group-uk-europe-4495015857": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
-  },
   "https://www.reed.co.uk/jobs/finance-analyst/57616072": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -2878,6 +2873,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/company-accountant-at-ardeta-search-4495511382": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 4
   },
   "https://www.linkedin.com/jobs/view/group-accountant-at-jasperrose-4495511940": {
    "id": "finance",
