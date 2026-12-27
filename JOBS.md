@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sun 27 Dec, 20:22** (UK time) · **2127 open roles** at 1262 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sun 27 Dec, 21:21** (UK time) · **2127 open roles** at 1262 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sun 27 Dec, 20:15** · hourly scan · checked 204 boards · **0 new roles**
+**Sun 27 Dec, 21:10** · hourly scan · checked 204 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sun 27 Dec, 18:11** (3: Finance 1 · Other 2); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Sunday 27 December
 
-<sub>Nothing new at: 20:15, 19:27</sub>
+<sub>Nothing new at: 21:10, 20:15, 19:27</sub>
 
 <details>
 <summary><b>18:11</b> · hourly scan · <b>3 new</b> → Finance 1 · Other 2</summary>
@@ -2033,19 +2033,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Sunday 20 December
 
 <sub>Nothing new at: 23:14, 22:46, 22:04</sub>
-
-<details>
-<summary><b>21:14</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-20 | [Corporate Finance Analyst](https://www.linkedin.com/jobs/view/corporate-finance-analyst-at-robertson-wright-4504540267) | Robertson Wright | London Area, United Kingdom | ❔ |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
 
 ## All open roles by CV
 
@@ -4221,7 +4208,7 @@ Everything matched so far, newest first within each CV: [Finance (1367)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>502 roles taken off the list because the firm closed the posting</summary>
+<summary>501 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -4726,6 +4713,5 @@ Everything matched so far, newest first within each CV: [Finance (1367)](#financ
 | Sun 20 Dec, 22:29 | Accountant – Children’s Services | WMJobs |
 | Sun 20 Dec, 22:28 | Finance Analyst | Baker Charles |
 | Sun 20 Dec, 22:27 | Capital Accountant | Leicester City Council |
-| Sun 20 Dec, 21:17 | UK Treasury Implementation Specialist | Embat |
 
 </details>
