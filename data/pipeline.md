@@ -5416,5 +5416,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/deputy-financial-controller-at-lion-academy-trust-4506650399 | Lion Academy Trust | Deputy Financial Controller | London Area, United Kingdom | posted: 2026-12-27 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-controller-at-impression-recruitment-4505532121 | Impression Recruitment | Financial Controller | Harrogate, England, United Kingdom | posted: 2026-12-27 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-confidential-4505535009 | Confidential | Finance Business Partner | Warwick, England, United Kingdom | posted: 2026-12-27 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-controller-at-impression-recruitment-4505532121 | Impression Recruitment | Financial Controller | Harrogate, England, United Kingdom | posted: 2026-12-27 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/assistant-accountant/57713896 | Debbie Burbage Recruitment | Assistant Accountant | Milton Keynes, Buckinghamshire | note: via Reed
 
 ## Processed

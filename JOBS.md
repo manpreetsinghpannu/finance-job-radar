@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sun 27 Dec, 15:03** (UK time) · **2132 open roles** at 1264 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sun 27 Dec, 15:27** (UK time) · **2132 open roles** at 1265 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,14 +10,14 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sun 27 Dec, 14:50** · hourly scan · checked 204 boards · **2 new roles**
+**Sun 27 Dec, 15:17** · hourly scan · checked 204 boards · **2 new roles**
 
 ### Finance (FP&A) CV: 2
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-27 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-confidential-4505535009) | Confidential | Warwick, England, United Kingdom | ❔ |
 | 2026-12-27 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-impression-recruitment-4505532121) | Impression Recruitment | Harrogate, England, United Kingdom | ❔ |
+| — | [Assistant Accountant](https://www.reed.co.uk/jobs/assistant-accountant/57713896) | Debbie Burbage Recruitment | Milton Keynes, Buckinghamshire | ❔ |
 
 ## Top picks for each CV
 
@@ -65,19 +65,19 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Sunday 27 December
 
 <details>
-<summary><b>14:50</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
+<summary><b>15:17</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
 
 #### Finance (FP&A) CV: 2
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-27 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-confidential-4505535009) | Confidential | Warwick, England, United Kingdom | ❔ |
 | 2026-12-27 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-impression-recruitment-4505532121) | Impression Recruitment | Harrogate, England, United Kingdom | ❔ |
+| — | [Assistant Accountant](https://www.reed.co.uk/jobs/assistant-accountant/57713896) | Debbie Burbage Recruitment | Milton Keynes, Buckinghamshire | ❔ |
 
 </details>
 
 <details>
-<summary><b>14:10</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+<summary><b>14:29</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
 
 #### Finance (FP&A) CV: 2
 
@@ -2070,11 +2070,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 15:22</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1372)](#finance-fpa-cv-1372) · [Credit (203)](#credit-cv-203) · [Equity (59)](#equity-cv-59) · [Investment (190)](#investment-ib--pe-cv-190) · [Consulting (32)](#consulting-cv-32) · [Real Estate (36)](#real-estate-cv-36) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (199)](#other-fits-no-cv-closely-may-still-be-worth-a-look-199)
+Everything matched so far, newest first within each CV: [Finance (1372)](#finance-fpa-cv-1372) · [Credit (202)](#credit-cv-202) · [Equity (59)](#equity-cv-59) · [Investment (190)](#investment-ib--pe-cv-190) · [Consulting (32)](#consulting-cv-32) · [Real Estate (36)](#real-estate-cv-36) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (199)](#other-fits-no-cv-closely-may-still-be-worth-a-look-199)
 
 ### Finance (FP&A) CV: 1372
 
@@ -2088,6 +2086,7 @@ Everything matched so far, newest first within each CV: [Finance (1372)](#financ
 | — | [Residential Client Accountant](https://www.reed.co.uk/jobs/residential-client-accountant/57712245) | Trident | London | ✅ |
 | 2026-12-27 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-morson-edge-4506618799) | Morson Edge | Winfrith Newburgh, England, United Kingdom | ❔ |
 | 2026-12-27 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-impression-recruitment-4505532121) | Impression Recruitment | Harrogate, England, United Kingdom | ❔ |
+| — | [Assistant Accountant](https://www.reed.co.uk/jobs/assistant-accountant/57713896) | Debbie Burbage Recruitment | Milton Keynes, Buckinghamshire | ❔ |
 | 2026-12-26 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-lockheed-martin-4504708391) | Lockheed Martin | Ampthill, England, United Kingdom | ✅ |
 | 2026-12-26 | [Assistant Management Accountant](https://www.adzuna.co.uk/jobs/details/6022029021) | Resulting Ltd | UK | ✅ |
 | 2026-12-26 | [Financial Analyst, Derivatives and Capital Markets](https://www.adzuna.co.uk/jobs/details/6021702432) | World Bank Group | London, UK | ❔ |
@@ -3452,7 +3451,7 @@ Everything matched so far, newest first within each CV: [Finance (1372)](#financ
 | — | [Production Accountant - TV/Film](https://www.reed.co.uk/jobs/production-accountant-tv-film/57658610) | Handle Recruitment | London | ✅ |
 | — | [assistant accountant](https://www.reed.co.uk/jobs/assistant-accountant/57658233) | Page Group | Cambridge, Cambridgeshire | ❔ |
 
-### Credit CV: 203
+### Credit CV: 202
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3505,7 +3504,6 @@ Everything matched so far, newest first within each CV: [Finance (1372)](#financ
 | 2026-12-19 | [Corporate Banking Associate - Metals & Mining (UK Industrials)](https://www.linkedin.com/jobs/view/corporate-banking-associate-metals-mining-uk-industrials-at-citi-4486907860) | Citi | London, England, United Kingdom | ✅ |
 | 2026-12-19 | [Market Risk Coverage Associate - Equities](https://www.linkedin.com/jobs/view/market-risk-coverage-associate-equities-at-jpmorganchase-4504355808) | JPMorganChase | Greater London, England, United Kingdom | ❔ |
 | 2026-12-18 | [Wholesale Credit Risk – EMEA Emerging Markets - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210817814) | JPMorgan Chase | LONDON, United Kingdom | ✅ |
-| 2026-12-18 | [2027 Graduate Programme - Quantitative Credit Risk Trader](https://www.linkedin.com/jobs/view/2027-graduate-programme-quantitative-credit-risk-trader-at-targetjobs-uk-4502904842) | targetjobs UK | London Area, United Kingdom | ❔ |
 | 2026-12-18 | [Cards & Payments Credit Risk Consultant](https://www.linkedin.com/jobs/view/cards-payments-credit-risk-consultant-at-outsized-4503995083) | Outsized | England, United Kingdom | ✅ |
 | 2026-12-18 | [Liquid Credit Investment Associate - Global Credit Fund](https://www.linkedin.com/jobs/view/liquid-credit-investment-associate-global-credit-fund-at-confidential-global-4504115094) | Confidential Global | London Area, United Kingdom | ❔ |
 | 2026-12-18 | [Risk Analyst - Risk Management](https://job-boards.greenhouse.io/drweng/jobs/8497710) | DRW | London | ✅ |
@@ -4255,8 +4253,9 @@ Everything matched so far, newest first within each CV: [Finance (1372)](#financ
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Sun 27 Dec, 14:54 | Project Accountant | Leonardo |
-| Sun 27 Dec, 14:52 | Divisional Accountant | Charles Hurst Group Ltd |
+| Sun 27 Dec, 15:21 | Project Accountant | Leonardo |
+| Sun 27 Dec, 15:21 | 2027 Graduate Programme - Quantitative Credit Risk Trader | targetjobs UK |
+| Sun 27 Dec, 15:19 | Divisional Accountant | Charles Hurst Group Ltd |
 | Sun 27 Dec, 13:16 | Financial Accountant | TipTopJob |
 | Sun 27 Dec, 13:15 | Valuation Surveyor | BTG Eddisons |
 | Sun 27 Dec, 13:14 | Commercial Analyst | ADM |
@@ -4780,6 +4779,5 @@ Everything matched so far, newest first within each CV: [Finance (1372)](#financ
 | Sun 20 Dec, 17:15 | Corporate Graduate Programme 2027 – ETF Capital Markets & Product | targetjobs UK |
 | Sun 20 Dec, 17:13 | Management Accountant | Burman Recruitment |
 | Sun 20 Dec, 16:12 | Accountant | Talemexa |
-| Sun 20 Dec, 15:25 | Assistant Accountant | The Electric Car Scheme |
 
 </details>

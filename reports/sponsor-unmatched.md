@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-26 from https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv. 2546 firms checked, 1065 matched, 1481 not found.
+Register: downloaded 2026-12-26 from https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv. 2547 firms checked, 1065 matched, 1482 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1481)
+## Not found (1482)
 
 - &Dine
 - 01Health
@@ -397,6 +397,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Datalink Recruitment
 - Davies North America
 - Day Lewis Pharmacy
+- Debbie Burbage Recruitment
 - Debenhams Group
 - Deckers Brands
 - Defence Infrastructure Organisation
