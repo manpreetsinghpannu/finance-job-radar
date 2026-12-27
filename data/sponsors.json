@@ -5412,6 +5412,11 @@
    "register_name": "Imperial College London (HR)",
    "match": "exact"
   },
+  "Impression Recruitment": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "In2 Consult": {
    "licensed": false,
    "register_name": null,

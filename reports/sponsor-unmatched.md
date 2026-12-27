@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-26 from https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv. 2533 firms checked, 1058 matched, 1475 not found.
+Register: downloaded 2026-12-26 from https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv. 2534 firms checked, 1058 matched, 1476 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1475)
+## Not found (1476)
 
 - &Dine
 - 01Health
@@ -665,6 +665,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Ignition Collective
 - Impact Food Group
 - Imperial Brands
+- Impression Recruitment
 - In2 Consult
 - Independent Football Regulator
 - Independent Office for Police Conduct
