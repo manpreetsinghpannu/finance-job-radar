@@ -9162,6 +9162,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Rehlko": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Rehyn": {
    "licensed": false,
    "register_name": null,
@@ -12286,6 +12291,11 @@
    "licensed": true,
    "register_name": "William Grant & Sons Ltd",
    "match": "exact"
+  },
+  "William Scott Associates": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Willmott Dixon": {
    "licensed": true,

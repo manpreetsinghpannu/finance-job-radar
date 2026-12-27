@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T10:23:16.600Z",
+ "generated_at": "2026-12-27T11:23:56.118Z",
  "order": [
   "finance",
   "credit",
@@ -10910,6 +10910,16 @@
    "score": 19
   },
   "https://www.s1jobs.com/job/quantity-surveyor-127944863": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/management-accountant-at-william-scott-associates-4504730498": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/quantity-surveyor-at-rehlko-4482750278": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0

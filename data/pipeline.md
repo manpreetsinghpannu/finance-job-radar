@@ -5410,5 +5410,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.adzuna.co.uk/jobs/details/6021703073 | Deutsche Bank | Energy Trading – Light Ends Trader | London, UK | posted: 2026-12-26 | note: via Adzuna
 - [ ] https://www.adzuna.co.uk/jobs/details/6021702432 | World Bank Group | Financial Analyst, Derivatives and Capital Markets | London, UK | posted: 2026-12-26 | note: via Adzuna
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-127944863 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-william-scott-associates-4504730498 | William Scott Associates | Management Accountant | Hertfordshire, England, United Kingdom | posted: 2026-12-27 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-at-rehlko-4482750278 | Rehlko | Quantity Surveyor | Nottingham, England, United Kingdom | posted: 2026-12-27 | note: via LinkedIn
 
 ## Processed
