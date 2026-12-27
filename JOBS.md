@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sun 27 Dec, 06:23** (UK time) · **2136 open roles** at 1267 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sun 27 Dec, 06:52** (UK time) · **2135 open roles** at 1266 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sun 27 Dec, 06:13** · hourly scan · checked 204 boards · **1 new role**
+**Sun 27 Dec, 06:43** · hourly scan · checked 204 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| — | [Finance Analyst - Purchase to Pay](https://www.reed.co.uk/jobs/finance-analyst-purchase-to-pay/57713671) | Boots.com | Nottingham, Nottinghamshire | ❔ |
+Nothing new this time. The last scan that found something was **Sun 27 Dec, 06:13** (1: Finance 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Sunday 27 December
+
+<sub>Nothing new at: 06:43</sub>
 
 <details>
 <summary><b>06:13</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -2043,22 +2041,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>06:43</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| — | [Graduate Pricing Analyst](https://www.reed.co.uk/jobs/graduate-pricing-analyst/57699823) | The Automobile Association | Basingstoke, Hampshire | ❔ |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1373)](#finance-fpa-cv-1373) · [Credit (205)](#credit-cv-205) · [Equity (59)](#equity-cv-59) · [Investment (191)](#investment-ib--pe-cv-191) · [Consulting (32)](#consulting-cv-32) · [Real Estate (36)](#real-estate-cv-36) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (198)](#other-fits-no-cv-closely-may-still-be-worth-a-look-198)
+Everything matched so far, newest first within each CV: [Finance (1372)](#finance-fpa-cv-1372) · [Credit (205)](#credit-cv-205) · [Equity (59)](#equity-cv-59) · [Investment (191)](#investment-ib--pe-cv-191) · [Consulting (32)](#consulting-cv-32) · [Real Estate (36)](#real-estate-cv-36) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (198)](#other-fits-no-cv-closely-may-still-be-worth-a-look-198)
 
-### Finance (FP&A) CV: 1373
+### Finance (FP&A) CV: 1372
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3204,7 +3191,6 @@ Everything matched so far, newest first within each CV: [Finance (1373)](#financ
 | 2026-11-25 | [Finance Associate - Invoice to Cash](https://www.linkedin.com/jobs/view/finance-associate-invoice-to-cash-at-aveva-4303639988) | AVEVA | Cambridge, England, United Kingdom | ✅ |
 | — | [Financial Controller](https://www.reed.co.uk/jobs/financial-controller/57610914) | Equals One | Southampton, Hampshire | ❔ |
 | — | [Part Time Accountant](https://www.reed.co.uk/jobs/part-time-accountant/57612531) | Fletcher George Recruitment Ltd | Weybridge, Surrey | ❔ |
-| 2026-11-25 | [R2R Accountant](https://www.linkedin.com/jobs/view/r2r-accountant-at-tarmac-4494684124) | Tarmac | Solihull, England, United Kingdom | ✅ |
 | 2026-11-25 | [Royalty and Production Accountant](https://www.linkedin.com/jobs/view/royalty-and-production-accountant-at-allotment-productions-ltd-4494658207) | Allotment Productions Ltd | Reading, England, United Kingdom | ❔ |
 | 2026-11-25 | [Service Charge Accountant](https://www.linkedin.com/jobs/view/service-charge-accountant-at-premier-estates-limited-4494931480) | Premier Estates Limited | Macclesfield, England, United Kingdom | ❔ |
 | — | [Interim FP&A Analyst](https://www.reed.co.uk/jobs/interim-fp-a-analyst/57608584) | Mitchell Adam | Birmingham, West Midlands (County) | ❔ |
@@ -4241,6 +4227,7 @@ Everything matched so far, newest first within each CV: [Finance (1373)](#financ
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sun 27 Dec, 06:47 | R2R Accountant | Tarmac |
 | Sun 27 Dec, 05:18 | Treasury Analyst | Computershare UK |
 | Sun 27 Dec, 05:18 | Credit Risk Analyst | Aldermore Bank |
 | Sun 27 Dec, 05:16 | Management Accountant | Infinite Talent |
@@ -4759,6 +4746,5 @@ Everything matched so far, newest first within each CV: [Finance (1373)](#financ
 | Sun 20 Dec, 09:18 | Cost Accountant | ACCA Careers |
 | Sun 20 Dec, 09:17 | M&A Associate | Sixth Street |
 | Sun 20 Dec, 06:55 | German or Dutch Speaking Assistant Accountant - Remote | Reed |
-| Sun 20 Dec, 06:48 | Finance Analyst | Allianz Commercial |
 
 </details>
