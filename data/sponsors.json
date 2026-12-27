@@ -672,6 +672,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Antares": {
+   "licensed": true,
+   "register_name": "ANTARES CAPITAL LONDON LIMITED",
+   "match": "prefix"
+  },
   "Aon": {
    "licensed": true,
    "register_name": "Aon UK  Limited",
@@ -3257,6 +3262,11 @@
    "register_name": "Dechra Limited",
    "match": "exact"
   },
+  "Deckers": {
+   "licensed": true,
+   "register_name": "Deckers Europe Ltd",
+   "match": "exact"
+  },
   "Deckers Brands": {
    "licensed": false,
    "register_name": null,
@@ -4061,6 +4071,11 @@
    "licensed": true,
    "register_name": "Flock Limited",
    "match": "exact"
+  },
+  "Flora Co Associates": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Flora Partners": {
    "licensed": false,
@@ -8762,6 +8777,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Prosperity Care & Wellbeing": {
+   "licensed": true,
+   "register_name": "Prosperity Care and Wellbeing",
+   "match": "exact"
+  },
   "Protection Group International": {
    "licensed": true,
    "register_name": "Protection UK Ltd",
@@ -8987,6 +9007,11 @@
    "register_name": "Radius Systems Limited",
    "match": "prefix"
   },
+  "Radius Limited": {
+   "licensed": true,
+   "register_name": "Radius Systems Limited",
+   "match": "prefix"
+  },
   "Radley Green": {
    "licensed": false,
    "register_name": null,
@@ -9181,6 +9206,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Resulting Ltd": {
+   "licensed": true,
+   "register_name": "Resulting Limited",
+   "match": "exact"
   },
   "Retirement Villages Group Ltd": {
    "licensed": false,
@@ -12343,6 +12373,11 @@
    "match": "none"
   },
   "Workplace Futures Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "World Bank Group": {
    "licensed": false,
    "register_name": null,
    "match": "none"

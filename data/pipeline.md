@@ -5399,5 +5399,15 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/practice-accountant-at-impression-recruitment-4505285808 | Impression Recruitment | Practice Accountant | Harrogate, England, United Kingdom | posted: 2026-12-26 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/group-financial-controller-at-starry-hospitality-4506309513 | Starry Hospitality | Group Financial Controller | South East, England, United Kingdom | posted: 2026-12-26 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/finance-analyst-purchase-to-pay/57713671 | Boots.com | Finance Analyst - Purchase to Pay | Nottingham, Nottinghamshire | note: via Reed
+- [ ] https://www.adzuna.co.uk/jobs/details/6022389627 | Deckers | Financial Analyst - Retail | UK | posted: 2026-12-27 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6022029021 | Resulting Ltd | Assistant Management Accountant | UK | posted: 2026-12-26 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6022027866 | Radius Limited | Pricing Analyst | UK | posted: 2026-12-26 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6022027423 | Prosperity Care & Wellbeing | Management Accountant | UK | posted: 2026-12-26 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6021940358 | CIBC | Investment Associate | London, UK | posted: 2026-12-26 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6021940237 | Antares | Analyst, Private Credit - Portfolio & Account Management | UK | posted: 2026-12-26 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6021940134 | Houlihan Lokey | Investment Banking Analyst | Consumer | UK | posted: 2026-12-26 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6021710632 | Flora Co Associates | Assistant Management Accountant | West Midlands, UK | posted: 2026-12-26 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6021703073 | Deutsche Bank | Energy Trading – Light Ends Trader | London, UK | posted: 2026-12-26 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6021702432 | World Bank Group | Financial Analyst, Derivatives and Capital Markets | London, UK | posted: 2026-12-26 | note: via Adzuna
 
 ## Processed

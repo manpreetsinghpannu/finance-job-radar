@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-26 from https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv. 2535 firms checked, 1059 matched, 1476 not found.
+Register: downloaded 2026-12-26 from https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv. 2542 firms checked, 1064 matched, 1478 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1476)
+## Not found (1478)
 
 - &Dine
 - 01Health
@@ -502,6 +502,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Fletcher George Recruitment Ltd
 - Flex
 - Fleximize
+- Flora Co Associates
 - Flora Partners
 - Flynn and Chase
 - Foodbuy Group
@@ -1439,6 +1440,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Workforce Staffing Ltd
 - Workman LLP
 - Workplace Futures Group
+- World Bank Group
 - WorldQuant
 - Worth Recruiting
 - X4 Technology
@@ -1483,7 +1485,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - via ScotJobsNet
 - Şişecam
 
-## Matched automatically by close name; worth a glance (154)
+## Matched automatically by close name; worth a glance (156)
 
 - 3S Money → 3S Money Club Limited (prefix)
 - AVEVA → AVEVA Solutions Ltd (prefix)
@@ -1493,6 +1495,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Alfa AI → Alfa Financial Software Ltd (prefix)
 - Allianz UK → Allianz Insurance plc (prefix)
 - Amcor → Amcor Europe Group Management (prefix)
+- Antares → ANTARES CAPITAL LONDON LIMITED (prefix)
 - Aries Global → ARIES GLOBAL SOFTWARE HOLDING LIMITED (prefix)
 - Arora Group → Arora Management Services Limited (prefix)
 - Atomos → Atomos Investments Limited (prefix)
@@ -1600,6 +1603,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Plum → Plum Fintech (prefix)
 - Quantum → Quantum Services Management Ltd (prefix)
 - Radius → Radius Systems Limited (prefix)
+- Radius Limited → Radius Systems Limited (prefix)
 - Raymond James → Raymond James Financial International Ltd (prefix)
 - Raytheon UK → Raytheon Systems Limited (prefix)
 - Rider Levett Bucknall RLB → Rider Levett Bucknall UK Limited (similar (0.92))
