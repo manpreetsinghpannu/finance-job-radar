@@ -10327,6 +10327,11 @@
    "register_name": "Starling Bank Limited",
    "match": "alias"
   },
+  "Starry Hospitality": {
+   "licensed": true,
+   "register_name": "STARRY HOSPITALITY LIMITED",
+   "match": "exact"
+  },
   "State Street": {
    "licensed": true,
    "register_name": "State Street Bank and Trust Company",
