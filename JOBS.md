@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sun 27 Dec, 17:25** (UK time) · **2131 open roles** at 1265 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sun 27 Dec, 18:22** (UK time) · **2132 open roles** at 1265 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,9 +10,20 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sun 27 Dec, 17:14** · hourly scan · checked 204 boards · **0 new roles**
+**Sun 27 Dec, 18:11** · hourly scan · checked 204 boards · **3 new roles**
 
-Nothing new this time. The last scan that found something was **Sun 27 Dec, 15:17** (2: Finance 2); open it in the scan log below.
+### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-27 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-william-scott-associates-4504735694) | William Scott Associates | London Area, United Kingdom | ❔ |
+
+### Other (fits no CV closely, may still be worth a look): 2
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-27 | [Quantity Surveyor - Whitehaven](https://www.linkedin.com/jobs/view/quantity-surveyor-whitehaven-at-altrad-uk-ireland-nordics-4484058490) | Altrad UK, Ireland & Nordics | Cumbria, England, United Kingdom | ❔ |
+| 2026-12-27 | [Assistant Quantity Surveyor](https://www.linkedin.com/jobs/view/assistant-quantity-surveyor-at-wps-4483114518) | WPS | Swindon, England, United Kingdom | ❔ |
 
 ## Top picks for each CV
 
@@ -58,6 +69,24 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Sunday 27 December
+
+<details>
+<summary><b>18:11</b> · hourly scan · <b>3 new</b> → Finance 1 · Other 2</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-27 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-william-scott-associates-4504735694) | William Scott Associates | London Area, United Kingdom | ❔ |
+
+#### Other (fits no CV closely, may still be worth a look): 2
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-27 | [Quantity Surveyor - Whitehaven](https://www.linkedin.com/jobs/view/quantity-surveyor-whitehaven-at-altrad-uk-ireland-nordics-4484058490) | Altrad UK, Ireland & Nordics | Cumbria, England, United Kingdom | ❔ |
+| 2026-12-27 | [Assistant Quantity Surveyor](https://www.linkedin.com/jobs/view/assistant-quantity-surveyor-at-wps-4483114518) | WPS | Swindon, England, United Kingdom | ❔ |
+
+</details>
 
 <sub>Nothing new at: 17:14, 16:19</sub>
 
@@ -2051,11 +2080,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 18:08</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1371)](#finance-fpa-cv-1371) · [Credit (202)](#credit-cv-202) · [Equity (59)](#equity-cv-59) · [Investment (190)](#investment-ib--pe-cv-190) · [Consulting (32)](#consulting-cv-32) · [Real Estate (36)](#real-estate-cv-36) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (199)](#other-fits-no-cv-closely-may-still-be-worth-a-look-199)
+Everything matched so far, newest first within each CV: [Finance (1371)](#finance-fpa-cv-1371) · [Credit (202)](#credit-cv-202) · [Equity (59)](#equity-cv-59) · [Investment (190)](#investment-ib--pe-cv-190) · [Consulting (32)](#consulting-cv-32) · [Real Estate (36)](#real-estate-cv-36) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (201)](#other-fits-no-cv-closely-may-still-be-worth-a-look-201)
 
 ### Finance (FP&A) CV: 1371
 
@@ -2066,6 +2093,7 @@ Everything matched so far, newest first within each CV: [Finance (1371)](#financ
 | 2026-12-27 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-william-scott-associates-4504730498) | William Scott Associates | Hertfordshire, England, United Kingdom | ❔ |
 | 2026-12-27 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-confidential-4505535009) | Confidential | Warwick, England, United Kingdom | ❔ |
 | 2026-12-27 | [Deputy Financial Controller](https://www.linkedin.com/jobs/view/deputy-financial-controller-at-lion-academy-trust-4506650399) | Lion Academy Trust | London Area, United Kingdom | ✅ |
+| 2026-12-27 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-william-scott-associates-4504735694) | William Scott Associates | London Area, United Kingdom | ❔ |
 | — | [Residential Client Accountant](https://www.reed.co.uk/jobs/residential-client-accountant/57712245) | Trident | London | ✅ |
 | 2026-12-27 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-morson-edge-4506618799) | Morson Edge | Winfrith Newburgh, England, United Kingdom | ❔ |
 | 2026-12-27 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-impression-recruitment-4505532121) | Impression Recruitment | Harrogate, England, United Kingdom | ❔ |
@@ -2991,7 +3019,6 @@ Everything matched so far, newest first within each CV: [Finance (1371)](#financ
 | 2026-12-02 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-speedy-hire-4495170727) | Speedy Hire | St Helens, England, United Kingdom | ✅ |
 | 2026-12-02 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-investigo-4497632404) | Investigo | Northamptonshire, England, United Kingdom | ✅ |
 | 2026-12-02 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-lhh-4495183213) | LHH | Royal Sutton Coldfield, England, United Kingdom | ✅ |
-| 2026-12-02 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-ocs-4486434270) | OCS | Ipswich, England, United Kingdom | ✅ |
 | 2026-12-02 | [Product Control Analyst: Marex Solutions (12 month FTC)](https://marex.breezy.hr/p/d634d8cbc70f01-product-control-analyst-marex-solutions-12-month-ftc) | Marex | London, GB, United Kingdom | ✅ |
 | 2026-12-02 | [Assistant Accountant CMA](https://www.linkedin.com/jobs/view/assistant-accountant-cma-at-vertu-motors-plc-4488698240) | Vertu Motors plc | Glasgow, Scotland, United Kingdom | ✅ |
 | 2026-12-02 | [Commercial Analyst](https://www.linkedin.com/jobs/view/commercial-analyst-at-fiserv-4496934670) | Fiserv | Basildon, England, United Kingdom | ✅ |
@@ -3977,7 +4004,7 @@ Everything matched so far, newest first within each CV: [Finance (1371)](#financ
 | 2026-11-09 | [Associate, Commercial Real Estate Debt (London)](https://www.linkedin.com/jobs/view/associate-commercial-real-estate-debt-london-at-cvc-marathon-4409579927) | CVC Marathon | London, England, United Kingdom | ❔ |
 | — | [Analyst, Real Estate Asset Management](https://aresmgmt.wd1.myworkdayjobs.com/external/job/London-UK/Analyst--Real-Estate-Asset-Management_R7979-1) | Ares Management | London, UK | ✅ |
 
-### Fund CV (written for India; tweak the header for UK roles): 42
+### Fund CV (written for India; tweak the header for UK roles): 41
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -4019,17 +4046,18 @@ Everything matched so far, newest first within each CV: [Finance (1371)](#financ
 | 2026-11-16 | [Pension Fund Accountant](https://www.linkedin.com/jobs/view/pension-fund-accountant-at-xps-group-4490686616) | XPS Group | Reading, England, United Kingdom | ❔ |
 | — | [Investment Operations Analyst](https://www.reed.co.uk/jobs/investment-operations-analyst/57567722) | AJ Bell | Salford, Lancashire | ✅ |
 | 2026-11-12 | [Fund Accountant](https://www.linkedin.com/jobs/view/fund-accountant-at-strand-hill-4489207033) | Strand Hill | London Area, United Kingdom | ❔ |
-| 2026-11-12 | [Specialist Investment Operations](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Glasgow-Campus/Specialist-Investment-Operations_JR-0000096434) | Barclays | Glasgow Campus | ✅ |
 | 2026-11-10 | [Investment Operations Technical Analyst](https://fa-enor-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21003) | Phoenix Group | Edinburgh, Scotland, United Kingdom · Hybrid | ✅ |
 | 2026-11-08 | [Investment Operations Analyst](https://www.linkedin.com/jobs/view/investment-operations-analyst-at-lgps-central-4488771441) | LGPS Central | Wolverhampton, England, United Kingdom | ✅ |
 | 2026-11-03 | [UK Product Team – NAV & Valuation Oversight - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210804341) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 
-### Other (fits no CV closely, may still be worth a look): 199
+### Other (fits no CV closely, may still be worth a look): 201
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | — | [Quantity Surveyor](https://www.s1jobs.com/job/quantity-surveyor-127944863) | S1Jobs | Scotland | ❔ |
 | 2026-12-27 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-rehlko-4482750278) | Rehlko | Nottingham, England, United Kingdom | ❔ |
+| 2026-12-27 | [Quantity Surveyor - Whitehaven](https://www.linkedin.com/jobs/view/quantity-surveyor-whitehaven-at-altrad-uk-ireland-nordics-4484058490) | Altrad UK, Ireland & Nordics | Cumbria, England, United Kingdom | ❔ |
+| 2026-12-27 | [Assistant Quantity Surveyor](https://www.linkedin.com/jobs/view/assistant-quantity-surveyor-at-wps-4483114518) | WPS | Swindon, England, United Kingdom | ❔ |
 | 2026-12-26 | [Graduate Inward Investment Officer](https://www.linkedin.com/jobs/view/graduate-inward-investment-officer-at-targetjobs-uk-4505283002) | targetjobs UK | Huddersfield, England, United Kingdom | ❔ |
 | 2026-12-26 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-skanska-costain-strabag-joint-venture-4498582192) | Skanska Costain STRABAG Joint Venture | London, England, United Kingdom | ❔ |
 | 2026-12-26 | [Energy Trading – Light Ends Trader](https://www.adzuna.co.uk/jobs/details/6021703073) | Deutsche Bank | London, UK | ❔ |
@@ -4231,10 +4259,12 @@ Everything matched so far, newest first within each CV: [Finance (1371)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>502 roles taken off the list because the firm closed the posting</summary>
+<summary>504 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sun 27 Dec, 18:13 | Specialist Investment Operations | Barclays |
+| Sun 27 Dec, 18:12 | Finance Business Partner | OCS |
 | Sun 27 Dec, 16:22 | Finance Business Partner - Commercial | Molson Coors Beverage Company |
 | Sun 27 Dec, 15:21 | Project Accountant | Leonardo |
 | Sun 27 Dec, 15:21 | 2027 Graduate Programme - Quantitative Credit Risk Trader | targetjobs UK |

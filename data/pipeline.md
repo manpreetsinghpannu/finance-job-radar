@@ -5418,5 +5418,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-confidential-4505535009 | Confidential | Finance Business Partner | Warwick, England, United Kingdom | posted: 2026-12-27 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-controller-at-impression-recruitment-4505532121 | Impression Recruitment | Financial Controller | Harrogate, England, United Kingdom | posted: 2026-12-27 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/assistant-accountant/57713896 | Debbie Burbage Recruitment | Assistant Accountant | Milton Keynes, Buckinghamshire | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/financial-controller-at-william-scott-associates-4504735694 | William Scott Associates | Financial Controller | London Area, United Kingdom | posted: 2026-12-27 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-whitehaven-at-altrad-uk-ireland-nordics-4484058490 | Altrad UK, Ireland & Nordics | Quantity Surveyor - Whitehaven | Cumbria, England, United Kingdom | posted: 2026-12-27 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-quantity-surveyor-at-wps-4483114518 | WPS | Assistant Quantity Surveyor | Swindon, England, United Kingdom | posted: 2026-12-27 | note: via LinkedIn
 
 ## Processed
