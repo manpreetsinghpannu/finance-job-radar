@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sun 27 Dec, 22:25** (UK time) · **2126 open roles** at 1262 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sun 27 Dec, 23:22** (UK time) · **2126 open roles** at 1262 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sun 27 Dec, 22:11** · hourly scan · checked 204 boards · **1 new role**
+**Sun 27 Dec, 23:11** · hourly scan · checked 204 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-27 | [Junior Treasury Assistant](https://www.linkedin.com/jobs/view/junior-treasury-assistant-at-vistry-group-4504737859) | Vistry Group | Kings Hill, England, United Kingdom | ❔ |
+Nothing new this time. The last scan that found something was **Sun 27 Dec, 22:11** (1: Finance 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Sunday 27 December
+
+<sub>Nothing new at: 23:11</sub>
 
 <details>
 <summary><b>22:11</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -2044,10 +2042,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 <sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
-
-### Sunday 20 December
-
-<sub>Nothing new at: 23:14, 22:46</sub>
 
 ## All open roles by CV
 
@@ -4222,7 +4216,7 @@ Everything matched so far, newest first within each CV: [Finance (1367)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>503 roles taken off the list because the firm closed the posting</summary>
+<summary>493 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -4719,15 +4713,5 @@ Everything matched so far, newest first within each CV: [Finance (1367)](#financ
 | Mon 21 Dec, 01:18 | Financial Analyst | RSPB |
 | Mon 21 Dec, 01:15 | Capital Accountant | Harrogate and District NHS Foundation Trust |
 | Mon 21 Dec, 01:14 | Analyst, Technology M&A | Lincoln International |
-| Sun 20 Dec, 23:15 | Product Control Analyst | SmartestEnergy |
-| Sun 20 Dec, 23:15 | Commercial Analyst | Sowena Group |
-| Sun 20 Dec, 23:14 | Finance Business Partner | Vanguard |
-| Sun 20 Dec, 22:53 | Accountant | The Global Institute for Health and Human Rights |
-| Sun 20 Dec, 22:53 | Management Accountant / Junior Financial Controller | Cooper Parry Finance Recruitment |
-| Sun 20 Dec, 22:51 | Fund Accountant | Lorien |
-| Sun 20 Dec, 22:47 | Quantitative Risk Analyst -– Power & Gas | Summit Energy Europe |
-| Sun 20 Dec, 22:29 | Accountant – Children’s Services | WMJobs |
-| Sun 20 Dec, 22:28 | Finance Analyst | Baker Charles |
-| Sun 20 Dec, 22:27 | Capital Accountant | Leicester City Council |
 
 </details>
