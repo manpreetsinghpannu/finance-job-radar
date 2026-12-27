@@ -5398,5 +5398,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-controller-at-morson-edge-4506618799 | Morson Edge | Financial Controller | Winfrith Newburgh, England, United Kingdom | posted: 2026-12-27 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/practice-accountant-at-impression-recruitment-4505285808 | Impression Recruitment | Practice Accountant | Harrogate, England, United Kingdom | posted: 2026-12-26 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/group-financial-controller-at-starry-hospitality-4506309513 | Starry Hospitality | Group Financial Controller | South East, England, United Kingdom | posted: 2026-12-26 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/finance-analyst-purchase-to-pay/57713671 | Boots.com | Finance Analyst - Purchase to Pay | Nottingham, Nottinghamshire | note: via Reed
 
 ## Processed
