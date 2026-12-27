@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T21:21:45.399Z",
+ "generated_at": "2026-12-27T22:25:38.780Z",
  "order": [
   "finance",
   "credit",
@@ -678,11 +678,6 @@
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/investment-banking-emea-m-a-diversified-industries-associate-london-at-jpmorganchase-4472245363": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 19
   },
   "https://www.linkedin.com/jobs/view/buy-side-investment-analyst-at-oak-life-science-ltd-4488788086": {
    "id": "equity",
@@ -2873,11 +2868,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
-  },
-  "https://www.linkedin.com/jobs/view/commercial-analyst-at-universal-music-group-4487782274": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 12
   },
   "https://www.reed.co.uk/jobs/part-qualified-management-accountant/57618880": {
    "id": "finance",
@@ -10878,6 +10868,11 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/junior-treasury-assistant-at-vistry-group-4504737859": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
   }
  }
 }
