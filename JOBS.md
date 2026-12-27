@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sun 27 Dec, 15:27** (UK time) · **2132 open roles** at 1265 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sun 27 Dec, 16:28** (UK time) · **2131 open roles** at 1265 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,14 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sun 27 Dec, 15:17** · hourly scan · checked 204 boards · **2 new roles**
+**Sun 27 Dec, 16:19** · hourly scan · checked 204 boards · **0 new roles**
 
-### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-27 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-impression-recruitment-4505532121) | Impression Recruitment | Harrogate, England, United Kingdom | ❔ |
-| — | [Assistant Accountant](https://www.reed.co.uk/jobs/assistant-accountant/57713896) | Debbie Burbage Recruitment | Milton Keynes, Buckinghamshire | ❔ |
+Nothing new this time. The last scan that found something was **Sun 27 Dec, 15:17** (2: Finance 2); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -63,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Sunday 27 December
+
+<sub>Nothing new at: 16:19</sub>
 
 <details>
 <summary><b>15:17</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
@@ -2056,25 +2053,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 18:08, 17:12</sub>
 
-<details>
-<summary><b>16:10</b> · hourly scan · <b>2 new</b> → Other 2</summary>
-
-#### Other (fits no CV closely, may still be worth a look): 2
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-20 | [FS Business Risk Services Graduate Programme](https://www.linkedin.com/jobs/view/fs-business-risk-services-graduate-programme-at-targetjobs-uk-4503606703) | targetjobs UK | London Area, United Kingdom | ❔ |
-| 2026-12-19 | [Junior Quantity Surveyor](https://www.linkedin.com/jobs/view/junior-quantity-surveyor-at-national-gas-4495857294) | National Gas | Bristol, England, United Kingdom | ✅ |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1372)](#finance-fpa-cv-1372) · [Credit (202)](#credit-cv-202) · [Equity (59)](#equity-cv-59) · [Investment (190)](#investment-ib--pe-cv-190) · [Consulting (32)](#consulting-cv-32) · [Real Estate (36)](#real-estate-cv-36) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (199)](#other-fits-no-cv-closely-may-still-be-worth-a-look-199)
+Everything matched so far, newest first within each CV: [Finance (1371)](#finance-fpa-cv-1371) · [Credit (202)](#credit-cv-202) · [Equity (59)](#equity-cv-59) · [Investment (190)](#investment-ib--pe-cv-190) · [Consulting (32)](#consulting-cv-32) · [Real Estate (36)](#real-estate-cv-36) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (199)](#other-fits-no-cv-closely-may-still-be-worth-a-look-199)
 
-### Finance (FP&A) CV: 1372
+### Finance (FP&A) CV: 1371
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3190,7 +3173,6 @@ Everything matched so far, newest first within each CV: [Finance (1372)](#financ
 | 2026-11-26 | [Finance Business Partner- Managed Estate](https://www.linkedin.com/jobs/view/finance-business-partner-managed-estate-at-st-austell-brewery-4495532762) | St Austell Brewery | St Austell, England, United Kingdom | ❔ |
 | 2026-11-26 | [Finance Business Partner - 12 month FTC](https://www.linkedin.com/jobs/view/finance-business-partner-12-month-ftc-at-next-wholly-owned-brands-4495544980) | NEXT Wholly Owned Brands | Leicester, England, United Kingdom | ❔ |
 | 2026-11-26 | [part time management accountant](https://www.reed.co.uk/jobs/part-time-management-accountant/57614715) | Reed | Bath, Avon | ❔ |
-| 2026-11-26 | [Finance Business Partner - Commercial](https://www.linkedin.com/jobs/view/finance-business-partner-commercial-at-molson-coors-beverage-company-4493846575) | Molson Coors Beverage Company | Burton Upon Trent, England, United Kingdom | ❔ |
 | 2026-11-26 | [Assistant Accountant 12m FTC](https://www.linkedin.com/jobs/view/assistant-accountant-12m-ftc-at-finspire-talent-4495520340) | Finspire Talent | London Area, United Kingdom | ❔ |
 | 2026-11-26 | [Assistant Accountant](https://www.linkedin.com/jobs/view/assistant-accountant-at-lalu-4495274607) | Lalu | Cardiff, Wales, United Kingdom | ❔ |
 | 2026-11-26 | [Junior Accountant](https://www.linkedin.com/jobs/view/junior-accountant-at-centralis-group-4472309522) | Centralis Group | Belfast, Northern Ireland, United Kingdom | ❔ |
@@ -4253,6 +4235,7 @@ Everything matched so far, newest first within each CV: [Finance (1372)](#financ
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sun 27 Dec, 16:22 | Finance Business Partner - Commercial | Molson Coors Beverage Company |
 | Sun 27 Dec, 15:21 | Project Accountant | Leonardo |
 | Sun 27 Dec, 15:21 | 2027 Graduate Programme - Quantitative Credit Risk Trader | targetjobs UK |
 | Sun 27 Dec, 15:19 | Divisional Accountant | Charles Hurst Group Ltd |
@@ -4778,6 +4761,5 @@ Everything matched so far, newest first within each CV: [Finance (1372)](#financ
 | Sun 20 Dec, 17:16 | Pricing Analyst | Nuffield Health |
 | Sun 20 Dec, 17:15 | Corporate Graduate Programme 2027 – ETF Capital Markets & Product | targetjobs UK |
 | Sun 20 Dec, 17:13 | Management Accountant | Burman Recruitment |
-| Sun 20 Dec, 16:12 | Accountant | Talemexa |
 
 </details>
