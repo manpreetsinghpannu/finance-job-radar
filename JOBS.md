@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sun 27 Dec, 00:51** (UK time) · **2140 open roles** at 1268 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sun 27 Dec, 01:11** (UK time) · **2137 open roles** at 1267 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sun 27 Dec, 00:40** · hourly scan · checked 204 boards · **1 new role**
+**Sun 27 Dec, 01:03** · hourly scan · checked 204 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| — | [Residential Client Accountant](https://www.reed.co.uk/jobs/residential-client-accountant/57712245) | Trident | London | ✅ |
+Nothing new this time. The last scan that found something was **Sun 27 Dec, 00:17** (1: Finance 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Sunday 27 December
+
+<sub>Nothing new at: 01:03</sub>
 
 <details>
 <summary><b>00:40</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -2010,9 +2008,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1375)](#finance-fpa-cv-1375) · [Credit (206)](#credit-cv-206) · [Equity (59)](#equity-cv-59) · [Investment (191)](#investment-ib--pe-cv-191) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (198)](#other-fits-no-cv-closely-may-still-be-worth-a-look-198)
+Everything matched so far, newest first within each CV: [Finance (1373)](#finance-fpa-cv-1373) · [Credit (206)](#credit-cv-206) · [Equity (58)](#equity-cv-58) · [Investment (191)](#investment-ib--pe-cv-191) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (198)](#other-fits-no-cv-closely-may-still-be-worth-a-look-198)
 
-### Finance (FP&A) CV: 1375
+### Finance (FP&A) CV: 1373
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3108,7 +3106,6 @@ Everything matched so far, newest first within each CV: [Finance (1375)](#financ
 | 2026-11-26 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-universal-music-group-4423004563) | Universal Music Group | London, England, United Kingdom | ✅ |
 | 2026-11-26 | [Finance Analyst Trading](https://www.linkedin.com/jobs/view/finance-analyst-trading-at-superdrug-4495277781) | Superdrug | Croydon, England, United Kingdom | ❔ |
 | 2026-11-26 | [Commercial Data & FP&A Analyst](https://www.linkedin.com/jobs/view/commercial-data-fp-a-analyst-at-succeed-recruitment-solutions-4495502119) | Succeed Recruitment Solutions | Birmingham, England, United Kingdom | ❔ |
-| 2026-11-26 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-carlsberg-britvic-4493828847) | Carlsberg Britvic | Solihull, England, United Kingdom | ❔ |
 | 2026-11-26 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-anglian-water-services-4493845189) | Anglian Water Services | Huntingdon, England, United Kingdom | ✅ |
 | 2026-11-26 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-hsl-compliance-4495061100) | HSL Compliance | Chorley, England, United Kingdom | ✅ |
 | 2026-11-26 | [FP&A Business Partner](https://www.linkedin.com/jobs/view/fp-a-business-partner-at-mckesson-4487509596) | McKesson | London Area, United Kingdom | ❔ |
@@ -3124,7 +3121,6 @@ Everything matched so far, newest first within each CV: [Finance (1375)](#financ
 | 2026-11-26 | [part time management accountant](https://www.reed.co.uk/jobs/part-time-management-accountant/57614715) | Reed | Bath, Avon | ❔ |
 | 2026-11-26 | [Finance Business Partner - Commercial](https://www.linkedin.com/jobs/view/finance-business-partner-commercial-at-molson-coors-beverage-company-4493846575) | Molson Coors Beverage Company | Burton Upon Trent, England, United Kingdom | ❔ |
 | 2026-11-26 | [Assistant Accountant 12m FTC](https://www.linkedin.com/jobs/view/assistant-accountant-12m-ftc-at-finspire-talent-4495520340) | Finspire Talent | London Area, United Kingdom | ❔ |
-| 2026-11-26 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-jss-4493824916) | JSS | Greater London, England, United Kingdom | ❔ |
 | 2026-11-26 | [Assistant Accountant](https://www.linkedin.com/jobs/view/assistant-accountant-at-lalu-4495274607) | Lalu | Cardiff, Wales, United Kingdom | ❔ |
 | 2026-11-26 | [Junior Accountant](https://www.linkedin.com/jobs/view/junior-accountant-at-centralis-group-4472309522) | Centralis Group | Belfast, Northern Ireland, United Kingdom | ❔ |
 | — | [Pricing Analyst](https://www.reed.co.uk/jobs/pricing-analyst/57617123) | Office Angels | Bracknell, Berkshire | ❔ |
@@ -4194,18 +4190,21 @@ Everything matched so far, newest first within each CV: [Finance (1375)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>529 roles taken off the list because the firm closed the posting</summary>
+<summary>532 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Sun 27 Dec, 00:51 | Pricing Analyst - Home-based UK | Health Partners |
-| Sun 27 Dec, 00:51 | Record to Report Accountant | Culina |
-| Sun 27 Dec, 00:51 | Financial Accountant - Financial Accounting and Control | NOTTING HILL GENESIS |
-| Sun 27 Dec, 00:51 | Assistant Project Accountant | Royal Devon University Healthcare NHS Foundation Trust |
-| Sun 27 Dec, 00:51 | Japanese Speaking Accountant - Financial Services - Michael Page | Michael Page |
-| Sun 27 Dec, 00:51 | Financial Analyst - Educate2trade Ltd | Educate2trade Ltd |
-| Sun 27 Dec, 00:51 | Japanese Speaking Accountant - Financial Services | Michael Page |
-| Sun 27 Dec, 00:42 | Corporate Finance & Financial Modeling Expert (Remote) | Crewlia |
+| Sun 27 Dec, 01:05 | Finance Analyst | Carlsberg Britvic |
+| Sun 27 Dec, 01:05 | Treasury Analyst | JSS |
+| Sun 27 Dec, 00:27 | Pricing Analyst - Home-based UK | Health Partners |
+| Sun 27 Dec, 00:27 | Record to Report Accountant | Culina |
+| Sun 27 Dec, 00:27 | Financial Accountant - Financial Accounting and Control | NOTTING HILL GENESIS |
+| Sun 27 Dec, 00:27 | Assistant Project Accountant | Royal Devon University Healthcare NHS Foundation Trust |
+| Sun 27 Dec, 00:27 | Japanese Speaking Accountant - Financial Services - Michael Page | Michael Page |
+| Sun 27 Dec, 00:27 | Financial Analyst - Educate2trade Ltd | Educate2trade Ltd |
+| Sun 27 Dec, 00:27 | Japanese Speaking Accountant - Financial Services | Michael Page |
+| Sun 27 Dec, 00:19 | Corporate Finance & Financial Modeling Expert (Remote) | Crewlia |
+| Sun 27 Dec, 00:19 | Investment Analyst | Cornell Fitness Centers |
 | Sat 26 Dec, 23:15 | Management Accountant | JSS |
 | Sat 26 Dec, 23:14 | Treasury Finance Assistant (f/m) | Pestana Hotel Group |
 | Sat 26 Dec, 23:14 | FP&A Analyst | AbbVie |
