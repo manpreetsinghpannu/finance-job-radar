@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T14:39:27.370Z",
+ "generated_at": "2026-12-27T15:03:55.651Z",
  "order": [
   "finance",
   "credit",
@@ -704,11 +704,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 1
   },
-  "https://www.linkedin.com/jobs/view/project-accountant-at-leonardo-4479378893": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
-  },
   "https://www.linkedin.com/jobs/view/risk-analyst-at-arcadis-4461487070": {
    "id": "credit",
    "cv": "Credit CV",
@@ -1063,11 +1058,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 18
-  },
-  "https://www.linkedin.com/jobs/view/divisional-accountant-at-charles-hurst-group-ltd-4463037501": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
   },
   "https://www.linkedin.com/jobs/view/structured-finance-analyst-at-jac-recruitment-4480667323": {
    "id": "finance",
@@ -10903,6 +10893,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/financial-controller-at-impression-recruitment-4505532121": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   },
   "https://www.linkedin.com/jobs/view/finance-business-partner-at-confidential-4505535009": {
    "id": "finance",
