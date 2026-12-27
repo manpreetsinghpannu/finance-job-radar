@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sun 27 Dec, 01:11** (UK time) · **2137 open roles** at 1267 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sun 27 Dec, 01:30** (UK time) · **2139 open roles** at 1269 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,9 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sun 27 Dec, 01:03** · hourly scan · checked 204 boards · **0 new roles**
+**Sun 27 Dec, 01:21** · hourly scan · checked 204 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Sun 27 Dec, 00:17** (1: Finance 1); open it in the scan log below.
+### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-27 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-morson-edge-4506618799) | Morson Edge | Winfrith Newburgh, England, United Kingdom | ❔ |
 
 ## Top picks for each CV
 
@@ -60,6 +64,17 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Sunday 27 December
 
 <sub>Nothing new at: 01:03</sub>
+
+<details>
+<summary><b>01:21</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-27 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-morson-edge-4506618799) | Morson Edge | Winfrith Newburgh, England, United Kingdom | ❔ |
+
+</details>
 
 <details>
 <summary><b>00:40</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -2004,17 +2019,18 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 05:14, 04:13, 03:12, 02:17, 01:29</sub>
+<sub>Nothing new at: 05:14, 04:13, 03:12, 02:17</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1373)](#finance-fpa-cv-1373) · [Credit (206)](#credit-cv-206) · [Equity (58)](#equity-cv-58) · [Investment (191)](#investment-ib--pe-cv-191) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (198)](#other-fits-no-cv-closely-may-still-be-worth-a-look-198)
+Everything matched so far, newest first within each CV: [Finance (1374)](#finance-fpa-cv-1374) · [Credit (206)](#credit-cv-206) · [Equity (59)](#equity-cv-59) · [Investment (191)](#investment-ib--pe-cv-191) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (198)](#other-fits-no-cv-closely-may-still-be-worth-a-look-198)
 
-### Finance (FP&A) CV: 1373
+### Finance (FP&A) CV: 1374
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | — | [Residential Client Accountant](https://www.reed.co.uk/jobs/residential-client-accountant/57712245) | Trident | London | ✅ |
+| 2026-12-27 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-morson-edge-4506618799) | Morson Edge | Winfrith Newburgh, England, United Kingdom | ❔ |
 | 2026-12-26 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-lockheed-martin-4504708391) | Lockheed Martin | Ampthill, England, United Kingdom | ✅ |
 | 2026-12-26 | [Operations Finance Analyst](https://www.adzuna.co.uk/jobs/details/6021380469) | Thermo Fisher Scientific | UK | ❔ |
 | 2026-12-26 | [Junior Location Accountant- NEC](https://www.linkedin.com/jobs/view/junior-location-accountant-nec-at-levy-4506394208) | Levy | Birmingham, England, United Kingdom | ✅ |
@@ -3599,7 +3615,7 @@ Everything matched so far, newest first within each CV: [Finance (1373)](#financ
 | 2026-10-28 | [Delegated Underwriting Analyst](https://msamlin.wd3.myworkdayjobs.com/msamlincareers/job/London/Delegated-Underwriting-Analyst_RQ14442) | MS Amlin | London | ✅ |
 | 2026-10-27 | [Graduate Credit Policy Analyst](https://ayvens.wd3.myworkdayjobs.com/ayvenscareers/job/Bristol-CEC/Credit-Policy-Analyst_JR_10039776-1) | Ayvens | Bristol CEC | ✅ |
 
-### Equity CV: 58
+### Equity CV: 59
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3617,6 +3633,7 @@ Everything matched so far, newest first within each CV: [Finance (1373)](#financ
 | 2026-12-19 | [EMEA Equity Research - Aerospace & Defence - Analyst or Associate](https://www.linkedin.com/jobs/view/emea-equity-research-aerospace-defence-analyst-or-associate-at-jpmorganchase-4504361578) | JPMorganChase | Greater London, England, United Kingdom | ❔ |
 | 2026-12-18 | [Investment Analyst, Private Markets](https://fa-enor-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20868) | Phoenix Group | London, England, United Kingdom · Hybrid | ✅ |
 | 2026-12-18 | [Investment Analyst, Private Markets](https://www.linkedin.com/jobs/view/investment-analyst-private-markets-at-standard-life-plc-4503979739) | Standard Life plc | London, England, United Kingdom | ❔ |
+| 2026-12-18 | [Investment Analyst](https://www.linkedin.com/jobs/view/investment-analyst-at-cornell-fitness-centers-4504177764) | Cornell Fitness Centers | Glasgow, Scotland, United Kingdom | ❔ |
 | 2026-12-17 | [Restructuring Investment Analyst](https://www.linkedin.com/jobs/view/restructuring-investment-analyst-at-gambit-search-4503715342) | Gambit Search | London Area, United Kingdom | ❔ |
 | — | [Research Analyst](https://www.reed.co.uk/jobs/research-analyst/57687550) | Harris Federation | London | ✅ |
 | 2026-12-15 | [Investment/Research Analyst – Single Family Office](https://www.linkedin.com/jobs/view/investment-research-analyst-%E2%80%93-single-family-office-at-agreus-4500751378) | Agreus | London Area, United Kingdom | ✅ |
@@ -4190,21 +4207,20 @@ Everything matched so far, newest first within each CV: [Finance (1373)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>532 roles taken off the list because the firm closed the posting</summary>
+<summary>531 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Sun 27 Dec, 01:05 | Finance Analyst | Carlsberg Britvic |
-| Sun 27 Dec, 01:05 | Treasury Analyst | JSS |
-| Sun 27 Dec, 00:27 | Pricing Analyst - Home-based UK | Health Partners |
-| Sun 27 Dec, 00:27 | Record to Report Accountant | Culina |
-| Sun 27 Dec, 00:27 | Financial Accountant - Financial Accounting and Control | NOTTING HILL GENESIS |
-| Sun 27 Dec, 00:27 | Assistant Project Accountant | Royal Devon University Healthcare NHS Foundation Trust |
-| Sun 27 Dec, 00:27 | Japanese Speaking Accountant - Financial Services - Michael Page | Michael Page |
-| Sun 27 Dec, 00:27 | Financial Analyst - Educate2trade Ltd | Educate2trade Ltd |
-| Sun 27 Dec, 00:27 | Japanese Speaking Accountant - Financial Services | Michael Page |
-| Sun 27 Dec, 00:19 | Corporate Finance & Financial Modeling Expert (Remote) | Crewlia |
-| Sun 27 Dec, 00:19 | Investment Analyst | Cornell Fitness Centers |
+| Sun 27 Dec, 01:24 | Finance Analyst | Carlsberg Britvic |
+| Sun 27 Dec, 01:24 | Treasury Analyst | JSS |
+| Sun 27 Dec, 00:51 | Pricing Analyst - Home-based UK | Health Partners |
+| Sun 27 Dec, 00:51 | Record to Report Accountant | Culina |
+| Sun 27 Dec, 00:51 | Financial Accountant - Financial Accounting and Control | NOTTING HILL GENESIS |
+| Sun 27 Dec, 00:51 | Assistant Project Accountant | Royal Devon University Healthcare NHS Foundation Trust |
+| Sun 27 Dec, 00:51 | Japanese Speaking Accountant - Financial Services - Michael Page | Michael Page |
+| Sun 27 Dec, 00:51 | Financial Analyst - Educate2trade Ltd | Educate2trade Ltd |
+| Sun 27 Dec, 00:51 | Japanese Speaking Accountant - Financial Services | Michael Page |
+| Sun 27 Dec, 00:42 | Corporate Finance & Financial Modeling Expert (Remote) | Crewlia |
 | Sat 26 Dec, 23:15 | Management Accountant | JSS |
 | Sat 26 Dec, 23:14 | Treasury Finance Assistant (f/m) | Pestana Hotel Group |
 | Sat 26 Dec, 23:14 | FP&A Analyst | AbbVie |

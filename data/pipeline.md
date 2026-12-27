@@ -5395,5 +5395,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-at-skanska-costain-strabag-joint-venture-4498582192 | Skanska Costain STRABAG Joint Venture | Quantity Surveyor | London, England, United Kingdom | posted: 2026-12-26 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-controller-at-atkore-4481350636 | Atkore | Financial Controller | West Bromwich, England, United Kingdom | posted: 2026-12-25 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/residential-client-accountant/57712245 | Trident | Residential Client Accountant | London | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/financial-controller-at-morson-edge-4506618799 | Morson Edge | Financial Controller | Winfrith Newburgh, England, United Kingdom | posted: 2026-12-27 | note: via LinkedIn
 
 ## Processed

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T01:11:49.343Z",
+ "generated_at": "2026-12-27T01:30:13.623Z",
  "order": [
   "finance",
   "credit",
@@ -8874,6 +8874,11 @@
    "cv": "Finance (FP&A) CV",
    "score": 14
   },
+  "https://www.linkedin.com/jobs/view/investment-analyst-at-cornell-fitness-centers-4504177764": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 8
+  },
   "https://www.linkedin.com/jobs/view/financial-accountant-at-broster-buchanan-4504131006": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -10925,6 +10930,11 @@
    "score": 8
   },
   "https://www.reed.co.uk/jobs/residential-client-accountant/57712245": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/financial-controller-at-morson-edge-4506618799": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
