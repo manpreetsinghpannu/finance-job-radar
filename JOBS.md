@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sun 27 Dec, 01:30** (UK time) · **2139 open roles** at 1269 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sun 27 Dec, 02:20** (UK time) · **2138 open roles** at 1268 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sun 27 Dec, 01:21** · hourly scan · checked 204 boards · **1 new role**
+**Sun 27 Dec, 02:11** · hourly scan · checked 204 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-27 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-morson-edge-4506618799) | Morson Edge | Winfrith Newburgh, England, United Kingdom | ❔ |
+Nothing new this time. The last scan that found something was **Sun 27 Dec, 01:21** (1: Finance 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -63,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Sunday 27 December
 
-<sub>Nothing new at: 01:03</sub>
+<sub>Nothing new at: 02:11</sub>
 
 <details>
 <summary><b>01:21</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -2019,13 +2015,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 05:14, 04:13, 03:12, 02:17</sub>
+<sub>Nothing new at: 05:14, 04:13, 03:12</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1374)](#finance-fpa-cv-1374) · [Credit (206)](#credit-cv-206) · [Equity (59)](#equity-cv-59) · [Investment (191)](#investment-ib--pe-cv-191) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (198)](#other-fits-no-cv-closely-may-still-be-worth-a-look-198)
+Everything matched so far, newest first within each CV: [Finance (1373)](#finance-fpa-cv-1373) · [Credit (206)](#credit-cv-206) · [Equity (59)](#equity-cv-59) · [Investment (191)](#investment-ib--pe-cv-191) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (198)](#other-fits-no-cv-closely-may-still-be-worth-a-look-198)
 
-### Finance (FP&A) CV: 1374
+### Finance (FP&A) CV: 1373
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3173,7 +3169,6 @@ Everything matched so far, newest first within each CV: [Finance (1374)](#financ
 | — | [Part Time Accountant](https://www.reed.co.uk/jobs/part-time-accountant/57612531) | Fletcher George Recruitment Ltd | Weybridge, Surrey | ❔ |
 | 2026-11-25 | [R2R Accountant](https://www.linkedin.com/jobs/view/r2r-accountant-at-tarmac-4494684124) | Tarmac | Solihull, England, United Kingdom | ✅ |
 | 2026-11-25 | [Royalty and Production Accountant](https://www.linkedin.com/jobs/view/royalty-and-production-accountant-at-allotment-productions-ltd-4494658207) | Allotment Productions Ltd | Reading, England, United Kingdom | ❔ |
-| 2026-11-25 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-go-off-road-powersports-4495213283) | Go Off Road Powersports | Wakefield, England, United Kingdom | ❔ |
 | 2026-11-25 | [Service Charge Accountant](https://www.linkedin.com/jobs/view/service-charge-accountant-at-premier-estates-limited-4494931480) | Premier Estates Limited | Macclesfield, England, United Kingdom | ❔ |
 | — | [Interim FP&A Analyst](https://www.reed.co.uk/jobs/interim-fp-a-analyst/57608584) | Mitchell Adam | Birmingham, West Midlands (County) | ❔ |
 | 2026-11-24 | [Financial Analyst, Incentives](https://www.linkedin.com/jobs/view/financial-analyst-incentives-at-waters-corporation-4494190357) | Waters Corporation | Wilmslow, England, United Kingdom | ✅ |
@@ -4207,10 +4202,11 @@ Everything matched so far, newest first within each CV: [Finance (1374)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>531 roles taken off the list because the firm closed the posting</summary>
+<summary>521 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sun 27 Dec, 02:18 | Accountant | Go Off Road Powersports |
 | Sun 27 Dec, 01:24 | Finance Analyst | Carlsberg Britvic |
 | Sun 27 Dec, 01:24 | Treasury Analyst | JSS |
 | Sun 27 Dec, 00:51 | Pricing Analyst - Home-based UK | Health Partners |
@@ -4731,16 +4727,5 @@ Everything matched so far, newest first within each CV: [Finance (1374)](#financ
 | Sun 20 Dec, 03:19 | Management Accountant | Reed |
 | Sun 20 Dec, 02:21 | Accountant | Westmorland and Furness Council |
 | Sun 20 Dec, 02:21 | Corporate Finance Executive | Xeinadin |
-| Sun 20 Dec, 02:19 | Finance Business Partner - Foodbuy Group | Foodbuy Group |
-| Sun 20 Dec, 02:18 | Equity Research Analyst – Japanese Equities | UBS |
-| Sun 20 Dec, 01:33 | Group Management Accountant - UK Top 100 Firm | Butler Rose |
-| Sun 20 Dec, 01:33 | Group Management Accountant - UK Top 100 Firm | Butler Rose |
-| Sun 20 Dec, 01:32 | Management Accountant | University of York |
-| Sun 20 Dec, 01:32 | Management Accountant | University of York |
-| Sun 20 Dec, 01:32 | Commercial Analyst – Driving School | The AA |
-| Sun 20 Dec, 01:32 | Pricing Analyst - Foodbuy Group | Foodbuy Group |
-| Sun 20 Dec, 01:32 | Portfolio Finance Analyst | Anglian Water Services |
-| Sun 20 Dec, 01:31 | Modeling & Quant Analytics - AI & Agentic Model Validation | Moody's Corporation |
-| Sun 20 Dec, 01:30 | Commercial Analyst | KDR Talent Solutions |
 
 </details>

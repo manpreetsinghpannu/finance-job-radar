@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T01:30:13.623Z",
+ "generated_at": "2026-12-27T02:20:37.605Z",
  "order": [
   "finance",
   "credit",
@@ -2678,11 +2678,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/accountant-at-go-off-road-powersports-4495213283": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 1
   },
   "https://www.linkedin.com/jobs/view/wholesale-credit-risk-london-2027-reentry-program-at-jpmorganchase-4494493114": {
    "id": "credit",
