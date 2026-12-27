@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sun 27 Dec, 19:36** (UK time) · **2128 open roles** at 1263 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sun 27 Dec, 20:04** (UK time) · **2128 open roles** at 1263 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sun 27 Dec, 19:27** · hourly scan · checked 204 boards · **0 new roles**
+**Sun 27 Dec, 19:57** · hourly scan · checked 204 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sun 27 Dec, 18:11** (3: Finance 1 · Other 2); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Sunday 27 December
 
-<sub>Nothing new at: 19:27</sub>
+<sub>Nothing new at: 19:57, 19:27</sub>
 
 <details>
 <summary><b>18:11</b> · hourly scan · <b>3 new</b> → Finance 1 · Other 2</summary>
@@ -2048,17 +2048,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <sub>Nothing new at: 20:12</sub>
-
-<details>
-<summary><b>19:39</b> · hourly scan · <b>1 new</b> → Other 1</summary>
-
-#### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-20 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-regen-solutions-4504511685) | Regen Solutions | Southgate, England, United Kingdom | ❔ |
-
-</details>
 
 ## All open roles by CV
 
@@ -4235,7 +4224,7 @@ Everything matched so far, newest first within each CV: [Finance (1368)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>503 roles taken off the list because the firm closed the posting</summary>
+<summary>502 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -4741,6 +4730,5 @@ Everything matched so far, newest first within each CV: [Finance (1368)](#financ
 | Sun 20 Dec, 22:27 | Capital Accountant | Leicester City Council |
 | Sun 20 Dec, 21:17 | UK Treasury Implementation Specialist | Embat |
 | Sun 20 Dec, 20:14 | Investment Banking Associate - Healthcare M&A | Selby Jennings |
-| Sun 20 Dec, 19:47 | Trainee Quantitative Research Analyst | Societe Generale Corporate and Investment Banking - SGCIB |
 
 </details>
