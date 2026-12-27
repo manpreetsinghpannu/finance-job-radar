@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sun 27 Dec, 20:04** (UK time) · **2128 open roles** at 1263 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sun 27 Dec, 20:22** (UK time) · **2127 open roles** at 1262 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sun 27 Dec, 19:57** · hourly scan · checked 204 boards · **0 new roles**
+**Sun 27 Dec, 20:15** · hourly scan · checked 204 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sun 27 Dec, 18:11** (3: Finance 1 · Other 2); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Sunday 27 December
 
-<sub>Nothing new at: 19:57, 19:27</sub>
+<sub>Nothing new at: 20:15, 19:27</sub>
 
 <details>
 <summary><b>18:11</b> · hourly scan · <b>3 new</b> → Finance 1 · Other 2</summary>
@@ -2047,13 +2047,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 20:12</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1368)](#finance-fpa-cv-1368) · [Credit (202)](#credit-cv-202) · [Equity (58)](#equity-cv-58) · [Investment (190)](#investment-ib--pe-cv-190) · [Consulting (32)](#consulting-cv-32) · [Real Estate (36)](#real-estate-cv-36) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (201)](#other-fits-no-cv-closely-may-still-be-worth-a-look-201)
+Everything matched so far, newest first within each CV: [Finance (1367)](#finance-fpa-cv-1367) · [Credit (202)](#credit-cv-202) · [Equity (58)](#equity-cv-58) · [Investment (190)](#investment-ib--pe-cv-190) · [Consulting (32)](#consulting-cv-32) · [Real Estate (36)](#real-estate-cv-36) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (201)](#other-fits-no-cv-closely-may-still-be-worth-a-look-201)
 
-### Finance (FP&A) CV: 1368
+### Finance (FP&A) CV: 1367
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3405,7 +3403,6 @@ Everything matched so far, newest first within each CV: [Finance (1368)](#financ
 | — | [Management Accountant](https://umusic.wd5.myworkdayjobs.com/umguk/job/Kings-Cross-London/Management-Accountant_UMG-26262) | Universal Music UK | Kings Cross, London | ✅ |
 | — | [Experienced Financial Analyst, Portfolio Valuation and Fund Advisory (Structured Products) - London](https://hl.wd1.myworkdayjobs.com/lateral/job/London-UK/Experienced-Financial-Analyst--Portfolio-Valuation-and-Fund-Advisory--Structured-Products----London_R3225) | Houlihan Lokey | London, UK | ✅ |
 | — | [Reinsurance Pricing Analyst](https://msamlin.wd3.myworkdayjobs.com/msamlincareers/job/London/Reinsurance-Pricing-Analyst_RQ14184) | MS Amlin | London | ✅ |
-| 2026-11-05 | [Finance Business Partner - Commercial](https://travelers.wd5.myworkdayjobs.com/simplybusinesssexternal/job/LON---London/Finance-Business-Partner---Commercial_R-53611) | Simply Business | LON - London | ✅ |
 | 2026-11-05 | [Commercial Analyst](https://umusic.wd5.myworkdayjobs.com/umguk/job/Kings-Cross-London/Commercial-Analyst_UMG-27761) | Universal Music UK | Kings Cross, London | ✅ |
 | — | [Blackstone Credit & Insurance (BXCI) Investment Fund Modeling & Forecasting](https://blackstone.wd1.myworkdayjobs.com/blackstone_careers/job/London/Blackstone-Credit---Insurance----FP-A--Associate_41787) | Blackstone | London | ✅ |
 | — | [Fund Services - Associate, Financial Reporting (Glasgow)](https://morganstanley.eightfold.ai/careers?pid=549800576733&domain=morganstanley.com) | Morgan Stanley | Glasgow, United Kingdom | ✅ |
@@ -4228,6 +4225,7 @@ Everything matched so far, newest first within each CV: [Finance (1368)](#financ
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sun 27 Dec, 20:18 | Finance Business Partner - Commercial | Simply Business |
 | Sun 27 Dec, 19:30 | Burberry RTR Accountant | BoF Careers |
 | Sun 27 Dec, 19:30 | Assistant Finance Business Partner | B. Braun Group |
 | Sun 27 Dec, 19:29 | Financial Analyst (Rebates & Channel Finance) | Zebra Technologies |
@@ -4729,6 +4727,5 @@ Everything matched so far, newest first within each CV: [Finance (1368)](#financ
 | Sun 20 Dec, 22:28 | Finance Analyst | Baker Charles |
 | Sun 20 Dec, 22:27 | Capital Accountant | Leicester City Council |
 | Sun 20 Dec, 21:17 | UK Treasury Implementation Specialist | Embat |
-| Sun 20 Dec, 20:14 | Investment Banking Associate - Healthcare M&A | Selby Jennings |
 
 </details>

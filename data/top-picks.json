@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T20:04:40.235Z",
+ "generated_at": "2026-12-27T20:22:45.207Z",
  "order": [
   "finance",
   "credit",
@@ -358,11 +358,6 @@
    "id": "consulting",
    "cv": "Consulting CV",
    "score": 12
-  },
-  "https://travelers.wd5.myworkdayjobs.com/simplybusinesssexternal/job/LON---London/Finance-Business-Partner---Commercial_R-53611": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
   },
   "https://hiscox.wd3.myworkdayjobs.com/hiscox_external_site/job/London/FP-A-Analyst_R0020634": {
    "id": "finance",
