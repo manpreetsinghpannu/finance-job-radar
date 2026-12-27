@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T14:18:09.766Z",
+ "generated_at": "2026-12-27T14:39:27.370Z",
  "order": [
   "finance",
   "credit",
@@ -10903,6 +10903,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/finance-business-partner-at-confidential-4505535009": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
   }
  }
 }

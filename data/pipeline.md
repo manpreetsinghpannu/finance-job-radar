@@ -5414,5 +5414,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-at-rehlko-4482750278 | Rehlko | Quantity Surveyor | Nottingham, England, United Kingdom | posted: 2026-12-27 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-controller-food-manufacturing-at-d-r-newitt-recruitment-4503814306 | D R Newitt Recruitment | Financial Controller (Food manufacturing) | Chester, England, United Kingdom | posted: 2026-12-26 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/deputy-financial-controller-at-lion-academy-trust-4506650399 | Lion Academy Trust | Deputy Financial Controller | London Area, United Kingdom | posted: 2026-12-27 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-confidential-4505535009 | Confidential | Finance Business Partner | Warwick, England, United Kingdom | posted: 2026-12-27 | note: via LinkedIn
 
 ## Processed
