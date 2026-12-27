@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T07:44:48.247Z",
+ "generated_at": "2026-12-27T08:21:51.769Z",
  "order": [
   "finance",
   "credit",
@@ -2224,11 +2224,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 13
   },
-  "https://www.linkedin.com/jobs/view/analyst-credit-and-collections-at-wesco-4486152747": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 5
-  },
   "https://www.linkedin.com/jobs/view/etps-management-accountant-at-qinetiq-4485457977": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -2674,11 +2669,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 25
   },
-  "https://www.linkedin.com/jobs/view/risk-associate-at-raylo-4495014178": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 8
-  },
   "https://www.linkedin.com/jobs/view/management-consultant-financial-risk-at-capco-4494627621": {
    "id": "consulting",
    "cv": "Consulting CV",
@@ -2698,11 +2688,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/portfolio-finance-analyst-%E2%80%93-renewables-at-buckley-prichard-4493812295": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 15
   },
   "https://www.linkedin.com/jobs/view/finance-analyst-trading-at-superdrug-4495277781": {
    "id": "finance",
@@ -2938,11 +2923,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 12
-  },
-  "https://www.linkedin.com/jobs/view/valuation-roles-updated-list-of-opportunities-across-uk-permanent-consultancy-at-latymer-search-4495500672": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 10
   },
   "https://www.reed.co.uk/jobs/part-qualified-management-accountant/57618880": {
    "id": "finance",
@@ -10674,11 +10654,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 9
   },
-  "https://www.linkedin.com/jobs/view/valuations-analyst-graduate-scheme-aca-at-targetjobs-uk-4505261113": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
   "https://www.linkedin.com/jobs/view/graduate-pricing-analyst-2027-at-targetjobs-uk-4505262018": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -10943,6 +10918,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 19
+  },
+  "https://www.s1jobs.com/job/quantity-surveyor-127944863": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }

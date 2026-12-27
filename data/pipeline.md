@@ -5409,5 +5409,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.adzuna.co.uk/jobs/details/6021710632 | Flora Co Associates | Assistant Management Accountant | West Midlands, UK | posted: 2026-12-26 | note: via Adzuna
 - [ ] https://www.adzuna.co.uk/jobs/details/6021703073 | Deutsche Bank | Energy Trading – Light Ends Trader | London, UK | posted: 2026-12-26 | note: via Adzuna
 - [ ] https://www.adzuna.co.uk/jobs/details/6021702432 | World Bank Group | Financial Analyst, Derivatives and Capital Markets | London, UK | posted: 2026-12-26 | note: via Adzuna
+- [ ] https://www.s1jobs.com/job/quantity-surveyor-127944863 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
 
 ## Processed
