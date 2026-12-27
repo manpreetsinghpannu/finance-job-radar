@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sun 27 Dec, 16:28** (UK time) · **2131 open roles** at 1265 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sun 27 Dec, 17:25** (UK time) · **2131 open roles** at 1265 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sun 27 Dec, 16:19** · hourly scan · checked 204 boards · **0 new roles**
+**Sun 27 Dec, 17:14** · hourly scan · checked 204 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sun 27 Dec, 15:17** (2: Finance 2); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Sunday 27 December
 
-<sub>Nothing new at: 16:19</sub>
+<sub>Nothing new at: 17:14, 16:19</sub>
 
 <details>
 <summary><b>15:17</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
@@ -2051,7 +2051,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 18:08, 17:12</sub>
+<sub>Nothing new at: 18:08</sub>
 
 ## All open roles by CV
 
@@ -4231,7 +4231,7 @@ Everything matched so far, newest first within each CV: [Finance (1371)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>526 roles taken off the list because the firm closed the posting</summary>
+<summary>502 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -4737,29 +4737,5 @@ Everything matched so far, newest first within each CV: [Finance (1371)](#financ
 | Sun 20 Dec, 18:34 | Markets Treasury & Fixed Income Finance Quant | Citi |
 | Sun 20 Dec, 18:29 | Investment Banking, Debt Advisory Associate (London, UK) | Alantra |
 | Sun 20 Dec, 18:29 | M&A Associate - TMT | Robertson Wright |
-| Sun 20 Dec, 17:24 | EG263548 – Management Accountant | via ScotJobsNet |
-| Sun 20 Dec, 17:24 | Investment Analyst – Fund Accounting – 12 month Fixed Term Contract | via ScotJobsNet |
-| Sun 20 Dec, 17:24 | FP&A Analyst | via ScotJobsNet |
-| Sun 20 Dec, 17:24 | Financial Services Accountant | via ScotJobsNet |
-| Sun 20 Dec, 17:24 | Risk Analyst, Operations | via ScotJobsNet |
-| Sun 20 Dec, 17:24 | Contract Finance Analyst (Financial Services experience) | via ScotJobsNet |
-| Sun 20 Dec, 17:23 | Business Risk Analyst (Operational) | via ScotJobsNet |
-| Sun 20 Dec, 17:23 | Risk Analyst | via ScotJobsNet |
-| Sun 20 Dec, 17:23 | Technical Accountant | via ScotJobsNet |
-| Sun 20 Dec, 17:23 | Part Qualified / Qualified by Experience Accountant | via ScotJobsNet |
-| Sun 20 Dec, 17:23 | Newly Qualified Accountant | via ScotJobsNet |
-| Sun 20 Dec, 17:23 | Transaction Risk Analyst | via ScotJobsNet |
-| Sun 20 Dec, 17:23 | Construction Accountant | via ScotJobsNet |
-| Sun 20 Dec, 17:23 | Cost Accountant | via ScotJobsNet |
-| Sun 20 Dec, 17:22 | Statutory Reporting Accountant – Motherwell, ML1 1RU | via ScotJobsNet |
-| Sun 20 Dec, 17:22 | Finance Analyst – Operations (FTC up to 12 months) | via ScotJobsNet |
-| Sun 20 Dec, 17:22 | Associate Accountant – Healthcare – Edinburgh, UK Edinburgh, Scotland | via ScotJobsNet |
-| Sun 20 Dec, 17:22 | Reporting & Performance Accountant | via ScotJobsNet |
-| Sun 20 Dec, 17:22 | Interim Management Accountant | via ScotJobsNet |
-| Sun 20 Dec, 17:20 | Associate Client Accountant (ACCA part-qualified with 1-2 yrs exp) | CSC |
-| Sun 20 Dec, 17:19 | Cost Accountant | Granard Consulting |
-| Sun 20 Dec, 17:16 | Pricing Analyst | Nuffield Health |
-| Sun 20 Dec, 17:15 | Corporate Graduate Programme 2027 – ETF Capital Markets & Product | targetjobs UK |
-| Sun 20 Dec, 17:13 | Management Accountant | Burman Recruitment |
 
 </details>
