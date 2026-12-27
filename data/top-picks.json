@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T12:21:33.117Z",
+ "generated_at": "2026-12-27T13:25:03.502Z",
  "order": [
   "finance",
   "credit",
@@ -2489,11 +2489,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 7
   },
-  "https://www.linkedin.com/jobs/view/valuation-surveyor-at-btg-eddisons-4471341437": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 7
-  },
   "https://www.reed.co.uk/jobs/financial-controller/57610914": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -3199,11 +3194,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 7
   },
-  "https://www.linkedin.com/jobs/view/financial-accountant-at-tiptopjob-4495895729": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
-  },
   "https://www.reed.co.uk/jobs/finance-business-partner/57619703": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -3243,11 +3233,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/commercial-analyst-at-adm-4464430797": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
   },
   "https://www.linkedin.com/jobs/view/quantity-surveyor-at-ridge-and-partners-llp-4451903925": {
    "id": "other",
@@ -10908,6 +10893,11 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/financial-controller-food-manufacturing-at-d-r-newitt-recruitment-4503814306": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   }
  }
 }
