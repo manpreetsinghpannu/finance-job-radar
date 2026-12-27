@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sun 27 Dec, 00:27** (UK time) · **2139 open roles** at 1267 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sun 27 Dec, 00:51** (UK time) · **2140 open roles** at 1268 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sun 27 Dec, 00:17** · hourly scan · checked 204 boards · **1 new role**
+**Sun 27 Dec, 00:40** · hourly scan · checked 204 boards · **1 new role**
 
 ### Finance (FP&A) CV: 1
 
@@ -64,7 +64,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Sunday 27 December
 
 <details>
-<summary><b>00:17</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+<summary><b>00:40</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
 
 #### Finance (FP&A) CV: 1
 
@@ -2010,7 +2010,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1375)](#finance-fpa-cv-1375) · [Credit (206)](#credit-cv-206) · [Equity (58)](#equity-cv-58) · [Investment (191)](#investment-ib--pe-cv-191) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (198)](#other-fits-no-cv-closely-may-still-be-worth-a-look-198)
+Everything matched so far, newest first within each CV: [Finance (1375)](#finance-fpa-cv-1375) · [Credit (206)](#credit-cv-206) · [Equity (59)](#equity-cv-59) · [Investment (191)](#investment-ib--pe-cv-191) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (198)](#other-fits-no-cv-closely-may-still-be-worth-a-look-198)
 
 ### Finance (FP&A) CV: 1375
 
@@ -4194,19 +4194,18 @@ Everything matched so far, newest first within each CV: [Finance (1375)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>530 roles taken off the list because the firm closed the posting</summary>
+<summary>529 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Sun 27 Dec, 00:27 | Pricing Analyst - Home-based UK | Health Partners |
-| Sun 27 Dec, 00:27 | Record to Report Accountant | Culina |
-| Sun 27 Dec, 00:27 | Financial Accountant - Financial Accounting and Control | NOTTING HILL GENESIS |
-| Sun 27 Dec, 00:27 | Assistant Project Accountant | Royal Devon University Healthcare NHS Foundation Trust |
-| Sun 27 Dec, 00:27 | Japanese Speaking Accountant - Financial Services - Michael Page | Michael Page |
-| Sun 27 Dec, 00:27 | Financial Analyst - Educate2trade Ltd | Educate2trade Ltd |
-| Sun 27 Dec, 00:27 | Japanese Speaking Accountant - Financial Services | Michael Page |
-| Sun 27 Dec, 00:19 | Corporate Finance & Financial Modeling Expert (Remote) | Crewlia |
-| Sun 27 Dec, 00:19 | Investment Analyst | Cornell Fitness Centers |
+| Sun 27 Dec, 00:51 | Pricing Analyst - Home-based UK | Health Partners |
+| Sun 27 Dec, 00:51 | Record to Report Accountant | Culina |
+| Sun 27 Dec, 00:51 | Financial Accountant - Financial Accounting and Control | NOTTING HILL GENESIS |
+| Sun 27 Dec, 00:51 | Assistant Project Accountant | Royal Devon University Healthcare NHS Foundation Trust |
+| Sun 27 Dec, 00:51 | Japanese Speaking Accountant - Financial Services - Michael Page | Michael Page |
+| Sun 27 Dec, 00:51 | Financial Analyst - Educate2trade Ltd | Educate2trade Ltd |
+| Sun 27 Dec, 00:51 | Japanese Speaking Accountant - Financial Services | Michael Page |
+| Sun 27 Dec, 00:42 | Corporate Finance & Financial Modeling Expert (Remote) | Crewlia |
 | Sat 26 Dec, 23:15 | Management Accountant | JSS |
 | Sat 26 Dec, 23:14 | Treasury Finance Assistant (f/m) | Pestana Hotel Group |
 | Sat 26 Dec, 23:14 | FP&A Analyst | AbbVie |
