@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sun 27 Dec, 08:21** (UK time) · **2136 open roles** at 1268 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sun 27 Dec, 09:27** (UK time) · **2136 open roles** at 1268 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sun 27 Dec, 08:13** · hourly scan · checked 204 boards · **1 new role**
+**Sun 27 Dec, 09:16** · hourly scan · checked 204 boards · **0 new roles**
 
-### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| — | [Quantity Surveyor](https://www.s1jobs.com/job/quantity-surveyor-127944863) | S1Jobs | Scotland | ❔ |
+Nothing new this time. The last scan that found something was **Sun 27 Dec, 08:13** (1: Other 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Sunday 27 December
+
+<sub>Nothing new at: 09:16</sub>
 
 <details>
 <summary><b>08:13</b> · hourly scan · <b>1 new</b> → Other 1</summary>
@@ -2072,8 +2070,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | 2026-12-20 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-uniqlo-4501997785) | UNIQLO | London, England, United Kingdom | ✅ |
 
 </details>
-
-<sub>Nothing new at: 09:16</sub>
 
 ## All open roles by CV
 
@@ -4258,7 +4254,7 @@ Everything matched so far, newest first within each CV: [Finance (1374)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>527 roles taken off the list because the firm closed the posting</summary>
+<summary>524 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -4786,8 +4782,5 @@ Everything matched so far, newest first within each CV: [Finance (1374)](#financ
 | Sun 20 Dec, 11:15 | EMEA Rates Trader | MFS |
 | Sun 20 Dec, 10:23 | Management Accountant | Laing O'Rourke |
 | Sun 20 Dec, 10:17 | Commercial Accountant | Bruin |
-| Sun 20 Dec, 09:18 | Financial Planning Analyst | South West Water |
-| Sun 20 Dec, 09:18 | Cost Accountant | ACCA Careers |
-| Sun 20 Dec, 09:17 | M&A Associate | Sixth Street |
 
 </details>
