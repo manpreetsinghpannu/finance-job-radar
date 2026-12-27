@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sun 27 Dec, 13:25** (UK time) · **2131 open roles** at 1265 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sun 27 Dec, 14:18** (UK time) · **2132 open roles** at 1266 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,19 +10,19 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sun 27 Dec, 13:13** · hourly scan · checked 204 boards · **1 new role**
+**Sun 27 Dec, 14:10** · hourly scan · checked 204 boards · **1 new role**
 
 ### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-26 | [Financial Controller (Food manufacturing)](https://www.linkedin.com/jobs/view/financial-controller-food-manufacturing-at-d-r-newitt-recruitment-4503814306) | D R Newitt Recruitment | Chester, England, United Kingdom | ❔ |
+| 2026-12-27 | [Deputy Financial Controller](https://www.linkedin.com/jobs/view/deputy-financial-controller-at-lion-academy-trust-4506650399) | Lion Academy Trust | London Area, United Kingdom | ✅ |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days at firms with a sponsor licence, ranked on title fit, junior level, how recent, London and sponsor licence. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (305 matching)
+**Finance (FP&A) CV** (306 matching)
 
 1. [Commercial Finance Analyst - Retail Costs / Shrink](https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400103813) · Sainsbury's · London, London, United Kingdom · posted 2026-12-18 · ✅
 2. [Junior Commercial Finance Business Partner SBH](https://diageo.wd3.myworkdayjobs.com/diageo_careers/job/London-England/Junior-Commercial-Finance-Business-Partner-SBH_JR1131384-1) · Diageo · London, England · posted 2026-12-15 · ✅
@@ -62,6 +62,17 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Sunday 27 December
+
+<details>
+<summary><b>14:10</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-27 | [Deputy Financial Controller](https://www.linkedin.com/jobs/view/deputy-financial-controller-at-lion-academy-trust-4506650399) | Lion Academy Trust | London Area, United Kingdom | ✅ |
+
+</details>
 
 <details>
 <summary><b>13:13</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -2047,30 +2058,18 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 15:22, 14:22</sub>
 
-<details>
-<summary><b>13:34</b> · hourly scan · <b>1 new</b> → Other 1</summary>
-
-#### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-20 | [Quantity Surveyor - Heathrow](https://www.linkedin.com/jobs/view/quantity-surveyor-heathrow-at-mace-4480514822) | Mace | London, England, United Kingdom | ✅ |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1370)](#finance-fpa-cv-1370) · [Credit (203)](#credit-cv-203) · [Equity (59)](#equity-cv-59) · [Investment (190)](#investment-ib--pe-cv-190) · [Consulting (32)](#consulting-cv-32) · [Real Estate (36)](#real-estate-cv-36) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (199)](#other-fits-no-cv-closely-may-still-be-worth-a-look-199)
+Everything matched so far, newest first within each CV: [Finance (1371)](#finance-fpa-cv-1371) · [Credit (203)](#credit-cv-203) · [Equity (59)](#equity-cv-59) · [Investment (190)](#investment-ib--pe-cv-190) · [Consulting (32)](#consulting-cv-32) · [Real Estate (36)](#real-estate-cv-36) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (199)](#other-fits-no-cv-closely-may-still-be-worth-a-look-199)
 
-### Finance (FP&A) CV: 1370
+### Finance (FP&A) CV: 1371
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-12-27 | [Financial Analyst - Retail](https://www.adzuna.co.uk/jobs/details/6022389627) | Deckers | UK | ✅ |
 | — | [Finance Analyst - Purchase to Pay](https://www.reed.co.uk/jobs/finance-analyst-purchase-to-pay/57713671) | Boots.com | Nottingham, Nottinghamshire | ❔ |
 | 2026-12-27 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-william-scott-associates-4504730498) | William Scott Associates | Hertfordshire, England, United Kingdom | ❔ |
+| 2026-12-27 | [Deputy Financial Controller](https://www.linkedin.com/jobs/view/deputy-financial-controller-at-lion-academy-trust-4506650399) | Lion Academy Trust | London Area, United Kingdom | ✅ |
 | — | [Residential Client Accountant](https://www.reed.co.uk/jobs/residential-client-accountant/57712245) | Trident | London | ✅ |
 | 2026-12-27 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-morson-edge-4506618799) | Morson Edge | Winfrith Newburgh, England, United Kingdom | ❔ |
 | 2026-12-26 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-lockheed-martin-4504708391) | Lockheed Martin | Ampthill, England, United Kingdom | ✅ |

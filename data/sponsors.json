@@ -6387,6 +6387,11 @@
    "register_name": "Apex Group MCR Ltd T/A The Link",
    "match": "trading name"
   },
+  "Lion Academy Trust": {
+   "licensed": true,
+   "register_name": "Lion Academy Trust",
+   "match": "exact"
+  },
   "Listers Group": {
    "licensed": true,
    "register_name": "Listers (UK) Limited",
