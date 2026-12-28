@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Mon 28 Dec, 21:27** (UK time) · **2133 open roles** at 1273 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Mon 28 Dec, 22:22** (UK time) · **2133 open roles** at 1273 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Mon 28 Dec, 21:15** · hourly scan · checked 204 boards · **1 new role**
+**Mon 28 Dec, 22:12** · hourly scan · checked 204 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-28 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-sumeru-inc-4505038327) | Sumeru Inc | Glasgow, Scotland, United Kingdom | ❔ |
+Nothing new this time. The last scan that found something was **Mon 28 Dec, 21:15** (1: Finance 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Monday 28 December
+
+<sub>Nothing new at: 22:12</sub>
 
 <details>
 <summary><b>21:15</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1955,17 +1953,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | 2026-12-21 | [Finance Graduate](https://www.linkedin.com/jobs/view/finance-graduate-at-ipsum-4503143011) | Ipsum | Stoke Prior, England, United Kingdom | ❔ |
 
 <sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
-<details>
-<summary><b>22:13</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-21 | [Pricing Analyst](https://www.linkedin.com/jobs/view/pricing-analyst-at-grant-thornton-cyber-defence-centre-4504872770) | Grant Thornton Cyber Defence Centre | London, England, United Kingdom | ❔ |
 
 </details>
 
@@ -4149,7 +4136,7 @@ Everything matched so far, newest first within each CV: [Finance (1364)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>445 roles taken off the list because the firm closed the posting</summary>
+<summary>443 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -4596,7 +4583,5 @@ Everything matched so far, newest first within each CV: [Finance (1364)](#financ
 | Mon 21 Dec, 23:21 | Financial Controller (12 Months Fixed Term Contract) | BNP Paribas |
 | Mon 21 Dec, 23:18 | Finance Analyst - Operations | Wasabi Sushi & Bento |
 | Mon 21 Dec, 23:17 | Finance Business Partner | Baker Charles |
-| Mon 21 Dec, 22:20 | Graduate - Finance (m/f/d) | targetjobs UK |
-| Mon 21 Dec, 22:13 | Management Accountant | Johnson Controls |
 
 </details>
