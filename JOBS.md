@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Mon 28 Dec, 01:19** (UK time) · **2116 open roles** at 1258 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Mon 28 Dec, 03:21** (UK time) · **2116 open roles** at 1258 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,9 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Mon 28 Dec, 01:11** · hourly scan · checked 204 boards · **0 new roles**
+**Mon 28 Dec, 03:11** · hourly scan · checked 204 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Mon 28 Dec, 00:29** (1: Finance 1); open it in the scan log below.
+### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-28 | [Graduate Investment Platform Analyst](https://www.linkedin.com/jobs/view/graduate-investment-platform-analyst-at-targetjobs-uk-4505546237) | targetjobs UK | London Area, United Kingdom | ❔ |
 
 ## Top picks for each CV
 
@@ -58,6 +62,17 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Monday 28 December
+
+<details>
+<summary><b>03:11</b> · hourly scan · <b>1 new</b> → Other 1</summary>
+
+#### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-28 | [Graduate Investment Platform Analyst](https://www.linkedin.com/jobs/view/graduate-investment-platform-analyst-at-targetjobs-uk-4505546237) | targetjobs UK | London Area, United Kingdom | ❔ |
+
+</details>
 
 <sub>Nothing new at: 01:11</sub>
 
@@ -2015,11 +2030,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 04:12, 03:10, 02:34, 01:47</sub>
+<sub>Nothing new at: 04:12</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1359)](#finance-fpa-cv-1359) · [Credit (200)](#credit-cv-200) · [Equity (58)](#equity-cv-58) · [Investment (189)](#investment-ib--pe-cv-189) · [Consulting (32)](#consulting-cv-32) · [Real Estate (36)](#real-estate-cv-36) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (201)](#other-fits-no-cv-closely-may-still-be-worth-a-look-201)
+Everything matched so far, newest first within each CV: [Finance (1359)](#finance-fpa-cv-1359) · [Credit (200)](#credit-cv-200) · [Equity (57)](#equity-cv-57) · [Investment (189)](#investment-ib--pe-cv-189) · [Consulting (32)](#consulting-cv-32) · [Real Estate (36)](#real-estate-cv-36) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (202)](#other-fits-no-cv-closely-may-still-be-worth-a-look-202)
 
 ### Finance (FP&A) CV: 1359
 
@@ -3590,7 +3605,7 @@ Everything matched so far, newest first within each CV: [Finance (1359)](#financ
 | 2026-10-28 | [Delegated Underwriting Analyst](https://msamlin.wd3.myworkdayjobs.com/msamlincareers/job/London/Delegated-Underwriting-Analyst_RQ14442) | MS Amlin | London | ✅ |
 | 2026-10-27 | [Graduate Credit Policy Analyst](https://ayvens.wd3.myworkdayjobs.com/ayvenscareers/job/Bristol-CEC/Credit-Policy-Analyst_JR_10039776-1) | Ayvens | Bristol CEC | ✅ |
 
-### Equity CV: 58
+### Equity CV: 57
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3636,7 +3651,6 @@ Everything matched so far, newest first within each CV: [Finance (1359)](#financ
 | 2026-11-23 | [2027 Asset Management Investments - Equities - Analyst Training Program - London](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210811189) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 | 2026-11-19 | [Portfolio Analyst (HCP Investment Team)](https://hiscox.wd3.myworkdayjobs.com/hiscox_external_site/job/Bermuda/Portfolio-Analyst--HCP-Investment-Team-_R0020554) | Hiscox | Bermuda · London - 22 Bishopsgate | ✅ |
 | 2026-11-19 | [Quantitative Researcher, Systematic Equities](https://www.linkedin.com/jobs/view/quantitative-researcher-systematic-equities-at-millennium-4371171326) | Millennium | London, England, United Kingdom | ✅ |
-| 2026-11-18 | [Equity Research Analyst (Graduate or 1 years' experience buy/sell side)](https://rothschildandco.wd3.myworkdayjobs.com/rothschildandco_lateral/job/London/Equity-Research-Analyst--1-years--experience-buy-or-sell-side-_JR016544) | Rothschild & Co | London | ✅ |
 | 2026-11-18 | [Investment Analyst - Fixed Income](https://www.linkedin.com/jobs/view/investment-analyst-fixed-income-at-lgps-central-4491831487) | LGPS Central | Wolverhampton, England, United Kingdom | ✅ |
 | 2026-11-18 | [Equity Index Options Trader](https://job-boards.greenhouse.io/drweng/jobs/8392316) | DRW | London | ✅ |
 | 2026-11-18 | [Quantitative Equity Researcher](https://www.linkedin.com/jobs/view/quantitative-equity-researcher-at-sei-4411772308) | SEI | London, England, United Kingdom | ✅ |
@@ -3971,10 +3985,11 @@ Everything matched so far, newest first within each CV: [Finance (1359)](#financ
 | 2026-11-08 | [Investment Operations Analyst](https://www.linkedin.com/jobs/view/investment-operations-analyst-at-lgps-central-4488771441) | LGPS Central | Wolverhampton, England, United Kingdom | ✅ |
 | 2026-11-03 | [UK Product Team – NAV & Valuation Oversight - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210804341) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 
-### Other (fits no CV closely, may still be worth a look): 201
+### Other (fits no CV closely, may still be worth a look): 202
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| 2026-12-28 | [Graduate Investment Platform Analyst](https://www.linkedin.com/jobs/view/graduate-investment-platform-analyst-at-targetjobs-uk-4505546237) | targetjobs UK | London Area, United Kingdom | ❔ |
 | — | [Quantity Surveyor](https://www.s1jobs.com/job/quantity-surveyor-127944863) | S1Jobs | Scotland | ❔ |
 | 2026-12-27 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-rehlko-4482750278) | Rehlko | Nottingham, England, United Kingdom | ❔ |
 | 2026-12-27 | [Quantity Surveyor - Whitehaven](https://www.linkedin.com/jobs/view/quantity-surveyor-whitehaven-at-altrad-uk-ireland-nordics-4484058490) | Altrad UK, Ireland & Nordics | Cumbria, England, United Kingdom | ❔ |
@@ -4180,10 +4195,11 @@ Everything matched so far, newest first within each CV: [Finance (1359)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>501 roles taken off the list because the firm closed the posting</summary>
+<summary>487 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Mon 28 Dec, 03:13 | Equity Research Analyst (Graduate or 1 years' experience buy/sell side) | Rothschild & Co |
 | Mon 28 Dec, 01:17 | Management Accountant | Universal Music Group |
 | Mon 28 Dec, 00:40 | Associate - Corporate Banking Risk & Control | Bank of China |
 | Mon 28 Dec, 00:40 | Financial Controller | Kerry Robert Associates Limited |
@@ -4670,20 +4686,5 @@ Everything matched so far, newest first within each CV: [Finance (1359)](#financ
 | Mon 21 Dec, 05:26 | Finance Business Partner – FP&A – 12-month fixed term contract | via ScotJobsNet |
 | Mon 21 Dec, 05:26 | Portfolio Accountant | via ScotJobsNet |
 | Mon 21 Dec, 05:26 | Graduate Finance Analyst | via ScotJobsNet |
-| Mon 21 Dec, 03:16 | M&A Analyst - FIG | Alan Mitchell |
-| Mon 21 Dec, 03:14 | Operational Risk Analyst | Simmons & Simmons |
-| Mon 21 Dec, 02:41 | Finance Analyst (Temporary) | Talentedge |
-| Mon 21 Dec, 02:41 | Assistant Accountant | Reed |
-| Mon 21 Dec, 02:39 | Treasury Accountant | Goodman Masson |
-| Mon 21 Dec, 02:38 | FP&A Analyst | ITRS |
-| Mon 21 Dec, 02:35 | VodafoneThree Graduate Finance Programme - Core Finance | VodafoneThree |
-| Mon 21 Dec, 02:34 | Investment Analyst or Associate | M&G |
-| Mon 21 Dec, 01:49 | Management Accountant - Maternity Cover | TheyDo - Journey Management |
-| Mon 21 Dec, 01:23 | Quantitative Research Analyst | Graham Capital Management, L.P. |
-| Mon 21 Dec, 01:23 | Workforce Finance Analyst | BRITISH MEDICAL ASSOCIATION |
-| Mon 21 Dec, 01:23 | Ledger Assistant Accountant | SF Partners |
-| Mon 21 Dec, 01:23 | Assistant Management Accountant | Nottingham Community Housing Association |
-| Mon 21 Dec, 01:22 | Accountant Abc14042 | S1Jobs |
-| Mon 21 Dec, 01:22 | Accountant Abc14042 | S1Jobs |
 
 </details>

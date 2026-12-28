@@ -5423,5 +5423,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/assistant-quantity-surveyor-at-wps-4483114518 | WPS | Assistant Quantity Surveyor | Swindon, England, United Kingdom | posted: 2026-12-27 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/junior-treasury-assistant-at-vistry-group-4504737859 | Vistry Group | Junior Treasury Assistant | Kings Hill, England, United Kingdom | posted: 2026-12-27 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/financial-controller/57713222 | Atkins Clarke | Financial Controller | Greater Manchester, Lancashire | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/graduate-investment-platform-analyst-at-targetjobs-uk-4505546237 | targetjobs UK | Graduate Investment Platform Analyst | London Area, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
 
 ## Processed
