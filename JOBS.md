@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Mon 28 Dec, 17:23** (UK time) · **2127 open roles** at 1270 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Mon 28 Dec, 17:29** (UK time) · **2124 open roles** at 1268 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,20 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Mon 28 Dec, 17:13** · hourly scan · checked 204 boards · **3 new roles**
+**Mon 28 Dec, 17:29** · new firms added: roles already open at firms added this day (no alerts sent) · checked 204 boards · **0 new roles**
 
-### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-28 | [Structured and Project Finance Associate](https://www.linkedin.com/jobs/view/structured-and-project-finance-associate-at-pinsent-masons-4490617048) | Pinsent Masons | London, England, United Kingdom | ✅ |
-| — | [Financial Accountant](https://www.reed.co.uk/jobs/financial-accountant/57714446) | LHH Recruitment Solutions | Manchester, Lancashire | ✅ |
-
-### Fund CV (written for India; tweak the header for UK roles): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-28 | [Investment Operations & Asset Servicing SME (Contract)](https://www.linkedin.com/jobs/view/investment-operations-asset-servicing-sme-contract-at-ovi-4506820782) | OVI | United Kingdom | ❔ |
+Nothing new this time. The last scan that found something was **Mon 28 Dec, 16:16** (2: Investment 1 · Other 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -69,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Monday 28 December
+
+<sub>Nothing new at: 17:29</sub>
 
 <details>
 <summary><b>17:13</b> · hourly scan · <b>3 new</b> → Finance 2 · Fund 1</summary>
@@ -4174,7 +4165,7 @@ Everything matched so far, newest first within each CV: [Finance (1358)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>454 roles taken off the list because the firm closed the posting</summary>
+<summary>452 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -4630,7 +4621,5 @@ Everything matched so far, newest first within each CV: [Finance (1358)](#financ
 | Mon 21 Dec, 18:45 | Accountant Abc14042 | S1Jobs |
 | Mon 21 Dec, 18:42 | Investment Analyst - Alternatives | LGPS Central |
 | Mon 21 Dec, 18:39 | Consumer Credit Underwriter | Ultimate Banking |
-| Mon 21 Dec, 17:25 | Emerging Markets Corporate Credit Analyst - Hedge Fund - Selby Jennings | eFinancialCareers |
-| Mon 21 Dec, 17:25 | Finance Analyst - Reporting & Data Analytics | Vitae Financial Recruitment Limited |
 
 </details>
