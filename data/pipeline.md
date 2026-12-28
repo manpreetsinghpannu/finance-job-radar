@@ -5465,5 +5465,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/reporting-accountant-127947237 | Ferguson Transport & Shipping | Reporting Accountant | Highland, Scotland | posted: 2026-12-28 | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/management-accountant-127947234 | Ferguson Transport & Shipping | Management Accountant | Scotland | posted: 2026-12-28 | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/trainee-finance-assistant-graduate-127947228 | Ferguson Transport & Shipping | Trainee Finance Assistant Graduate | Scotland | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/accountant-at-sumeru-inc-4505038327 | Sumeru Inc | Accountant | Glasgow, Scotland, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
 
 ## Processed

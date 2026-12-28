@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Mon 28 Dec, 20:22** (UK time) · **2133 open roles** at 1272 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Mon 28 Dec, 21:27** (UK time) · **2133 open roles** at 1273 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,24 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Mon 28 Dec, 20:13** · hourly scan · checked 204 boards · **7 new roles**
+**Mon 28 Dec, 21:15** · hourly scan · checked 204 boards · **1 new role**
 
-### Finance (FP&A) CV: 6
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-28 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-at-agora-talent-4505043052) | Agora Talent | London Area, United Kingdom | ✅ |
-| 2026-12-28 | [Management Accountant 1 Year Contract Part Time](https://www.s1jobs.com/job/management-accountant-1-year-contract-part-time-127947242) | Ferguson Transport & Shipping | Highland, Scotland | ❔ |
-| 2026-12-28 | [Management Accountant](https://www.s1jobs.com/job/management-accountant-127947234) | Ferguson Transport & Shipping | Scotland | ❔ |
-| 2026-12-28 | [Assistant Accountant](https://www.linkedin.com/jobs/view/assistant-accountant-at-escape-recruitment-services-4503778226) | Escape Recruitment Services | Dunfermline, Scotland, United Kingdom | ❔ |
-| 2026-12-28 | [Reporting Accountant](https://www.s1jobs.com/job/reporting-accountant-127947237) | Ferguson Transport & Shipping | Highland, Scotland | ❔ |
-| 2026-12-28 | [Accountant](https://www.s1jobs.com/job/accountant-127947253) | Ferguson Transport & Shipping | Highland, Scotland | ❔ |
-
-### Other (fits no CV closely, may still be worth a look): 1
+### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| — | [Trainee Finance Assistant Graduate](https://www.s1jobs.com/job/trainee-finance-assistant-graduate-127947228) | Ferguson Transport & Shipping | Scotland | ❔ |
+| 2026-12-28 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-sumeru-inc-4505038327) | Sumeru Inc | Glasgow, Scotland, United Kingdom | ❔ |
 
 ## Top picks for each CV
 
@@ -73,6 +62,17 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Monday 28 December
+
+<details>
+<summary><b>21:15</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-28 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-sumeru-inc-4505038327) | Sumeru Inc | Glasgow, Scotland, United Kingdom | ❔ |
+
+</details>
 
 <details>
 <summary><b>20:13</b> · hourly scan · <b>7 new</b> → Finance 6 · Other 1</summary>
@@ -1969,24 +1969,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>21:14</b> · hourly scan · <b>1 new</b> → Investment 1</summary>
-
-#### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-21 | [Corporate Finance Associate](https://www.linkedin.com/jobs/view/corporate-finance-associate-at-chris-hayes-associates-4503128298) | Chris Hayes Associates | Birmingham, England, United Kingdom | ❔ |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1363)](#finance-fpa-cv-1363) · [Credit (202)](#credit-cv-202) · [Equity (59)](#equity-cv-59) · [Investment (193)](#investment-ib--pe-cv-193) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (205)](#other-fits-no-cv-closely-may-still-be-worth-a-look-205)
+Everything matched so far, newest first within each CV: [Finance (1364)](#finance-fpa-cv-1364) · [Credit (202)](#credit-cv-202) · [Equity (58)](#equity-cv-58) · [Investment (193)](#investment-ib--pe-cv-193) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (205)](#other-fits-no-cv-closely-may-still-be-worth-a-look-205)
 
-### Finance (FP&A) CV: 1363
+### Finance (FP&A) CV: 1364
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2010,6 +1997,7 @@ Everything matched so far, newest first within each CV: [Finance (1363)](#financ
 | 2026-12-28 | [Accountant](https://www.s1jobs.com/job/accountant-127947175) | GH Resourcing limited | East Ayrshire, Scotland | ❔ |
 | 2026-12-28 | [Forensic Accountant](https://www.linkedin.com/jobs/view/forensic-accountant-at-gmp-worldwide-4497032559) | GMP Worldwide | Banbury, England, United Kingdom | ❔ |
 | 2026-12-28 | [Accountant](https://www.s1jobs.com/job/accountant-127947253) | Ferguson Transport & Shipping | Highland, Scotland | ❔ |
+| 2026-12-28 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-sumeru-inc-4505038327) | Sumeru Inc | Glasgow, Scotland, United Kingdom | ❔ |
 | 2026-12-28 | [Financial Reporting Specialist](https://www.linkedin.com/jobs/view/financial-reporting-specialist-at-anglo-american-4506689445) | Anglo American | London, England, United Kingdom | ✅ |
 | — | [European Financial Controller](https://www.reed.co.uk/jobs/european-financial-controller/57714480) | Michael Page Finance | London | ❔ |
 | — | [Financial Controller](https://www.reed.co.uk/jobs/financial-controller/57713222) | Atkins Clarke | Greater Manchester, Lancashire | ❔ |
@@ -3561,7 +3549,7 @@ Everything matched so far, newest first within each CV: [Finance (1363)](#financ
 | 2026-10-28 | [Delegated Underwriting Analyst](https://msamlin.wd3.myworkdayjobs.com/msamlincareers/job/London/Delegated-Underwriting-Analyst_RQ14442) | MS Amlin | London | ✅ |
 | 2026-10-27 | [Graduate Credit Policy Analyst](https://ayvens.wd3.myworkdayjobs.com/ayvenscareers/job/Bristol-CEC/Credit-Policy-Analyst_JR_10039776-1) | Ayvens | Bristol CEC | ✅ |
 
-### Equity CV: 59
+### Equity CV: 58
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3608,7 +3596,6 @@ Everything matched so far, newest first within each CV: [Finance (1363)](#financ
 | 2026-11-23 | [2027 Asset Management Investments - Equities - Analyst Training Program - London](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210811189) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 | 2026-11-19 | [Portfolio Analyst (HCP Investment Team)](https://hiscox.wd3.myworkdayjobs.com/hiscox_external_site/job/Bermuda/Portfolio-Analyst--HCP-Investment-Team-_R0020554) | Hiscox | Bermuda · London - 22 Bishopsgate | ✅ |
 | 2026-11-19 | [Quantitative Researcher, Systematic Equities](https://www.linkedin.com/jobs/view/quantitative-researcher-systematic-equities-at-millennium-4371171326) | Millennium | London, England, United Kingdom | ✅ |
-| 2026-11-18 | [Equity Research Analyst (Graduate or 1 years' experience buy/sell side)](https://rothschildandco.wd3.myworkdayjobs.com/rothschildandco_lateral/job/London/Equity-Research-Analyst--1-years--experience-buy-or-sell-side-_JR016544) | Rothschild & Co | London | ✅ |
 | 2026-11-18 | [Investment Analyst - Fixed Income](https://www.linkedin.com/jobs/view/investment-analyst-fixed-income-at-lgps-central-4491831487) | LGPS Central | Wolverhampton, England, United Kingdom | ✅ |
 | 2026-11-18 | [Equity Index Options Trader](https://job-boards.greenhouse.io/drweng/jobs/8392316) | DRW | London | ✅ |
 | 2026-11-18 | [Quantitative Equity Researcher](https://www.linkedin.com/jobs/view/quantitative-equity-researcher-at-sei-4411772308) | SEI | London, England, United Kingdom | ✅ |
@@ -4162,10 +4149,11 @@ Everything matched so far, newest first within each CV: [Finance (1363)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>446 roles taken off the list because the firm closed the posting</summary>
+<summary>445 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Mon 28 Dec, 21:15 | Equity Research Analyst (Graduate or 1 years' experience buy/sell side) | Rothschild & Co |
 | Mon 28 Dec, 19:23 | Snr Finance Analyst | via ScotJobsNet |
 | Mon 28 Dec, 19:19 | Finance Business Partner | Eaton |
 | Mon 28 Dec, 19:16 | Management Accountant | Pratap Partnership |
@@ -4610,7 +4598,5 @@ Everything matched so far, newest first within each CV: [Finance (1363)](#financ
 | Mon 21 Dec, 23:17 | Finance Business Partner | Baker Charles |
 | Mon 21 Dec, 22:20 | Graduate - Finance (m/f/d) | targetjobs UK |
 | Mon 21 Dec, 22:13 | Management Accountant | Johnson Controls |
-| Mon 21 Dec, 21:17 | Commercial Accountant | Counted |
-| Mon 21 Dec, 21:15 | Graduate - Risk (m/f/d) - London | targetjobs UK |
 
 </details>

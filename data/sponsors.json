@@ -10602,6 +10602,11 @@
    "register_name": "Sumer Group Holdings Limited",
    "match": "exact"
   },
+  "Sumeru Inc": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Sumitomo Corporation": {
    "licensed": true,
    "register_name": "Sumitomo Corporation Europe Ltd.",

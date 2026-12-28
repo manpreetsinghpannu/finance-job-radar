@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T20:22:35.592Z",
+ "generated_at": "2026-12-28T21:27:44.884Z",
  "order": [
   "finance",
   "credit",
@@ -1428,11 +1428,6 @@
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 11
-  },
-  "https://rothschildandco.wd3.myworkdayjobs.com/rothschildandco_lateral/job/London/Equity-Research-Analyst--1-years--experience-buy-or-sell-side-_JR016544": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 25
   },
   "https://www.linkedin.com/jobs/view/global-risk-analyst-at-smartestenergy-uk-4467067906": {
    "id": "credit",
@@ -10908,6 +10903,11 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/accountant-at-sumeru-inc-4505038327": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   }
  }
 }

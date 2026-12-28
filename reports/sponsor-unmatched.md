@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-26 from https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv. 2567 firms checked, 1074 matched, 1493 not found.
+Register: downloaded 2026-12-26 from https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv. 2568 firms checked, 1074 matched, 1494 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1493)
+## Not found (1494)
 
 - &Dine
 - 01Health
@@ -1242,6 +1242,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Storio group
 - Strand Hill
 - Succeed Recruitment Solutions
+- Sumeru Inc
 - Summit Energy Europe
 - Sun Life
 - Sunbelt Rentals UK & Ireland
