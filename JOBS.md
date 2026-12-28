@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Mon 28 Dec, 10:22** (UK time) · **2114 open roles** at 1261 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Mon 28 Dec, 11:23** (UK time) · **2116 open roles** at 1264 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,9 +10,26 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Mon 28 Dec, 10:12** · hourly scan · checked 204 boards · **0 new roles**
+**Mon 28 Dec, 11:12** · hourly scan · checked 204 boards · **4 new roles**
 
-Nothing new this time. The last scan that found something was **Mon 28 Dec, 09:14** (3: Finance 1 · Credit 2); open it in the scan log below.
+### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-28 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-soluna-london-flooring-4506682925) | Soluna London Flooring | London Area, United Kingdom | ❔ |
+| 2026-12-28 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-cmc-consulting-ltd-4504780864) | CMC Consulting Ltd | Greater London, England, United Kingdom | ❔ |
+
+### Equity CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-28 | [Portfolio Analyst - Part Time - 21 hours per week](https://www.linkedin.com/jobs/view/portfolio-analyst-part-time-21-hours-per-week-at-great-places-housing-group-4504789651) | Great Places Housing Group | Manchester Area, United Kingdom | ❔ |
+
+### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| — | [Graduate Finance Broker Programme](https://www.reed.co.uk/jobs/graduate-finance-broker-programme/57714284) | Vecta | Northampton, Northamptonshire | ❔ |
 
 ## Top picks for each CV
 
@@ -58,6 +75,30 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Monday 28 December
+
+<details>
+<summary><b>11:12</b> · hourly scan · <b>4 new</b> → Finance 2 · Equity 1 · Other 1</summary>
+
+#### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-28 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-soluna-london-flooring-4506682925) | Soluna London Flooring | London Area, United Kingdom | ❔ |
+| 2026-12-28 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-cmc-consulting-ltd-4504780864) | CMC Consulting Ltd | Greater London, England, United Kingdom | ❔ |
+
+#### Equity CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-28 | [Portfolio Analyst - Part Time - 21 hours per week](https://www.linkedin.com/jobs/view/portfolio-analyst-part-time-21-hours-per-week-at-great-places-housing-group-4504789651) | Great Places Housing Group | Manchester Area, United Kingdom | ❔ |
+
+#### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| — | [Graduate Finance Broker Programme](https://www.reed.co.uk/jobs/graduate-finance-broker-programme/57714284) | Vecta | Northampton, Northamptonshire | ❔ |
+
+</details>
 
 <sub>Nothing new at: 10:12</sub>
 
@@ -1981,40 +2022,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>11:16</b> · hourly scan · <b>9 new</b> → Finance 7 · Credit 1 · Other 1</summary>
-
-#### Finance (FP&A) CV: 7
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-21 | [Assistant Finance Business Partner](https://www.linkedin.com/jobs/view/assistant-finance-business-partner-at-serious-fraud-office-uk-4503682025) | Serious Fraud Office | London, England, United Kingdom | ✅ |
-| 2026-12-21 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-kitt-4504572748) | Kitt | London, England, United Kingdom | ✅ |
-| — | [Assistant Management Accountant](https://www.reed.co.uk/jobs/assistant-management-accountant/57702505) | Ascend Learning Trust | Swindon, Wiltshire | ❔ |
-| 2026-12-21 | [Pricing Analyst](https://www.linkedin.com/jobs/view/pricing-analyst-at-grant-thornton-uk-4502870697) | Grant Thornton UK | Milton Keynes, England, United Kingdom | ✅ |
-| 2026-12-21 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-the-percy-hedley-foundation-4504589127) | The Percy Hedley Foundation | Newcastle Upon Tyne, England, United Kingdom | ❔ |
-| 2026-12-21 | [Operations Accountant](https://www.linkedin.com/jobs/view/operations-accountant-at-the-est%C3%A9e-lauder-companies-inc-4503660907) | The Estée Lauder Companies Inc. | Ham, England, United Kingdom | ❔ |
-| — | [Temporary Part Time Financial Accountant](https://www.reed.co.uk/jobs/temporary-part-time-financial-accountant/57702480) | Robertson Bell | London | ❔ |
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-21 | [Credit Analyst - German Speaking](https://www.linkedin.com/jobs/view/credit-analyst-german-speaking-at-block-mb-4504586231) | Block MB | London Area, United Kingdom | ❔ |
-
-#### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-21 | [Quantitative Researcher](https://www.linkedin.com/jobs/view/quantitative-researcher-at-venture-search-4502865868) | Venture Search | London Area, United Kingdom | ❔ |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1352)](#finance-fpa-cv-1352) · [Credit (202)](#credit-cv-202) · [Equity (58)](#equity-cv-58) · [Investment (190)](#investment-ib--pe-cv-190) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (202)](#other-fits-no-cv-closely-may-still-be-worth-a-look-202)
+Everything matched so far, newest first within each CV: [Finance (1352)](#finance-fpa-cv-1352) · [Credit (202)](#credit-cv-202) · [Equity (59)](#equity-cv-59) · [Investment (190)](#investment-ib--pe-cv-190) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (203)](#other-fits-no-cv-closely-may-still-be-worth-a-look-203)
 
 ### Finance (FP&A) CV: 1352
 
@@ -2022,6 +2032,8 @@ Everything matched so far, newest first within each CV: [Finance (1352)](#financ
 |---|---|---|---|---|
 | 2026-12-28 | [Junior Commercial Finance Analyst](https://www.linkedin.com/jobs/view/junior-commercial-finance-analyst-at-fin-search-4504776581) | Fin Search | Bradford, England, United Kingdom | ❔ |
 | 2026-12-28 | [Junior Financial Controller](https://www.linkedin.com/jobs/view/junior-financial-controller-at-jobgether-4505552186) | Jobgether | United Kingdom | ❔ |
+| 2026-12-28 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-soluna-london-flooring-4506682925) | Soluna London Flooring | London Area, United Kingdom | ❔ |
+| 2026-12-28 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-cmc-consulting-ltd-4504780864) | CMC Consulting Ltd | Greater London, England, United Kingdom | ❔ |
 | 2026-12-28 | [Financial Reporting Specialist](https://www.linkedin.com/jobs/view/financial-reporting-specialist-at-anglo-american-4506689445) | Anglo American | London, England, United Kingdom | ✅ |
 | — | [Financial Controller](https://www.reed.co.uk/jobs/financial-controller/57713222) | Atkins Clarke | Greater Manchester, Lancashire | ❔ |
 | 2026-12-27 | [Financial Analyst - Retail](https://www.adzuna.co.uk/jobs/details/6022389627) | Deckers | UK | ✅ |
@@ -3122,7 +3134,6 @@ Everything matched so far, newest first within each CV: [Finance (1352)](#financ
 | 2026-11-26 | [Finance, UK & Europe Financial Accountant, Based in London](https://www.linkedin.com/jobs/view/finance-uk-europe-financial-accountant-based-in-london-at-nuveen-a-tiaa-company-4486500562) | Nuveen, a TIAA company | Greater London, England, United Kingdom | ❔ |
 | 2026-11-26 | [Group Accountant](https://www.linkedin.com/jobs/view/group-accountant-at-jasperrose-4495511940) | JasperRose | London Area, United Kingdom | ❔ |
 | 2026-11-26 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-equifind-4495289359) | Equifind | Glasgow, Scotland, United Kingdom | ❔ |
-| 2026-11-26 | [Company Accountant](https://www.linkedin.com/jobs/view/company-accountant-at-ardeta-search-4495511382) | Ardeta Search | Barnsley, England, United Kingdom | ❔ |
 | 2026-11-26 | [Financial Accountant](https://www.reed.co.uk/jobs/financial-accountant/57613340) | Chalk Hill Group | Newbury, Berkshire | ❔ |
 | — | [Commercial Finance Analyst](https://www.reed.co.uk/jobs/commercial-finance-analyst/57611307) | Michael Page Finance | Manchester, Lancashire | ❔ |
 | 2026-11-25 | [Financial Analyst - Product](https://www.linkedin.com/jobs/view/financial-analyst-product-at-global-payments-inc-4487062052) | Global Payments Inc. | London, England, United Kingdom | ✅ |
@@ -3214,7 +3225,6 @@ Everything matched so far, newest first within each CV: [Finance (1352)](#financ
 | 2026-11-20 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-hdi-global-se-4491921583) | HDI Global SE | London Area, United Kingdom | ✅ |
 | 2026-11-20 | [M&A Finance Analyst](https://www.linkedin.com/jobs/view/m-a-finance-analyst-at-arcadis-4491942338) | Arcadis | London, England, United Kingdom | ✅ |
 | 2026-11-20 | [Group & International FP&A Analyst](https://www.linkedin.com/jobs/view/group-international-fp-a-analyst-at-pret-a-manger-4492839726) | Pret A Manger | London, England, United Kingdom | ✅ |
-| 2026-11-20 | [Management Accountant / Junior Financial Controller](https://www.linkedin.com/jobs/view/management-accountant-junior-financial-controller-at-acca-careers-4493273514) | ACCA Careers | Nottingham, England, United Kingdom | ❔ |
 | — | [Finance Analyst](https://www.reed.co.uk/jobs/finance-analyst/57597959) | Cobb & Jones Recruitment Limited | Gillingham, Kent, Kent | ❔ |
 | 2026-11-20 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-mdpi-4485223207) | MDPI | Manchester, England, United Kingdom | ✅ |
 | — | [Management Accountant - Partially Qualified](https://www.reed.co.uk/jobs/management-accountant-partially-qualified/57583258) | Robert Half | Royston, Hertfordshire | ✅ |
@@ -3580,10 +3590,11 @@ Everything matched so far, newest first within each CV: [Finance (1352)](#financ
 | 2026-10-28 | [Delegated Underwriting Analyst](https://msamlin.wd3.myworkdayjobs.com/msamlincareers/job/London/Delegated-Underwriting-Analyst_RQ14442) | MS Amlin | London | ✅ |
 | 2026-10-27 | [Graduate Credit Policy Analyst](https://ayvens.wd3.myworkdayjobs.com/ayvenscareers/job/Bristol-CEC/Credit-Policy-Analyst_JR_10039776-1) | Ayvens | Bristol CEC | ✅ |
 
-### Equity CV: 58
+### Equity CV: 59
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| 2026-12-28 | [Portfolio Analyst - Part Time - 21 hours per week](https://www.linkedin.com/jobs/view/portfolio-analyst-part-time-21-hours-per-week-at-great-places-housing-group-4504789651) | Great Places Housing Group | Manchester Area, United Kingdom | ❔ |
 | 2026-12-23 | [Portfolio Analyst](https://www.linkedin.com/jobs/view/portfolio-analyst-at-ki-4504695729) | Ki | London, England, United Kingdom | ✅ |
 | 2026-12-23 | [Investment Analyst](https://www.linkedin.com/jobs/view/investment-analyst-at-sevet-4503824983) | Sevet | London Area, United Kingdom | ❔ |
 | 2026-12-22 | [Graduate Equity Research Analyst - 6-Month Programme](https://www.linkedin.com/jobs/view/graduate-equity-research-analyst-6-month-programme-at-chemanager-international-4504487337) | CHEManager International | London, England, United Kingdom | ❔ |
@@ -3963,12 +3974,13 @@ Everything matched so far, newest first within each CV: [Finance (1352)](#financ
 | 2026-11-08 | [Investment Operations Analyst](https://www.linkedin.com/jobs/view/investment-operations-analyst-at-lgps-central-4488771441) | LGPS Central | Wolverhampton, England, United Kingdom | ✅ |
 | 2026-11-03 | [UK Product Team – NAV & Valuation Oversight - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210804341) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 
-### Other (fits no CV closely, may still be worth a look): 202
+### Other (fits no CV closely, may still be worth a look): 203
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-12-28 | [Graduate Investment Platform Analyst](https://www.linkedin.com/jobs/view/graduate-investment-platform-analyst-at-targetjobs-uk-4505546237) | targetjobs UK | London Area, United Kingdom | ❔ |
 | 2026-12-28 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-combined-structures-ltd-4506690354) | Combined Structures Ltd | Beckenham, England, United Kingdom | ❔ |
+| — | [Graduate Finance Broker Programme](https://www.reed.co.uk/jobs/graduate-finance-broker-programme/57714284) | Vecta | Northampton, Northamptonshire | ❔ |
 | — | [Quantity Surveyor](https://www.s1jobs.com/job/quantity-surveyor-127944863) | S1Jobs | Scotland | ❔ |
 | 2026-12-27 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-rehlko-4482750278) | Rehlko | Nottingham, England, United Kingdom | ❔ |
 | 2026-12-27 | [Quantity Surveyor - Whitehaven](https://www.linkedin.com/jobs/view/quantity-surveyor-whitehaven-at-altrad-uk-ireland-nordics-4484058490) | Altrad UK, Ireland & Nordics | Cumbria, England, United Kingdom | ❔ |
@@ -4173,10 +4185,12 @@ Everything matched so far, newest first within each CV: [Finance (1352)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>483 roles taken off the list because the firm closed the posting</summary>
+<summary>481 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Mon 28 Dec, 11:14 | Company Accountant | Ardeta Search |
+| Mon 28 Dec, 11:13 | Management Accountant / Junior Financial Controller | ACCA Careers |
 | Mon 28 Dec, 10:14 | Financial Analyst | The ONE Group Ltd |
 | Mon 28 Dec, 09:17 | Financial Controller | Selby Jennings |
 | Mon 28 Dec, 08:17 | Finance Business Partner - Costing | University Hospitals of Leicester NHS Trust |
@@ -4656,9 +4670,5 @@ Everything matched so far, newest first within each CV: [Finance (1352)](#financ
 | Mon 21 Dec, 12:18 | FP&A Analyst - Leeds - Clear progression to Finance BP | Axon Moore Group Ltd |
 | Mon 21 Dec, 12:13 | Treasury Accountant | Adler & Allan |
 | Mon 21 Dec, 11:26 | Fund Controller - £10bn Pan-European Credit Fund - £95,000-£100,000 up to 50 bonus | eFinancialCareers |
-| Mon 21 Dec, 11:17 | M&A Associate | Sumer |
-| Mon 21 Dec, 11:17 | Wholesale Finance Business Partner | Morrisons |
-| Mon 21 Dec, 10:26 | Investment Associate - Private Equity Secondaries - Carnegie Consulting | eFinancialCareers |
-| Mon 21 Dec, 10:26 | Settlements Treasury Officer - CER Financial | eFinancialCareers |
 
 </details>

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T10:22:56.885Z",
+ "generated_at": "2026-12-28T11:23:26.355Z",
  "order": [
   "finance",
   "credit",
@@ -1864,11 +1864,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 7
   },
-  "https://www.linkedin.com/jobs/view/management-accountant-junior-financial-controller-at-acca-careers-4493273514": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 15
-  },
   "https://www.linkedin.com/jobs/view/risk-analyst-at-ascot-group-4475238459": {
    "id": "credit",
    "cv": "Credit CV",
@@ -2758,11 +2753,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 6
-  },
-  "https://www.linkedin.com/jobs/view/company-accountant-at-ardeta-search-4495511382": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 1
   },
   "https://www.linkedin.com/jobs/view/group-accountant-at-jasperrose-4495511940": {
    "id": "finance",
@@ -10813,6 +10803,26 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/portfolio-analyst-part-time-21-hours-per-week-at-great-places-housing-group-4504789651": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/accountant-at-soluna-london-flooring-4506682925": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/financial-controller-at-cmc-consulting-ltd-4504780864": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 9
+  },
+  "https://www.reed.co.uk/jobs/graduate-finance-broker-programme/57714284": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }

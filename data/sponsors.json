@@ -4597,6 +4597,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Great Places Housing Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Green Folk": {
    "licensed": false,
    "register_name": null,
@@ -10183,6 +10188,11 @@
    "match": "exact"
   },
   "Soho House & Co": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Soluna London Flooring": {
    "licensed": false,
    "register_name": null,
    "match": "none"

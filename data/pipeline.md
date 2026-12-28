@@ -5435,5 +5435,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-reporting-specialist-at-anglo-american-4506689445 | Anglo American | Financial Reporting Specialist | London, England, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/risk-analyst-at-agilegrid-solutions-4506684273 | AgileGrid Solutions | Risk Analyst | United Kingdom | posted: 2026-12-28 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/market-risk-equity-volatility-at-dymon-asia-capital-4506684442 | Dymon Asia Capital | Market Risk Equity Volatility | London, England, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/portfolio-analyst-part-time-21-hours-per-week-at-great-places-housing-group-4504789651 | Great Places Housing Group | Portfolio Analyst - Part Time - 21 hours per week | Manchester Area, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-at-soluna-london-flooring-4506682925 | Soluna London Flooring | Accountant | London Area, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-controller-at-cmc-consulting-ltd-4504780864 | CMC Consulting Ltd | Financial Controller | Greater London, England, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/graduate-finance-broker-programme/57714284 | Vecta | Graduate Finance Broker Programme | Northampton, Northamptonshire | note: via Reed
 
 ## Processed
