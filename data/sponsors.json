@@ -3992,6 +3992,11 @@
    "register_name": "Fera Science Ltd",
    "match": "exact"
   },
+  "Ferguson Transport & Shipping": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Ferrero": {
    "licensed": true,
    "register_name": "Ferrero UK Limited",

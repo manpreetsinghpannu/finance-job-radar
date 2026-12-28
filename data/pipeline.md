@@ -5458,5 +5458,12 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/assistant-accountant-at-kate-john-associates-4506828651 | Kate John Associates | Assistant Accountant | Coventry, England, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-controller-at-investigo-4506823675 | Investigo | Financial Controller | London Area, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/european-financial-controller/57714480 | Michael Page Finance | European Financial Controller | London | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-analyst-at-agora-talent-4505043052 | Agora Talent | Financial Planning Analyst | London Area, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-accountant-at-escape-recruitment-services-4503778226 | Escape Recruitment Services | Assistant Accountant | Dunfermline, Scotland, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
+- [ ] https://www.s1jobs.com/job/accountant-127947253 | Ferguson Transport & Shipping | Accountant | Highland, Scotland | posted: 2026-12-28 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/management-accountant-1-year-contract-part-time-127947242 | Ferguson Transport & Shipping | Management Accountant 1 Year Contract Part Time | Highland, Scotland | posted: 2026-12-28 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/reporting-accountant-127947237 | Ferguson Transport & Shipping | Reporting Accountant | Highland, Scotland | posted: 2026-12-28 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/management-accountant-127947234 | Ferguson Transport & Shipping | Management Accountant | Scotland | posted: 2026-12-28 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/trainee-finance-assistant-graduate-127947228 | Ferguson Transport & Shipping | Trainee Finance Assistant Graduate | Scotland | note: via S1Jobs
 
 ## Processed

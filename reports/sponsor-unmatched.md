@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-26 from https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv. 2566 firms checked, 1074 matched, 1492 not found.
+Register: downloaded 2026-12-26 from https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv. 2567 firms checked, 1074 matched, 1493 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1492)
+## Not found (1493)
 
 - &Dine
 - 01Health
@@ -493,6 +493,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Farrans Construction
 - Farrer Barnes
 - Farrer Barnes Limited
+- Ferguson Transport & Shipping
 - Fin Search
 - Fin Search Ltd
 - Financial Control
