@@ -5997,6 +5997,11 @@
    "register_name": "Kainos Software Ltd",
    "match": "prefix"
   },
+  "Kate John Associates": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Kearney": {
    "licensed": false,
    "register_name": null,

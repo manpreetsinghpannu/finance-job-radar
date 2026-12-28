@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T17:29:02.483Z",
+ "generated_at": "2026-12-28T18:10:13.580Z",
  "order": [
   "finance",
   "credit",
@@ -10878,6 +10878,21 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 7
+  },
+  "https://www.linkedin.com/jobs/view/assistant-accountant-at-kate-john-associates-4506828651": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/financial-controller-at-investigo-4506823675": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
+  },
+  "https://www.reed.co.uk/jobs/european-financial-controller/57714480": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 5
   }
  }
 }

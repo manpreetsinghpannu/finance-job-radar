@@ -5455,5 +5455,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/structured-and-project-finance-associate-at-pinsent-masons-4490617048 | Pinsent Masons | Structured and Project Finance Associate | London, England, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/investment-operations-asset-servicing-sme-contract-at-ovi-4506820782 | OVI | Investment Operations & Asset Servicing SME (Contract) | United Kingdom | posted: 2026-12-28 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/financial-accountant/57714446 | LHH Recruitment Solutions | Financial Accountant | Manchester, Lancashire | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/assistant-accountant-at-kate-john-associates-4506828651 | Kate John Associates | Assistant Accountant | Coventry, England, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-controller-at-investigo-4506823675 | Investigo | Financial Controller | London Area, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/european-financial-controller/57714480 | Michael Page Finance | European Financial Controller | London | note: via Reed
 
 ## Processed
