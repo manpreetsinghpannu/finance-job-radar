@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Mon 28 Dec, 14:22** (UK time) · **2122 open roles** at 1268 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Mon 28 Dec, 15:25** (UK time) · **2123 open roles** at 1268 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,20 +10,14 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Mon 28 Dec, 14:13** · hourly scan · checked 204 boards · **3 new roles**
+**Mon 28 Dec, 15:13** · hourly scan · checked 204 boards · **2 new roles**
 
 ### Finance (FP&A) CV: 2
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-28 | [Junior Group Accountant- Finalist](https://www.linkedin.com/jobs/view/junior-group-accountant-finalist-at-secret-escapes-4505020009) | Secret Escapes | London Area, United Kingdom | ✅ |
-| 2026-12-28 | [Junior Group Accountant](https://www.linkedin.com/jobs/view/junior-group-accountant-at-secret-escapes-4505001792) | Secret Escapes | London Area, United Kingdom | ✅ |
-
-### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-28 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-skanska-4496449660) | Skanska | Cambridgeshire, England, United Kingdom | ✅ |
+| 2026-12-28 | [Paraplanner - Independent Financial Planning](https://www.linkedin.com/jobs/view/paraplanner-independent-financial-planning-at-gmp-worldwide-4499884376) | GMP Worldwide | Cheltenham, England, United Kingdom | ❔ |
+| 2026-12-28 | [Forensic Accountant](https://www.linkedin.com/jobs/view/forensic-accountant-at-gmp-worldwide-4497032559) | GMP Worldwide | Banbury, England, United Kingdom | ❔ |
 
 ## Top picks for each CV
 
@@ -69,6 +63,18 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Monday 28 December
+
+<details>
+<summary><b>15:13</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
+
+#### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-28 | [Paraplanner - Independent Financial Planning](https://www.linkedin.com/jobs/view/paraplanner-independent-financial-planning-at-gmp-worldwide-4499884376) | GMP Worldwide | Cheltenham, England, United Kingdom | ❔ |
+| 2026-12-28 | [Forensic Accountant](https://www.linkedin.com/jobs/view/forensic-accountant-at-gmp-worldwide-4497032559) | GMP Worldwide | Banbury, England, United Kingdom | ❔ |
+
+</details>
 
 <details>
 <summary><b>14:13</b> · hourly scan · <b>3 new</b> → Finance 2 · Other 1</summary>
@@ -1868,13 +1874,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Monday 21 December
 
 <details>
-<summary><b>23:14</b> · hourly scan · <b>3 new</b> → Finance 1 · Investment 1 · Other 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-21 | [3rd Level Treasury Systems Support with FIS Integrity Treasury Application](https://www.linkedin.com/jobs/view/3rd-level-treasury-systems-support-with-fis-integrity-treasury-application-at-free-work-uk-4505106015) | Free-Work UK | London, England, United Kingdom | ❔ |
+<summary><b>23:14</b> · hourly scan · <b>2 new</b> → Investment 1 · Other 1</summary>
 
 #### Investment (IB / PE) CV: 1
 
@@ -1887,6 +1887,8 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-12-21 | [Finance Graduate](https://www.linkedin.com/jobs/view/finance-graduate-at-ipsum-4503143011) | Ipsum | Stoke Prior, England, United Kingdom | ❔ |
+
+<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -1997,38 +1999,25 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 16:33</sub>
 
-<details>
-<summary><b>15:12</b> · hourly scan · <b>3 new</b> → Finance 3</summary>
-
-#### Finance (FP&A) CV: 3
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-21 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-jd-com-4504007968) | JD.COM | London Area, United Kingdom | ✅ |
-| — | [Porsche Assistant Accountant](https://www.reed.co.uk/jobs/porsche-assistant-accountant/57703675) | Sytner Group | Solihull, West Midlands (County) | ❔ |
-| — | [Financial Controller](https://www.reed.co.uk/jobs/financial-controller/57703630) | Reed | Derby, Derbyshire | ❔ |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1356)](#finance-fpa-cv-1356) · [Credit (202)](#credit-cv-202) · [Equity (59)](#equity-cv-59) · [Investment (192)](#investment-ib--pe-cv-192) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (203)](#other-fits-no-cv-closely-may-still-be-worth-a-look-203)
+Everything matched so far, newest first within each CV: [Finance (1357)](#finance-fpa-cv-1357) · [Credit (202)](#credit-cv-202) · [Equity (59)](#equity-cv-59) · [Investment (192)](#investment-ib--pe-cv-192) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (203)](#other-fits-no-cv-closely-may-still-be-worth-a-look-203)
 
-### Finance (FP&A) CV: 1356
+### Finance (FP&A) CV: 1357
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-12-28 | [Junior Commercial Finance Analyst](https://www.linkedin.com/jobs/view/junior-commercial-finance-analyst-at-fin-search-4504776581) | Fin Search | Bradford, England, United Kingdom | ❔ |
 | 2026-12-28 | [Junior Group Accountant- Finalist](https://www.linkedin.com/jobs/view/junior-group-accountant-finalist-at-secret-escapes-4505020009) | Secret Escapes | London Area, United Kingdom | ✅ |
 | 2026-12-28 | [Junior Group Accountant](https://www.linkedin.com/jobs/view/junior-group-accountant-at-secret-escapes-4505001792) | Secret Escapes | London Area, United Kingdom | ✅ |
+| 2026-12-28 | [Paraplanner - Independent Financial Planning](https://www.linkedin.com/jobs/view/paraplanner-independent-financial-planning-at-gmp-worldwide-4499884376) | GMP Worldwide | Cheltenham, England, United Kingdom | ❔ |
 | 2026-12-28 | [Junior Financial Controller](https://www.linkedin.com/jobs/view/junior-financial-controller-at-jobgether-4505552186) | Jobgether | United Kingdom | ❔ |
 | 2026-12-28 | [Commercial Financial Controller](https://www.linkedin.com/jobs/view/commercial-financial-controller-at-hilton-foods-uk-4504791803) | Hilton Foods UK | Huntingdon, England, United Kingdom | ✅ |
 | 2026-12-28 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-soluna-london-flooring-4506682925) | Soluna London Flooring | London Area, United Kingdom | ❔ |
 | 2026-12-28 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-cmc-consulting-ltd-4504780864) | CMC Consulting Ltd | Greater London, England, United Kingdom | ❔ |
 | 2026-12-28 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-consumer-additions-and-consumer-exec-4505000551) | Consumer Additions and Consumer Exec | London Area, United Kingdom | ❔ |
 | 2026-12-28 | [Accountant](https://www.s1jobs.com/job/accountant-127947175) | GH Resourcing limited | East Ayrshire, Scotland | ❔ |
+| 2026-12-28 | [Forensic Accountant](https://www.linkedin.com/jobs/view/forensic-accountant-at-gmp-worldwide-4497032559) | GMP Worldwide | Banbury, England, United Kingdom | ❔ |
 | 2026-12-28 | [Financial Reporting Specialist](https://www.linkedin.com/jobs/view/financial-reporting-specialist-at-anglo-american-4506689445) | Anglo American | London, England, United Kingdom | ✅ |
 | — | [Financial Controller](https://www.reed.co.uk/jobs/financial-controller/57713222) | Atkins Clarke | Greater Manchester, Lancashire | ❔ |
 | 2026-12-27 | [Financial Analyst - Retail](https://www.adzuna.co.uk/jobs/details/6022389627) | Deckers | UK | ✅ |
@@ -2270,7 +2259,6 @@ Everything matched so far, newest first within each CV: [Finance (1356)](#financ
 | — | [Treasury Analyst](https://www.reed.co.uk/jobs/treasury-analyst/57702769) | Communicate Recruitment Solutions LTD | London | ❔ |
 | — | [Porsche Assistant Accountant](https://www.reed.co.uk/jobs/porsche-assistant-accountant/57703675) | Sytner Group | Solihull, West Midlands (County) | ❔ |
 | — | [Accountant (12 month fixed term contract)](https://www.reed.co.uk/jobs/accountant-12-month-fixed-term-contract/57695281) | Willmott Dixon | Letchworth Garden City, Hertfordshire | ✅ |
-| 2026-12-21 | [3rd Level Treasury Systems Support with FIS Integrity Treasury Application](https://www.linkedin.com/jobs/view/3rd-level-treasury-systems-support-with-fis-integrity-treasury-application-at-free-work-uk-4505106015) | Free-Work UK | London, England, United Kingdom | ❔ |
 | 2026-12-21 | [Financial Controller](https://www.reed.co.uk/jobs/financial-controller/57704648) | Robertson Bell | London | ❔ |
 | 2026-12-21 | [SPV Accountant IS](https://www.linkedin.com/jobs/view/spv-accountant-is-at-g4s-4504565035) | G4S | Tewkesbury, England, United Kingdom | ❔ |
 | 2026-12-21 | [SPV Financial Accountant](https://www.linkedin.com/jobs/view/spv-financial-accountant-at-g4s-4504556439) | G4S | Tewkesbury, England, United Kingdom | ❔ |
@@ -4181,10 +4169,11 @@ Everything matched so far, newest first within each CV: [Finance (1356)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>475 roles taken off the list because the firm closed the posting</summary>
+<summary>467 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Mon 28 Dec, 15:17 | 3rd Level Treasury Systems Support with FIS Integrity Treasury Application | Free-Work UK |
 | Mon 28 Dec, 12:39 | Management Accountant | Hyerhub |
 | Mon 28 Dec, 12:20 | Associate Quantity Surveyor | S1Jobs |
 | Mon 28 Dec, 12:20 | Assistant Quantity Surveyor | S1Jobs |
@@ -4651,14 +4640,5 @@ Everything matched so far, newest first within each CV: [Finance (1356)](#financ
 | Mon 21 Dec, 16:23 | Risk Analyst | eFinancialCareers |
 | Mon 21 Dec, 16:16 | Credit Underwriter | Portman Finance Group |
 | Mon 21 Dec, 16:15 | Investment banking associate - TMT | Robertson Wright |
-| Mon 21 Dec, 15:22 | Quant Researcher - Alt Data - Selby Jennings | eFinancialCareers |
-| Mon 21 Dec, 15:22 | Assistant Management Accountant | Agility |
-| Mon 21 Dec, 15:22 | Treasury Risk Officer - Selby Jennings | eFinancialCareers |
-| Mon 21 Dec, 15:22 | Management Accountant | Agility |
-| Mon 21 Dec, 15:21 | Portfolio Valuations - OTC Derivatives Analyst | eFinancialCareers |
-| Mon 21 Dec, 15:15 | Strategy Analyst at Fintech startup | Jumpstart |
-| Mon 21 Dec, 15:15 | Finance Business Partner | Rexel UK Ltd |
-| Mon 21 Dec, 14:24 | Investment Banking Associate - Financial Sponsors Financial & Strategic Investors Group - Citi | eFinancialCareers |
-| Mon 21 Dec, 14:24 | Management Accountant | Mackie Myers |
 
 </details>

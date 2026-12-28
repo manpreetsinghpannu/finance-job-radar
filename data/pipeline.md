@@ -5448,5 +5448,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/junior-group-accountant-finalist-at-secret-escapes-4505020009 | Secret Escapes | Junior Group Accountant- Finalist | London Area, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/junior-group-accountant-at-secret-escapes-4505001792 | Secret Escapes | Junior Group Accountant | London Area, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-at-skanska-4496449660 | Skanska | Quantity Surveyor | Cambridgeshire, England, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/forensic-accountant-at-gmp-worldwide-4497032559 | GMP Worldwide | Forensic Accountant | Banbury, England, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/paraplanner-independent-financial-planning-at-gmp-worldwide-4499884376 | GMP Worldwide | Paraplanner - Independent Financial Planning | Cheltenham, England, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
 
 ## Processed
