@@ -5432,5 +5432,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.adzuna.co.uk/jobs/details/6022838985 | M&T Bank | Financial Institutions Credit Analyst | UK | posted: 2026-12-27 | note: via Adzuna
 - [ ] https://www.linkedin.com/jobs/view/junior-commercial-finance-analyst-at-fin-search-4504776581 | Fin Search | Junior Commercial Finance Analyst | Bradford, England, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-at-combined-structures-ltd-4506690354 | Combined Structures Ltd | Quantity Surveyor | Beckenham, England, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-reporting-specialist-at-anglo-american-4506689445 | Anglo American | Financial Reporting Specialist | London, England, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/risk-analyst-at-agilegrid-solutions-4506684273 | AgileGrid Solutions | Risk Analyst | United Kingdom | posted: 2026-12-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/market-risk-equity-volatility-at-dymon-asia-capital-4506684442 | Dymon Asia Capital | Market Risk Equity Volatility | London, England, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
 
 ## Processed

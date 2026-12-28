@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T08:21:34.749Z",
+ "generated_at": "2026-12-28T09:24:57.046Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 294,
+   "matching": 295,
    "picks": [
     {
      "title": "Commercial Finance Analyst - Retail Costs / Shrink",
@@ -2973,11 +2973,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
-  },
-  "https://www.linkedin.com/jobs/view/financial-controller-at-selby-jennings-4495846027": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 5
   },
   "https://www.linkedin.com/jobs/view/financial-accountant-part-qualified-at-dv8fashion-4495316296": {
    "id": "finance",
@@ -10808,6 +10803,21 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/financial-reporting-specialist-at-anglo-american-4506689445": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 6
+  },
+  "https://www.linkedin.com/jobs/view/risk-analyst-at-agilegrid-solutions-4506684273": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/market-risk-equity-volatility-at-dymon-asia-capital-4506684442": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 9
   }
  }
 }

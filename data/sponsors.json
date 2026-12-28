@@ -337,6 +337,11 @@
    "register_name": "Aggreko UK Limited",
    "match": "exact"
   },
+  "AgileGrid Solutions": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Agilis Search": {
    "licensed": false,
    "register_name": null,
@@ -645,6 +650,11 @@
   "Anglian Water Services": {
    "licensed": true,
    "register_name": "Anglian Water Services Ltd",
+   "match": "exact"
+  },
+  "Anglo American": {
+   "licensed": true,
+   "register_name": "Anglo American Services (UK) Limited",
    "match": "exact"
   },
   "Anne Corder Recruitment": {
@@ -3461,6 +3471,11 @@
    "licensed": true,
    "register_name": "Dyer Baade & Company Limited",
    "match": "exact"
+  },
+  "Dymon Asia Capital": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Dŵr Cymru Welsh Water": {
    "licensed": false,
