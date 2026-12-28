@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Mon 28 Dec, 03:41** (UK time) · **2117 open roles** at 1258 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Mon 28 Dec, 04:18** (UK time) · **2118 open roles** at 1259 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Mon 28 Dec, 03:29** · hourly scan · checked 204 boards · **1 new role**
+**Mon 28 Dec, 04:09** · hourly scan · checked 204 boards · **1 new role**
 
-### Other (fits no CV closely, may still be worth a look): 1
+### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-28 | [Graduate Investment Platform Analyst](https://www.linkedin.com/jobs/view/graduate-investment-platform-analyst-at-targetjobs-uk-4505546237) | targetjobs UK | London Area, United Kingdom | ❔ |
+| 2026-12-28 | [Junior Financial Controller](https://www.linkedin.com/jobs/view/junior-financial-controller-at-jobgether-4505552186) | Jobgether | United Kingdom | ❔ |
 
 ## Top picks for each CV
 
@@ -62,6 +62,17 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Monday 28 December
+
+<details>
+<summary><b>04:09</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-28 | [Junior Financial Controller](https://www.linkedin.com/jobs/view/junior-financial-controller-at-jobgether-4505552186) | Jobgether | United Kingdom | ❔ |
+
+</details>
 
 <details>
 <summary><b>03:29</b> · hourly scan · <b>1 new</b> → Other 1</summary>
@@ -2030,16 +2041,15 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 04:12</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1359)](#finance-fpa-cv-1359) · [Credit (200)](#credit-cv-200) · [Equity (58)](#equity-cv-58) · [Investment (189)](#investment-ib--pe-cv-189) · [Consulting (32)](#consulting-cv-32) · [Real Estate (36)](#real-estate-cv-36) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (202)](#other-fits-no-cv-closely-may-still-be-worth-a-look-202)
+Everything matched so far, newest first within each CV: [Finance (1360)](#finance-fpa-cv-1360) · [Credit (200)](#credit-cv-200) · [Equity (58)](#equity-cv-58) · [Investment (189)](#investment-ib--pe-cv-189) · [Consulting (32)](#consulting-cv-32) · [Real Estate (36)](#real-estate-cv-36) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (202)](#other-fits-no-cv-closely-may-still-be-worth-a-look-202)
 
-### Finance (FP&A) CV: 1359
+### Finance (FP&A) CV: 1360
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| 2026-12-28 | [Junior Financial Controller](https://www.linkedin.com/jobs/view/junior-financial-controller-at-jobgether-4505552186) | Jobgether | United Kingdom | ❔ |
 | — | [Financial Controller](https://www.reed.co.uk/jobs/financial-controller/57713222) | Atkins Clarke | Greater Manchester, Lancashire | ❔ |
 | 2026-12-27 | [Financial Analyst - Retail](https://www.adzuna.co.uk/jobs/details/6022389627) | Deckers | UK | ✅ |
 | — | [Finance Analyst - Purchase to Pay](https://www.reed.co.uk/jobs/finance-analyst-purchase-to-pay/57713671) | Boots.com | Nottingham, Nottinghamshire | ❔ |
@@ -3605,7 +3615,7 @@ Everything matched so far, newest first within each CV: [Finance (1359)](#financ
 | 2026-10-28 | [Delegated Underwriting Analyst](https://msamlin.wd3.myworkdayjobs.com/msamlincareers/job/London/Delegated-Underwriting-Analyst_RQ14442) | MS Amlin | London | ✅ |
 | 2026-10-27 | [Graduate Credit Policy Analyst](https://ayvens.wd3.myworkdayjobs.com/ayvenscareers/job/Bristol-CEC/Credit-Policy-Analyst_JR_10039776-1) | Ayvens | Bristol CEC | ✅ |
 
-### Equity CV: 57
+### Equity CV: 58
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3651,6 +3661,7 @@ Everything matched so far, newest first within each CV: [Finance (1359)](#financ
 | 2026-11-23 | [2027 Asset Management Investments - Equities - Analyst Training Program - London](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210811189) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 | 2026-11-19 | [Portfolio Analyst (HCP Investment Team)](https://hiscox.wd3.myworkdayjobs.com/hiscox_external_site/job/Bermuda/Portfolio-Analyst--HCP-Investment-Team-_R0020554) | Hiscox | Bermuda · London - 22 Bishopsgate | ✅ |
 | 2026-11-19 | [Quantitative Researcher, Systematic Equities](https://www.linkedin.com/jobs/view/quantitative-researcher-systematic-equities-at-millennium-4371171326) | Millennium | London, England, United Kingdom | ✅ |
+| 2026-11-18 | [Equity Research Analyst (Graduate or 1 years' experience buy/sell side)](https://rothschildandco.wd3.myworkdayjobs.com/rothschildandco_lateral/job/London/Equity-Research-Analyst--1-years--experience-buy-or-sell-side-_JR016544) | Rothschild & Co | London | ✅ |
 | 2026-11-18 | [Investment Analyst - Fixed Income](https://www.linkedin.com/jobs/view/investment-analyst-fixed-income-at-lgps-central-4491831487) | LGPS Central | Wolverhampton, England, United Kingdom | ✅ |
 | 2026-11-18 | [Equity Index Options Trader](https://job-boards.greenhouse.io/drweng/jobs/8392316) | DRW | London | ✅ |
 | 2026-11-18 | [Quantitative Equity Researcher](https://www.linkedin.com/jobs/view/quantitative-equity-researcher-at-sei-4411772308) | SEI | London, England, United Kingdom | ✅ |
@@ -4199,7 +4210,6 @@ Everything matched so far, newest first within each CV: [Finance (1359)](#financ
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Mon 28 Dec, 03:13 | Equity Research Analyst (Graduate or 1 years' experience buy/sell side) | Rothschild & Co |
 | Mon 28 Dec, 01:17 | Management Accountant | Universal Music Group |
 | Mon 28 Dec, 00:40 | Associate - Corporate Banking Risk & Control | Bank of China |
 | Mon 28 Dec, 00:40 | Financial Controller | Kerry Robert Associates Limited |
