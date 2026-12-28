@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Mon 28 Dec, 00:18** (UK time) · **2117 open roles** at 1258 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Mon 28 Dec, 00:40** (UK time) · **2117 open roles** at 1258 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Mon 28 Dec, 00:08** · hourly scan · checked 204 boards · **1 new role**
+**Mon 28 Dec, 00:29** · hourly scan · checked 204 boards · **1 new role**
 
 ### Finance (FP&A) CV: 1
 
@@ -64,7 +64,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Monday 28 December
 
 <details>
-<summary><b>00:08</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+<summary><b>00:29</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
 
 #### Finance (FP&A) CV: 1
 
@@ -2037,9 +2037,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1361)](#finance-fpa-cv-1361) · [Credit (199)](#credit-cv-199) · [Equity (58)](#equity-cv-58) · [Investment (189)](#investment-ib--pe-cv-189) · [Consulting (32)](#consulting-cv-32) · [Real Estate (36)](#real-estate-cv-36) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (201)](#other-fits-no-cv-closely-may-still-be-worth-a-look-201)
+Everything matched so far, newest first within each CV: [Finance (1360)](#finance-fpa-cv-1360) · [Credit (200)](#credit-cv-200) · [Equity (58)](#equity-cv-58) · [Investment (189)](#investment-ib--pe-cv-189) · [Consulting (32)](#consulting-cv-32) · [Real Estate (36)](#real-estate-cv-36) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (201)](#other-fits-no-cv-closely-may-still-be-worth-a-look-201)
 
-### Finance (FP&A) CV: 1361
+### Finance (FP&A) CV: 1360
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2852,7 +2852,6 @@ Everything matched so far, newest first within each CV: [Finance (1361)](#financ
 | 2026-12-05 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-north-4498916463) | North | Camberley, England, United Kingdom | ❔ |
 | 2026-12-05 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-solutions-driven-4497725954) | Solutions Driven | High Wycombe, England, United Kingdom | ✅ |
 | 2026-12-05 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-bmw-group-4498853624) | BMW Group | Oxford, England, United Kingdom | ✅ |
-| 2026-12-04 | [Commercial Finance Business Partner](https://www.linkedin.com/jobs/view/commercial-finance-business-partner-at-hologic-inc-4489286322) | Hologic, Inc. | Manchester, England, United Kingdom | ✅ |
 | — | [Commercial Finance Business Partner](https://www.reed.co.uk/jobs/commercial-finance-business-partner/57650960) | Otto James Consulting | Manchester, Lancashire | ❔ |
 | 2026-12-04 | [Real Estate Fund Accountant / Financial Analyst or Associate](https://www.linkedin.com/jobs/view/real-estate-fund-accountant-financial-analyst-or-associate-at-aviary-consulting-4498508767) | Aviary Consulting | London Area, United Kingdom | ❔ |
 | 2026-12-04 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-hitachi-rail-4496114168) | Hitachi Rail | London, England, United Kingdom | ✅ |
@@ -3405,7 +3404,7 @@ Everything matched so far, newest first within each CV: [Finance (1361)](#financ
 | — | [Production Accountant - TV/Film](https://www.reed.co.uk/jobs/production-accountant-tv-film/57658610) | Handle Recruitment | London | ✅ |
 | — | [assistant accountant](https://www.reed.co.uk/jobs/assistant-accountant/57658233) | Page Group | Cambridge, Cambridgeshire | ❔ |
 
-### Credit CV: 199
+### Credit CV: 200
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -4203,16 +4202,16 @@ Everything matched so far, newest first within each CV: [Finance (1361)](#financ
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Mon 28 Dec, 00:18 | Associate - Corporate Banking Risk & Control | Bank of China |
-| Mon 28 Dec, 00:18 | Financial Controller | Kerry Robert Associates Limited |
-| Mon 28 Dec, 00:18 | Management Accountant | Sanctuary Group |
-| Mon 28 Dec, 00:18 | Accountant, Business Services | BDO in Australia |
-| Mon 28 Dec, 00:18 | Financial Analyst - Planning & Forecasting | CAE |
-| Mon 28 Dec, 00:18 | MT&F In-Business Market Risk Analyst - Citi | Citi |
-| Mon 28 Dec, 00:18 | Customer Finance Business Partner Analyst (hybrid) | Imperial Brands |
-| Mon 28 Dec, 00:18 | Commercial Finance Business Partner | Chambers and Partners |
-| Mon 28 Dec, 00:11 | Debt Strategy and Performance Analyst | Centrica |
-| Mon 28 Dec, 00:09 | Financial Controller | Universal Music Group |
+| Mon 28 Dec, 00:40 | Associate - Corporate Banking Risk & Control | Bank of China |
+| Mon 28 Dec, 00:40 | Financial Controller | Kerry Robert Associates Limited |
+| Mon 28 Dec, 00:40 | Management Accountant | Sanctuary Group |
+| Mon 28 Dec, 00:40 | Accountant, Business Services | BDO in Australia |
+| Mon 28 Dec, 00:40 | Financial Analyst - Planning & Forecasting | CAE |
+| Mon 28 Dec, 00:40 | MT&F In-Business Market Risk Analyst - Citi | Citi |
+| Mon 28 Dec, 00:40 | Customer Finance Business Partner Analyst (hybrid) | Imperial Brands |
+| Mon 28 Dec, 00:40 | Commercial Finance Business Partner | Chambers and Partners |
+| Mon 28 Dec, 00:34 | Commercial Finance Business Partner | Hologic, Inc. |
+| Mon 28 Dec, 00:30 | Financial Controller | Universal Music Group |
 | Sun 27 Dec, 22:15 | Commercial Analyst | Universal Music Group |
 | Sun 27 Dec, 22:12 | Investment Banking - EMEA M&A Diversified Industries - Associate - London | JPMorganChase |
 | Sun 27 Dec, 20:18 | Finance Business Partner - Commercial | Simply Business |
