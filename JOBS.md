@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Mon 28 Dec, 23:18** (UK time) · **2131 open roles** at 1272 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Mon 28 Dec, 23:40** (UK time) · **2131 open roles** at 1272 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Mon 28 Dec, 23:08** · hourly scan · checked 204 boards · **0 new roles**
+**Mon 28 Dec, 23:29** · hourly scan · checked 204 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Mon 28 Dec, 21:15** (1: Finance 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Monday 28 December
 
-<sub>Nothing new at: 23:08, 22:12</sub>
+<sub>Nothing new at: 23:29, 22:12</sub>
 
 <details>
 <summary><b>21:15</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -4113,12 +4113,12 @@ Everything matched so far, newest first within each CV: [Finance (1362)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>443 roles taken off the list because the firm closed the posting</summary>
+<summary>442 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Mon 28 Dec, 23:13 | Assistant Finance Business Partner | Ipsos |
-| Mon 28 Dec, 23:11 | Interim Commercial Finance Business Partner | Investigo |
+| Mon 28 Dec, 23:35 | Assistant Finance Business Partner | Ipsos |
+| Mon 28 Dec, 23:32 | Interim Commercial Finance Business Partner | Investigo |
 | Mon 28 Dec, 21:15 | Equity Research Analyst (Graduate or 1 years' experience buy/sell side) | Rothschild & Co |
 | Mon 28 Dec, 19:23 | Snr Finance Analyst | via ScotJobsNet |
 | Mon 28 Dec, 19:19 | Finance Business Partner | Eaton |
@@ -4559,6 +4559,5 @@ Everything matched so far, newest first within each CV: [Finance (1362)](#financ
 | Tue 22 Dec, 00:24 | Accountant | Federation of European Biochemical Societies |
 | Tue 22 Dec, 00:24 | Financial Accountant | Travail Employment Group |
 | Tue 22 Dec, 00:19 | Accountant | AMA Accountancy |
-| Mon 21 Dec, 23:21 | Financial Controller (12 Months Fixed Term Contract) | BNP Paribas |
 
 </details>
