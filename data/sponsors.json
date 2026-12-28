@@ -2602,6 +2602,11 @@
    "register_name": "Circle",
    "match": "exact"
   },
+  "Circle Square": {
+   "licensed": true,
+   "register_name": "Circle Square Agency Ltd",
+   "match": "prefix"
+  },
   "Citi": {
    "licensed": true,
    "register_name": "Citi Group",
@@ -5136,6 +5141,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Hilton Foods UK": {
+   "licensed": true,
+   "register_name": "Hilton Foods Limited",
+   "match": "exact"
   },
   "Hire Rightt - Executive Search & HR Advisory": {
    "licensed": false,

@@ -5439,5 +5439,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/accountant-at-soluna-london-flooring-4506682925 | Soluna London Flooring | Accountant | London Area, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-controller-at-cmc-consulting-ltd-4504780864 | CMC Consulting Ltd | Financial Controller | Greater London, England, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/graduate-finance-broker-programme/57714284 | Vecta | Graduate Finance Broker Programme | Northampton, Northamptonshire | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/commercial-financial-controller-at-hilton-foods-uk-4504791803 | Hilton Foods UK | Commercial Financial Controller | Huntingdon, England, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-1-3-m-a-leading-tech-boutique-london-at-circle-square-4506694847 | Circle Square | Associate 1-3 M&A - leading tech boutique London | London Area, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
 
 ## Processed
