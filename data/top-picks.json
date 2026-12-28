@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T09:24:57.046Z",
+ "generated_at": "2026-12-28T10:22:56.885Z",
  "order": [
   "finance",
   "credit",
@@ -2928,11 +2928,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/financial-analyst-at-the-one-group-ltd-4494200587": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 17
   },
   "https://www.linkedin.com/jobs/view/investment-banking-division-industrials-associate-at-morgan-stanley-4409716524": {
    "id": "investment",
