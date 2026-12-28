@@ -4387,6 +4387,11 @@
    "register_name": "GSK Plc",
    "match": "alias"
   },
+  "GSR": {
+   "licensed": true,
+   "register_name": "GSR Holdings Limited",
+   "match": "exact"
+  },
   "GSR Markets": {
    "licensed": false,
    "register_name": null,

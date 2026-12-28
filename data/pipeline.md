@@ -5450,5 +5450,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-at-skanska-4496449660 | Skanska | Quantity Surveyor | Cambridgeshire, England, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/forensic-accountant-at-gmp-worldwide-4497032559 | GMP Worldwide | Forensic Accountant | Banbury, England, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/paraplanner-independent-financial-planning-at-gmp-worldwide-4499884376 | GMP Worldwide | Paraplanner - Independent Financial Planning | Cheltenham, England, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/corporate-finance-partner-at-gmp-worldwide-4446647499 | GMP Worldwide | Corporate Finance Partner | Northampton, England, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quant-trader-defi-at-gsr-4420936616 | GSR | Quant Trader (DeFi) | London Area, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
 
 ## Processed
