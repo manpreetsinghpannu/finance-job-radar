@@ -8002,6 +8002,11 @@
    "register_name": "OneSavings Bank plc",
    "match": "alias"
   },
+  "OVI": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "OakNorth": {
    "licensed": true,
    "register_name": "OakNorth Bank Plc",
@@ -8656,6 +8661,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Pinsent Masons": {
+   "licensed": true,
+   "register_name": "Pinsent Masons LLP",
+   "match": "exact"
   },
   "Places Leisure": {
    "licensed": false,

@@ -5452,5 +5452,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/paraplanner-independent-financial-planning-at-gmp-worldwide-4499884376 | GMP Worldwide | Paraplanner - Independent Financial Planning | Cheltenham, England, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/corporate-finance-partner-at-gmp-worldwide-4446647499 | GMP Worldwide | Corporate Finance Partner | Northampton, England, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/quant-trader-defi-at-gsr-4420936616 | GSR | Quant Trader (DeFi) | London Area, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/structured-and-project-finance-associate-at-pinsent-masons-4490617048 | Pinsent Masons | Structured and Project Finance Associate | London, England, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-operations-asset-servicing-sme-contract-at-ovi-4506820782 | OVI | Investment Operations & Asset Servicing SME (Contract) | United Kingdom | posted: 2026-12-28 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/financial-accountant/57714446 | LHH Recruitment Solutions | Financial Accountant | Manchester, Lancashire | note: via Reed
 
 ## Processed
