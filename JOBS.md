@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Mon 28 Dec, 06:51** (UK time) · **2112 open roles** at 1256 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Mon 28 Dec, 07:24** (UK time) · **2109 open roles** at 1255 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Mon 28 Dec, 06:40** · hourly scan · checked 204 boards · **0 new roles**
+**Mon 28 Dec, 07:13** · hourly scan · checked 204 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Mon 28 Dec, 04:09** (1: Finance 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Monday 28 December
 
-<sub>Nothing new at: 06:40, 06:11, 05:12</sub>
+<sub>Nothing new at: 07:13, 06:40, 06:11, 05:12</sub>
 
 <details>
 <summary><b>04:09</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1997,22 +1997,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 08:39</sub>
 
-<details>
-<summary><b>07:22</b> · hourly scan · <b>1 new</b> → Equity 1</summary>
-
-#### Equity CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| — | [UK Fund Hiring Entry Level Quant Analysts - Systematic Equity Team](https://www.reed.co.uk/jobs/uk-fund-hiring-entry-level-quant-analysts-systematic-equity-team/57700912) | eFinancialCareers | London | ✅ |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1356)](#finance-fpa-cv-1356) · [Credit (199)](#credit-cv-199) · [Equity (58)](#equity-cv-58) · [Investment (189)](#investment-ib--pe-cv-189) · [Consulting (32)](#consulting-cv-32) · [Real Estate (36)](#real-estate-cv-36) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (201)](#other-fits-no-cv-closely-may-still-be-worth-a-look-201)
+Everything matched so far, newest first within each CV: [Finance (1353)](#finance-fpa-cv-1353) · [Credit (199)](#credit-cv-199) · [Equity (58)](#equity-cv-58) · [Investment (189)](#investment-ib--pe-cv-189) · [Consulting (32)](#consulting-cv-32) · [Real Estate (36)](#real-estate-cv-36) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (201)](#other-fits-no-cv-closely-may-still-be-worth-a-look-201)
 
-### Finance (FP&A) CV: 1356
+### Finance (FP&A) CV: 1353
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2497,7 +2486,6 @@ Everything matched so far, newest first within each CV: [Finance (1356)](#financ
 | 2026-12-15 | [ACA 2nd/3rd Mover- Commercial Accountant](https://www.linkedin.com/jobs/view/aca-2nd-3rd-mover-commercial-accountant-at-hays-4501800060) | Hays | West Berkshire, England, United Kingdom | ✅ |
 | 2026-12-15 | [Systems Accountant 3e](https://www.s1jobs.com/job/systems-accountant-3e-127896429) | Ashurst Perkins Coie | Glasgow Area, Scotland | ✅ |
 | 2026-12-15 | [Newly Qualified Financial Accountant](https://www.linkedin.com/jobs/view/newly-qualified-financial-accountant-at-kainos-4494174877) | Kainos | Belfast, Northern Ireland, United Kingdom | ✅ |
-| 2026-12-15 | [Treasury, Reconciliation & Finance Operations — E-Money & Payments Experience](https://www.linkedin.com/jobs/view/treasury-reconciliation-finance-operations-%E2%80%94-e-money-payments-experience-at-juuli-4502638106) | Juuli | London Area, United Kingdom | ❔ |
 | 2026-12-15 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-flightstory-4493423186) | FLIGHTSTORY | Greater London, England, United Kingdom | ❔ |
 | 2026-12-15 | [Equity Financial Accountant](https://www.linkedin.com/jobs/view/equity-financial-accountant-at-jss-4500726885) | JSS | London Area, United Kingdom | ❔ |
 | 2026-12-15 | [Mandarin Treasury Risk Control Officer](https://www.linkedin.com/jobs/view/mandarin-treasury-risk-control-officer-at-abl-recruitment-4502711770) | ABL Recruitment | London Area, United Kingdom | ❔ |
@@ -2766,7 +2754,6 @@ Everything matched so far, newest first within each CV: [Finance (1356)](#financ
 | 2026-12-07 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-marks-sattin-4496452915) | Marks Sattin | London Area, United Kingdom | ❔ |
 | — | [Junior Finance Analyst](https://www.reed.co.uk/jobs/junior-finance-analyst/57656903) | Michael Page Finance | London | ❔ |
 | 2026-12-07 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-heathrow-4496488683) | Heathrow | London, England, United Kingdom | ❔ |
-| 2026-12-07 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-confidential-4498415784) | Confidential | Coventry, England, United Kingdom | ❔ |
 | 2026-12-07 | [Finance Analyst - 12 month FTC](https://www.linkedin.com/jobs/view/finance-analyst-12-month-ftc-at-draken-4496459616) | Draken | Bournemouth, England, United Kingdom | ❔ |
 | 2026-12-07 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-strata-4496469654) | Strata | London Area, United Kingdom | ✅ |
 | 2026-12-07 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-dca-design-international-4496438664) | DCA Design International | Warwick, England, United Kingdom | ✅ |
@@ -3093,7 +3080,6 @@ Everything matched so far, newest first within each CV: [Finance (1356)](#financ
 | 2026-11-27 | [Instant Product Pricing Analyst](https://www.linkedin.com/jobs/view/instant-product-pricing-analyst-at-scientific-games-4441051233) | SCIENTIFIC GAMES | United Kingdom | ❔ |
 | 2026-11-27 | [Premium - Divison Assistant Accountant](https://www.linkedin.com/jobs/view/premium-divison-assistant-accountant-at-lookers-motor-group-limited-4441561245) | Lookers Motor Group Limited | Stourbridge, England, United Kingdom | ❔ |
 | — | [Financial Accountant - VC-Backed Tech Company](https://www.reed.co.uk/jobs/financial-accountant-vc-backed-tech-company/57620426) | Morgan McKinley | London | ✅ |
-| 2026-11-27 | [Finance Systems Accountant](https://www.linkedin.com/jobs/view/finance-systems-accountant-at-natwest-group-4495598577) | NatWest Group | Edinburgh, Scotland, United Kingdom | ✅ |
 | 2026-11-27 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-storio-group-4488015352) | Storio group | London, England, United Kingdom | ❔ |
 | 2026-11-27 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-selby-jennings-4495846027) | Selby Jennings | London, England, United Kingdom | ❔ |
 | — | [Client Accountant](https://www.reed.co.uk/jobs/client-accountant/57619486) | Trinity Estates | Manchester, Lancashire | ❔ |
@@ -4167,10 +4153,13 @@ Everything matched so far, newest first within each CV: [Finance (1356)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>488 roles taken off the list because the firm closed the posting</summary>
+<summary>491 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Mon 28 Dec, 07:16 | Treasury, Reconciliation & Finance Operations — E-Money & Payments Experience | Juuli |
+| Mon 28 Dec, 07:15 | Financial Analyst | Confidential |
+| Mon 28 Dec, 07:14 | Finance Systems Accountant | NatWest Group |
 | Mon 28 Dec, 06:44 | Management Accountant | TipTopJob |
 | Mon 28 Dec, 06:16 | Finance Business Partner | Trafford Leisure |
 | Mon 28 Dec, 06:13 | Market Risk Analyst (Analytics) | Eni |
