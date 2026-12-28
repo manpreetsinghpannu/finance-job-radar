@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Mon 28 Dec, 12:21** (UK time) · **2116 open roles** at 1266 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Mon 28 Dec, 12:46** (UK time) · **2117 open roles** at 1265 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,19 +10,19 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Mon 28 Dec, 12:12** · hourly scan · checked 204 boards · **2 new roles**
+**Mon 28 Dec, 12:37** · hourly scan · checked 204 boards · **2 new roles**
 
 ### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-28 | [Commercial Financial Controller](https://www.linkedin.com/jobs/view/commercial-financial-controller-at-hilton-foods-uk-4504791803) | Hilton Foods UK | Huntingdon, England, United Kingdom | ✅ |
+| 2026-12-28 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-consumer-additions-and-consumer-exec-4505000551) | Consumer Additions and Consumer Exec | London Area, United Kingdom | ❔ |
 
 ### Investment (IB / PE) CV: 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-28 | [Associate 1-3 M&A - leading tech boutique London](https://www.linkedin.com/jobs/view/associate-1-3-m-a-leading-tech-boutique-london-at-circle-square-4506694847) | Circle Square | London Area, United Kingdom | ✅ |
+| 2026-12-28 | [Restructuring & Insolvency School or College Leaver, London, September 2027](https://www.linkedin.com/jobs/view/restructuring-insolvency-school-or-college-leaver-london-september-2027-at-azets-4499259117) | Azets | London, England, United Kingdom | ✅ |
 
 ## Top picks for each CV
 
@@ -43,7 +43,7 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 1. [Research Analyst](https://www.linkedin.com/jobs/view/research-analyst-at-michael-page-4505179635) · Michael Page · City Of London, England, United Kingdom · posted 2026-12-22 · ✅
 2. [Macro Research Analyst](https://www.linkedin.com/jobs/view/macro-research-analyst-at-binance-4479336874) · Binance · London, England, United Kingdom · posted 2026-12-19 · ✅
 
-**Investment (IB / PE) CV** (52 matching)
+**Investment (IB / PE) CV** (53 matching)
 
 1. [Associate 1-3 M&A - leading tech boutique London](https://www.linkedin.com/jobs/view/associate-1-3-m-a-leading-tech-boutique-london-at-circle-square-4506694847) · Circle Square · London Area, United Kingdom · posted 2026-12-28 · ✅
 2. [Graduate Programme 2027 - ACA Deal Advisory](https://www.linkedin.com/jobs/view/graduate-programme-2027-aca-deal-advisory-at-menzies-llp-4465627187) · Menzies LLP · Manchester, England, United Kingdom · posted 2026-12-25 · ✅
@@ -68,6 +68,23 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Monday 28 December
+
+<details>
+<summary><b>12:37</b> · hourly scan · <b>2 new</b> → Finance 1 · Investment 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-28 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-consumer-additions-and-consumer-exec-4505000551) | Consumer Additions and Consumer Exec | London Area, United Kingdom | ❔ |
+
+#### Investment (IB / PE) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-28 | [Restructuring & Insolvency School or College Leaver, London, September 2027](https://www.linkedin.com/jobs/view/restructuring-insolvency-school-or-college-leaver-london-september-2027-at-azets-4499259117) | Azets | London, England, United Kingdom | ✅ |
+
+</details>
 
 <details>
 <summary><b>12:12</b> · hourly scan · <b>2 new</b> → Finance 1 · Investment 1</summary>
@@ -2001,7 +2018,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1353)](#finance-fpa-cv-1353) · [Credit (202)](#credit-cv-202) · [Equity (59)](#equity-cv-59) · [Investment (191)](#investment-ib--pe-cv-191) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (201)](#other-fits-no-cv-closely-may-still-be-worth-a-look-201)
+Everything matched so far, newest first within each CV: [Finance (1353)](#finance-fpa-cv-1353) · [Credit (202)](#credit-cv-202) · [Equity (59)](#equity-cv-59) · [Investment (192)](#investment-ib--pe-cv-192) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (201)](#other-fits-no-cv-closely-may-still-be-worth-a-look-201)
 
 ### Finance (FP&A) CV: 1353
 
@@ -2012,6 +2029,7 @@ Everything matched so far, newest first within each CV: [Finance (1353)](#financ
 | 2026-12-28 | [Commercial Financial Controller](https://www.linkedin.com/jobs/view/commercial-financial-controller-at-hilton-foods-uk-4504791803) | Hilton Foods UK | Huntingdon, England, United Kingdom | ✅ |
 | 2026-12-28 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-soluna-london-flooring-4506682925) | Soluna London Flooring | London Area, United Kingdom | ❔ |
 | 2026-12-28 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-cmc-consulting-ltd-4504780864) | CMC Consulting Ltd | Greater London, England, United Kingdom | ❔ |
+| 2026-12-28 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-consumer-additions-and-consumer-exec-4505000551) | Consumer Additions and Consumer Exec | London Area, United Kingdom | ❔ |
 | 2026-12-28 | [Financial Reporting Specialist](https://www.linkedin.com/jobs/view/financial-reporting-specialist-at-anglo-american-4506689445) | Anglo American | London, England, United Kingdom | ✅ |
 | — | [Financial Controller](https://www.reed.co.uk/jobs/financial-controller/57713222) | Atkins Clarke | Greater Manchester, Lancashire | ❔ |
 | 2026-12-27 | [Financial Analyst - Retail](https://www.adzuna.co.uk/jobs/details/6022389627) | Deckers | UK | ✅ |
@@ -3078,7 +3096,6 @@ Everything matched so far, newest first within each CV: [Finance (1353)](#financ
 | 2026-11-27 | [Assistant Accountant / Bookkeeper](https://www.reed.co.uk/jobs/assistant-accountant-bookkeeper/57617393) | The GK Group Limited | London | ✅ |
 | — | [ACA Accountant Training Scheme - Top 50 Accountancy Practice](https://www.reed.co.uk/jobs/aca-accountant-training-scheme-top-50-accountancy-practice/57617752) | Hawke Search | Canterbury, Kent | ❔ |
 | — | [Financial Accountant - VC-Backed Tech Company](https://www.reed.co.uk/jobs/financial-accountant-vc-backed-tech-company/57620426) | Morgan McKinley | London | ✅ |
-| 2026-11-27 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-hyerhub-4494219077) | Hyerhub | London Area, United Kingdom | ❔ |
 | 2026-11-27 | [Finance Business Partner](https://www.reed.co.uk/jobs/finance-business-partner/57619703) | Next Best Move | West London, London | ❔ |
 | 2026-11-27 | [Commercial Analyst - Profit Protection (18-Month Contract with possibility of extension)](https://www.linkedin.com/jobs/view/commercial-analyst-profit-protection-18-month-contract-with-possibility-of-extension-at-super-retail-group-4495064771) | Super Retail Group | Gairloch, Scotland, United Kingdom | ❔ |
 | 2026-11-27 | [Level 7 Chartered Pathway Programme (Start Ahead) - Trainee Accountant](https://www.linkedin.com/jobs/view/level-7-chartered-pathway-programme-start-ahead-trainee-accountant-at-armstrong-watson-4460334218) | Armstrong Watson | Dumfries, Scotland, United Kingdom | ❔ |
@@ -3632,11 +3649,12 @@ Everything matched so far, newest first within each CV: [Finance (1353)](#financ
 | 2026-10-21 | [Quantitative Research Analyst](https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/London-GBR/Quantitative-Research-Analyst_R107074) | PIMCO | London, GBR | ✅ |
 | 2026-10-19 | [Quantitative Investment Analyst - Investment Data Insights](https://troweprice.wd5.myworkdayjobs.com/trowepriceinternational/job/London-Warwick-Court/Quantitative-Investment-Analyst---Investment-Data-Insights_83998-1) | T. Rowe Price | London, Warwick Court | ✅ |
 
-### Investment (IB / PE) CV: 191
+### Investment (IB / PE) CV: 192
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-12-28 | [Associate 1-3 M&A - leading tech boutique London](https://www.linkedin.com/jobs/view/associate-1-3-m-a-leading-tech-boutique-london-at-circle-square-4506694847) | Circle Square | London Area, United Kingdom | ✅ |
+| 2026-12-28 | [Restructuring & Insolvency School or College Leaver, London, September 2027](https://www.linkedin.com/jobs/view/restructuring-insolvency-school-or-college-leaver-london-september-2027-at-azets-4499259117) | Azets | London, England, United Kingdom | ✅ |
 | 2026-12-27 | [Associate, Investment Banking](https://www.adzuna.co.uk/jobs/details/6022839180) | Bank of Montreal | UK | ✅ |
 | 2026-12-26 | [Investment Associate](https://www.adzuna.co.uk/jobs/details/6021940358) | CIBC | London, UK | ❔ |
 | 2026-12-25 | [Graduate Programme 2027 - ACA Deal Advisory](https://www.linkedin.com/jobs/view/graduate-programme-2027-aca-deal-advisory-at-menzies-llp-4465627187) | Menzies LLP | Manchester, England, United Kingdom | ✅ |
@@ -4166,6 +4184,7 @@ Everything matched so far, newest first within each CV: [Finance (1353)](#financ
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Mon 28 Dec, 12:39 | Management Accountant | Hyerhub |
 | Mon 28 Dec, 12:20 | Associate Quantity Surveyor | S1Jobs |
 | Mon 28 Dec, 12:20 | Assistant Quantity Surveyor | S1Jobs |
 | Mon 28 Dec, 11:14 | Company Accountant | Ardeta Search |
@@ -4643,6 +4662,5 @@ Everything matched so far, newest first within each CV: [Finance (1353)](#financ
 | Mon 21 Dec, 13:24 | High Yield Credit Sector Specialist - Citi | eFinancialCareers |
 | Mon 21 Dec, 13:24 | Investment Banking Associate 1-2 Generalist - Goodman Masson | eFinancialCareers |
 | Mon 21 Dec, 13:16 | Junior Finance Analyst | ACCA Careers |
-| Mon 21 Dec, 12:22 | Assistant Management Accountant | via ScotJobsNet |
 
 </details>

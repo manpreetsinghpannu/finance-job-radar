@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T12:21:16.718Z",
+ "generated_at": "2026-12-28T12:46:01.582Z",
  "order": [
   "finance",
   "credit",
@@ -121,7 +121,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 52,
+   "matching": 53,
    "picks": [
     {
      "title": "Associate 1-3 M&A - leading tech boutique London",
@@ -2993,11 +2993,6 @@
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 9
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-hyerhub-4494219077": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
   },
   "https://www.reed.co.uk/jobs/assistant-accountant/57621137": {
    "id": "finance",
@@ -10823,6 +10818,16 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/financial-controller-at-consumer-additions-and-consumer-exec-4505000551": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/restructuring-insolvency-school-or-college-leaver-london-september-2027-at-azets-4499259117": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 16
   }
  }
 }
