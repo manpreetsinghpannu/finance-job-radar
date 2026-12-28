@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T00:40:04.979Z",
+ "generated_at": "2026-12-28T01:19:25.762Z",
  "order": [
   "finance",
   "credit",
@@ -2404,6 +2404,11 @@
    "cv": "Finance (FP&A) CV",
    "score": 7
   },
+  "https://centrica.wd3.myworkdayjobs.com/centrica/job/Leicester/Debt-Strategy-and-Performance-Analyst_R0090149-1": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 8
+  },
   "https://www.linkedin.com/jobs/view/fund-controller-private-credit-at-aria-partners-4494416304": {
    "id": "credit",
    "cv": "Credit CV",
@@ -2638,11 +2643,6 @@
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 13
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-universal-music-group-4423004563": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
   },
   "https://www.linkedin.com/jobs/view/graduate-finance-programme-at-molson-coors-beverage-company-4476490508": {
    "id": "other",
