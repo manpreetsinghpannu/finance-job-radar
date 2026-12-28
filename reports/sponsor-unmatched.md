@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-26 from https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv. 2547 firms checked, 1065 matched, 1482 not found.
+Register: downloaded 2026-12-26 from https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv. 2552 firms checked, 1067 matched, 1485 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1482)
+## Not found (1485)
 
 - &Dine
 - 01Health
@@ -75,6 +75,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Allison Homes
 - Allotment Productions Ltd
 - Allwyn UK
+- Alta Sciences
 - Alterna Search
 - Alternative Networks
 - Altrad UK, Ireland & Nordics
@@ -330,9 +331,11 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Coinbase
 - Collate Form
 - Collective.work
+- Colliers Securities LLC
 - Collins Aerospace
 - Colt Data Centre Services
 - Combined Facilities Management (CFM) Ltd
+- Combined Structures Ltd
 - Command Recruitment
 - Communicate Recruitment Solutions
 - Communicate Recruitment Solutions LTD

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T07:24:42.166Z",
+ "generated_at": "2026-12-28T08:21:34.749Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 296,
+   "matching": 294,
    "picks": [
     {
      "title": "Commercial Finance Analyst - Retail Costs / Shrink",
@@ -121,7 +121,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 50,
+   "matching": 51,
    "picks": [
     {
      "title": "Graduate Programme 2027 - ACA Deal Advisory",
@@ -5429,11 +5429,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 5
   },
-  "https://www.linkedin.com/jobs/view/finance-business-partner-costing-at-university-hospitals-of-leicester-nhs-trust-4499870506": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 13
-  },
   "https://www.linkedin.com/jobs/view/management-accountant-at-accountable-recruitment-limited-4499871147": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5498,11 +5493,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 5
-  },
-  "https://www.linkedin.com/jobs/view/assistant-management-accountant-at-north-west-ambulance-service-nhs-trust-4499860786": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 17
   },
   "https://www.linkedin.com/jobs/view/financial-accountant-at-imultiply-4490445015": {
    "id": "finance",
@@ -7135,11 +7125,6 @@
    "score": 18
   },
   "https://www.linkedin.com/jobs/view/commercial-insights-finance-analyst-at-universal-music-group-uk-4502629831": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 18
-  },
-  "https://www.linkedin.com/jobs/view/commercial-insights-finance-analyst-at-universal-music-group-4502643173": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
@@ -10788,6 +10773,41 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 12
+  },
+  "https://www.adzuna.co.uk/jobs/details/6022906905": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 11
+  },
+  "https://www.adzuna.co.uk/jobs/details/6022839180": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 18
+  },
+  "https://www.adzuna.co.uk/jobs/details/6022839158": {
+   "id": "real_estate",
+   "cv": "Real Estate CV",
+   "score": 15
+  },
+  "https://www.adzuna.co.uk/jobs/details/6022839146": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.adzuna.co.uk/jobs/details/6022838985": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/junior-commercial-finance-analyst-at-fin-search-4504776581": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 28
+  },
+  "https://www.linkedin.com/jobs/view/quantity-surveyor-at-combined-structures-ltd-4506690354": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }

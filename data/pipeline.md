@@ -5425,5 +5425,12 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/financial-controller/57713222 | Atkins Clarke | Financial Controller | Greater Manchester, Lancashire | note: via Reed
 - [ ] https://www.linkedin.com/jobs/view/graduate-investment-platform-analyst-at-targetjobs-uk-4505546237 | targetjobs UK | Graduate Investment Platform Analyst | London Area, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/junior-financial-controller-at-jobgether-4505552186 | Jobgether | Junior Financial Controller | United Kingdom | posted: 2026-12-28 | note: via LinkedIn
+- [ ] https://www.adzuna.co.uk/jobs/details/6022906905 | BUCKINGHAMSHIRE NEW UNIVERSITY | Financial Accountant | UK | posted: 2026-12-27 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6022839180 | Bank of Montreal | Associate, Investment Banking | UK | posted: 2026-12-27 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6022839158 | Colliers Securities LLC | Commercial Real Estate Finance Associate | UK | posted: 2026-12-27 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6022839146 | Alta Sciences | Financial Analyst | UK | posted: 2026-12-27 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6022838985 | M&T Bank | Financial Institutions Credit Analyst | UK | posted: 2026-12-27 | note: via Adzuna
+- [ ] https://www.linkedin.com/jobs/view/junior-commercial-finance-analyst-at-fin-search-4504776581 | Fin Search | Junior Commercial Finance Analyst | Bradford, England, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-at-combined-structures-ltd-4506690354 | Combined Structures Ltd | Quantity Surveyor | Beckenham, England, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
 
 ## Processed

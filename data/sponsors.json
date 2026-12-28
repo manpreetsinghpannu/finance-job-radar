@@ -547,6 +547,11 @@
    "register_name": "Almac Group Limited",
    "match": "exact"
   },
+  "Alta Sciences": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Alterna Search": {
    "licensed": false,
    "register_name": null,
@@ -1347,6 +1352,11 @@
    "register_name": null,
    "match": "none"
   },
+  "BUCKINGHAMSHIRE NEW UNIVERSITY": {
+   "licensed": true,
+   "register_name": "Buckinghamshire New University",
+   "match": "exact"
+  },
   "Babcock International Group": {
    "licensed": true,
    "register_name": "Babcock International Limited",
@@ -1410,6 +1420,11 @@
   "Bank of England": {
    "licensed": true,
    "register_name": "BANK OF ENGLAND",
+   "match": "exact"
+  },
+  "Bank of Montreal": {
+   "licensed": true,
+   "register_name": "Bank Of Montreal",
    "match": "exact"
   },
   "Barbara Houghton Associates Limited": {
@@ -2752,6 +2767,11 @@
    "register_name": "Coller Capital Ltd",
    "match": "alias"
   },
+  "Colliers Securities LLC": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Collins Aerospace": {
    "licensed": false,
    "register_name": null,
@@ -2773,6 +2793,11 @@
    "match": "prefix"
   },
   "Combined Facilities Management (CFM) Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Combined Structures Ltd": {
    "licensed": false,
    "register_name": null,
    "match": "none"
