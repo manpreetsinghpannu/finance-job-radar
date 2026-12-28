@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Mon 28 Dec, 04:18** (UK time) · **2118 open roles** at 1259 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Mon 28 Dec, 05:23** (UK time) · **2116 open roles** at 1259 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Mon 28 Dec, 04:09** · hourly scan · checked 204 boards · **1 new role**
+**Mon 28 Dec, 05:12** · hourly scan · checked 204 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-28 | [Junior Financial Controller](https://www.linkedin.com/jobs/view/junior-financial-controller-at-jobgether-4505552186) | Jobgether | United Kingdom | ❔ |
+Nothing new this time. The last scan that found something was **Mon 28 Dec, 04:09** (1: Finance 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Monday 28 December
+
+<sub>Nothing new at: 05:12</sub>
 
 <details>
 <summary><b>04:09</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -2030,22 +2028,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>05:14</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-21 | [SPV Accountant IS](https://www.linkedin.com/jobs/view/spv-accountant-is-at-g4s-4504565035) | G4S | Tewkesbury, England, United Kingdom | ❔ |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1360)](#finance-fpa-cv-1360) · [Credit (200)](#credit-cv-200) · [Equity (58)](#equity-cv-58) · [Investment (189)](#investment-ib--pe-cv-189) · [Consulting (32)](#consulting-cv-32) · [Real Estate (36)](#real-estate-cv-36) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (202)](#other-fits-no-cv-closely-may-still-be-worth-a-look-202)
+Everything matched so far, newest first within each CV: [Finance (1358)](#finance-fpa-cv-1358) · [Credit (200)](#credit-cv-200) · [Equity (58)](#equity-cv-58) · [Investment (189)](#investment-ib--pe-cv-189) · [Consulting (32)](#consulting-cv-32) · [Real Estate (36)](#real-estate-cv-36) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (202)](#other-fits-no-cv-closely-may-still-be-worth-a-look-202)
 
-### Finance (FP&A) CV: 1360
+### Finance (FP&A) CV: 1358
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2622,7 +2609,6 @@ Everything matched so far, newest first within each CV: [Finance (1360)](#financ
 | 2026-12-11 | [Commercial Finance Analyst](https://jobs.ashbyhq.com/multiverse/442c664c-b377-44d0-b820-1e766466ebc0) | Multiverse · startup/SME | London · UK · Remote | ✅ |
 | 2026-12-11 | [Commercial Finance Business Partner](https://www.linkedin.com/jobs/view/commercial-finance-business-partner-at-hays-4500144126) | Hays | Cannock, England, United Kingdom | ✅ |
 | 2026-12-11 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-filtronic-4501337987) | Filtronic | Sedgefield, England, United Kingdom | ✅ |
-| 2026-12-11 | [Graduate FP&A Analyst](https://www.linkedin.com/jobs/view/graduate-fp-a-analyst-at-targetjobs-uk-4500152552) | targetjobs UK | London Area, United Kingdom | ❔ |
 | 2026-12-11 | [Assistant Finance Business Partner](https://www.linkedin.com/jobs/view/assistant-finance-business-partner-at-ipsum-4499105909) | Ipsum | Stoke-On-Trent, England, United Kingdom | ❔ |
 | 2026-12-11 | [Finance Analyst - 6 Month FTC](https://www.linkedin.com/jobs/view/finance-analyst-6-month-ftc-at-bestway-healthcare-uk-4485855042) | Bestway Healthcare UK | Stoke-On-Trent, England, United Kingdom | ❔ |
 | — | [Assistant Management Accountant](https://www.reed.co.uk/jobs/assistant-management-accountant/57678943) | Astute Recruitment Ltd | Leicester, Leicestershire | ❔ |
@@ -3370,7 +3356,6 @@ Everything matched so far, newest first within each CV: [Finance (1360)](#financ
 | 2026-11-09 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-eaton-4487144504) | Eaton | Cheltenham, England, United Kingdom | ✅ |
 | 2026-11-09 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-ashurst-perkins-coie-4487170627) | Ashurst Perkins Coie | Glasgow, Scotland, United Kingdom | ✅ |
 | 2026-11-09 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-consumer-additions-and-consumer-exec-4483426750) | Consumer Additions and Consumer Exec | London Area, United Kingdom | ❔ |
-| 2026-11-09 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-trainline-4489106536) | Trainline | London, England, United Kingdom | ❔ |
 | 2026-11-09 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-dana-incorporated-4488878783) | Dana Incorporated | Birmingham, England, United Kingdom | ❔ |
 | 2026-11-09 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-thrive-childcare-and-education-4487168867) | Thrive Childcare and Education | Salford, England, United Kingdom | ❔ |
 | 2026-11-09 | [Accountant](https://www.myjobscotland.gov.uk/apply?jobId=PXOFK026203F3VBQB798M8MZY-660620) | Scottish public sector | Scotland | ❔ |
@@ -4206,10 +4191,12 @@ Everything matched so far, newest first within each CV: [Finance (1360)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>486 roles taken off the list because the firm closed the posting</summary>
+<summary>488 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Mon 28 Dec, 05:15 | Management Accountant | Trainline |
+| Mon 28 Dec, 05:14 | Graduate FP&A Analyst | targetjobs UK |
 | Mon 28 Dec, 01:17 | Management Accountant | Universal Music Group |
 | Mon 28 Dec, 00:40 | Associate - Corporate Banking Risk & Control | Bank of China |
 | Mon 28 Dec, 00:40 | Financial Controller | Kerry Robert Associates Limited |

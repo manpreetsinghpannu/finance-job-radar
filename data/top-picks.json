@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T04:18:41.026Z",
+ "generated_at": "2026-12-28T05:23:18.346Z",
  "order": [
   "finance",
   "credit",
@@ -763,11 +763,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-trainline-4489106536": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
   },
   "https://www.linkedin.com/jobs/view/m-a-analyst-at-kbs-corporate-4489137814": {
    "id": "investment",
@@ -6343,11 +6338,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 17
-  },
-  "https://www.linkedin.com/jobs/view/graduate-fp-a-analyst-at-targetjobs-uk-4500152552": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 15
   },
   "https://www.linkedin.com/jobs/view/ratings-associate-structured-finance-group-at-moody-s-corporation-4501333868": {
    "id": "credit",
