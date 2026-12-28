@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T23:41:24.310Z",
+ "generated_at": "2026-12-28T00:18:31.232Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 306,
+   "matching": 297,
    "picks": [
     {
      "title": "Commercial Finance Analyst - Retail Costs / Shrink",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 59,
+   "matching": 54,
    "picks": [
     {
      "title": "Wholesale Credit Risk – EMEA Emerging Markets - Associate",
@@ -121,7 +121,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 51,
+   "matching": 50,
    "picks": [
     {
      "title": "Graduate Programme 2027 - ACA Deal Advisory",
@@ -183,7 +183,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 18,
+   "matching": 17,
    "picks": [
     {
      "title": "Credit Analyst II/Credit Underwriter I, Commercial Real Estate Credit",
@@ -2403,11 +2403,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 7
-  },
-  "https://centrica.wd3.myworkdayjobs.com/centrica/job/Leicester/Debt-Strategy-and-Performance-Analyst_R0090149-1": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 8
   },
   "https://www.linkedin.com/jobs/view/fund-controller-private-credit-at-aria-partners-4494416304": {
    "id": "credit",
@@ -10139,16 +10134,6 @@
    "cv": "Consulting CV",
    "score": 19
   },
-  "https://www.adzuna.co.uk/jobs/details/6019211335": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 11
-  },
-  "https://www.adzuna.co.uk/jobs/details/6019198543": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 6
-  },
   "https://www.linkedin.com/jobs/view/finance-graduate-scheme-at-targetjobs-uk-4504956518": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -10413,36 +10398,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 9
-  },
-  "https://www.adzuna.co.uk/jobs/details/6020099468": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 15
-  },
-  "https://www.adzuna.co.uk/jobs/details/6020000839": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 6
-  },
-  "https://www.adzuna.co.uk/jobs/details/6020000904": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 19
-  },
-  "https://www.adzuna.co.uk/jobs/land/ad/6019857722": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 18
-  },
-  "https://www.adzuna.co.uk/jobs/details/6019766726": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 16
-  },
-  "https://www.adzuna.co.uk/jobs/details/6019766558": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 23
   },
   "https://www.linkedin.com/jobs/view/commodities-model-validation-quantitative-analyst-at-deutsche-bank-4489637193": {
    "id": "other",
@@ -10709,11 +10664,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 14
   },
-  "https://www.linkedin.com/jobs/view/financial-controller-at-universal-music-group-4498805448": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 12
-  },
   "https://www.linkedin.com/jobs/view/financial-controller-at-universal-music-group-uk-4498805459": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -10873,6 +10823,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 12
+  },
+  "https://www.reed.co.uk/jobs/financial-controller/57713222": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 4
   }
  }
 }
