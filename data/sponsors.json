@@ -9902,6 +9902,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Secret Escapes": {
+   "licensed": true,
+   "register_name": "Secret Escapes LTD",
+   "match": "exact"
+  },
   "Sectora Group": {
    "licensed": false,
    "register_name": null,
@@ -10115,6 +10120,11 @@
   "Sixth Street": {
    "licensed": true,
    "register_name": "Sixth Street Europe LLP",
+   "match": "exact"
+  },
+  "Skanska": {
+   "licensed": true,
+   "register_name": "Skanska UK Plc",
    "match": "exact"
   },
   "Skanska Costain STRABAG Joint Venture": {

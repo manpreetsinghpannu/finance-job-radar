@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Mon 28 Dec, 13:23** (UK time) · **2119 open roles** at 1266 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Mon 28 Dec, 14:22** (UK time) · **2122 open roles** at 1268 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,25 +10,26 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Mon 28 Dec, 13:13** · hourly scan · checked 204 boards · **2 new roles**
+**Mon 28 Dec, 14:13** · hourly scan · checked 204 boards · **3 new roles**
 
-### Finance (FP&A) CV: 1
+### Finance (FP&A) CV: 2
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-28 | [Accountant](https://www.s1jobs.com/job/accountant-127947175) | GH Resourcing limited | East Ayrshire, Scotland | ❔ |
+| 2026-12-28 | [Junior Group Accountant- Finalist](https://www.linkedin.com/jobs/view/junior-group-accountant-finalist-at-secret-escapes-4505020009) | Secret Escapes | London Area, United Kingdom | ✅ |
+| 2026-12-28 | [Junior Group Accountant](https://www.linkedin.com/jobs/view/junior-group-accountant-at-secret-escapes-4505001792) | Secret Escapes | London Area, United Kingdom | ✅ |
 
 ### Other (fits no CV closely, may still be worth a look): 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| — | [Graduate Quantity Surveyor](https://www.s1jobs.com/job/graduate-quantity-surveyor-127947178) | S1Jobs | Scotland | ❔ |
+| 2026-12-28 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-skanska-4496449660) | Skanska | Cambridgeshire, England, United Kingdom | ✅ |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days at firms with a sponsor licence, ranked on title fit, junior level, how recent, London and sponsor licence. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (296 matching)
+**Finance (FP&A) CV** (298 matching)
 
 1. [Commercial Finance Analyst - Retail Costs / Shrink](https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400103813) · Sainsbury's · London, London, United Kingdom · posted 2026-12-18 · ✅
 2. [Junior Commercial Finance Business Partner SBH](https://diageo.wd3.myworkdayjobs.com/diageo_careers/job/London-England/Junior-Commercial-Finance-Business-Partner-SBH_JR1131384-1) · Diageo · London, England · posted 2026-12-15 · ✅
@@ -68,6 +69,24 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Monday 28 December
+
+<details>
+<summary><b>14:13</b> · hourly scan · <b>3 new</b> → Finance 2 · Other 1</summary>
+
+#### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-28 | [Junior Group Accountant- Finalist](https://www.linkedin.com/jobs/view/junior-group-accountant-finalist-at-secret-escapes-4505020009) | Secret Escapes | London Area, United Kingdom | ✅ |
+| 2026-12-28 | [Junior Group Accountant](https://www.linkedin.com/jobs/view/junior-group-accountant-at-secret-escapes-4505001792) | Secret Escapes | London Area, United Kingdom | ✅ |
+
+#### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-28 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-skanska-4496449660) | Skanska | Cambridgeshire, England, United Kingdom | ✅ |
+
+</details>
 
 <details>
 <summary><b>13:13</b> · hourly scan · <b>2 new</b> → Finance 1 · Other 1</summary>
@@ -1993,26 +2012,17 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>14:15</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-21 | [Junior Accountant](https://www.linkedin.com/jobs/view/junior-accountant-at-janus-international-europe-ltd-4504024226) | Janus International Europe Ltd | Twickenham, England, United Kingdom | ✅ |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1354)](#finance-fpa-cv-1354) · [Credit (202)](#credit-cv-202) · [Equity (59)](#equity-cv-59) · [Investment (192)](#investment-ib--pe-cv-192) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (202)](#other-fits-no-cv-closely-may-still-be-worth-a-look-202)
+Everything matched so far, newest first within each CV: [Finance (1356)](#finance-fpa-cv-1356) · [Credit (202)](#credit-cv-202) · [Equity (59)](#equity-cv-59) · [Investment (192)](#investment-ib--pe-cv-192) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (203)](#other-fits-no-cv-closely-may-still-be-worth-a-look-203)
 
-### Finance (FP&A) CV: 1354
+### Finance (FP&A) CV: 1356
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-12-28 | [Junior Commercial Finance Analyst](https://www.linkedin.com/jobs/view/junior-commercial-finance-analyst-at-fin-search-4504776581) | Fin Search | Bradford, England, United Kingdom | ❔ |
+| 2026-12-28 | [Junior Group Accountant- Finalist](https://www.linkedin.com/jobs/view/junior-group-accountant-finalist-at-secret-escapes-4505020009) | Secret Escapes | London Area, United Kingdom | ✅ |
+| 2026-12-28 | [Junior Group Accountant](https://www.linkedin.com/jobs/view/junior-group-accountant-at-secret-escapes-4505001792) | Secret Escapes | London Area, United Kingdom | ✅ |
 | 2026-12-28 | [Junior Financial Controller](https://www.linkedin.com/jobs/view/junior-financial-controller-at-jobgether-4505552186) | Jobgether | United Kingdom | ❔ |
 | 2026-12-28 | [Commercial Financial Controller](https://www.linkedin.com/jobs/view/commercial-financial-controller-at-hilton-foods-uk-4504791803) | Hilton Foods UK | Huntingdon, England, United Kingdom | ✅ |
 | 2026-12-28 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-soluna-london-flooring-4506682925) | Soluna London Flooring | London Area, United Kingdom | ❔ |
@@ -3960,7 +3970,7 @@ Everything matched so far, newest first within each CV: [Finance (1354)](#financ
 | 2026-11-08 | [Investment Operations Analyst](https://www.linkedin.com/jobs/view/investment-operations-analyst-at-lgps-central-4488771441) | LGPS Central | Wolverhampton, England, United Kingdom | ✅ |
 | 2026-11-03 | [UK Product Team – NAV & Valuation Oversight - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210804341) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 
-### Other (fits no CV closely, may still be worth a look): 202
+### Other (fits no CV closely, may still be worth a look): 203
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3968,6 +3978,7 @@ Everything matched so far, newest first within each CV: [Finance (1354)](#financ
 | 2026-12-28 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-combined-structures-ltd-4506690354) | Combined Structures Ltd | Beckenham, England, United Kingdom | ❔ |
 | — | [Graduate Finance Broker Programme](https://www.reed.co.uk/jobs/graduate-finance-broker-programme/57714284) | Vecta | Northampton, Northamptonshire | ❔ |
 | — | [Graduate Quantity Surveyor](https://www.s1jobs.com/job/graduate-quantity-surveyor-127947178) | S1Jobs | Scotland | ❔ |
+| 2026-12-28 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-skanska-4496449660) | Skanska | Cambridgeshire, England, United Kingdom | ✅ |
 | — | [Quantity Surveyor](https://www.s1jobs.com/job/quantity-surveyor-127944863) | S1Jobs | Scotland | ❔ |
 | 2026-12-27 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-rehlko-4482750278) | Rehlko | Nottingham, England, United Kingdom | ❔ |
 | 2026-12-27 | [Quantity Surveyor - Whitehaven](https://www.linkedin.com/jobs/view/quantity-surveyor-whitehaven-at-altrad-uk-ireland-nordics-4484058490) | Altrad UK, Ireland & Nordics | Cumbria, England, United Kingdom | ❔ |
@@ -4170,7 +4181,7 @@ Everything matched so far, newest first within each CV: [Finance (1354)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>477 roles taken off the list because the firm closed the posting</summary>
+<summary>475 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -4649,7 +4660,5 @@ Everything matched so far, newest first within each CV: [Finance (1354)](#financ
 | Mon 21 Dec, 15:15 | Finance Business Partner | Rexel UK Ltd |
 | Mon 21 Dec, 14:24 | Investment Banking Associate - Financial Sponsors Financial & Strategic Investors Group - Citi | eFinancialCareers |
 | Mon 21 Dec, 14:24 | Management Accountant | Mackie Myers |
-| Mon 21 Dec, 13:24 | High Yield Credit Sector Specialist - Citi | eFinancialCareers |
-| Mon 21 Dec, 13:24 | Investment Banking Associate 1-2 Generalist - Goodman Masson | eFinancialCareers |
 
 </details>

@@ -5445,5 +5445,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/restructuring-insolvency-school-or-college-leaver-london-september-2027-at-azets-4499259117 | Azets | Restructuring & Insolvency School or College Leaver, London, September 2027 | London, England, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
 - [ ] https://www.s1jobs.com/job/accountant-127947175 | GH Resourcing limited | Accountant | East Ayrshire, Scotland | posted: 2026-12-28 | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/graduate-quantity-surveyor-127947178 | S1Jobs | Graduate Quantity Surveyor | Scotland | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/junior-group-accountant-finalist-at-secret-escapes-4505020009 | Secret Escapes | Junior Group Accountant- Finalist | London Area, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/junior-group-accountant-at-secret-escapes-4505001792 | Secret Escapes | Junior Group Accountant | London Area, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/quantity-surveyor-at-skanska-4496449660 | Skanska | Quantity Surveyor | Cambridgeshire, England, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
 
 ## Processed
