@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T12:46:01.582Z",
+ "generated_at": "2026-12-28T13:23:15.813Z",
  "order": [
   "finance",
   "credit",
@@ -10828,6 +10828,16 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 16
+  },
+  "https://www.s1jobs.com/job/accountant-127947175": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.s1jobs.com/job/graduate-quantity-surveyor-127947178": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }

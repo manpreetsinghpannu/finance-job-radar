@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Mon 28 Dec, 12:46** (UK time) · **2117 open roles** at 1265 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Mon 28 Dec, 13:23** (UK time) · **2119 open roles** at 1266 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,19 +10,19 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Mon 28 Dec, 12:37** · hourly scan · checked 204 boards · **2 new roles**
+**Mon 28 Dec, 13:13** · hourly scan · checked 204 boards · **2 new roles**
 
 ### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-28 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-consumer-additions-and-consumer-exec-4505000551) | Consumer Additions and Consumer Exec | London Area, United Kingdom | ❔ |
+| 2026-12-28 | [Accountant](https://www.s1jobs.com/job/accountant-127947175) | GH Resourcing limited | East Ayrshire, Scotland | ❔ |
 
-### Investment (IB / PE) CV: 1
+### Other (fits no CV closely, may still be worth a look): 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-28 | [Restructuring & Insolvency School or College Leaver, London, September 2027](https://www.linkedin.com/jobs/view/restructuring-insolvency-school-or-college-leaver-london-september-2027-at-azets-4499259117) | Azets | London, England, United Kingdom | ✅ |
+| — | [Graduate Quantity Surveyor](https://www.s1jobs.com/job/graduate-quantity-surveyor-127947178) | S1Jobs | Scotland | ❔ |
 
 ## Top picks for each CV
 
@@ -68,6 +68,23 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Monday 28 December
+
+<details>
+<summary><b>13:13</b> · hourly scan · <b>2 new</b> → Finance 1 · Other 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-28 | [Accountant](https://www.s1jobs.com/job/accountant-127947175) | GH Resourcing limited | East Ayrshire, Scotland | ❔ |
+
+#### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| — | [Graduate Quantity Surveyor](https://www.s1jobs.com/job/graduate-quantity-surveyor-127947178) | S1Jobs | Scotland | ❔ |
+
+</details>
 
 <details>
 <summary><b>12:37</b> · hourly scan · <b>2 new</b> → Finance 1 · Investment 1</summary>
@@ -1987,40 +2004,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>13:14</b> · hourly scan · <b>7 new</b> → Finance 3 · Investment 3 · Other 1</summary>
-
-#### Finance (FP&A) CV: 3
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-21 | [Finance Analyst - 12 month FTC](https://ekeq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/78571) | Next | Leicester, Leicestershire, United Kingdom | ✅ |
-| 2026-12-21 | [Financial Planning and Analysis MI and Reporting Analyst](https://www.linkedin.com/jobs/view/financial-planning-and-analysis-mi-and-reporting-analyst-at-hs2-high-speed-two-ltd-4504801425) | HS2 (High Speed Two) Ltd | Birmingham, England, United Kingdom | ❔ |
-| — | [Interim Finance Business Partner](https://www.reed.co.uk/jobs/interim-finance-business-partner/57703047) | Michael Page Finance | Cardiff, South Glamorgan | ❔ |
-
-#### Investment (IB / PE) CV: 3
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-21 | [Renewable Energy Investment Banking - Associate](https://www.linkedin.com/jobs/view/renewable-energy-investment-banking-associate-at-mizuho-4465587774) | Mizuho | London Area, United Kingdom | ✅ |
-| 2026-12-21 | [Portfolio Monitoring Consultant - Private Equity (Contract)](https://www.linkedin.com/jobs/view/portfolio-monitoring-consultant-private-equity-contract-at-marks-sattin-4503694805) | Marks Sattin | London, England, United Kingdom | ❔ |
-| 2026-12-21 | [Private Markets Data Associate](https://www.linkedin.com/jobs/view/private-markets-data-associate-at-pmdx-private-markets-data-exchange-4504592762) | PMDX - Private Markets Data Exchange | Greater Northampton Area, United Kingdom | ❔ |
-
-#### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-21 | [2027 Finance Graduate Programme](https://www.linkedin.com/jobs/view/2027-finance-graduate-programme-at-bca-uk-4502877899) | BCA UK | England, United Kingdom | ❔ |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1353)](#finance-fpa-cv-1353) · [Credit (202)](#credit-cv-202) · [Equity (59)](#equity-cv-59) · [Investment (192)](#investment-ib--pe-cv-192) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (201)](#other-fits-no-cv-closely-may-still-be-worth-a-look-201)
+Everything matched so far, newest first within each CV: [Finance (1354)](#finance-fpa-cv-1354) · [Credit (202)](#credit-cv-202) · [Equity (59)](#equity-cv-59) · [Investment (192)](#investment-ib--pe-cv-192) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (202)](#other-fits-no-cv-closely-may-still-be-worth-a-look-202)
 
-### Finance (FP&A) CV: 1353
+### Finance (FP&A) CV: 1354
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2030,6 +2018,7 @@ Everything matched so far, newest first within each CV: [Finance (1353)](#financ
 | 2026-12-28 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-soluna-london-flooring-4506682925) | Soluna London Flooring | London Area, United Kingdom | ❔ |
 | 2026-12-28 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-cmc-consulting-ltd-4504780864) | CMC Consulting Ltd | Greater London, England, United Kingdom | ❔ |
 | 2026-12-28 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-consumer-additions-and-consumer-exec-4505000551) | Consumer Additions and Consumer Exec | London Area, United Kingdom | ❔ |
+| 2026-12-28 | [Accountant](https://www.s1jobs.com/job/accountant-127947175) | GH Resourcing limited | East Ayrshire, Scotland | ❔ |
 | 2026-12-28 | [Financial Reporting Specialist](https://www.linkedin.com/jobs/view/financial-reporting-specialist-at-anglo-american-4506689445) | Anglo American | London, England, United Kingdom | ✅ |
 | — | [Financial Controller](https://www.reed.co.uk/jobs/financial-controller/57713222) | Atkins Clarke | Greater Manchester, Lancashire | ❔ |
 | 2026-12-27 | [Financial Analyst - Retail](https://www.adzuna.co.uk/jobs/details/6022389627) | Deckers | UK | ✅ |
@@ -3971,13 +3960,14 @@ Everything matched so far, newest first within each CV: [Finance (1353)](#financ
 | 2026-11-08 | [Investment Operations Analyst](https://www.linkedin.com/jobs/view/investment-operations-analyst-at-lgps-central-4488771441) | LGPS Central | Wolverhampton, England, United Kingdom | ✅ |
 | 2026-11-03 | [UK Product Team – NAV & Valuation Oversight - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210804341) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 
-### Other (fits no CV closely, may still be worth a look): 201
+### Other (fits no CV closely, may still be worth a look): 202
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-12-28 | [Graduate Investment Platform Analyst](https://www.linkedin.com/jobs/view/graduate-investment-platform-analyst-at-targetjobs-uk-4505546237) | targetjobs UK | London Area, United Kingdom | ❔ |
 | 2026-12-28 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-combined-structures-ltd-4506690354) | Combined Structures Ltd | Beckenham, England, United Kingdom | ❔ |
 | — | [Graduate Finance Broker Programme](https://www.reed.co.uk/jobs/graduate-finance-broker-programme/57714284) | Vecta | Northampton, Northamptonshire | ❔ |
+| — | [Graduate Quantity Surveyor](https://www.s1jobs.com/job/graduate-quantity-surveyor-127947178) | S1Jobs | Scotland | ❔ |
 | — | [Quantity Surveyor](https://www.s1jobs.com/job/quantity-surveyor-127944863) | S1Jobs | Scotland | ❔ |
 | 2026-12-27 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-rehlko-4482750278) | Rehlko | Nottingham, England, United Kingdom | ❔ |
 | 2026-12-27 | [Quantity Surveyor - Whitehaven](https://www.linkedin.com/jobs/view/quantity-surveyor-whitehaven-at-altrad-uk-ireland-nordics-4484058490) | Altrad UK, Ireland & Nordics | Cumbria, England, United Kingdom | ❔ |
@@ -4180,7 +4170,7 @@ Everything matched so far, newest first within each CV: [Finance (1353)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>478 roles taken off the list because the firm closed the posting</summary>
+<summary>477 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -4661,6 +4651,5 @@ Everything matched so far, newest first within each CV: [Finance (1353)](#financ
 | Mon 21 Dec, 14:24 | Management Accountant | Mackie Myers |
 | Mon 21 Dec, 13:24 | High Yield Credit Sector Specialist - Citi | eFinancialCareers |
 | Mon 21 Dec, 13:24 | Investment Banking Associate 1-2 Generalist - Goodman Masson | eFinancialCareers |
-| Mon 21 Dec, 13:16 | Junior Finance Analyst | ACCA Careers |
 
 </details>

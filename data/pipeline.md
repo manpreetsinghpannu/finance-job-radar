@@ -5443,5 +5443,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/associate-1-3-m-a-leading-tech-boutique-london-at-circle-square-4506694847 | Circle Square | Associate 1-3 M&A - leading tech boutique London | London Area, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-controller-at-consumer-additions-and-consumer-exec-4505000551 | Consumer Additions and Consumer Exec | Financial Controller | London Area, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/restructuring-insolvency-school-or-college-leaver-london-september-2027-at-azets-4499259117 | Azets | Restructuring & Insolvency School or College Leaver, London, September 2027 | London, England, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
+- [ ] https://www.s1jobs.com/job/accountant-127947175 | GH Resourcing limited | Accountant | East Ayrshire, Scotland | posted: 2026-12-28 | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/graduate-quantity-surveyor-127947178 | S1Jobs | Graduate Quantity Surveyor | Scotland | note: via S1Jobs
 
 ## Processed
