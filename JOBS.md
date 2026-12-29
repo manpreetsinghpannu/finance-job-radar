@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Tue 29 Dec, 02:18** (UK time) · **2111 open roles** at 1262 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Tue 29 Dec, 02:38** (UK time) · **2113 open roles** at 1263 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,9 +10,19 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Tue 29 Dec, 02:09** · hourly scan · checked 204 boards · **0 new roles**
+**Tue 29 Dec, 02:29** · hourly scan · checked 204 boards · **2 new roles**
 
-Nothing new this time. The last scan that found something was **Mon 28 Dec, 21:15** (1: Finance 1); open it in the scan log below.
+### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-29 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-one-ten-associates-4505818907) | One Ten Associates | London Area, United Kingdom | ❔ |
+
+### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-29 | [Commodity Quantitative Analyst](https://www.linkedin.com/jobs/view/commodity-quantitative-analyst-at-camber-morris-quantitative-talent-4505054005) | Camber Morris - Quantitative Talent | London Area, United Kingdom | ❔ |
 
 ## Top picks for each CV
 
@@ -59,7 +69,24 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Tuesday 29 December
 
-<sub>Nothing new at: 02:09, 01:12, 00:14</sub>
+<details>
+<summary><b>02:29</b> · hourly scan · <b>2 new</b> → Finance 1 · Other 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-29 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-one-ten-associates-4505818907) | One Ten Associates | London Area, United Kingdom | ❔ |
+
+#### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-29 | [Commodity Quantitative Analyst](https://www.linkedin.com/jobs/view/commodity-quantitative-analyst-at-camber-morris-quantitative-talent-4505054005) | Camber Morris - Quantitative Talent | London Area, United Kingdom | ❔ |
+
+</details>
+
+<sub>Nothing new at: 01:12, 00:14</sub>
 
 ### Monday 28 December
 
@@ -1891,12 +1918,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1351)](#finance-fpa-cv-1351) · [Credit (194)](#credit-cv-194) · [Equity (58)](#equity-cv-58) · [Investment (193)](#investment-ib--pe-cv-193) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (204)](#other-fits-no-cv-closely-may-still-be-worth-a-look-204)
+Everything matched so far, newest first within each CV: [Finance (1352)](#finance-fpa-cv-1352) · [Credit (194)](#credit-cv-194) · [Equity (58)](#equity-cv-58) · [Investment (193)](#investment-ib--pe-cv-193) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (205)](#other-fits-no-cv-closely-may-still-be-worth-a-look-205)
 
-### Finance (FP&A) CV: 1351
+### Finance (FP&A) CV: 1352
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| 2026-12-29 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-one-ten-associates-4505818907) | One Ten Associates | London Area, United Kingdom | ❔ |
 | 2026-12-28 | [Junior Commercial Finance Analyst](https://www.linkedin.com/jobs/view/junior-commercial-finance-analyst-at-fin-search-4504776581) | Fin Search | Bradford, England, United Kingdom | ❔ |
 | 2026-12-28 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-at-agora-talent-4505043052) | Agora Talent | London Area, United Kingdom | ✅ |
 | 2026-12-28 | [Junior Group Accountant- Finalist](https://www.linkedin.com/jobs/view/junior-group-accountant-finalist-at-secret-escapes-4505020009) | Secret Escapes | London Area, United Kingdom | ✅ |
@@ -3835,10 +3863,11 @@ Everything matched so far, newest first within each CV: [Finance (1351)](#financ
 | 2026-11-08 | [Investment Operations Analyst](https://www.linkedin.com/jobs/view/investment-operations-analyst-at-lgps-central-4488771441) | LGPS Central | Wolverhampton, England, United Kingdom | ✅ |
 | 2026-11-03 | [UK Product Team – NAV & Valuation Oversight - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210804341) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 
-### Other (fits no CV closely, may still be worth a look): 204
+### Other (fits no CV closely, may still be worth a look): 205
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| 2026-12-29 | [Commodity Quantitative Analyst](https://www.linkedin.com/jobs/view/commodity-quantitative-analyst-at-camber-morris-quantitative-talent-4505054005) | Camber Morris - Quantitative Talent | London Area, United Kingdom | ❔ |
 | 2026-12-28 | [Graduate Investment Platform Analyst](https://www.linkedin.com/jobs/view/graduate-investment-platform-analyst-at-targetjobs-uk-4505546237) | targetjobs UK | London Area, United Kingdom | ❔ |
 | 2026-12-28 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-combined-structures-ltd-4506690354) | Combined Structures Ltd | Beckenham, England, United Kingdom | ❔ |
 | — | [Graduate Finance Broker Programme](https://www.reed.co.uk/jobs/graduate-finance-broker-programme/57714284) | Vecta | Northampton, Northamptonshire | ❔ |
@@ -4047,13 +4076,13 @@ Everything matched so far, newest first within each CV: [Finance (1351)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>444 roles taken off the list because the firm closed the posting</summary>
+<summary>430 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Tue 29 Dec, 02:17 | Pricing Analyst, Container Shipping, Asia Europe Trade | Ocean Network Express (Europe) Ltd |
-| Tue 29 Dec, 02:12 | Commercial Finance Analyst - Retail Costs / Shrink | Sainsbury's |
-| Tue 29 Dec, 02:11 | Credit Assistant | Punch Pubs & Co |
+| Tue 29 Dec, 02:37 | Pricing Analyst, Container Shipping, Asia Europe Trade | Ocean Network Express (Europe) Ltd |
+| Tue 29 Dec, 02:32 | Commercial Finance Analyst - Retail Costs / Shrink | Sainsbury's |
+| Tue 29 Dec, 02:31 | Credit Assistant | Punch Pubs & Co |
 | Tue 29 Dec, 00:23 | Non-Commodity Pricing Analyst | Brook Green Supply |
 | Tue 29 Dec, 00:23 | Practice Accountant | TPF Recruitment |
 | Tue 29 Dec, 00:23 | Broker Dealer Accountant | TD Bank |
@@ -4481,19 +4510,5 @@ Everything matched so far, newest first within each CV: [Finance (1351)](#financ
 | Tue 22 Dec, 03:15 | Analyst Credit Risk - Mandarin Speaking | Bank of China |
 | Tue 22 Dec, 03:15 | Finance Analyst (12-month FTC) | Vitality |
 | Tue 22 Dec, 03:15 | Supplier Risk Associate | Hays |
-| Tue 22 Dec, 02:23 | Group Management Accountant | Robert Half |
-| Tue 22 Dec, 02:23 | Finance Business Partner | Altum Consulting |
-| Tue 22 Dec, 02:23 | Corporate Finance Associate | Lord Accounting & Finance |
-| Tue 22 Dec, 02:23 | Assistant Management Accountant | Accountable Recruitment |
-| Tue 22 Dec, 02:23 | Jnr Management Accountant - Canterbury - CIMA Training | Hawke Search |
-| Tue 22 Dec, 02:23 | Management Accountant | ASC Connections Ltd |
-| Tue 22 Dec, 02:23 | Management Accountant | Yolk Recruitment Ltd |
-| Tue 22 Dec, 02:23 | Finance Analyst | Robert Half |
-| Tue 22 Dec, 02:23 | Management Accountant | Randstad Finance |
-| Tue 22 Dec, 02:23 | Trade Finance Analyst | Adecco |
-| Tue 22 Dec, 02:23 | Management Accountant | No1 Legal and Professional |
-| Tue 22 Dec, 02:23 | Management Accountant | Harmonic Group Ltd |
-| Tue 22 Dec, 02:23 | Management Accountant | VIA MATCH LIMITED |
-| Tue 22 Dec, 02:23 | Management Accountant | Zachary Daniels |
 
 </details>

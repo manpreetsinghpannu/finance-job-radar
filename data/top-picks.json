@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T02:18:56.345Z",
+ "generated_at": "2026-12-29T02:38:52.288Z",
  "order": [
   "finance",
   "credit",
@@ -10798,6 +10798,16 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/commodity-quantitative-analyst-at-camber-morris-quantitative-talent-4505054005": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/financial-controller-at-one-ten-associates-4505818907": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 9
   }
  }
 }
