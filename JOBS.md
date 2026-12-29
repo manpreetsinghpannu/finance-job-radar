@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Tue 29 Dec, 18:27** (UK time) · **2133 open roles** at 1283 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Tue 29 Dec, 19:26** (UK time) · **2132 open roles** at 1283 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Tue 29 Dec, 18:16** · hourly scan · checked 204 boards · **1 new role**
+**Tue 29 Dec, 19:14** · hourly scan · checked 204 boards · **1 new role**
 
 ### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-29 | [Financial Analyst - 18month FTC](https://www.linkedin.com/jobs/view/financial-analyst-18month-ftc-at-bpa-british-pipeline-agency-limited-4506229921) | BPA - British Pipeline Agency Limited | Hemel Hempstead, England, United Kingdom | ❔ |
+| 2026-12-29 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-talemexa-4506240535) | Talemexa | United Kingdom | ❔ |
 
 ## Top picks for each CV
 
@@ -62,6 +62,17 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Tuesday 29 December
+
+<details>
+<summary><b>19:14</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-29 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-talemexa-4506240535) | Talemexa | United Kingdom | ❔ |
+
+</details>
 
 <details>
 <summary><b>18:16</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1734,27 +1745,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 22:17, 21:16, 20:13</sub>
 
-<details>
-<summary><b>19:16</b> · hourly scan · <b>3 new</b> → Finance 2 · Credit 1</summary>
-
-#### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-22 | [Finance Business Partner - Operations](https://www.linkedin.com/jobs/view/finance-business-partner-operations-at-valeo-foods-uk-4504494403) | Valeo Foods - UK | Blackburn, England, United Kingdom | ❔ |
-| 2026-12-22 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-change-recruitment-4503532799) | Change Recruitment | Edinburgh, Scotland, United Kingdom | ❔ |
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-22 | [Junior Credit Risk Analyst - Business Banking](https://www.linkedin.com/jobs/view/junior-credit-risk-analyst-business-banking-at-hsbc-4505451328) | HSBC | Leeds, England, United Kingdom | ✅ |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1372)](#finance-fpa-cv-1372) · [Credit (192)](#credit-cv-192) · [Equity (59)](#equity-cv-59) · [Investment (197)](#investment-ib--pe-cv-197) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (202)](#other-fits-no-cv-closely-may-still-be-worth-a-look-202)
+Everything matched so far, newest first within each CV: [Finance (1372)](#finance-fpa-cv-1372) · [Credit (192)](#credit-cv-192) · [Equity (59)](#equity-cv-59) · [Investment (197)](#investment-ib--pe-cv-197) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (201)](#other-fits-no-cv-closely-may-still-be-worth-a-look-201)
 
 ### Finance (FP&A) CV: 1372
 
@@ -1766,6 +1759,7 @@ Everything matched so far, newest first within each CV: [Finance (1372)](#financ
 | 2026-12-29 | [Assistant Management Accountant](https://www.adzuna.co.uk/jobs/details/6024302294) | RECfinancial | Leicester, Leicestershire | ❔ |
 | 2026-12-29 | [Financial Planning Assistant , Client Support Role , Wealth Management , Graduate](https://www.linkedin.com/jobs/view/financial-planning-assistant-client-support-role-wealth-management-graduate-at-jj-search-limited-4505873965) | JJ SEARCH LIMITED | Worcester, England, United Kingdom | ❔ |
 | 2026-12-29 | [Financial Analyst - 18month FTC](https://www.linkedin.com/jobs/view/financial-analyst-18month-ftc-at-bpa-british-pipeline-agency-limited-4506229921) | BPA - British Pipeline Agency Limited | Hemel Hempstead, England, United Kingdom | ❔ |
+| 2026-12-29 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-talemexa-4506240535) | Talemexa | United Kingdom | ❔ |
 | 2026-12-29 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-nhs-blood-and-transplant-4501256239) | NHS Blood and Transplant | England, United Kingdom | ✅ |
 | 2026-12-29 | [Commercial Analyst - 12 month FTC](https://www.linkedin.com/jobs/view/commercial-analyst-12-month-ftc-at-virgin-media-o2-4505877558) | Virgin Media O2 | Reading, England, United Kingdom | ✅ |
 | 2026-12-29 | [Assistant Research and Innovation Accountant](https://www.linkedin.com/jobs/view/assistant-research-and-innovation-accountant-at-sheffield-teaching-hospitals-nhs-foundation-trust-4507049207) | Sheffield Teaching Hospitals NHS Foundation Trust | Sheffield, England, United Kingdom | ✅ |
@@ -2579,7 +2573,6 @@ Everything matched so far, newest first within each CV: [Finance (1372)](#financ
 | 2026-12-06 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-mcl-finance-4498999028) | mcl finance | London, England, United Kingdom | ❔ |
 | 2026-12-06 | [Finance Business Partner - Reinsurance](https://www.linkedin.com/jobs/view/finance-business-partner-reinsurance-at-aon-4498942297) | Aon | London, England, United Kingdom | ✅ |
 | — | [Temporary Management Accountant](https://www.reed.co.uk/jobs/temporary-management-accountant/57645582) | Recruitment Solutions (North West) Ltd | Manchester, Lancashire | ✅ |
-| 2026-12-06 | [Commercial Analyst](https://www.linkedin.com/jobs/view/commercial-analyst-at-the-gym-group-4497775905) | The Gym Group | London, England, United Kingdom | ✅ |
 | 2026-12-06 | [Assistant Accountant (18 months Fixed Term Contract)](https://www.linkedin.com/jobs/view/assistant-accountant-18-months-fixed-term-contract-at-bio-techne-4465689090) | Bio-Techne | Abingdon-On-Thames, England, United Kingdom | ✅ |
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57653295) | Oakhill Recruitment Ltd | Ipswich, Suffolk | ❔ |
 | — | [Interim Management Accountant](https://www.reed.co.uk/jobs/interim-management-accountant/57647428) | Marks Sattin | Chester, Cheshire | ❔ |
@@ -3722,7 +3715,7 @@ Everything matched so far, newest first within each CV: [Finance (1372)](#financ
 | 2026-11-08 | [Investment Operations Analyst](https://www.linkedin.com/jobs/view/investment-operations-analyst-at-lgps-central-4488771441) | LGPS Central | Wolverhampton, England, United Kingdom | ✅ |
 | 2026-11-03 | [UK Product Team – NAV & Valuation Oversight - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210804341) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 
-### Other (fits no CV closely, may still be worth a look): 202
+### Other (fits no CV closely, may still be worth a look): 201
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3864,7 +3857,6 @@ Everything matched so far, newest first within each CV: [Finance (1372)](#financ
 | 2026-11-30 | [LNG Trading Analyst](https://www.linkedin.com/jobs/view/lng-trading-analyst-at-pangea-4496358214) | Pangea | London Area, United Kingdom | ✅ |
 | 2026-11-29 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-barratt-redrow-4496072443) | Barratt Redrow | Cardiff, Wales, United Kingdom | ❔ |
 | 2026-11-29 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-ridge-and-partners-llp-4451903925) | Ridge and Partners LLP | Winchester, England, United Kingdom | ✅ |
-| 2026-11-29 | [Graduate Quantity Surveyor](https://www.linkedin.com/jobs/view/graduate-quantity-surveyor-at-targetjobs-uk-4495609004) | targetjobs UK | Newcastle Upon Tyne, England, United Kingdom | ❔ |
 | 2026-11-29 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-galliford-try-4434371232) | Galliford Try | Surrey, England, United Kingdom | ✅ |
 | 2026-11-29 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-rse-4413628350) | RSE | Cumbernauld, Scotland, United Kingdom | ❔ |
 | 2026-11-29 | [Quantity Surveyor Defence](https://www.linkedin.com/jobs/view/quantity-surveyor-defence-at-turner-townsend-4453599313) | Turner & Townsend | London, England, United Kingdom | ✅ |
@@ -3932,10 +3924,12 @@ Everything matched so far, newest first within each CV: [Finance (1372)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>411 roles taken off the list because the firm closed the posting</summary>
+<summary>412 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Tue 29 Dec, 19:16 | Graduate Quantity Surveyor | targetjobs UK |
+| Tue 29 Dec, 19:15 | Commercial Analyst | The Gym Group |
 | Tue 29 Dec, 18:26 | Accountant | Oliver Smith Recruitment |
 | Tue 29 Dec, 18:25 | Interim Management Accountant | Rutherford Cross |
 | Tue 29 Dec, 16:18 | Finance Analyst | INEOS Automotive |
@@ -4346,6 +4340,5 @@ Everything matched so far, newest first within each CV: [Finance (1372)](#financ
 | Tue 22 Dec, 20:16 | Quantity Surveyor | Persimmon Homes |
 | Tue 22 Dec, 20:13 | Finance Business Partner | Morson Edge |
 | Tue 22 Dec, 19:29 | Management Accountant | S1Jobs |
-| Tue 22 Dec, 19:17 | Cash and reporting Accountant | Broster Buchanan |
 
 </details>

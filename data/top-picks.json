@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T18:27:41.683Z",
+ "generated_at": "2026-12-29T19:26:21.759Z",
  "order": [
   "finance",
   "credit",
@@ -3094,11 +3094,6 @@
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
   },
-  "https://www.linkedin.com/jobs/view/graduate-quantity-surveyor-at-targetjobs-uk-4495609004": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
   "https://www.linkedin.com/jobs/view/quantity-surveyor-at-galliford-try-4434371232": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -4848,11 +4843,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 11
-  },
-  "https://www.linkedin.com/jobs/view/commercial-analyst-at-the-gym-group-4497775905": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 12
   },
   "https://www.linkedin.com/jobs/view/real-estate-credit-risk-officer-at-investec-4496405504": {
    "id": "credit",
@@ -10905,6 +10895,11 @@
    "score": 12
   },
   "https://www.linkedin.com/jobs/view/financial-analyst-18month-ftc-at-bpa-british-pipeline-agency-limited-4506229921": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/financial-analyst-at-talemexa-4506240535": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
