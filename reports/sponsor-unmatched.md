@@ -1,6 +1,6 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-26 from https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv. 2592 firms checked, 1078 matched, 1514 not found.
+Register: downloaded 2026-12-26 from https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv. 2593 firms checked, 1079 matched, 1514 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
@@ -1521,7 +1521,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - via ScotJobsNet
 - Şişecam
 
-## Matched automatically by close name; worth a glance (157)
+## Matched automatically by close name; worth a glance (158)
 
 - 3S Money → 3S Money Club Limited (prefix)
 - AVEVA → AVEVA Solutions Ltd (prefix)
@@ -1650,6 +1650,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Silverfin → Silverfin Software Ltd (prefix)
 - St Charles → St Charles Catholic Sixth Form College (prefix)
 - Standard Chartered → Standard Chartered Bank (prefix)
+- Stark → Stark Software International Ltd. (prefix)
 - Strata → Strata Financial Services Consulting Ltd (prefix)
 - SumUp → SumUp Payments Limited (prefix)
 - Sumitomo Electric → Sumitomo Electric Finance UK plc (prefix)
