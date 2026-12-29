@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T05:21:10.375Z",
+ "generated_at": "2026-12-29T05:40:31.292Z",
  "order": [
   "finance",
   "credit",
@@ -443,11 +443,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 15
-  },
-  "https://ayvens.wd3.myworkdayjobs.com/ayvenscareers/job/Bristol-CEC/Credit-Policy-Analyst_JR_10039776-1": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 14
   },
   "https://ayvens.wd3.myworkdayjobs.com/ayvenscareers/job/Bristol-CEC/Management-Accountant_JR_10041548": {
    "id": "finance",
@@ -10628,11 +10623,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 6
-  },
-  "https://www.linkedin.com/jobs/view/risk-analyst-at-agilegrid-solutions-4506684273": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 12
   },
   "https://www.linkedin.com/jobs/view/market-risk-equity-volatility-at-dymon-asia-capital-4506684442": {
    "id": "credit",

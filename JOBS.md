@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Tue 29 Dec, 05:21** (UK time) · **2112 open roles** at 1262 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Tue 29 Dec, 05:40** (UK time) · **2110 open roles** at 1261 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Tue 29 Dec, 05:11** · hourly scan · checked 204 boards · **0 new roles**
+**Tue 29 Dec, 05:31** · hourly scan · checked 204 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Tue 29 Dec, 02:29** (2: Finance 1 · Other 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Tuesday 29 December
 
-<sub>Nothing new at: 05:11, 04:13, 03:13</sub>
+<sub>Nothing new at: 05:31, 04:13, 03:13</sub>
 
 <details>
 <summary><b>02:29</b> · hourly scan · <b>2 new</b> → Finance 1 · Other 1</summary>
@@ -259,7 +259,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 <sub>Nothing new at: 10:12</sub>
 
 <details>
-<summary><b>09:14</b> · hourly scan · <b>3 new</b> → Finance 1 · Credit 2</summary>
+<summary><b>09:14</b> · hourly scan · <b>2 new</b> → Finance 1 · Credit 1</summary>
 
 #### Finance (FP&A) CV: 1
 
@@ -267,12 +267,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 |---|---|---|---|---|
 | 2026-12-28 | [Financial Reporting Specialist](https://www.linkedin.com/jobs/view/financial-reporting-specialist-at-anglo-american-4506689445) | Anglo American | London, England, United Kingdom | ✅ |
 
-#### Credit CV: 2
+#### Credit CV: 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-28 | [Risk Analyst](https://www.linkedin.com/jobs/view/risk-analyst-at-agilegrid-solutions-4506684273) | AgileGrid Solutions | United Kingdom | ❔ |
 | 2026-12-28 | [Market Risk Equity Volatility](https://www.linkedin.com/jobs/view/market-risk-equity-volatility-at-dymon-asia-capital-4506684442) | Dymon Asia Capital | London, England, United Kingdom | ❔ |
+
+<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -1880,7 +1881,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1351)](#finance-fpa-cv-1351) · [Credit (194)](#credit-cv-194) · [Equity (58)](#equity-cv-58) · [Investment (193)](#investment-ib--pe-cv-193) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (205)](#other-fits-no-cv-closely-may-still-be-worth-a-look-205)
+Everything matched so far, newest first within each CV: [Finance (1351)](#finance-fpa-cv-1351) · [Credit (192)](#credit-cv-192) · [Equity (58)](#equity-cv-58) · [Investment (193)](#investment-ib--pe-cv-193) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (205)](#other-fits-no-cv-closely-may-still-be-worth-a-look-205)
 
 ### Finance (FP&A) CV: 1351
 
@@ -3238,11 +3239,10 @@ Everything matched so far, newest first within each CV: [Finance (1351)](#financ
 | — | [assistant accountant](https://www.reed.co.uk/jobs/assistant-accountant/57658233) | Page Group | Cambridge, Cambridgeshire | ❔ |
 | — | [Financial Accountant](https://www.reed.co.uk/jobs/financial-accountant/57714446) | LHH Recruitment Solutions | Manchester, Lancashire | ✅ |
 
-### Credit CV: 194
+### Credit CV: 192
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-28 | [Risk Analyst](https://www.linkedin.com/jobs/view/risk-analyst-at-agilegrid-solutions-4506684273) | AgileGrid Solutions | United Kingdom | ❔ |
 | 2026-12-28 | [Market Risk Equity Volatility](https://www.linkedin.com/jobs/view/market-risk-equity-volatility-at-dymon-asia-capital-4506684442) | Dymon Asia Capital | London, England, United Kingdom | ❔ |
 | 2026-12-27 | [Financial Institutions Credit Analyst](https://www.adzuna.co.uk/jobs/details/6022838985) | M&T Bank | UK | ❔ |
 | 2026-12-26 | [Analyst, Private Credit - Portfolio & Account Management](https://www.adzuna.co.uk/jobs/details/6021940237) | Antares | UK | ✅ |
@@ -3435,7 +3435,6 @@ Everything matched so far, newest first within each CV: [Finance (1351)](#financ
 | 2026-11-03 | [Corporate Banking Associate](https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/Corporate-Banking-Associate_261004010) | Citi | London United Kingdom | ✅ |
 | 2026-11-02 | [Credit Analyst](https://rothschildandco.wd3.myworkdayjobs.com/rothschildandco_lateral/job/London/Credit-Analyst_JR016652) | Rothschild & Co | London | ✅ |
 | 2026-10-28 | [Delegated Underwriting Analyst](https://msamlin.wd3.myworkdayjobs.com/msamlincareers/job/London/Delegated-Underwriting-Analyst_RQ14442) | MS Amlin | London | ✅ |
-| 2026-10-27 | [Graduate Credit Policy Analyst](https://ayvens.wd3.myworkdayjobs.com/ayvenscareers/job/Bristol-CEC/Credit-Policy-Analyst_JR_10039776-1) | Ayvens | Bristol CEC | ✅ |
 
 ### Equity CV: 58
 
@@ -4041,6 +4040,8 @@ Everything matched so far, newest first within each CV: [Finance (1351)](#financ
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Tue 29 Dec, 05:33 | Graduate Credit Policy Analyst | Ayvens |
+| Tue 29 Dec, 05:32 | Risk Analyst | AgileGrid Solutions |
 | Tue 29 Dec, 03:17 | Finance Business Partner - 12 month FTC | NEXT Wholly Owned Brands |
 | Tue 29 Dec, 02:37 | Pricing Analyst, Container Shipping, Asia Europe Trade | Ocean Network Express (Europe) Ltd |
 | Tue 29 Dec, 02:32 | Commercial Finance Analyst - Retail Costs / Shrink | Sainsbury's |
