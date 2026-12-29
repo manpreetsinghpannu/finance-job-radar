@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T23:40:46.229Z",
+ "generated_at": "2026-12-29T00:23:58.380Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 301,
+   "matching": 282,
    "picks": [
     {
      "title": "Commercial Finance Analyst - Retail Costs / Shrink",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 54,
+   "matching": 47,
    "picks": [
     {
      "title": "Wholesale Credit Risk – EMEA Emerging Markets - Associate",
@@ -121,7 +121,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 53,
+   "matching": 49,
    "picks": [
     {
      "title": "Associate 1-3 M&A - leading tech boutique London",
@@ -152,7 +152,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 16,
+   "matching": 14,
    "picks": [
     {
      "title": "Strategy Analyst",
@@ -183,20 +183,8 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 17,
+   "matching": 16,
    "picks": [
-    {
-     "title": "Credit Analyst II/Credit Underwriter I, Commercial Real Estate Credit",
-     "company": "Bank of America",
-     "location": "UK",
-     "posted": "2026-12-25",
-     "url": "https://www.adzuna.co.uk/jobs/details/6020911061",
-     "score": 19,
-     "why": [
-      "Real Estate"
-     ],
-     "sponsor": true
-    },
     {
      "title": "Business Risk Partner - Private Markets, Real Estate",
      "company": "M&G",
@@ -206,6 +194,18 @@
      "score": 16,
      "why": [
       "Real Estate"
+     ],
+     "sponsor": true
+    },
+    {
+     "title": "Property Management Accountant",
+     "company": "Arora Group",
+     "location": "London, England, United Kingdom",
+     "posted": "2026-12-11",
+     "url": "https://www.linkedin.com/jobs/view/property-management-accountant-at-arora-group-4500175222",
+     "score": 14,
+     "why": [
+      "Property"
      ],
      "sponsor": true
     }
@@ -10219,41 +10219,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 12
   },
-  "https://www.adzuna.co.uk/jobs/details/6020425235": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
-  "https://www.adzuna.co.uk/jobs/details/6020419724": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 6
-  },
-  "https://www.adzuna.co.uk/jobs/details/6020358454": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 6
-  },
-  "https://www.adzuna.co.uk/jobs/details/6020356370": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 7
-  },
-  "https://www.adzuna.co.uk/jobs/details/6020356342": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 15
-  },
-  "https://www.adzuna.co.uk/jobs/details/6020356141": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 7
-  },
-  "https://www.adzuna.co.uk/jobs/details/6020325085": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 7
-  },
   "https://www.linkedin.com/jobs/view/commodities-model-validation-quantitative-analyst-at-deutsche-bank-4489637193": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -10460,56 +10425,6 @@
    "score": 18
   },
   "https://www.adzuna.co.uk/jobs/land/ad/6021350453": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 15
-  },
-  "https://www.adzuna.co.uk/jobs/land/ad/6021179954": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
-  "https://www.adzuna.co.uk/jobs/details/6021042979": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 9
-  },
-  "https://www.adzuna.co.uk/jobs/details/6020911061": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 19
-  },
-  "https://www.adzuna.co.uk/jobs/details/6020911060": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 19
-  },
-  "https://www.adzuna.co.uk/jobs/details/6020910887": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 19
-  },
-  "https://www.adzuna.co.uk/jobs/details/6020906846": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 9
-  },
-  "https://www.adzuna.co.uk/jobs/details/6020906845": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 9
-  },
-  "https://www.adzuna.co.uk/jobs/details/6020669228": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 16
-  },
-  "https://www.adzuna.co.uk/jobs/details/6020666278": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 9
-  },
-  "https://www.adzuna.co.uk/jobs/details/6020414222": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 15
