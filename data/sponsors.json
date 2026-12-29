@@ -4177,6 +4177,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Fora": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Fordham Talent Partnership": {
    "licensed": false,
    "register_name": null,
@@ -5953,6 +5958,11 @@
    "match": "alias"
   },
   "Jumpstart": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Junction 17 Cars": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -11248,6 +11258,11 @@
    "match": "prefix"
   },
   "The Independent Football Regulator": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "The Jockey Club": {
    "licensed": false,
    "register_name": null,
    "match": "none"

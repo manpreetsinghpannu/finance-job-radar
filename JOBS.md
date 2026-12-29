@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Tue 29 Dec, 13:25** (UK time) · **2132 open roles** at 1276 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Tue 29 Dec, 14:15** (UK time) · **2134 open roles** at 1279 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,28 +10,15 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Tue 29 Dec, 13:13** · hourly scan · checked 204 boards · **6 new roles**
+**Tue 29 Dec, 14:08** · hourly scan · checked 204 boards · **3 new roles**
 
-### Finance (FP&A) CV: 4
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-29 | [Financial Planning Assistant , Client Support Role , Wealth Management , Graduate](https://www.linkedin.com/jobs/view/financial-planning-assistant-client-support-role-wealth-management-graduate-at-jj-search-limited-4505873965) | JJ SEARCH LIMITED | Worcester, England, United Kingdom | ❔ |
-| 2026-12-29 | [Assistant Research and Innovation Accountant](https://www.linkedin.com/jobs/view/assistant-research-and-innovation-accountant-at-sheffield-teaching-hospitals-nhs-foundation-trust-4507049207) | Sheffield Teaching Hospitals NHS Foundation Trust | Sheffield, England, United Kingdom | ✅ |
-| 2026-12-29 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-balanced-hiring-4507034944) | Balanced Hiring | Greater Bristol Area, United Kingdom | ❔ |
-| — | [Finance Business Partner](https://www.reed.co.uk/jobs/finance-business-partner/57715589) | Recruiit | Coventry, West Midlands (County) | ❔ |
-
-### Investment (IB / PE) CV: 1
+### Finance (FP&A) CV: 3
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-29 | [Executive, Corporate Finance](https://www.linkedin.com/jobs/view/executive-corporate-finance-at-crowe-uk-4435902213) | Crowe UK | Maidstone, England, United Kingdom | ✅ |
-
-### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-29 | [Graduate Finance Broker](https://www.linkedin.com/jobs/view/graduate-finance-broker-at-martin-veasey-talent-solutions-4505886198) | Martin Veasey Talent Solutions | City Of London, England, United Kingdom | ❔ |
+| 2026-12-29 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-the-jockey-club-4507048427) | The Jockey Club | Newton-Le-Willows, England, United Kingdom | ❔ |
+| 2026-12-29 | [Management Partnership Accountant](https://www.linkedin.com/jobs/view/management-partnership-accountant-at-fora-4507045612) | Fora | London, England, United Kingdom | ❔ |
+| 2026-12-29 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-junction-17-cars-4507035792) | Junction 17 Cars | Peterborough, England, United Kingdom | ❔ |
 
 ## Top picks for each CV
 
@@ -77,6 +64,19 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Tuesday 29 December
+
+<details>
+<summary><b>14:08</b> · hourly scan · <b>3 new</b> → Finance 3</summary>
+
+#### Finance (FP&A) CV: 3
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-29 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-the-jockey-club-4507048427) | The Jockey Club | Newton-Le-Willows, England, United Kingdom | ❔ |
+| 2026-12-29 | [Management Partnership Accountant](https://www.linkedin.com/jobs/view/management-partnership-accountant-at-fora-4507045612) | Fora | London, England, United Kingdom | ❔ |
+| 2026-12-29 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-junction-17-cars-4507035792) | Junction 17 Cars | Peterborough, England, United Kingdom | ❔ |
+
+</details>
 
 <details>
 <summary><b>13:13</b> · hourly scan · <b>6 new</b> → Finance 4 · Investment 1 · Other 1</summary>
@@ -1825,41 +1825,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>14:12</b> · hourly scan · <b>10 new</b> → Finance 4 · Credit 3 · Other 3</summary>
-
-#### Finance (FP&A) CV: 4
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| — | [Assistant Management Accountant](https://www.s1jobs.com/job/assistant-management-accountant-127929314) | S1Jobs | Scotland | ❔ |
-| 2026-12-22 | [Junior Accountant](https://www.linkedin.com/jobs/view/junior-accountant-at-accountancy-action-a-factotum-company-4505198789) | Accountancy Action - A Factotum Company | London, England, United Kingdom | ❔ |
-| — | [Qualified Accountant](https://www.s1jobs.com/job/qualified-accountant-127929359) | S1Jobs | Scotland | ❔ |
-| — | [Financial Accountant](https://www.s1jobs.com/job/financial-accountant-127929353) | S1Jobs | Scotland | ❔ |
-
-#### Credit CV: 3
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-22 | [Credit Analyst, Business Borrowing](https://www.linkedin.com/jobs/view/credit-analyst-business-borrowing-at-monzo-4495924728) | Monzo | London, England, United Kingdom | ✅ |
-| 2026-12-22 | [IT Risk Analyst](https://www.linkedin.com/jobs/view/it-risk-analyst-at-collinson-group-4503198271) | Collinson Group | London Area, United Kingdom | ✅ |
-| 2026-12-22 | [Quantitative Risk Analyst](https://www.linkedin.com/jobs/view/quantitative-risk-analyst-at-undisclosed-4505185720) | Undisclosed | London Area, United Kingdom | ❔ |
-
-#### Other (fits no CV closely, may still be worth a look): 3
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| — | [Quantity Surveyor](https://www.s1jobs.com/job/quantity-surveyor-127929347) | S1Jobs | Scotland | ❔ |
-| — | [Quantity Surveyor Nec](https://www.s1jobs.com/job/quantity-surveyor-nec-127929341) | S1Jobs | Scotland | ❔ |
-| — | [Assistant Quantity Surveyor](https://www.s1jobs.com/job/assistant-quantity-surveyor-127929336) | S1Jobs | Scotland | ❔ |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1369)](#finance-fpa-cv-1369) · [Credit (192)](#credit-cv-192) · [Equity (59)](#equity-cv-59) · [Investment (197)](#investment-ib--pe-cv-197) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (204)](#other-fits-no-cv-closely-may-still-be-worth-a-look-204)
+Everything matched so far, newest first within each CV: [Finance (1371)](#finance-fpa-cv-1371) · [Credit (192)](#credit-cv-192) · [Equity (59)](#equity-cv-59) · [Investment (197)](#investment-ib--pe-cv-197) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (204)](#other-fits-no-cv-closely-may-still-be-worth-a-look-204)
 
-### Finance (FP&A) CV: 1369
+### Finance (FP&A) CV: 1371
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -1871,10 +1841,13 @@ Everything matched so far, newest first within each CV: [Finance (1369)](#financ
 | 2026-12-29 | [Commercial Analyst - 12 month FTC](https://www.linkedin.com/jobs/view/commercial-analyst-12-month-ftc-at-virgin-media-o2-4505877558) | Virgin Media O2 | Reading, England, United Kingdom | ✅ |
 | 2026-12-29 | [Assistant Research and Innovation Accountant](https://www.linkedin.com/jobs/view/assistant-research-and-innovation-accountant-at-sheffield-teaching-hospitals-nhs-foundation-trust-4507049207) | Sheffield Teaching Hospitals NHS Foundation Trust | Sheffield, England, United Kingdom | ✅ |
 | 2026-12-29 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-balanced-hiring-4507034944) | Balanced Hiring | Greater Bristol Area, United Kingdom | ❔ |
+| 2026-12-29 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-the-jockey-club-4507048427) | The Jockey Club | Newton-Le-Willows, England, United Kingdom | ❔ |
 | — | [Finance Business Partner](https://www.reed.co.uk/jobs/finance-business-partner/57715589) | Recruiit | Coventry, West Midlands (County) | ❔ |
 | 2026-12-29 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-one-ten-associates-4505818907) | One Ten Associates | London Area, United Kingdom | ❔ |
+| 2026-12-29 | [Management Partnership Accountant](https://www.linkedin.com/jobs/view/management-partnership-accountant-at-fora-4507045612) | Fora | London, England, United Kingdom | ❔ |
 | 2026-12-29 | [SCUK Project Accountant](https://www.linkedin.com/jobs/view/scuk-project-accountant-at-santander-consumer-uk-plc-4507008638) | Santander Consumer (UK) plc | Redhill, England, United Kingdom | ❔ |
 | 2026-12-29 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-omni-rms-4507010870) | Omni RMS | Northern Ireland, United Kingdom | ❔ |
+| 2026-12-29 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-junction-17-cars-4507035792) | Junction 17 Cars | Peterborough, England, United Kingdom | ❔ |
 | — | [Accountant](https://www.reed.co.uk/jobs/accountant/57715379) | TN Recruits | Sittingbourne, Kent | ❔ |
 | — | [Financial Control Accountant](https://www.reed.co.uk/jobs/financial-control-accountant/57715359) | SF Partners | Binley, Coventry, West Midlands (County) | ❔ |
 | 2026-12-28 | [Junior Commercial Finance Analyst](https://www.linkedin.com/jobs/view/junior-commercial-finance-analyst-at-fin-search-4504776581) | Fin Search | Bradford, England, United Kingdom | ❔ |
@@ -3087,7 +3060,6 @@ Everything matched so far, newest first within each CV: [Finance (1369)](#financ
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57596416) | Pure Resourcing Solutions | Chelmsford, Essex | ❔ |
 | 2026-11-20 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-vertu-motors-plc-4492819352) | Vertu Motors plc | Banbury, England, United Kingdom | ✅ |
 | — | [Management Accountant - Grants](https://www.reed.co.uk/jobs/management-accountant-grants/57598235) | Hays Specialist Recruitment Limited | Harpenden, Hertfordshire | ❔ |
-| — | [Assistant Accountant](https://www.reed.co.uk/jobs/assistant-accountant/57582364) | Fletcher George Recruitment Ltd | Farnham, Surrey | ❔ |
 | — | [Junior Assistant Accountant](https://www.reed.co.uk/jobs/junior-assistant-accountant/57583225) | Mitchell Adam | Birmingham, West Midlands (County) | ❔ |
 | 2026-11-20 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-howden-a-chart-industries-company-4483412862) | Howden, A Chart Industries Company | Renfrew, Scotland, United Kingdom | ❔ |
 | 2026-11-20 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-imultiply-4483435628) | iMultiply | Larbert, Scotland, United Kingdom | ❔ |
@@ -4038,6 +4010,7 @@ Everything matched so far, newest first within each CV: [Finance (1369)](#financ
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Tue 29 Dec, 14:14 | Assistant Accountant | Fletcher George Recruitment Ltd |
 | Tue 29 Dec, 13:17 | Technical Accountant | Skillfinder International |
 | Tue 29 Dec, 12:19 | SCUK Assistant Financial Accountant | Santander Consumer (UK) plc |
 | Tue 29 Dec, 11:22 | Graduate Quantity Surveyor Assistant Quantity Surveyor | S1Jobs |
@@ -4450,6 +4423,5 @@ Everything matched so far, newest first within each CV: [Finance (1369)](#financ
 | Tue 22 Dec, 16:37 | Finance Business Partner | Sellick Partnership |
 | Tue 22 Dec, 15:23 | Management Accountant | Cooper Parry Finance Recruitment |
 | Tue 22 Dec, 14:15 | Finance Analyst | Your Golf Travel |
-| Tue 22 Dec, 14:13 | Management Accountant | Seymour John |
 
 </details>

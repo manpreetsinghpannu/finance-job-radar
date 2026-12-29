@@ -5499,5 +5499,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-planning-assistant-client-support-role-wealth-management-graduate-at-jj-search-limited-4505873965 | JJ SEARCH LIMITED | Financial Planning Assistant , Client Support Role , Wealth Management , Graduate | Worcester, England, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/graduate-finance-broker-at-martin-veasey-talent-solutions-4505886198 | Martin Veasey Talent Solutions | Graduate Finance Broker | City Of London, England, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/finance-business-partner/57715589 | Recruiit | Finance Business Partner | Coventry, West Midlands (County) | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/management-partnership-accountant-at-fora-4507045612 | Fora | Management Partnership Accountant | London, England, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-the-jockey-club-4507048427 | The Jockey Club | Finance Business Partner | Newton-Le-Willows, England, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/accountant-at-junction-17-cars-4507035792 | Junction 17 Cars | Accountant | Peterborough, England, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
 
 ## Processed

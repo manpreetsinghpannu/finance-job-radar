@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T13:25:14.568Z",
+ "generated_at": "2026-12-29T14:15:37.165Z",
  "order": [
   "finance",
   "credit",
@@ -1618,11 +1618,6 @@
    "id": "consulting",
    "cv": "Consulting CV",
    "score": 9
-  },
-  "https://www.reed.co.uk/jobs/assistant-accountant/57582364": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
   },
   "https://www.reed.co.uk/jobs/assistant-accountant/57589454": {
    "id": "finance",
@@ -10903,6 +10898,21 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10
+  },
+  "https://www.linkedin.com/jobs/view/management-partnership-accountant-at-fora-4507045612": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 9
+  },
+  "https://www.linkedin.com/jobs/view/finance-business-partner-at-the-jockey-club-4507048427": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/accountant-at-junction-17-cars-4507035792": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   }
  }
 }
