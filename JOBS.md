@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Tue 29 Dec, 20:28** (UK time) · **2130 open roles** at 1282 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Tue 29 Dec, 21:28** (UK time) · **2130 open roles** at 1283 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,9 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Tue 29 Dec, 20:15** · hourly scan · checked 204 boards · **0 new roles**
+**Tue 29 Dec, 21:16** · hourly scan · checked 204 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Tue 29 Dec, 19:14** (1: Finance 1); open it in the scan log below.
+### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-29 | [Finance Analyst - Service Charges](https://www.linkedin.com/jobs/view/finance-analyst-service-charges-at-sng-sovereign-network-group-4506252481) | SNG | Basingstoke, England, United Kingdom | ❔ |
 
 ## Top picks for each CV
 
@@ -58,6 +62,17 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Tuesday 29 December
+
+<details>
+<summary><b>21:16</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-29 | [Finance Analyst - Service Charges](https://www.linkedin.com/jobs/view/finance-analyst-service-charges-at-sng-sovereign-network-group-4506252481) | SNG | Basingstoke, England, United Kingdom | ❔ |
+
+</details>
 
 <sub>Nothing new at: 20:15</sub>
 
@@ -1741,7 +1756,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 22:17, 21:16</sub>
+<sub>Nothing new at: 22:17</sub>
 
 ## All open roles by CV
 
@@ -1758,6 +1773,7 @@ Everything matched so far, newest first within each CV: [Finance (1372)](#financ
 | 2026-12-29 | [Financial Planning Assistant , Client Support Role , Wealth Management , Graduate](https://www.linkedin.com/jobs/view/financial-planning-assistant-client-support-role-wealth-management-graduate-at-jj-search-limited-4505873965) | JJ SEARCH LIMITED | Worcester, England, United Kingdom | ❔ |
 | 2026-12-29 | [Financial Analyst - 18month FTC](https://www.linkedin.com/jobs/view/financial-analyst-18month-ftc-at-bpa-british-pipeline-agency-limited-4506229921) | BPA - British Pipeline Agency Limited | Hemel Hempstead, England, United Kingdom | ❔ |
 | 2026-12-29 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-talemexa-4506240535) | Talemexa | United Kingdom | ❔ |
+| 2026-12-29 | [Finance Analyst - Service Charges](https://www.linkedin.com/jobs/view/finance-analyst-service-charges-at-sng-sovereign-network-group-4506252481) | SNG | Basingstoke, England, United Kingdom | ❔ |
 | 2026-12-29 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-nhs-blood-and-transplant-4501256239) | NHS Blood and Transplant | England, United Kingdom | ✅ |
 | 2026-12-29 | [Commercial Analyst - 12 month FTC](https://www.linkedin.com/jobs/view/commercial-analyst-12-month-ftc-at-virgin-media-o2-4505877558) | Virgin Media O2 | Reading, England, United Kingdom | ✅ |
 | 2026-12-29 | [Assistant Research and Innovation Accountant](https://www.linkedin.com/jobs/view/assistant-research-and-innovation-accountant-at-sheffield-teaching-hospitals-nhs-foundation-trust-4507049207) | Sheffield Teaching Hospitals NHS Foundation Trust | Sheffield, England, United Kingdom | ✅ |
@@ -2871,7 +2887,6 @@ Everything matched so far, newest first within each CV: [Finance (1372)](#financ
 | 2026-11-26 | [part time management accountant](https://www.reed.co.uk/jobs/part-time-management-accountant/57614715) | Reed | Bath, Avon | ❔ |
 | 2026-11-26 | [Assistant Accountant 12m FTC](https://www.linkedin.com/jobs/view/assistant-accountant-12m-ftc-at-finspire-talent-4495520340) | Finspire Talent | London Area, United Kingdom | ❔ |
 | 2026-11-26 | [Assistant Accountant](https://www.linkedin.com/jobs/view/assistant-accountant-at-lalu-4495274607) | Lalu | Cardiff, Wales, United Kingdom | ❔ |
-| 2026-11-26 | [Junior Accountant](https://www.linkedin.com/jobs/view/junior-accountant-at-centralis-group-4472309522) | Centralis Group | Belfast, Northern Ireland, United Kingdom | ❔ |
 | 2026-11-26 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-ellison-institute-of-technology-oxford-4495292571) | Ellison Institute of Technology Oxford | Oxford, England, United Kingdom | ✅ |
 | 2026-11-26 | [Finance, UK & Europe Financial Accountant, Based in London](https://www.linkedin.com/jobs/view/finance-uk-europe-financial-accountant-based-in-london-at-nuveen-a-tiaa-company-4486500562) | Nuveen, a TIAA company | Greater London, England, United Kingdom | ❔ |
 | 2026-11-26 | [Group Accountant](https://www.linkedin.com/jobs/view/group-accountant-at-jasperrose-4495511940) | JasperRose | London Area, United Kingdom | ❔ |
@@ -3920,10 +3935,12 @@ Everything matched so far, newest first within each CV: [Finance (1372)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>411 roles taken off the list because the firm closed the posting</summary>
+<summary>412 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Tue 29 Dec, 21:18 | Junior Accountant | Centralis Group |
+| Tue 29 Dec, 21:18 | Junior Accountant | Centralis Group |
 | Tue 29 Dec, 20:18 | Quantity Surveyor | Barratt Redrow |
 | Tue 29 Dec, 20:16 | 2027 Banking, Lending & Trading (within Wealth Management) Graduate Programme | Schroders |
 | Tue 29 Dec, 19:16 | Graduate Quantity Surveyor | targetjobs UK |
@@ -4334,6 +4351,5 @@ Everything matched so far, newest first within each CV: [Finance (1372)](#financ
 | Tue 22 Dec, 23:16 | Financial Planning Specialist | NatWest Group |
 | Tue 22 Dec, 23:14 | Entry Level Commercial Finance Analyst | Medpace |
 | Tue 22 Dec, 22:19 | Assistant Accountant | Seymour John |
-| Tue 22 Dec, 21:23 | Debt Capital Transactions Analyst - London | Atrium Workforce Solutions Ltd |
 
 </details>

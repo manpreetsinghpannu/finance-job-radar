@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T20:28:02.191Z",
+ "generated_at": "2026-12-29T21:28:19.816Z",
  "order": [
   "finance",
   "credit",
@@ -2625,11 +2625,6 @@
    "score": 1
   },
   "https://www.linkedin.com/jobs/view/assistant-accountant-at-lalu-4495274607": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 5
-  },
-  "https://www.linkedin.com/jobs/view/junior-accountant-at-centralis-group-4472309522": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 5
@@ -10890,6 +10885,11 @@
    "score": 18
   },
   "https://www.linkedin.com/jobs/view/financial-analyst-at-talemexa-4506240535": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/finance-analyst-service-charges-at-sng-sovereign-network-group-4506252481": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
