@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-26 from https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv. 2579 firms checked, 1075 matched, 1504 not found.
+Register: downloaded 2026-12-26 from https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv. 2581 firms checked, 1076 matched, 1505 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1504)
+## Not found (1505)
 
 - &Dine
 - 01Health
@@ -971,6 +971,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Ogilvy UK
 - Oliver Smith Recruitment
 - Omexom UK
+- Omni RMS
 - OnSite Central Limited
 - One Ten Associates
 - Onmo

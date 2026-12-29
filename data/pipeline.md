@@ -5482,5 +5482,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.adzuna.co.uk/jobs/details/6023523434 | Yolo Group | Financial and Management Reporting Accountant | UK | posted: 2026-12-28 | note: via Adzuna
 - [ ] https://www.adzuna.co.uk/jobs/details/6023425516 | Nivoda | Junior Financial Controller | UK | posted: 2026-12-28 | note: via Adzuna
 - [ ] https://www.linkedin.com/jobs/view/scuk-project-accountant-at-santander-consumer-uk-plc-4507008638 | Santander Consumer (UK) plc | SCUK Project Accountant | Redhill, England, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/investment-associate-at-virtus-data-centres-4505871291 | VIRTUS Data Centres | Investment Associate | London, England, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-international-beverage-4507008964 | International Beverage | Financial Analyst | Airdrie, Scotland, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-controller-at-omni-rms-4507010870 | Omni RMS | Financial Controller | Northern Ireland, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
 
 ## Processed

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T09:16:42.315Z",
+ "generated_at": "2026-12-29T09:50:12.333Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 284,
+   "matching": 285,
    "picks": [
     {
      "title": "Junior Commercial Finance Business Partner SBH",
@@ -9144,11 +9144,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 13
   },
-  "https://www.linkedin.com/jobs/view/pricing-analyst-at-grant-thornton-cyber-defence-centre-4504872770": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
-  },
   "https://www.linkedin.com/jobs/view/finance-graduate-at-ipsum-4503143011": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -10855,6 +10850,21 @@
    "score": 12
   },
   "https://www.linkedin.com/jobs/view/scuk-project-accountant-at-santander-consumer-uk-plc-4507008638": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/investment-associate-at-virtus-data-centres-4505871291": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 10
+  },
+  "https://www.linkedin.com/jobs/view/financial-analyst-at-international-beverage-4507008964": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 21
+  },
+  "https://www.linkedin.com/jobs/view/financial-controller-at-omni-rms-4507010870": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8

@@ -5672,6 +5672,11 @@
    "register_name": null,
    "match": "none"
   },
+  "International Beverage": {
+   "licensed": true,
+   "register_name": "Beverage Services Limited",
+   "match": "exact"
+  },
   "Interpath Advisory": {
    "licensed": true,
    "register_name": "Interpath Limited",
@@ -8163,6 +8168,11 @@
    "match": "none"
   },
   "Omexom UK": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Omni RMS": {
    "licensed": false,
    "register_name": null,
    "match": "none"
