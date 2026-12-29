@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Tue 29 Dec, 09:50** (UK time) · **2125 open roles** at 1274 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Tue 29 Dec, 10:19** (UK time) · **2124 open roles** at 1273 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,20 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Tue 29 Dec, 09:42** · hourly scan · checked 204 boards · **3 new roles**
+**Tue 29 Dec, 10:11** · hourly scan · checked 204 boards · **0 new roles**
 
-### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-29 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-international-beverage-4507008964) | International Beverage | Airdrie, Scotland, United Kingdom | ✅ |
-| 2026-12-29 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-omni-rms-4507010870) | Omni RMS | Northern Ireland, United Kingdom | ❔ |
-
-### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-29 | [Investment Associate](https://www.linkedin.com/jobs/view/investment-associate-at-virtus-data-centres-4505871291) | VIRTUS Data Centres | London, England, United Kingdom | ❔ |
+Nothing new this time. The last scan that found something was **Tue 29 Dec, 09:42** (3: Finance 2 · Investment 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -69,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Tuesday 29 December
+
+<sub>Nothing new at: 10:11</sub>
 
 <details>
 <summary><b>09:42</b> · hourly scan · <b>3 new</b> → Finance 2 · Investment 1</summary>
@@ -1863,29 +1854,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>10:14</b> · hourly scan · <b>3 new</b> → Finance 2 · Investment 1</summary>
-
-#### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-22 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-gordon-brothers-4496216196) | Gordon Brothers | London Area, United Kingdom | ✅ |
-| 2026-12-22 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-vargo-group-4494665477) | Vargo Group | Cardiff, Wales, United Kingdom | ❔ |
-
-#### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-22 | [Analyst, FIG M&A, Investment Bank- ACAs considered](https://www.linkedin.com/jobs/view/analyst-fig-m-a-investment-bank-acas-considered-at-greenwich-partners-4505177074) | Greenwich Partners | London, England, United Kingdom | ❔ |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1363)](#finance-fpa-cv-1363) · [Credit (192)](#credit-cv-192) · [Equity (59)](#equity-cv-59) · [Investment (195)](#investment-ib--pe-cv-195) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (205)](#other-fits-no-cv-closely-may-still-be-worth-a-look-205)
+Everything matched so far, newest first within each CV: [Finance (1363)](#finance-fpa-cv-1363) · [Credit (192)](#credit-cv-192) · [Equity (59)](#equity-cv-59) · [Investment (194)](#investment-ib--pe-cv-194) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (205)](#other-fits-no-cv-closely-may-still-be-worth-a-look-205)
 
 ### Finance (FP&A) CV: 1363
 
@@ -3516,7 +3487,7 @@ Everything matched so far, newest first within each CV: [Finance (1363)](#financ
 | 2026-10-21 | [Quantitative Research Analyst](https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/London-GBR/Quantitative-Research-Analyst_R107074) | PIMCO | London, GBR | ✅ |
 | 2026-10-19 | [Quantitative Investment Analyst - Investment Data Insights](https://troweprice.wd5.myworkdayjobs.com/trowepriceinternational/job/London-Warwick-Court/Quantitative-Investment-Analyst---Investment-Data-Insights_83998-1) | T. Rowe Price | London, Warwick Court | ✅ |
 
-### Investment (IB / PE) CV: 195
+### Investment (IB / PE) CV: 194
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3649,7 +3620,6 @@ Everything matched so far, newest first within each CV: [Finance (1363)](#financ
 | 2026-11-26 | [Real Estate, Gaming, Lodging and Leisure (REGLL), Investment Banking & Capital Markets (IBCM)](https://www.linkedin.com/jobs/view/real-estate-gaming-lodging-and-leisure-regll-investment-banking-capital-markets-ibcm-at-deutsche-bank-4495242200) | Deutsche Bank | London, England, United Kingdom | ❔ |
 | — | [Private Equity Role EA role in Central London](https://www.reed.co.uk/jobs/private-equity-role-ea-role-in-central-london/57615866) | Angela Mortimer | London | ❔ |
 | 2026-11-26 | [Associate 3 to VP2 - Consumer (inc Consumer Health) & Retail investment banking](https://www.linkedin.com/jobs/view/associate-3-to-vp2-consumer-inc-consumer-health-retail-investment-banking-4495033074) | Top investment banking franchise | London Area, United Kingdom | ❔ |
-| 2026-11-25 | [M&A Executive](https://www.linkedin.com/jobs/view/m-a-executive-at-buzzacott-4484050836) | Buzzacott | City Of London, England, United Kingdom | ✅ |
 | 2026-11-25 | [IB M&A - Analyst/Associate (Greek speaking)](https://www.linkedin.com/jobs/view/ib-m-a-analyst-associate-greek-speaking-at-jefferies-4434470484) | Jefferies | London, England, United Kingdom | ✅ |
 | 2026-11-25 | [Investment Banking - DACH ECM - Analyst - London](https://www.linkedin.com/jobs/view/investment-banking-dach-ecm-analyst-london-at-jpmorganchase-4494494056) | JPMorganChase | Greater London, England, United Kingdom | ❔ |
 | 2026-11-25 | [Global Banking & Markets, Investment Banking, Classic, Consumer Retail, London, Associate](https://www.linkedin.com/jobs/view/global-banking-markets-investment-banking-classic-consumer-retail-london-associate-at-goldman-sachs-4392855825) | Goldman Sachs | London, England, United Kingdom | ✅ |
@@ -4055,10 +4025,11 @@ Everything matched so far, newest first within each CV: [Finance (1363)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>419 roles taken off the list because the firm closed the posting</summary>
+<summary>420 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Tue 29 Dec, 10:13 | M&A Executive | Buzzacott |
 | Tue 29 Dec, 09:47 | Pricing Analyst | Grant Thornton Cyber Defence Centre |
 | Tue 29 Dec, 06:16 | Investment Banking Associate – Financial Sponsors (Financial & Strategic Investors Group) | Citi |
 | Tue 29 Dec, 05:33 | Graduate Credit Policy Analyst | Ayvens |

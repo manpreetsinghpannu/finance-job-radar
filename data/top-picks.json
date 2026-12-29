@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T09:50:12.333Z",
+ "generated_at": "2026-12-29T10:19:10.287Z",
  "order": [
   "finance",
   "credit",
@@ -2453,11 +2453,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/m-a-executive-at-buzzacott-4484050836": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 15
   },
   "https://www.reed.co.uk/jobs/commercial-finance-analyst/57611307": {
    "id": "finance",
