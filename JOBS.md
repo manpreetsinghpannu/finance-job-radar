@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Tue 29 Dec, 08:22** (UK time) · **2123 open roles** at 1272 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Tue 29 Dec, 09:16** (UK time) · **2123 open roles** at 1272 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,36 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Tue 29 Dec, 08:14** · hourly scan · checked 204 boards · **14 new roles**
+**Tue 29 Dec, 09:10** · hourly scan · checked 204 boards · **0 new roles**
 
-### Finance (FP&A) CV: 11
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-29 | [Assistant Management Accountant](https://www.adzuna.co.uk/jobs/details/6024302294) | RECfinancial | Leicester, Leicestershire | ❔ |
-| 2026-12-28 | [Assistant Accountant](https://www.adzuna.co.uk/jobs/details/6023646697) | MCS Group | Ballymena, Northern Ireland | ✅ |
-| 2026-12-28 | [Financial and Management Reporting Accountant](https://www.adzuna.co.uk/jobs/details/6023523434) | Yolo Group | UK | ✅ |
-| 2026-12-28 | [Assistant Cost Accountant](https://www.adzuna.co.uk/jobs/details/6023673955) | BTG Recruitment Ltd | UK | ❔ |
-| 2026-12-28 | [Junior Financial Accountant](https://www.adzuna.co.uk/jobs/details/6023523451) | Cabot Financial | UK | ❔ |
-| 2026-12-28 | [Junior Financial Controller](https://www.adzuna.co.uk/jobs/details/6023425516) | Nivoda | UK | ❔ |
-| 2026-12-28 | [Inflation Accountant](https://www.adzuna.co.uk/jobs/details/6023523424) | Pilgrim's Europe | UK | ✅ |
-| 2026-12-28 | [Internal Controls Financial Accountant](https://www.adzuna.co.uk/jobs/details/6023523595) | Red Engine | London, UK | ❔ |
-| 2026-12-28 | [Cost Accountant](https://www.adzuna.co.uk/jobs/details/6023673950) | BTG Recruitment Ltd | UK | ❔ |
-| 2026-12-28 | [Asset Accountant](https://www.adzuna.co.uk/jobs/details/6023523476) | Hutcheon Mearns Ltd | UK | ❔ |
-| 2026-12-29 | [SCUK Project Accountant](https://www.linkedin.com/jobs/view/scuk-project-accountant-at-santander-consumer-uk-plc-4507008638) | Santander Consumer (UK) plc | Redhill, England, United Kingdom | ❔ |
-
-### Equity CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-28 | [Quantitative Research Analyst](https://www.adzuna.co.uk/jobs/details/6023675072) | WMC Wellington Management Company LLP | UK | ❔ |
-
-### Investment (IB / PE) CV: 2
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-28 | [Analyst, Sponsor and Leveraged Finance](https://www.adzuna.co.uk/jobs/details/6023675103) | Huntington | UK | ❔ |
-| 2026-12-29 | [Restructuring & Insolvency Associate (3PQE)](https://www.adzuna.co.uk/jobs/details/6024102245) | QED Legal | North West London, London | ❔ |
+Nothing new this time. The last scan that found something was **Tue 29 Dec, 08:14** (14: Finance 11 · Equity 1 · Investment 2); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -85,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Tuesday 29 December
+
+<sub>Nothing new at: 09:10</sub>
 
 <details>
 <summary><b>08:14</b> · hourly scan · <b>14 new</b> → Finance 11 · Equity 1 · Investment 2</summary>
@@ -1890,31 +1865,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | — | [Interim Financial/Management Accountant - Music & Events](https://www.reed.co.uk/jobs/interim-financial-management-accountant-music-events/57705298) | Handle Recruitment | London | ✅ |
 | — | [Interim Management Accountant](https://www.reed.co.uk/jobs/interim-management-accountant/57705331) | Mitchell Adam | Coventry, West Midlands (County) | ❔ |
 | — | [Fuel Pricing Analyst](https://www.reed.co.uk/jobs/fuel-pricing-analyst/57705281) | ASDA | Leeds, West Yorkshire | ❔ |
-
-</details>
-
-<details>
-<summary><b>08:29</b> · hourly scan · <b>3 new</b> → Finance 1 · Investment 1 · Other 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| — | [Part-Qualified Management Accountant](https://www.reed.co.uk/jobs/part-qualified-management-accountant/57705145) | Hays Specialist Recruitment Limited | Bristol, Avon | ❔ |
-
-#### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| — | [Transaction Services Executive Scotland](https://www.s1jobs.com/job/transaction-services-executive-scotland-127926781) | S1Jobs | Scotland | ❔ |
-
-#### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| — | [Quantity Surveyor](https://www.s1jobs.com/job/quantity-surveyor-127927501) | S1Jobs | Scotland | ❔ |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -4088,7 +4038,7 @@ Everything matched so far, newest first within each CV: [Finance (1362)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>421 roles taken off the list because the firm closed the posting</summary>
+<summary>418 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -4510,8 +4460,5 @@ Everything matched so far, newest first within each CV: [Finance (1362)](#financ
 | Tue 22 Dec, 11:18 | Treasury Systems Level 2 Support Analyst – Ideally with FIS Integrity Experience | Free-Work UK |
 | Tue 22 Dec, 11:17 | Finance Controller FP&A | Group Lotus |
 | Tue 22 Dec, 11:16 | Accountant | Seymour John |
-| Tue 22 Dec, 08:38 | Asset Management Surveyor Ern06695 | S1Jobs |
-| Tue 22 Dec, 08:30 | Mergers and Acquisitions Associate | VWA Ltd |
-| Tue 22 Dec, 08:30 | Credit Analyst, High Yield | Mason Blake |
 
 </details>
