@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Tue 29 Dec, 16:30** (UK time) · **2132 open roles** at 1281 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Tue 29 Dec, 17:30** (UK time) · **2134 open roles** at 1282 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,14 +10,14 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Tue 29 Dec, 16:17** · hourly scan · checked 204 boards · **2 new roles**
+**Tue 29 Dec, 17:18** · hourly scan · checked 204 boards · **2 new roles**
 
 ### Finance (FP&A) CV: 2
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-29 | [Assistant Management Accountant](https://www.linkedin.com/jobs/view/assistant-management-accountant-at-st-gemma-s-hospice-4507061388) | St. Gemma's Hospice | Greater Leeds Area | ✅ |
-| 2026-12-29 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-anderson-knight-4507060391) | Anderson Knight | Glasgow, Scotland, United Kingdom | ❔ |
+| 2026-12-29 | [Assistant Financial Accountant](https://www.linkedin.com/jobs/view/assistant-financial-accountant-at-stonegate-4507074044) | Stonegate | Lacock, England, United Kingdom | ❔ |
+| 2026-12-29 | [Assistant Accountant](https://www.s1jobs.com/job/assistant-accountant-127948414) | Oliver Smith Recruitment | Glasgow Area, Scotland | ❔ |
 
 ## Top picks for each CV
 
@@ -63,6 +63,18 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Tuesday 29 December
+
+<details>
+<summary><b>17:18</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
+
+#### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-29 | [Assistant Financial Accountant](https://www.linkedin.com/jobs/view/assistant-financial-accountant-at-stonegate-4507074044) | Stonegate | Lacock, England, United Kingdom | ❔ |
+| 2026-12-29 | [Assistant Accountant](https://www.s1jobs.com/job/assistant-accountant-127948414) | Oliver Smith Recruitment | Glasgow Area, Scotland | ❔ |
+
+</details>
 
 <details>
 <summary><b>16:17</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
@@ -1769,53 +1781,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>17:21</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-22 | [Commercial Analyst – Unit Economics & Pricing](https://www.linkedin.com/jobs/view/commercial-analyst-%E2%80%93-unit-economics-pricing-at-m-kopa-4505421645) | M-KOPA | London, England, United Kingdom | ✅ |
-
-</details>
-
-<details>
-<summary><b>16:34</b> · hourly scan · <b>9 new</b> → Finance 7 · Credit 1 · Real Estate 1</summary>
-
-#### Finance (FP&A) CV: 7
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-22 | [Finance Analyst (Rosebank Asset/Project)](https://www.linkedin.com/jobs/view/finance-analyst-rosebank-asset-project-at-orion-group-4505412714) | Orion Group | Aberdeen, Scotland, United Kingdom | ✅ |
-| 2026-12-22 | [Assistant Management Accountant](https://www.linkedin.com/jobs/view/assistant-management-accountant-at-resulting-it-4505406869) | Resulting IT | Warrington, England, United Kingdom | ❔ |
-| 2026-12-22 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-ups-4504481157) | UPS | Woking, England, United Kingdom | ✅ |
-| 2026-12-22 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-str-4503500858) | STR | Aberdeen, Scotland, United Kingdom | ❔ |
-| 2026-12-22 | [Commercial Analyst](https://www.linkedin.com/jobs/view/commercial-analyst-at-formula-4505421260) | Formula. | London Area, United Kingdom | ❔ |
-| 2026-12-21 | [Regional Management Accountant](https://www.linkedin.com/jobs/view/regional-management-accountant-at-allison-homes-4504893222) | Allison Homes | Peterborough, England, United Kingdom | ❔ |
-| 2026-12-22 | [Commercial Analyst](https://www.linkedin.com/jobs/view/commercial-analyst-at-regional-city-airports-rca-4503513449) | Regional & City Airports | Exeter, England, United Kingdom | ❔ |
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-22 | [Associate - Debt Finance](https://jobs.ashbyhq.com/oaknorth/3321d6f8-a844-45ce-8914-5f80022a58e8) | OakNorth | Birmingham | ✅ |
-
-#### Real Estate CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| — | [Change Analyst - Business Readiness & Asset Management](https://www.reed.co.uk/jobs/change-analyst-business-readiness-asset-management/57707337) | Akkodis | London | ❔ |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1371)](#finance-fpa-cv-1371) · [Credit (192)](#credit-cv-192) · [Equity (59)](#equity-cv-59) · [Investment (197)](#investment-ib--pe-cv-197) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (202)](#other-fits-no-cv-closely-may-still-be-worth-a-look-202)
+Everything matched so far, newest first within each CV: [Finance (1373)](#finance-fpa-cv-1373) · [Credit (192)](#credit-cv-192) · [Equity (59)](#equity-cv-59) · [Investment (197)](#investment-ib--pe-cv-197) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (202)](#other-fits-no-cv-closely-may-still-be-worth-a-look-202)
 
-### Finance (FP&A) CV: 1371
+### Finance (FP&A) CV: 1373
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -1831,6 +1801,8 @@ Everything matched so far, newest first within each CV: [Finance (1371)](#financ
 | 2026-12-29 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-the-jockey-club-4507048427) | The Jockey Club | Newton-Le-Willows, England, United Kingdom | ❔ |
 | 2026-12-29 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-anderson-knight-4507060391) | Anderson Knight | Glasgow, Scotland, United Kingdom | ❔ |
 | 2026-12-29 | [Assistant Accountant](https://www.linkedin.com/jobs/view/assistant-accountant-at-fame-recruitment-4505091727) | Fame Recruitment | London Area, United Kingdom | ❔ |
+| 2026-12-29 | [Assistant Financial Accountant](https://www.linkedin.com/jobs/view/assistant-financial-accountant-at-stonegate-4507074044) | Stonegate | Lacock, England, United Kingdom | ❔ |
+| 2026-12-29 | [Assistant Accountant](https://www.s1jobs.com/job/assistant-accountant-127948414) | Oliver Smith Recruitment | Glasgow Area, Scotland | ❔ |
 | — | [Finance Business Partner](https://www.reed.co.uk/jobs/finance-business-partner/57715589) | Recruiit | Coventry, West Midlands (County) | ❔ |
 | 2026-12-29 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-one-ten-associates-4505818907) | One Ten Associates | London Area, United Kingdom | ❔ |
 | 2026-12-29 | [Management Partnership Accountant](https://www.linkedin.com/jobs/view/management-partnership-accountant-at-fora-4507045612) | Fora | London, England, United Kingdom | ❔ |
@@ -3990,7 +3962,7 @@ Everything matched so far, newest first within each CV: [Finance (1371)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>418 roles taken off the list because the firm closed the posting</summary>
+<summary>411 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -4405,12 +4377,5 @@ Everything matched so far, newest first within each CV: [Finance (1371)](#financ
 | Tue 22 Dec, 19:17 | Cash and reporting Accountant | Broster Buchanan |
 | Tue 22 Dec, 18:25 | Assistant Finance Business Partner | Nigel Wright Group |
 | Tue 22 Dec, 18:18 | Deputy Finance Business Partner | Manchester University NHS Foundation Trust |
-| Tue 22 Dec, 17:27 | Quantity Surveyor Allan Water House 102674 499262 | S1Jobs |
-| Tue 22 Dec, 16:45 | Management Accountant | Liddle & Anderson LLP |
-| Tue 22 Dec, 16:45 | Accountant | S1Jobs |
-| Tue 22 Dec, 16:45 | Management Accountant 1 Year Contract Part Time | S1Jobs |
-| Tue 22 Dec, 16:45 | Reporting Accountant | S1Jobs |
-| Tue 22 Dec, 16:45 | Trainee Finance Assistant Graduate | S1Jobs |
-| Tue 22 Dec, 16:37 | Finance Business Partner | Sellick Partnership |
 
 </details>

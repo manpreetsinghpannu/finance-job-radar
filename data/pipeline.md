@@ -5507,5 +5507,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/assistant-accountant/57715794 | Fame Recruitment Consultants Ltd | Assistant Accountant | London | note: via Reed
 - [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-st-gemma-s-hospice-4507061388 | St. Gemma's Hospice | Assistant Management Accountant | Greater Leeds Area | posted: 2026-12-29 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-anderson-knight-4507060391 | Anderson Knight | Finance Business Partner | Glasgow, Scotland, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-financial-accountant-at-stonegate-4507074044 | Stonegate | Assistant Financial Accountant | Lacock, England, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
+- [ ] https://www.s1jobs.com/job/assistant-accountant-127948414 | Oliver Smith Recruitment | Assistant Accountant | Glasgow Area, Scotland | posted: 2026-12-29 | note: via S1Jobs
 
 ## Processed
