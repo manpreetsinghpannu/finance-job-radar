@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Tue 29 Dec, 00:23** (UK time) · **2114 open roles** at 1264 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Tue 29 Dec, 01:20** (UK time) · **2114 open roles** at 1264 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Tue 29 Dec, 00:14** · hourly scan · checked 204 boards · **0 new roles**
+**Tue 29 Dec, 01:12** · hourly scan · checked 204 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Mon 28 Dec, 21:15** (1: Finance 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Tuesday 29 December
 
-<sub>Nothing new at: 00:14</sub>
+<sub>Nothing new at: 01:12, 00:14</sub>
 
 ### Monday 28 December
 
@@ -4050,7 +4050,7 @@ Everything matched so far, newest first within each CV: [Finance (1353)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>458 roles taken off the list because the firm closed the posting</summary>
+<summary>444 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -4498,19 +4498,5 @@ Everything matched so far, newest first within each CV: [Finance (1353)](#financ
 | Tue 22 Dec, 02:15 | Credit Data Commercial Specialist New Cardiff, London or Remote (UK) | Monzo9 |
 | Tue 22 Dec, 01:45 | Assistant Accountant | Kennedy Pearce Consulting |
 | Tue 22 Dec, 01:44 | Finance Business Partner (FTSE 250- multi role campaign) | JSS |
-| Tue 22 Dec, 00:24 | Assistant Management Accountant | Civic Recruitment Limited |
-| Tue 22 Dec, 00:24 | Group Financial Controller | Pennon Group |
-| Tue 22 Dec, 00:24 | Management Accountant | Hays Accounts and Finance |
-| Tue 22 Dec, 00:24 | Management Accountant | Brellis Recruitment |
-| Tue 22 Dec, 00:24 | Financial Analyst REAL Directs | Partners Group AG |
-| Tue 22 Dec, 00:24 | Treasury Assistant | Wrightbus |
-| Tue 22 Dec, 00:24 | Service Charge Accountant | Hugo Reeves Recruitment |
-| Tue 22 Dec, 00:24 | Systems Accountant | Look Ahead Care and Support |
-| Tue 22 Dec, 00:24 | Finance Associate | Independent Football Regulator |
-| Tue 22 Dec, 00:24 | FP&A Finance Analyst (FTC) | Tarmac |
-| Tue 22 Dec, 00:24 | Management Accountant - 6m Contract - Marks Sattin FS | Marks Sattin FS |
-| Tue 22 Dec, 00:24 | Credit Risk Analyst | Castle Trust Bank |
-| Tue 22 Dec, 00:24 | Accountant | Federation of European Biochemical Societies |
-| Tue 22 Dec, 00:24 | Financial Accountant | Travail Employment Group |
 
 </details>
