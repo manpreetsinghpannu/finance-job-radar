@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Tue 29 Dec, 07:22** (UK time) · **2109 open roles** at 1261 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Tue 29 Dec, 08:22** (UK time) · **2123 open roles** at 1272 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,15 +10,42 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Tue 29 Dec, 07:11** · hourly scan · checked 204 boards · **0 new roles**
+**Tue 29 Dec, 08:14** · hourly scan · checked 204 boards · **14 new roles**
 
-Nothing new this time. The last scan that found something was **Tue 29 Dec, 02:29** (2: Finance 1 · Other 1); open it in the scan log below.
+### Finance (FP&A) CV: 11
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-29 | [Assistant Management Accountant](https://www.adzuna.co.uk/jobs/details/6024302294) | RECfinancial | Leicester, Leicestershire | ❔ |
+| 2026-12-28 | [Assistant Accountant](https://www.adzuna.co.uk/jobs/details/6023646697) | MCS Group | Ballymena, Northern Ireland | ✅ |
+| 2026-12-28 | [Financial and Management Reporting Accountant](https://www.adzuna.co.uk/jobs/details/6023523434) | Yolo Group | UK | ✅ |
+| 2026-12-28 | [Assistant Cost Accountant](https://www.adzuna.co.uk/jobs/details/6023673955) | BTG Recruitment Ltd | UK | ❔ |
+| 2026-12-28 | [Junior Financial Accountant](https://www.adzuna.co.uk/jobs/details/6023523451) | Cabot Financial | UK | ❔ |
+| 2026-12-28 | [Junior Financial Controller](https://www.adzuna.co.uk/jobs/details/6023425516) | Nivoda | UK | ❔ |
+| 2026-12-28 | [Inflation Accountant](https://www.adzuna.co.uk/jobs/details/6023523424) | Pilgrim's Europe | UK | ✅ |
+| 2026-12-28 | [Internal Controls Financial Accountant](https://www.adzuna.co.uk/jobs/details/6023523595) | Red Engine | London, UK | ❔ |
+| 2026-12-28 | [Cost Accountant](https://www.adzuna.co.uk/jobs/details/6023673950) | BTG Recruitment Ltd | UK | ❔ |
+| 2026-12-28 | [Asset Accountant](https://www.adzuna.co.uk/jobs/details/6023523476) | Hutcheon Mearns Ltd | UK | ❔ |
+| 2026-12-29 | [SCUK Project Accountant](https://www.linkedin.com/jobs/view/scuk-project-accountant-at-santander-consumer-uk-plc-4507008638) | Santander Consumer (UK) plc | Redhill, England, United Kingdom | ❔ |
+
+### Equity CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-28 | [Quantitative Research Analyst](https://www.adzuna.co.uk/jobs/details/6023675072) | WMC Wellington Management Company LLP | UK | ❔ |
+
+### Investment (IB / PE) CV: 2
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-28 | [Analyst, Sponsor and Leveraged Finance](https://www.adzuna.co.uk/jobs/details/6023675103) | Huntington | UK | ❔ |
+| 2026-12-29 | [Restructuring & Insolvency Associate (3PQE)](https://www.adzuna.co.uk/jobs/details/6024102245) | QED Legal | North West London, London | ❔ |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days at firms with a sponsor licence, ranked on title fit, junior level, how recent, London and sponsor licence. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (281 matching)
+**Finance (FP&A) CV** (284 matching)
 
 1. [Junior Commercial Finance Business Partner SBH](https://diageo.wd3.myworkdayjobs.com/diageo_careers/job/London-England/Junior-Commercial-Finance-Business-Partner-SBH_JR1131384-1) · Diageo · London, England · posted 2026-12-15 · ✅
 2. [Commercial Finance Analyst](https://jobs.ashbyhq.com/multiverse/442c664c-b377-44d0-b820-1e766466ebc0) · Multiverse · London · UK · Remote · posted 2026-12-11 · ✅
@@ -58,6 +85,40 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Tuesday 29 December
+
+<details>
+<summary><b>08:14</b> · hourly scan · <b>14 new</b> → Finance 11 · Equity 1 · Investment 2</summary>
+
+#### Finance (FP&A) CV: 11
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-29 | [Assistant Management Accountant](https://www.adzuna.co.uk/jobs/details/6024302294) | RECfinancial | Leicester, Leicestershire | ❔ |
+| 2026-12-28 | [Assistant Accountant](https://www.adzuna.co.uk/jobs/details/6023646697) | MCS Group | Ballymena, Northern Ireland | ✅ |
+| 2026-12-28 | [Financial and Management Reporting Accountant](https://www.adzuna.co.uk/jobs/details/6023523434) | Yolo Group | UK | ✅ |
+| 2026-12-28 | [Assistant Cost Accountant](https://www.adzuna.co.uk/jobs/details/6023673955) | BTG Recruitment Ltd | UK | ❔ |
+| 2026-12-28 | [Junior Financial Accountant](https://www.adzuna.co.uk/jobs/details/6023523451) | Cabot Financial | UK | ❔ |
+| 2026-12-28 | [Junior Financial Controller](https://www.adzuna.co.uk/jobs/details/6023425516) | Nivoda | UK | ❔ |
+| 2026-12-28 | [Inflation Accountant](https://www.adzuna.co.uk/jobs/details/6023523424) | Pilgrim's Europe | UK | ✅ |
+| 2026-12-28 | [Internal Controls Financial Accountant](https://www.adzuna.co.uk/jobs/details/6023523595) | Red Engine | London, UK | ❔ |
+| 2026-12-28 | [Cost Accountant](https://www.adzuna.co.uk/jobs/details/6023673950) | BTG Recruitment Ltd | UK | ❔ |
+| 2026-12-28 | [Asset Accountant](https://www.adzuna.co.uk/jobs/details/6023523476) | Hutcheon Mearns Ltd | UK | ❔ |
+| 2026-12-29 | [SCUK Project Accountant](https://www.linkedin.com/jobs/view/scuk-project-accountant-at-santander-consumer-uk-plc-4507008638) | Santander Consumer (UK) plc | Redhill, England, United Kingdom | ❔ |
+
+#### Equity CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-28 | [Quantitative Research Analyst](https://www.adzuna.co.uk/jobs/details/6023675072) | WMC Wellington Management Company LLP | UK | ❔ |
+
+#### Investment (IB / PE) CV: 2
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-28 | [Analyst, Sponsor and Leveraged Finance](https://www.adzuna.co.uk/jobs/details/6023675103) | Huntington | UK | ❔ |
+| 2026-12-29 | [Restructuring & Insolvency Associate (3PQE)](https://www.adzuna.co.uk/jobs/details/6024102245) | QED Legal | North West London, London | ❔ |
+
+</details>
 
 <sub>Nothing new at: 07:11, 06:12, 05:31, 04:13, 03:13</sub>
 
@@ -1859,17 +1920,21 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1351)](#finance-fpa-cv-1351) · [Credit (192)](#credit-cv-192) · [Equity (58)](#equity-cv-58) · [Investment (192)](#investment-ib--pe-cv-192) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (205)](#other-fits-no-cv-closely-may-still-be-worth-a-look-205)
+Everything matched so far, newest first within each CV: [Finance (1362)](#finance-fpa-cv-1362) · [Credit (192)](#credit-cv-192) · [Equity (59)](#equity-cv-59) · [Investment (194)](#investment-ib--pe-cv-194) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (205)](#other-fits-no-cv-closely-may-still-be-worth-a-look-205)
 
-### Finance (FP&A) CV: 1351
+### Finance (FP&A) CV: 1362
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| 2026-12-29 | [Assistant Management Accountant](https://www.adzuna.co.uk/jobs/details/6024302294) | RECfinancial | Leicester, Leicestershire | ❔ |
 | 2026-12-29 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-one-ten-associates-4505818907) | One Ten Associates | London Area, United Kingdom | ❔ |
+| 2026-12-29 | [SCUK Project Accountant](https://www.linkedin.com/jobs/view/scuk-project-accountant-at-santander-consumer-uk-plc-4507008638) | Santander Consumer (UK) plc | Redhill, England, United Kingdom | ❔ |
 | 2026-12-28 | [Junior Commercial Finance Analyst](https://www.linkedin.com/jobs/view/junior-commercial-finance-analyst-at-fin-search-4504776581) | Fin Search | Bradford, England, United Kingdom | ❔ |
 | 2026-12-28 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-at-agora-talent-4505043052) | Agora Talent | London Area, United Kingdom | ✅ |
 | 2026-12-28 | [Junior Group Accountant- Finalist](https://www.linkedin.com/jobs/view/junior-group-accountant-finalist-at-secret-escapes-4505020009) | Secret Escapes | London Area, United Kingdom | ✅ |
 | 2026-12-28 | [Junior Group Accountant](https://www.linkedin.com/jobs/view/junior-group-accountant-at-secret-escapes-4505001792) | Secret Escapes | London Area, United Kingdom | ✅ |
+| 2026-12-28 | [Assistant Accountant](https://www.adzuna.co.uk/jobs/details/6023646697) | MCS Group | Ballymena, Northern Ireland | ✅ |
+| 2026-12-28 | [Financial and Management Reporting Accountant](https://www.adzuna.co.uk/jobs/details/6023523434) | Yolo Group | UK | ✅ |
 | 2026-12-28 | [Paraplanner - Independent Financial Planning](https://www.linkedin.com/jobs/view/paraplanner-independent-financial-planning-at-gmp-worldwide-4499884376) | GMP Worldwide | Cheltenham, England, United Kingdom | ❔ |
 | 2026-12-28 | [Management Accountant 1 Year Contract Part Time](https://www.s1jobs.com/job/management-accountant-1-year-contract-part-time-127947242) | Ferguson Transport & Shipping | Highland, Scotland | ❔ |
 | 2026-12-28 | [Management Accountant](https://www.s1jobs.com/job/management-accountant-127947234) | Ferguson Transport & Shipping | Scotland | ❔ |
@@ -1879,14 +1944,21 @@ Everything matched so far, newest first within each CV: [Finance (1351)](#financ
 | 2026-12-28 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-investigo-4506823675) | Investigo | London Area, United Kingdom | ✅ |
 | 2026-12-28 | [Assistant Accountant](https://www.linkedin.com/jobs/view/assistant-accountant-at-escape-recruitment-services-4503778226) | Escape Recruitment Services | Dunfermline, Scotland, United Kingdom | ❔ |
 | 2026-12-28 | [Reporting Accountant](https://www.s1jobs.com/job/reporting-accountant-127947237) | Ferguson Transport & Shipping | Highland, Scotland | ❔ |
+| 2026-12-28 | [Assistant Cost Accountant](https://www.adzuna.co.uk/jobs/details/6023673955) | BTG Recruitment Ltd | UK | ❔ |
+| 2026-12-28 | [Junior Financial Accountant](https://www.adzuna.co.uk/jobs/details/6023523451) | Cabot Financial | UK | ❔ |
+| 2026-12-28 | [Junior Financial Controller](https://www.adzuna.co.uk/jobs/details/6023425516) | Nivoda | UK | ❔ |
 | 2026-12-28 | [Commercial Financial Controller](https://www.linkedin.com/jobs/view/commercial-financial-controller-at-hilton-foods-uk-4504791803) | Hilton Foods UK | Huntingdon, England, United Kingdom | ✅ |
+| 2026-12-28 | [Inflation Accountant](https://www.adzuna.co.uk/jobs/details/6023523424) | Pilgrim's Europe | UK | ✅ |
 | 2026-12-28 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-soluna-london-flooring-4506682925) | Soluna London Flooring | London Area, United Kingdom | ❔ |
 | 2026-12-28 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-cmc-consulting-ltd-4504780864) | CMC Consulting Ltd | Greater London, England, United Kingdom | ❔ |
 | 2026-12-28 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-consumer-additions-and-consumer-exec-4505000551) | Consumer Additions and Consumer Exec | London Area, United Kingdom | ❔ |
+| 2026-12-28 | [Internal Controls Financial Accountant](https://www.adzuna.co.uk/jobs/details/6023523595) | Red Engine | London, UK | ❔ |
 | 2026-12-28 | [Accountant](https://www.s1jobs.com/job/accountant-127947175) | GH Resourcing limited | East Ayrshire, Scotland | ❔ |
 | 2026-12-28 | [Forensic Accountant](https://www.linkedin.com/jobs/view/forensic-accountant-at-gmp-worldwide-4497032559) | GMP Worldwide | Banbury, England, United Kingdom | ❔ |
 | 2026-12-28 | [Accountant](https://www.s1jobs.com/job/accountant-127947253) | Ferguson Transport & Shipping | Highland, Scotland | ❔ |
 | 2026-12-28 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-sumeru-inc-4505038327) | Sumeru Inc | Glasgow, Scotland, United Kingdom | ❔ |
+| 2026-12-28 | [Cost Accountant](https://www.adzuna.co.uk/jobs/details/6023673950) | BTG Recruitment Ltd | UK | ❔ |
+| 2026-12-28 | [Asset Accountant](https://www.adzuna.co.uk/jobs/details/6023523476) | Hutcheon Mearns Ltd | UK | ❔ |
 | 2026-12-28 | [Financial Reporting Specialist](https://www.linkedin.com/jobs/view/financial-reporting-specialist-at-anglo-american-4506689445) | Anglo American | London, England, United Kingdom | ✅ |
 | — | [European Financial Controller](https://www.reed.co.uk/jobs/european-financial-controller/57714480) | Michael Page Finance | London | ❔ |
 | — | [Financial Controller](https://www.reed.co.uk/jobs/financial-controller/57713222) | Atkins Clarke | Greater Manchester, Lancashire | ❔ |
@@ -3414,10 +3486,11 @@ Everything matched so far, newest first within each CV: [Finance (1351)](#financ
 | 2026-11-02 | [Credit Analyst](https://rothschildandco.wd3.myworkdayjobs.com/rothschildandco_lateral/job/London/Credit-Analyst_JR016652) | Rothschild & Co | London | ✅ |
 | 2026-10-28 | [Delegated Underwriting Analyst](https://msamlin.wd3.myworkdayjobs.com/msamlincareers/job/London/Delegated-Underwriting-Analyst_RQ14442) | MS Amlin | London | ✅ |
 
-### Equity CV: 58
+### Equity CV: 59
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| 2026-12-28 | [Quantitative Research Analyst](https://www.adzuna.co.uk/jobs/details/6023675072) | WMC Wellington Management Company LLP | UK | ❔ |
 | 2026-12-28 | [Portfolio Analyst - Part Time - 21 hours per week](https://www.linkedin.com/jobs/view/portfolio-analyst-part-time-21-hours-per-week-at-great-places-housing-group-4504789651) | Great Places Housing Group | Manchester Area, United Kingdom | ❔ |
 | 2026-12-23 | [Portfolio Analyst](https://www.linkedin.com/jobs/view/portfolio-analyst-at-ki-4504695729) | Ki | London, England, United Kingdom | ✅ |
 | 2026-12-23 | [Investment Analyst](https://www.linkedin.com/jobs/view/investment-analyst-at-sevet-4503824983) | Sevet | London Area, United Kingdom | ❔ |
@@ -3477,11 +3550,13 @@ Everything matched so far, newest first within each CV: [Finance (1351)](#financ
 | 2026-10-21 | [Quantitative Research Analyst](https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/London-GBR/Quantitative-Research-Analyst_R107074) | PIMCO | London, GBR | ✅ |
 | 2026-10-19 | [Quantitative Investment Analyst - Investment Data Insights](https://troweprice.wd5.myworkdayjobs.com/trowepriceinternational/job/London-Warwick-Court/Quantitative-Investment-Analyst---Investment-Data-Insights_83998-1) | T. Rowe Price | London, Warwick Court | ✅ |
 
-### Investment (IB / PE) CV: 192
+### Investment (IB / PE) CV: 194
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| 2026-12-29 | [Restructuring & Insolvency Associate (3PQE)](https://www.adzuna.co.uk/jobs/details/6024102245) | QED Legal | North West London, London | ❔ |
 | 2026-12-28 | [Associate 1-3 M&A - leading tech boutique London](https://www.linkedin.com/jobs/view/associate-1-3-m-a-leading-tech-boutique-london-at-circle-square-4506694847) | Circle Square | London Area, United Kingdom | ✅ |
+| 2026-12-28 | [Analyst, Sponsor and Leveraged Finance](https://www.adzuna.co.uk/jobs/details/6023675103) | Huntington | UK | ❔ |
 | 2026-12-28 | [Restructuring & Insolvency School or College Leaver, London, September 2027](https://www.linkedin.com/jobs/view/restructuring-insolvency-school-or-college-leaver-london-september-2027-at-azets-4499259117) | Azets | London, England, United Kingdom | ✅ |
 | 2026-12-28 | [Corporate Finance Partner](https://www.linkedin.com/jobs/view/corporate-finance-partner-at-gmp-worldwide-4446647499) | GMP Worldwide | Northampton, England, United Kingdom | ❔ |
 | 2026-12-27 | [Associate, Investment Banking](https://www.adzuna.co.uk/jobs/details/6022839180) | Bank of Montreal | UK | ✅ |

@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-26 from https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv. 2569 firms checked, 1074 matched, 1495 not found.
+Register: downloaded 2026-12-26 from https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv. 2579 firms checked, 1075 matched, 1504 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1495)
+## Not found (1504)
 
 - &Dine
 - 01Health
@@ -173,6 +173,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - BSI
 - BTG Eddisons
 - BTG Recruitment
+- BTG Recruitment Ltd
 - Baker Charles
 - Ballymore
 - Barbara Houghton Associates Limited
@@ -271,6 +272,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - CVC Marathon
 - CYA Ltd
 - CZ
+- Cabot Financial
 - Calastone
 - Camber Morris - Quantitative Talent
 - Camden Recruitment Partners
@@ -649,7 +651,9 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Hugo Reeves Recruitment
 - Hull College
 - Human Capital Partners Limited
+- Huntington
 - Huntress
+- Hutcheon Mearns Ltd
 - Hyered
 - Hyerhub
 - Hygen Energy
@@ -935,6 +939,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Nicholson Glover
 - Nick Buick Associates
 - Nigel Wright Recruitment
+- Nivoda
 - No1 Legal and Professional
 - Noble Legal Limited
 - North
@@ -1061,6 +1066,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Pure Search
 - PwC UK
 - Pybus Recruitment
+- QED Legal
 - QS Recruitment
 - Qh4 Consulting
 - Quanex
@@ -1071,6 +1077,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Quilter Cheviot
 - RD Financial Recruitment
 - RD Financial Recruitment Limited
+- RECfinancial
 - REFYT
 - RG Consultancy
 - RG Consultancy Ltd
@@ -1093,6 +1100,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Record Currency Management
 - Recruiit
 - RecruitME
+- Red Engine
 - Redress Scotland
 - Reed
 - Referment
@@ -1425,6 +1433,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - WINGSTOP UK&I
 - WM Morrisons
 - WM Trains
+- WMC Wellington Management Company LLP
 - WMJobs
 - WPR
 - WPS

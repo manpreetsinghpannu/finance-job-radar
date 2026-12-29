@@ -5468,5 +5468,19 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/accountant-at-sumeru-inc-4505038327 | Sumeru Inc | Accountant | Glasgow, Scotland, United Kingdom | posted: 2026-12-28 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/commodity-quantitative-analyst-at-camber-morris-quantitative-talent-4505054005 | Camber Morris - Quantitative Talent | Commodity Quantitative Analyst | London Area, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-controller-at-one-ten-associates-4505818907 | One Ten Associates | Financial Controller | London Area, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
+- [ ] https://www.adzuna.co.uk/jobs/details/6024302294 | RECfinancial | Assistant Management Accountant | Leicester, Leicestershire | posted: 2026-12-29 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6024102245 | QED Legal | Restructuring & Insolvency Associate (3PQE) | North West London, London | posted: 2026-12-29 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6023675103 | Huntington | Analyst, Sponsor and Leveraged Finance | UK | posted: 2026-12-28 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6023675072 | WMC Wellington Management Company LLP | Quantitative Research Analyst | UK | posted: 2026-12-28 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6023673955 | BTG Recruitment Ltd | Assistant Cost Accountant | UK | posted: 2026-12-28 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6023673950 | BTG Recruitment Ltd | Cost Accountant | UK | posted: 2026-12-28 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6023646697 | MCS Group | Assistant Accountant | Ballymena, Northern Ireland | posted: 2026-12-28 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6023523595 | Red Engine | Internal Controls Financial Accountant | London, UK | posted: 2026-12-28 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6023523476 | Hutcheon Mearns Ltd | Asset Accountant | UK | posted: 2026-12-28 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6023523424 | Pilgrim's Europe | Inflation Accountant | UK | posted: 2026-12-28 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6023523451 | Cabot Financial | Junior Financial Accountant | UK | posted: 2026-12-28 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6023523434 | Yolo Group | Financial and Management Reporting Accountant | UK | posted: 2026-12-28 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6023425516 | Nivoda | Junior Financial Controller | UK | posted: 2026-12-28 | note: via Adzuna
+- [ ] https://www.linkedin.com/jobs/view/scuk-project-accountant-at-santander-consumer-uk-plc-4507008638 | Santander Consumer (UK) plc | SCUK Project Accountant | Redhill, England, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
 
 ## Processed

@@ -1362,6 +1362,11 @@
    "register_name": null,
    "match": "none"
   },
+  "BTG Recruitment Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "BUCKINGHAMSHIRE NEW UNIVERSITY": {
    "licensed": true,
    "register_name": "Buckinghamshire New University",
@@ -2228,6 +2233,11 @@
    "match": "none"
   },
   "CZ": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Cabot Financial": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -5272,7 +5282,17 @@
    "register_name": "HUNTER BOND LIMITED",
    "match": "exact"
   },
+  "Huntington": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Huntress": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Hutcheon Mearns Ltd": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -7812,6 +7832,11 @@
    "register_name": "Nium Fintech Ltd",
    "match": "prefix"
   },
+  "Nivoda": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "No1 Legal and Professional": {
    "licensed": false,
    "register_name": null,
@@ -8952,6 +8977,11 @@
    "register_name": "QBE Management Services (UK) Limited",
    "match": "alias"
   },
+  "QED Legal": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "QS Recruitment": {
    "licensed": false,
    "register_name": null,
@@ -9038,6 +9068,11 @@
    "match": "none"
   },
   "RD Financial Recruitment Limited": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "RECfinancial": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -9216,6 +9251,11 @@
    "licensed": true,
    "register_name": "INTERNATIONAL RECRUITMENT SOLUTIONS LIMITED",
    "match": "exact"
+  },
+  "Red Engine": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Redhill Academy Trust": {
    "licensed": true,
@@ -12207,6 +12247,11 @@
    "register_name": null,
    "match": "none"
   },
+  "WMC Wellington Management Company LLP": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "WMJobs": {
    "licensed": false,
    "register_name": null,
@@ -12601,6 +12646,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Yolo Group": {
+   "licensed": true,
+   "register_name": "Yolo Inc",
+   "match": "exact"
   },
   "Yorkshire Building Society": {
    "licensed": true,
