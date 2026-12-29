@@ -7652,6 +7652,11 @@
    "register_name": "NHS Ayrshire and Arran",
    "match": "exact"
   },
+  "NHS Blood and Transplant": {
+   "licensed": true,
+   "register_name": "NHS Blood and Transplant",
+   "match": "exact"
+  },
   "NHS Lothian": {
    "licensed": true,
    "register_name": "NHS Lothian",

@@ -5489,5 +5489,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/fundingcircle/eed8a398-c8c4-4102-859c-8aefebb22122 | Funding Circle | Junior Capital Markets Operations Analyst | London · United Kingdom | posted: 2026-12-29
 - [ ] https://www.reed.co.uk/jobs/accountant/57715379 | TN Recruits | Accountant | Sittingbourne, Kent | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/financial-control-accountant/57715359 | SF Partners | Financial Control Accountant | Binley, Coventry, West Midlands (County) | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-nhs-blood-and-transplant-4501256239 | NHS Blood and Transplant | Finance Business Partner | England, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-analyst-12-month-ftc-at-virgin-media-o2-4505877558 | Virgin Media O2 | Commercial Analyst - 12 month FTC | Reading, England, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/junior-capital-markets-operations-analyst-at-funding-circle-uk-4507031645 | Funding Circle UK | Junior Capital Markets Operations Analyst | London, England, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/commercial-finance-analyst/57715475 | Vitae Financial Recruitment Limited | Commercial Finance Analyst | Luton, Bedfordshire | note: via Reed
 
 ## Processed
