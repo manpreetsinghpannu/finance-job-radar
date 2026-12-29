@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Tue 29 Dec, 22:00** (UK time) · **2128 open roles** at 1282 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Tue 29 Dec, 22:28** (UK time) · **2127 open roles** at 1282 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Tue 29 Dec, 21:47** · hourly scan · checked 204 boards · **0 new roles**
+**Tue 29 Dec, 22:16** · hourly scan · checked 204 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Tue 29 Dec, 21:16** (1: Finance 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Tuesday 29 December
 
-<sub>Nothing new at: 21:47</sub>
+<sub>Nothing new at: 22:16, 21:47</sub>
 
 <details>
 <summary><b>21:16</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1755,13 +1755,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 22:17</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1370)](#finance-fpa-cv-1370) · [Credit (191)](#credit-cv-191) · [Equity (59)](#equity-cv-59) · [Investment (197)](#investment-ib--pe-cv-197) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (200)](#other-fits-no-cv-closely-may-still-be-worth-a-look-200)
+Everything matched so far, newest first within each CV: [Finance (1369)](#finance-fpa-cv-1369) · [Credit (191)](#credit-cv-191) · [Equity (59)](#equity-cv-59) · [Investment (197)](#investment-ib--pe-cv-197) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (200)](#other-fits-no-cv-closely-may-still-be-worth-a-look-200)
 
-### Finance (FP&A) CV: 1370
+### Finance (FP&A) CV: 1369
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2391,7 +2389,6 @@ Everything matched so far, newest first within each CV: [Finance (1370)](#financ
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57678253) | Ethos Talent | Northampton, Northamptonshire | ❔ |
 | 2026-12-11 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-eaton-syalon-ltd-4501387219) | Eaton Syalon Ltd | Derbyshire, England, United Kingdom | ❔ |
 | 2026-12-11 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-uk-hydrographic-office-4499513356) | UK Hydrographic Office | Taunton, England, United Kingdom | ❔ |
-| 2026-12-11 | [Part-Time Management Accountant](https://www.reed.co.uk/jobs/part-time-management-accountant/57677224) | Hays Specialist Recruitment Limited | Telford, Shropshire | ❔ |
 | 2026-12-11 | [Junior Treasury Dealer](https://www.linkedin.com/jobs/view/junior-treasury-dealer-at-prime-personnel-4499138277) | Prime Personnel | London Area, United Kingdom | ❔ |
 | 2026-12-11 | [Treasury Assistant](https://www.linkedin.com/jobs/view/treasury-assistant-at-brewdog-4500132104) | BrewDog | Aberdeenshire, Scotland, United Kingdom | ❔ |
 | — | [Interim Technical Accountant](https://www.reed.co.uk/jobs/interim-technical-accountant/57677042) | Grant Thornton | London | ✅ |
@@ -3936,6 +3933,7 @@ Everything matched so far, newest first within each CV: [Finance (1370)](#financ
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Tue 29 Dec, 22:27 | Part-Time Management Accountant | Hays Specialist Recruitment Limited |
 | Tue 29 Dec, 21:50 | Junior Commercial Finance Analyst | Fin Search |
 | Tue 29 Dec, 21:49 | Financial Accountant (Part-Qualified) | DV8fashion |
 | Tue 29 Dec, 21:18 | Junior Accountant | Centralis Group |
@@ -4349,6 +4347,5 @@ Everything matched so far, newest first within each CV: [Finance (1370)](#financ
 | Tue 22 Dec, 23:21 | Assistant Quantity Surveyor | Gibson Recruitment Limited |
 | Tue 22 Dec, 23:16 | Financial Planning Specialist | NatWest Group |
 | Tue 22 Dec, 23:14 | Entry Level Commercial Finance Analyst | Medpace |
-| Tue 22 Dec, 22:19 | Assistant Accountant | Seymour John |
 
 </details>
