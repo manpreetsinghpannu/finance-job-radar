@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Tue 29 Dec, 01:20** (UK time) · **2114 open roles** at 1264 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Tue 29 Dec, 02:18** (UK time) · **2111 open roles** at 1262 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Tue 29 Dec, 01:12** · hourly scan · checked 204 boards · **0 new roles**
+**Tue 29 Dec, 02:09** · hourly scan · checked 204 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Mon 28 Dec, 21:15** (1: Finance 1); open it in the scan log below.
 
@@ -18,10 +18,10 @@ Nothing new this time. The last scan that found something was **Mon 28 Dec, 21:1
 
 Best two open roles for each CV from the last 21 days at firms with a sponsor licence, ranked on title fit, junior level, how recent, London and sponsor licence. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (282 matching)
+**Finance (FP&A) CV** (281 matching)
 
-1. [Commercial Finance Analyst - Retail Costs / Shrink](https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400103813) · Sainsbury's · London, London, United Kingdom · posted 2026-12-18 · ✅
-2. [Junior Commercial Finance Business Partner SBH](https://diageo.wd3.myworkdayjobs.com/diageo_careers/job/London-England/Junior-Commercial-Finance-Business-Partner-SBH_JR1131384-1) · Diageo · London, England · posted 2026-12-15 · ✅
+1. [Junior Commercial Finance Business Partner SBH](https://diageo.wd3.myworkdayjobs.com/diageo_careers/job/London-England/Junior-Commercial-Finance-Business-Partner-SBH_JR1131384-1) · Diageo · London, England · posted 2026-12-15 · ✅
+2. [Commercial Finance Analyst](https://jobs.ashbyhq.com/multiverse/442c664c-b377-44d0-b820-1e766466ebc0) · Multiverse · London · UK · Remote · posted 2026-12-11 · ✅
 
 **Credit CV** (47 matching)
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Tuesday 29 December
 
-<sub>Nothing new at: 01:12, 00:14</sub>
+<sub>Nothing new at: 02:09, 01:12, 00:14</sub>
 
 ### Monday 28 December
 
@@ -1887,13 +1887,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 03:13, 02:14, 01:35</sub>
+<sub>Nothing new at: 03:13</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1353)](#finance-fpa-cv-1353) · [Credit (195)](#credit-cv-195) · [Equity (58)](#equity-cv-58) · [Investment (193)](#investment-ib--pe-cv-193) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (204)](#other-fits-no-cv-closely-may-still-be-worth-a-look-204)
+Everything matched so far, newest first within each CV: [Finance (1351)](#finance-fpa-cv-1351) · [Credit (194)](#credit-cv-194) · [Equity (58)](#equity-cv-58) · [Investment (193)](#investment-ib--pe-cv-193) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (204)](#other-fits-no-cv-closely-may-still-be-worth-a-look-204)
 
-### Finance (FP&A) CV: 1353
+### Finance (FP&A) CV: 1351
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2190,7 +2190,6 @@ Everything matched so far, newest first within each CV: [Finance (1353)](#financ
 | 2026-12-19 | [Finance Associate](https://www.linkedin.com/jobs/view/finance-associate-at-intact-insurance-uk-4504325825) | Intact Insurance UK | Liverpool, England, United Kingdom | ❔ |
 | 2026-12-19 | [Systems Accountant](https://www.reed.co.uk/jobs/systems-accountant/57697493) | Look Ahead Care, Support and Housing | London | ❔ |
 | 2026-12-19 | [Financial Controller](https://www.reed.co.uk/jobs/financial-controller/57699223) | Harper May Ltd | Waltham Cross, Hertfordshire | ❔ |
-| 2026-12-18 | [Commercial Finance Analyst - Retail Costs / Shrink](https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400103813) | Sainsbury's | London, London, United Kingdom | ✅ |
 | 2026-12-18 | [Financial Planning & Analysis (FP&A) Consultant](https://www.linkedin.com/jobs/view/financial-planning-analysis-fp-a-consultant%C2%A0-at-kainos-4504302004) | Kainos | Belfast, Northern Ireland, United Kingdom | ✅ |
 | 2026-12-18 | [Commercial Finance Business Partner](https://www.linkedin.com/jobs/view/commercial-finance-business-partner-at-mediq-uk-4504113772) | Mediq UK | Castle Donington, England, United Kingdom | ❔ |
 | 2026-12-18 | [Commercial Finance Business Partner](https://www.linkedin.com/jobs/view/commercial-finance-business-partner-at-cgp-books-4502555226) | CGP Books | Broughton In Furness, England, United Kingdom | ❔ |
@@ -3167,7 +3166,6 @@ Everything matched so far, newest first within each CV: [Finance (1353)](#financ
 | — | [Finance Business Partner](https://www.reed.co.uk/jobs/finance-business-partner/57572729) | Morgan Law | London | ❔ |
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57571916) | Kenton Black Finance | Preston, Lancashire | ❔ |
 | 2026-11-16 | [Interim Management Accountant](https://www.reed.co.uk/jobs/interim-management-accountant/57576001) | Robert Walters | Manchester, Lancashire | ✅ |
-| 2026-11-16 | [Pricing Analyst, Container Shipping, Asia Europe Trade](https://www.reed.co.uk/jobs/pricing-analyst-container-shipping-asia-europe-trade/57579945) | Ocean Network Express (Europe) Ltd | London | ✅ |
 | 2026-11-16 | [Group Management Accountant](https://www.reed.co.uk/jobs/group-management-accountant/57579996) | Hays Specialist Recruitment Limited | London | ❔ |
 | 2026-11-16 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-arup-4489748521) | Arup | London, England, United Kingdom | ❔ |
 | 2026-11-16 | [Financial Accountant](https://www.reed.co.uk/jobs/financial-accountant/57572548) | No1 Legal and Professional | Reading, Berkshire | ❔ |
@@ -3251,7 +3249,7 @@ Everything matched so far, newest first within each CV: [Finance (1353)](#financ
 | — | [assistant accountant](https://www.reed.co.uk/jobs/assistant-accountant/57658233) | Page Group | Cambridge, Cambridgeshire | ❔ |
 | — | [Financial Accountant](https://www.reed.co.uk/jobs/financial-accountant/57714446) | LHH Recruitment Solutions | Manchester, Lancashire | ✅ |
 
-### Credit CV: 195
+### Credit CV: 194
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3384,7 +3382,6 @@ Everything matched so far, newest first within each CV: [Finance (1353)](#financ
 | 2026-11-28 | [Risk Officer – Wealth Management Structured Credit](https://www.linkedin.com/jobs/view/risk-officer-%E2%80%93-wealth-management-structured-credit-at-deutsche-bank-4480529518) | Deutsche Bank | London, England, United Kingdom | ❔ |
 | 2026-11-28 | [Credit Specialist – Financial Support Team (Start Date: Monday 1st February 2027)](https://www.linkedin.com/jobs/view/credit-specialist-%E2%80%93-financial-support-team-start-date-monday-1st-february-2027-at-american-express-4487316873) | American Express | East Sussex, England, United Kingdom | ✅ |
 | 2026-11-27 | [Payment Operations & Risk Analyst](https://www.linkedin.com/jobs/view/payment-operations-risk-analyst-at-jd-com-4443791386) | JD.COM | Greater London, England, United Kingdom | ✅ |
-| 2026-11-27 | [Credit Assistant](https://www.linkedin.com/jobs/view/credit-assistant-at-punch-pubs-co-4489942334) | Punch Pubs & Co | Burton Upon Trent, England, United Kingdom | ❔ |
 | — | [Credit structuring, asset side](https://careers.nomura.com/Nomura/job/London-Credit-structuring%2C-asset-side-Lond-EC4R-3AB/1454017900/) | Nomura | London | ✅ |
 | 2026-11-26 | [Credit Officer](https://www.linkedin.com/jobs/view/credit-officer-at-radius-4487745097) | Radius | Crewe, England, United Kingdom | ✅ |
 | 2026-11-26 | [Market Risk Control Specialist - Structured Rates](https://www.linkedin.com/jobs/view/market-risk-control-specialist-structured-rates-at-ubs-4474978358) | UBS | London, England, United Kingdom | ❔ |
@@ -4054,6 +4051,9 @@ Everything matched so far, newest first within each CV: [Finance (1353)](#financ
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Tue 29 Dec, 02:17 | Pricing Analyst, Container Shipping, Asia Europe Trade | Ocean Network Express (Europe) Ltd |
+| Tue 29 Dec, 02:12 | Commercial Finance Analyst - Retail Costs / Shrink | Sainsbury's |
+| Tue 29 Dec, 02:11 | Credit Assistant | Punch Pubs & Co |
 | Tue 29 Dec, 00:23 | Non-Commodity Pricing Analyst | Brook Green Supply |
 | Tue 29 Dec, 00:23 | Practice Accountant | TPF Recruitment |
 | Tue 29 Dec, 00:23 | Broker Dealer Accountant | TD Bank |
@@ -4495,8 +4495,5 @@ Everything matched so far, newest first within each CV: [Finance (1353)](#financ
 | Tue 22 Dec, 02:23 | Management Accountant | Harmonic Group Ltd |
 | Tue 22 Dec, 02:23 | Management Accountant | VIA MATCH LIMITED |
 | Tue 22 Dec, 02:23 | Management Accountant | Zachary Daniels |
-| Tue 22 Dec, 02:15 | Credit Data Commercial Specialist New Cardiff, London or Remote (UK) | Monzo9 |
-| Tue 22 Dec, 01:45 | Assistant Accountant | Kennedy Pearce Consulting |
-| Tue 22 Dec, 01:44 | Finance Business Partner (FTSE 250- multi role campaign) | JSS |
 
 </details>
