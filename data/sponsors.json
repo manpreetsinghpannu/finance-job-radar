@@ -1402,6 +1402,11 @@
    "register_name": "Baker Hughes Energy Technology UK Limited",
    "match": "prefix"
   },
+  "Balanced Hiring": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Balfour Beatty plc": {
    "licensed": true,
    "register_name": "Balfour Beatty Group Employment Limited",

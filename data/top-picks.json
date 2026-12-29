@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T12:23:27.794Z",
+ "generated_at": "2026-12-29T13:25:14.568Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 287,
+   "matching": 288,
    "picks": [
     {
      "title": "Junior Commercial Finance Business Partner SBH",
@@ -121,8 +121,20 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 50,
+   "matching": 51,
    "picks": [
+    {
+     "title": "Executive, Corporate Finance",
+     "company": "Crowe UK",
+     "location": "Maidstone, England, United Kingdom",
+     "posted": "2026-12-29",
+     "url": "https://www.linkedin.com/jobs/view/executive-corporate-finance-at-crowe-uk-4435902213",
+     "score": 21,
+     "why": [
+      "Corporate Finance"
+     ],
+     "sponsor": true
+    },
     {
      "title": "Associate 1-3 M&A - leading tech boutique London",
      "company": "Circle Square",
@@ -132,18 +144,6 @@
      "score": 19,
      "why": [
       "M&A"
-     ],
-     "sponsor": true
-    },
-    {
-     "title": "Graduate Programme 2027 - ACA Deal Advisory",
-     "company": "Menzies LLP",
-     "location": "Manchester, England, United Kingdom",
-     "posted": "2026-12-25",
-     "url": "https://www.linkedin.com/jobs/view/graduate-programme-2027-aca-deal-advisory-at-menzies-llp-4465627187",
-     "score": 19,
-     "why": [
-      "Deal Advisory"
      ],
      "sponsor": true
     }
@@ -6899,11 +6899,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 10
   },
-  "https://www.linkedin.com/jobs/view/technical-accountant-at-skillfinder-international-4501984933": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 5
-  },
   "https://www.linkedin.com/jobs/view/management-accountant-at-warwick-employment-group-weg-4501969665": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -10878,6 +10873,36 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 24
+  },
+  "https://www.linkedin.com/jobs/view/executive-corporate-finance-at-crowe-uk-4435902213": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 21
+  },
+  "https://www.linkedin.com/jobs/view/management-accountant-at-balanced-hiring-4507034944": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/assistant-research-and-innovation-accountant-at-sheffield-teaching-hospitals-nhs-foundation-trust-4507049207": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/financial-planning-assistant-client-support-role-wealth-management-graduate-at-jj-search-limited-4505873965": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.linkedin.com/jobs/view/graduate-finance-broker-at-martin-veasey-talent-solutions-4505886198": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
+  },
+  "https://www.reed.co.uk/jobs/finance-business-partner/57715589": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 10
   }
  }
 }

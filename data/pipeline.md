@@ -5493,5 +5493,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/commercial-analyst-12-month-ftc-at-virgin-media-o2-4505877558 | Virgin Media O2 | Commercial Analyst - 12 month FTC | Reading, England, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/junior-capital-markets-operations-analyst-at-funding-circle-uk-4507031645 | Funding Circle UK | Junior Capital Markets Operations Analyst | London, England, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/commercial-finance-analyst/57715475 | Vitae Financial Recruitment Limited | Commercial Finance Analyst | Luton, Bedfordshire | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/executive-corporate-finance-at-crowe-uk-4435902213 | Crowe UK | Executive, Corporate Finance | Maidstone, England, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-balanced-hiring-4507034944 | Balanced Hiring | Management Accountant | Greater Bristol Area, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-research-and-innovation-accountant-at-sheffield-teaching-hospitals-nhs-foundation-trust-4507049207 | Sheffield Teaching Hospitals NHS Foundation Trust | Assistant Research and Innovation Accountant | Sheffield, England, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-planning-assistant-client-support-role-wealth-management-graduate-at-jj-search-limited-4505873965 | JJ SEARCH LIMITED | Financial Planning Assistant , Client Support Role , Wealth Management , Graduate | Worcester, England, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/graduate-finance-broker-at-martin-veasey-talent-solutions-4505886198 | Martin Veasey Talent Solutions | Graduate Finance Broker | City Of London, England, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/finance-business-partner/57715589 | Recruiit | Finance Business Partner | Coventry, West Midlands (County) | note: via Reed
 
 ## Processed
