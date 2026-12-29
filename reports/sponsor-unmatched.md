@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-26 from https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv. 2586 firms checked, 1077 matched, 1509 not found.
+Register: downloaded 2026-12-26 from https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv. 2587 firms checked, 1077 matched, 1510 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1509)
+## Not found (1510)
 
 - &Dine
 - 01Health
@@ -63,6 +63,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Aldi UK
 - Aldrich & Co
 - Alexander Chapman
+- Alexander Charles
 - Alexander Daniels Finance Recruitment
 - Alexander Lloyd
 - Alf Recruit Limited
