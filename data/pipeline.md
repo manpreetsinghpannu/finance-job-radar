@@ -5503,5 +5503,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-the-jockey-club-4507048427 | The Jockey Club | Finance Business Partner | Newton-Le-Willows, England, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-controller-%C2%A390-000-plus-10%25-bonus-location-see-below-at-alexander-charles-4505302007 | Alexander Charles | Financial Controller £90,000 plus 10% bonus location see below | London Area, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/accountant-at-junction-17-cars-4507035792 | Junction 17 Cars | Accountant | Peterborough, England, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/assistant-accountant-at-fame-recruitment-4505091727 | Fame Recruitment | Assistant Accountant | London Area, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/assistant-accountant/57715794 | Fame Recruitment Consultants Ltd | Assistant Accountant | London | note: via Reed
 
 ## Processed
