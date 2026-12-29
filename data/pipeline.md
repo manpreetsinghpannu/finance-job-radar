@@ -5509,5 +5509,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-anderson-knight-4507060391 | Anderson Knight | Finance Business Partner | Glasgow, Scotland, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/assistant-financial-accountant-at-stonegate-4507074044 | Stonegate | Assistant Financial Accountant | Lacock, England, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
 - [ ] https://www.s1jobs.com/job/assistant-accountant-127948414 | Oliver Smith Recruitment | Assistant Accountant | Glasgow Area, Scotland | posted: 2026-12-29 | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-18month-ftc-at-bpa-british-pipeline-agency-limited-4506229921 | BPA - British Pipeline Agency Limited | Financial Analyst - 18month FTC | Hemel Hempstead, England, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
 
 ## Processed

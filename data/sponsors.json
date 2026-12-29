@@ -1332,6 +1332,11 @@
    "register_name": "BP plc",
    "match": "alias"
   },
+  "BPA - British Pipeline Agency Limited": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "BPX Electro Mechanical Co. Ltd": {
    "licensed": true,
    "register_name": "BPX Electro Mechanical Co Lt",

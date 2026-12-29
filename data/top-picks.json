@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T17:30:49.337Z",
+ "generated_at": "2026-12-29T18:27:41.683Z",
  "order": [
   "finance",
   "credit",
@@ -7214,11 +7214,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 7
   },
-  "https://www.s1jobs.com/job/interim-management-accountant-127896423": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
   "https://www.linkedin.com/jobs/view/junior-commercial-management-accountant-at-mitsubishi-heavy-industries-air-conditioning-europe-4502706590": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -7288,11 +7283,6 @@
    "id": "real_estate",
    "cv": "Real Estate CV",
    "score": 19
-  },
-  "https://www.s1jobs.com/job/accountant-127896437": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
   },
   "https://www.linkedin.com/jobs/view/m-a-ai-analyst-recent-graduates-at-vela-software-4502748084": {
    "id": "investment",
@@ -10913,6 +10903,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/financial-analyst-18month-ftc-at-bpa-british-pipeline-agency-limited-4506229921": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
   }
  }
 }
