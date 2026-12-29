@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T10:19:10.287Z",
+ "generated_at": "2026-12-29T11:24:02.739Z",
  "order": [
   "finance",
   "credit",
@@ -121,7 +121,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 48,
+   "matching": 49,
    "picks": [
     {
      "title": "Associate 1-3 M&A - leading tech boutique London",
@@ -7079,21 +7079,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 13
   },
-  "https://www.s1jobs.com/job/quantity-surveyor-127896369": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
-  "https://www.s1jobs.com/job/financial-accountant-127896388": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
-  },
-  "https://www.s1jobs.com/job/graduate-quantity-surveyor-assistant-quantity-surveyor-127896366": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
   "https://www.linkedin.com/jobs/view/finance-business-partner-revenue-growth-at-flightstory-4489756803": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -10863,6 +10848,21 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
+  },
+  "https://jobs.ashbyhq.com/fundingcircle/eed8a398-c8c4-4102-859c-8aefebb22122": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 16
+  },
+  "https://www.reed.co.uk/jobs/accountant/57715379": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 4
+  },
+  "https://www.reed.co.uk/jobs/financial-control-accountant/57715359": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 4
   }
  }
 }

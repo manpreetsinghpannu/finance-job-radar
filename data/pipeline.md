@@ -5486,4 +5486,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-international-beverage-4507008964 | International Beverage | Financial Analyst | Airdrie, Scotland, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-controller-at-omni-rms-4507010870 | Omni RMS | Financial Controller | Northern Ireland, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
 
+- [ ] https://jobs.ashbyhq.com/fundingcircle/eed8a398-c8c4-4102-859c-8aefebb22122 | Funding Circle | Junior Capital Markets Operations Analyst | London · United Kingdom | posted: 2026-12-29
+- [ ] https://www.reed.co.uk/jobs/accountant/57715379 | TN Recruits | Accountant | Sittingbourne, Kent | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/financial-control-accountant/57715359 | SF Partners | Financial Control Accountant | Binley, Coventry, West Midlands (County) | note: via Reed
+
 ## Processed
