@@ -10512,6 +10512,11 @@
    "register_name": null,
    "match": "none"
   },
+  "St. Gemma's Hospice": {
+   "licensed": true,
+   "register_name": "St. Gemma s Hospice",
+   "match": "exact"
+  },
   "St. Helens and Knowsley Teaching Hospitals NHS Trust": {
    "licensed": false,
    "register_name": null,

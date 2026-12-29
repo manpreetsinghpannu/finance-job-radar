@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Tue 29 Dec, 15:18** (UK time) · **2131 open roles** at 1280 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Tue 29 Dec, 16:30** (UK time) · **2132 open roles** at 1281 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,20 +10,20 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Tue 29 Dec, 15:10** · hourly scan · checked 204 boards · **2 new roles**
+**Tue 29 Dec, 16:17** · hourly scan · checked 204 boards · **2 new roles**
 
 ### Finance (FP&A) CV: 2
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-29 | [Assistant Accountant](https://www.linkedin.com/jobs/view/assistant-accountant-at-fame-recruitment-4505091727) | Fame Recruitment | London Area, United Kingdom | ❔ |
-| — | [Assistant Accountant](https://www.reed.co.uk/jobs/assistant-accountant/57715794) | Fame Recruitment Consultants Ltd | London | ❔ |
+| 2026-12-29 | [Assistant Management Accountant](https://www.linkedin.com/jobs/view/assistant-management-accountant-at-st-gemma-s-hospice-4507061388) | St. Gemma's Hospice | Greater Leeds Area | ✅ |
+| 2026-12-29 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-anderson-knight-4507060391) | Anderson Knight | Glasgow, Scotland, United Kingdom | ❔ |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days at firms with a sponsor licence, ranked on title fit, junior level, how recent, London and sponsor licence. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (288 matching)
+**Finance (FP&A) CV** (289 matching)
 
 1. [Junior Commercial Finance Business Partner SBH](https://diageo.wd3.myworkdayjobs.com/diageo_careers/job/London-England/Junior-Commercial-Finance-Business-Partner-SBH_JR1131384-1) · Diageo · London, England · posted 2026-12-15 · ✅
 2. [Commercial Finance Analyst](https://jobs.ashbyhq.com/multiverse/442c664c-b377-44d0-b820-1e766466ebc0) · Multiverse · London · UK · Remote · posted 2026-12-11 · ✅
@@ -63,6 +63,18 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Tuesday 29 December
+
+<details>
+<summary><b>16:17</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
+
+#### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-29 | [Assistant Management Accountant](https://www.linkedin.com/jobs/view/assistant-management-accountant-at-st-gemma-s-hospice-4507061388) | St. Gemma's Hospice | Greater Leeds Area | ✅ |
+| 2026-12-29 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-anderson-knight-4507060391) | Anderson Knight | Glasgow, Scotland, United Kingdom | ❔ |
+
+</details>
 
 <details>
 <summary><b>15:10</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
@@ -1801,14 +1813,15 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1370)](#finance-fpa-cv-1370) · [Credit (192)](#credit-cv-192) · [Equity (59)](#equity-cv-59) · [Investment (197)](#investment-ib--pe-cv-197) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (202)](#other-fits-no-cv-closely-may-still-be-worth-a-look-202)
+Everything matched so far, newest first within each CV: [Finance (1371)](#finance-fpa-cv-1371) · [Credit (192)](#credit-cv-192) · [Equity (59)](#equity-cv-59) · [Investment (197)](#investment-ib--pe-cv-197) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (202)](#other-fits-no-cv-closely-may-still-be-worth-a-look-202)
 
-### Finance (FP&A) CV: 1370
+### Finance (FP&A) CV: 1371
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | — | [Commercial Finance Analyst](https://www.reed.co.uk/jobs/commercial-finance-analyst/57715475) | Vitae Financial Recruitment Limited | Luton, Bedfordshire | ❔ |
 | 2026-12-29 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-international-beverage-4507008964) | International Beverage | Airdrie, Scotland, United Kingdom | ✅ |
+| 2026-12-29 | [Assistant Management Accountant](https://www.linkedin.com/jobs/view/assistant-management-accountant-at-st-gemma-s-hospice-4507061388) | St. Gemma's Hospice | Greater Leeds Area | ✅ |
 | 2026-12-29 | [Assistant Management Accountant](https://www.adzuna.co.uk/jobs/details/6024302294) | RECfinancial | Leicester, Leicestershire | ❔ |
 | 2026-12-29 | [Financial Planning Assistant , Client Support Role , Wealth Management , Graduate](https://www.linkedin.com/jobs/view/financial-planning-assistant-client-support-role-wealth-management-graduate-at-jj-search-limited-4505873965) | JJ SEARCH LIMITED | Worcester, England, United Kingdom | ❔ |
 | 2026-12-29 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-nhs-blood-and-transplant-4501256239) | NHS Blood and Transplant | England, United Kingdom | ✅ |
@@ -1816,6 +1829,7 @@ Everything matched so far, newest first within each CV: [Finance (1370)](#financ
 | 2026-12-29 | [Assistant Research and Innovation Accountant](https://www.linkedin.com/jobs/view/assistant-research-and-innovation-accountant-at-sheffield-teaching-hospitals-nhs-foundation-trust-4507049207) | Sheffield Teaching Hospitals NHS Foundation Trust | Sheffield, England, United Kingdom | ✅ |
 | 2026-12-29 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-balanced-hiring-4507034944) | Balanced Hiring | Greater Bristol Area, United Kingdom | ❔ |
 | 2026-12-29 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-the-jockey-club-4507048427) | The Jockey Club | Newton-Le-Willows, England, United Kingdom | ❔ |
+| 2026-12-29 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-anderson-knight-4507060391) | Anderson Knight | Glasgow, Scotland, United Kingdom | ❔ |
 | 2026-12-29 | [Assistant Accountant](https://www.linkedin.com/jobs/view/assistant-accountant-at-fame-recruitment-4505091727) | Fame Recruitment | London Area, United Kingdom | ❔ |
 | — | [Finance Business Partner](https://www.reed.co.uk/jobs/finance-business-partner/57715589) | Recruiit | Coventry, West Midlands (County) | ❔ |
 | 2026-12-29 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-one-ten-associates-4505818907) | One Ten Associates | London Area, United Kingdom | ❔ |
@@ -2056,7 +2070,6 @@ Everything matched so far, newest first within each CV: [Finance (1370)](#financ
 | 2026-12-21 | [Finance Analyst - Revenue](https://www.linkedin.com/jobs/view/finance-analyst-revenue-at-goodman-masson-4504041669) | Goodman Masson | Maidenhead, England, United Kingdom | ✅ |
 | 2026-12-21 | [Junior Management Accountant](https://www.linkedin.com/jobs/view/junior-management-accountant-at-atlas-copco-group-4504039784) | Atlas Copco Group | Deeside, Wales, United Kingdom | ✅ |
 | 2026-12-21 | [Financial Planning Analyst](https://www.linkedin.com/jobs/view/financial-planning-analyst-at-jss-4502873024) | JSS | London Area, United Kingdom | ❔ |
-| 2026-12-21 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-ineos-automotive-4504568826) | INEOS Automotive | London, England, United Kingdom | ❔ |
 | 2026-12-21 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-jss-4502889089) | JSS | London Area, United Kingdom | ❔ |
 | 2026-12-21 | [Associate FP&A Analyst](https://www.linkedin.com/jobs/view/associate-fp-a-analyst-at-buro-happold-engineer-india-private-limited-4504573710) | Buro Happold Engineer India Private Limited | Bath, England, United Kingdom | ❔ |
 | 2026-12-21 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-kitt-4504572748) | Kitt | London, England, United Kingdom | ✅ |
@@ -3981,6 +3994,7 @@ Everything matched so far, newest first within each CV: [Finance (1370)](#financ
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Tue 29 Dec, 16:18 | Finance Analyst | INEOS Automotive |
 | Tue 29 Dec, 15:13 | Assistant Management Accountant | ACCA Careers |
 | Tue 29 Dec, 15:12 | Structured Finance Analyst | U.S. Bank |
 | Tue 29 Dec, 14:38 | Assistant Management Accountant | S1Jobs |
@@ -4398,6 +4412,5 @@ Everything matched so far, newest first within each CV: [Finance (1370)](#financ
 | Tue 22 Dec, 16:45 | Reporting Accountant | S1Jobs |
 | Tue 22 Dec, 16:45 | Trainee Finance Assistant Graduate | S1Jobs |
 | Tue 22 Dec, 16:37 | Finance Business Partner | Sellick Partnership |
-| Tue 22 Dec, 15:23 | Management Accountant | Cooper Parry Finance Recruitment |
 
 </details>

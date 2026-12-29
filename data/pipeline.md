@@ -5505,5 +5505,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/accountant-at-junction-17-cars-4507035792 | Junction 17 Cars | Accountant | Peterborough, England, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/assistant-accountant-at-fame-recruitment-4505091727 | Fame Recruitment | Assistant Accountant | London Area, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/assistant-accountant/57715794 | Fame Recruitment Consultants Ltd | Assistant Accountant | London | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-st-gemma-s-hospice-4507061388 | St. Gemma's Hospice | Assistant Management Accountant | Greater Leeds Area | posted: 2026-12-29 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-anderson-knight-4507060391 | Anderson Knight | Finance Business Partner | Glasgow, Scotland, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
 
 ## Processed
