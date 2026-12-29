@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Tue 29 Dec, 03:27** (UK time) · **2112 open roles** at 1262 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Tue 29 Dec, 04:24** (UK time) · **2112 open roles** at 1262 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Tue 29 Dec, 03:13** · hourly scan · checked 204 boards · **0 new roles**
+**Tue 29 Dec, 04:13** · hourly scan · checked 204 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Tue 29 Dec, 02:29** (2: Finance 1 · Other 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Tuesday 29 December
 
-<sub>Nothing new at: 03:13</sub>
+<sub>Nothing new at: 04:13, 03:13</sub>
 
 <details>
 <summary><b>02:29</b> · hourly scan · <b>2 new</b> → Finance 1 · Other 1</summary>
@@ -1886,23 +1886,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-12-22 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-ineos-4505146519) | INEOS | London Area, United Kingdom | ❔ |
-
-</details>
-
-<details>
-<summary><b>04:14</b> · hourly scan · <b>2 new</b> → Finance 1 · Credit 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-22 | [Assistant Accountant](https://www.linkedin.com/jobs/view/assistant-accountant-at-vrs-uk-4503138973) | VRS UK | Crewe-By-Farndon, England, United Kingdom | ✅ |
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-22 | [Credit Research Analyst](https://www.linkedin.com/jobs/view/credit-research-analyst-at-covalent-capital-4504419054) | Covalent Capital | England, United Kingdom | ❔ |
 
 </details>
 
@@ -4065,7 +4048,7 @@ Everything matched so far, newest first within each CV: [Finance (1351)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>427 roles taken off the list because the firm closed the posting</summary>
+<summary>424 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -4493,8 +4476,5 @@ Everything matched so far, newest first within each CV: [Finance (1351)](#financ
 | Tue 22 Dec, 06:14 | NetSuite Accountant | Goodman Masson |
 | Tue 22 Dec, 05:20 | Strategy Analyst at Consumer Brands startup (£35-45k) | Jumpstart |
 | Tue 22 Dec, 05:14 | Finance Business Partner | Omexom UK |
-| Tue 22 Dec, 04:16 | Accountant - Gadbrook Manufacturing | Morrisons |
-| Tue 22 Dec, 04:16 | Finance Business Partner - Central Fulfilment Centre & Stock | Morrisons |
-| Tue 22 Dec, 04:15 | Graduate - Risk (m/f/d) - Manchester | targetjobs UK |
 
 </details>
