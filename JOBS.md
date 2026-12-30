@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Wed 30 Dec, 04:25** (UK time) · **2111 open roles** at 1274 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Wed 30 Dec, 05:27** (UK time) · **2109 open roles** at 1274 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Wed 30 Dec, 04:16** · hourly scan · checked 204 boards · **0 new roles**
+**Wed 30 Dec, 05:16** · hourly scan · checked 204 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Tue 29 Dec, 23:16** (1: Finance 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Wednesday 30 December
 
-<sub>Nothing new at: 04:16, 03:15, 02:40, 00:17</sub>
+<sub>Nothing new at: 05:16, 04:16, 03:15, 02:40, 00:17</sub>
 
 ### Tuesday 29 December
 
@@ -1678,13 +1678,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 05:12</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1357)](#finance-fpa-cv-1357) · [Credit (190)](#credit-cv-190) · [Equity (59)](#equity-cv-59) · [Investment (196)](#investment-ib--pe-cv-196) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (199)](#other-fits-no-cv-closely-may-still-be-worth-a-look-199)
+Everything matched so far, newest first within each CV: [Finance (1355)](#finance-fpa-cv-1355) · [Credit (190)](#credit-cv-190) · [Equity (59)](#equity-cv-59) · [Investment (196)](#investment-ib--pe-cv-196) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (199)](#other-fits-no-cv-closely-may-still-be-worth-a-look-199)
 
-### Finance (FP&A) CV: 1357
+### Finance (FP&A) CV: 1355
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2021,7 +2019,6 @@ Everything matched so far, newest first within each CV: [Finance (1357)](#financ
 | 2026-12-18 | [Project Finance Analyst](https://www.linkedin.com/jobs/view/project-finance-analyst-at-teksystems-4502531649) | TEKsystems | Bracknell, England, United Kingdom | ❔ |
 | 2026-12-18 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-ncr-atleos-4502968095) | NCR Atleos | Dundee, Scotland, United Kingdom | ❔ |
 | 2026-12-18 | [FP&A Analyst, D&M](https://www.linkedin.com/jobs/view/fp-a-analyst-d-m-at-cytiva-4502528971) | Cytiva | Little Chalfont, England, United Kingdom | ❔ |
-| 2026-12-18 | [Trainee Commercial Finance Broker](https://www.linkedin.com/jobs/view/trainee-commercial-finance-broker-at-martin-veasey-talent-solutions-4502946609) | Martin Veasey Talent Solutions | Northampton, England, United Kingdom | ❔ |
 | — | [Assistant Management Accountant](https://www.reed.co.uk/jobs/assistant-management-accountant/57698387) | Headstar | Leeds, West Yorkshire | ❔ |
 | 2026-12-18 | [Navy Command - Assistant Finance Business Partner](https://www.linkedin.com/jobs/view/navy-command-assistant-finance-business-partner-at-defence-infrastructure-organisation-dio-4504126985) | Defence Infrastructure Organisation | Faslane Port, Scotland, United Kingdom | ❔ |
 | 2026-12-18 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-agora-talent-4502556066) | Agora Talent | London Area, United Kingdom | ✅ |
@@ -2738,7 +2735,6 @@ Everything matched so far, newest first within each CV: [Finance (1357)](#financ
 | 2026-11-30 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-refresco-4496332758) | Refresco | Kegworth, England, United Kingdom | ❔ |
 | — | [Interim Qualified Accountant](https://www.reed.co.uk/jobs/interim-qualified-accountant/57624594) | Michael Page Finance | Southampton, Hampshire | ❔ |
 | 2026-11-29 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-goodman-masson-4495611210) | Goodman Masson | Greater London, England, United Kingdom | ✅ |
-| 2026-11-29 | [Interim Finance Business Partner - £400-500 Per Day](https://www.linkedin.com/jobs/view/interim-finance-business-partner-%C2%A3400-500-per-day-at-we-do-group-4496087663) | We Do Group | Farnborough, England, United Kingdom | ✅ |
 | 2026-11-29 | [Technical & Reporting Accountant](https://www.linkedin.com/jobs/view/technical-reporting-accountant-at-canonical-4434708896) | Canonical | London, England, United Kingdom | ✅ |
 | 2026-11-29 | [Finance Business Partner](https://www.reed.co.uk/jobs/finance-business-partner/57621671) | Hays Specialist Recruitment Limited | Crawley, West Sussex | ❔ |
 | — | [Finance Accountant](https://www.reed.co.uk/jobs/finance-accountant/57615296) | Consula Group LTD | Greater Manchester, Lancashire | ❔ |
@@ -3838,10 +3834,12 @@ Everything matched so far, newest first within each CV: [Finance (1357)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>389 roles taken off the list because the firm closed the posting</summary>
+<summary>387 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Wed 30 Dec, 05:19 | Interim Finance Business Partner - £400-500 Per Day | We Do Group |
+| Wed 30 Dec, 05:17 | Trainee Commercial Finance Broker | Martin Veasey Talent Solutions |
 | Wed 30 Dec, 02:49 | MSFS Fund Accountant – Analyst | via ScotJobsNet |
 | Wed 30 Dec, 02:43 | Finance Business Partner | Mayflex |
 | Wed 30 Dec, 02:42 | Graduate Trainee Accountant | targetjobs UK |
@@ -4227,9 +4225,5 @@ Everything matched so far, newest first within each CV: [Finance (1357)](#financ
 | Wed 23 Dec, 07:22 | Trading Assistant - Poultry | ASDA |
 | Wed 23 Dec, 06:25 | Management Accountant | SNG |
 | Wed 23 Dec, 06:23 | Treasury Dealer | Hays |
-| Wed 23 Dec, 05:18 | Assistant Property Accountant | JLL |
-| Wed 23 Dec, 05:15 | Management Accountant | Resulting IT |
-| Wed 23 Dec, 05:14 | Financial Analyst | Vanilla Recruitment |
-| Wed 23 Dec, 05:13 | Practice Accountant | Fin Search |
 
 </details>
