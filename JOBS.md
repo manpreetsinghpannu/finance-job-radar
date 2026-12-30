@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Wed 30 Dec, 07:29** (UK time) · **2100 open roles** at 1272 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Wed 30 Dec, 08:27** (UK time) · **2099 open roles** at 1272 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Wed 30 Dec, 07:15** · hourly scan · checked 204 boards · **1 new role**
+**Wed 30 Dec, 08:13** · hourly scan · checked 204 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| — | [Business Finance Analyst](https://jobs.janushenderson.com/job/London-Business-Finance-Analyst-EC2M-3AE/1461777700/) | Janus Henderson | London | ✅ |
+Nothing new this time. The last scan that found something was **Wed 30 Dec, 07:15** (1: Finance 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Wednesday 30 December
+
+<sub>Nothing new at: 08:13</sub>
 
 <details>
 <summary><b>07:15</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1633,28 +1631,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>08:26</b> · hourly scan · <b>2 new</b> → Finance 1 · Real Estate 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| — | [Management Accountant – Part Qualified](https://www.reed.co.uk/jobs/management-accountant--part-qualified/57708368) | Orka Financial | Bracknell, Berkshire | ❔ |
-
-#### Real Estate CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-23 | [Services Specialist - Asset Management](https://www.linkedin.com/jobs/view/services-specialist-asset-management-at-baker-hughes-4505625242) | Baker Hughes | Aberdeen, Scotland, United Kingdom | ✅ |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1350)](#finance-fpa-cv-1350) · [Credit (190)](#credit-cv-190) · [Equity (58)](#equity-cv-58) · [Investment (194)](#investment-ib--pe-cv-194) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (198)](#other-fits-no-cv-closely-may-still-be-worth-a-look-198)
+Everything matched so far, newest first within each CV: [Finance (1349)](#finance-fpa-cv-1349) · [Credit (190)](#credit-cv-190) · [Equity (58)](#equity-cv-58) · [Investment (194)](#investment-ib--pe-cv-194) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (198)](#other-fits-no-cv-closely-may-still-be-worth-a-look-198)
 
-### Finance (FP&A) CV: 1350
+### Finance (FP&A) CV: 1349
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2499,7 +2480,6 @@ Everything matched so far, newest first within each CV: [Finance (1350)](#financ
 | 2026-12-04 | [Undergraduate Business Controlling: Financial Planning, Reporting & Analysis](https://www.linkedin.com/jobs/view/undergraduate-business-controlling-financial-planning-reporting-analysis-at-uniper-4498574481) | Uniper | Birmingham, England, United Kingdom | ✅ |
 | 2026-12-04 | [Assistant Accountant](https://www.linkedin.com/jobs/view/assistant-accountant-at-taxassist-accountants-4498516360) | TaxAssist Accountants | Peterborough, England, United Kingdom | ✅ |
 | 2026-12-04 | [Assistant Accountant](https://www.linkedin.com/jobs/view/assistant-accountant-at-nottinghamshire-county-council-4498530066) | Nottinghamshire County Council | Nottinghamshire, England, United Kingdom | ✅ |
-| 2026-12-04 | [Assistant Financial Accountant](https://www.linkedin.com/jobs/view/assistant-financial-accountant-at-greene-king-4498551516) | Greene King | Bury St Edmunds, England, United Kingdom | ✅ |
 | 2026-12-04 | [Assistant Accountant](https://www.linkedin.com/jobs/view/assistant-accountant-at-shoosmiths-4498565895) | Shoosmiths | Manchester, England, United Kingdom | ✅ |
 | 2026-12-04 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-the-roof-gardens-4497597060) | The Roof Gardens | London, England, United Kingdom | ❔ |
 | 2026-12-04 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-white-horse-employment-4495781847) | White Horse Employment | Chippenham, England, United Kingdom | ❔ |
@@ -3797,10 +3777,11 @@ Everything matched so far, newest first within each CV: [Finance (1350)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>393 roles taken off the list because the firm closed the posting</summary>
+<summary>394 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Wed 30 Dec, 08:14 | Assistant Financial Accountant | Greene King |
 | Wed 30 Dec, 07:29 | Finance Analyst | S1Jobs |
 | Wed 30 Dec, 07:29 | Quantity Surveyor Quantity Surveyor | S1Jobs |
 | Wed 30 Dec, 07:27 | Part-Qualified Management Accountant | Platinum Recruitment Group |

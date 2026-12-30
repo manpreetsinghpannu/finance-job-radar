@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T07:29:20.700Z",
+ "generated_at": "2026-12-30T08:27:12.703Z",
  "order": [
   "finance",
   "credit",
@@ -4478,11 +4478,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10
-  },
-  "https://www.linkedin.com/jobs/view/assistant-financial-accountant-at-greene-king-4498551516": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
   },
   "https://www.reed.co.uk/jobs/fx-options-quantitative-analyst-python/57651635": {
    "id": "other",
