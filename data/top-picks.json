@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T05:27:45.310Z",
+ "generated_at": "2026-12-30T06:30:53.060Z",
  "order": [
   "finance",
   "credit",
@@ -2103,11 +2103,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10
-  },
-  "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210811189": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 9
   },
   "https://www.linkedin.com/jobs/view/client-accountant-at-savills-4477504899": {
    "id": "finance",
@@ -4264,11 +4259,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 5
   },
-  "https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Canary-Wharf-1-Churchill-Place/Quantitative-Analytics-Liquid-Financing-Analyst_JR-0000140565": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
   "https://www.linkedin.com/jobs/view/finance-business-partner-at-tate-recruitment-4496980299": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -4808,11 +4798,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
-  },
-  "https://citi.wd5.myworkdayjobs.com/2/job/Paris--France/Prime-Finance-Trader_261014557": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
   },
   "https://www.linkedin.com/jobs/view/assistant-accountant-18-months-fixed-term-contract-at-bio-techne-4465689090": {
    "id": "finance",
@@ -6563,11 +6548,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
-  },
-  "https://www.s1jobs.com/job/project-accountant-127890005": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
   },
   "https://www.linkedin.com/jobs/view/quantity-surveyor-at-walker-sime-4497068126": {
    "id": "other",
@@ -8419,11 +8399,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 14
   },
-  "https://www.reed.co.uk/jobs/management-accountant-6m-contract/57699380": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
-  },
   "https://www.s1jobs.com/job/quantity-surveyor-127919195": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -9809,11 +9784,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 4
   },
-  "https://www.s1jobs.com/job/transaction-services-executive-scotland-127935647": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 14
-  },
   "https://www.s1jobs.com/job/services-specialist-asset-management-127935090": {
    "id": "real_estate",
    "cv": "Real Estate CV",
@@ -10229,11 +10199,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 13
   },
-  "https://www.s1jobs.com/job/financial-analyst-glasgow-127943258": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 14
-  },
   "https://www.linkedin.com/jobs/view/financial-controller-at-universal-music-group-uk-4498805459": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -10638,11 +10603,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/investment-associate-at-virtus-data-centres-4505871291": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 10
   },
   "https://www.linkedin.com/jobs/view/financial-analyst-at-international-beverage-4507008964": {
    "id": "finance",
