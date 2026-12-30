@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-26 from https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv. 2599 firms checked, 1079 matched, 1520 not found.
+Register: downloaded 2026-12-26 from https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv. 2602 firms checked, 1080 matched, 1522 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1520)
+## Not found (1522)
 
 - &Dine
 - 01A Federal Reserve Bank of Boston
@@ -1017,6 +1017,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Panoramic Associates
 - Paragon Alpha - Hedge Fund Talent Business
 - Paragon Banking Group PLC
+- Paramount Retail Group
 - Parkside
 - Parkside Office Professional
 - Parkside Recruitment
@@ -1088,6 +1089,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Quest Search and Selection
 - Quest Search and Selection Ltd
 - Quilter Cheviot
+- RCQ Associates - Financial Markets Specialists
 - RD Financial Recruitment
 - RD Financial Recruitment Limited
 - RECfinancial
@@ -1527,7 +1529,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - via ScotJobsNet
 - Şişecam
 
-## Matched automatically by close name; worth a glance (158)
+## Matched automatically by close name; worth a glance (159)
 
 - 3S Money → 3S Money Club Limited (prefix)
 - AVEVA → AVEVA Solutions Ltd (prefix)
@@ -1578,6 +1580,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Equiteq → Equiteq Advisors Ltd (prefix)
 - Ethos → Ethos-tech ltd (prefix)
 - Fasanara → Fasanara Capital Ltd (prefix)
+- Fiduciam → FIDUCIAM ADVISORY LIMITED (prefix)
 - Finalto → Finalto Financial Services Ltd (prefix)
 - Form3 → Form3 Technology Limited (prefix)
 - GP Bullhound → GP Bullhound Corporate Finance Ltd (prefix)

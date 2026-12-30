@@ -4052,6 +4052,11 @@
    "register_name": "FIL Investment Management Limited",
    "match": "alias"
   },
+  "Fiduciam": {
+   "licensed": true,
+   "register_name": "FIDUCIAM ADVISORY LIMITED",
+   "match": "prefix"
+  },
   "Filtronic": {
    "licensed": true,
    "register_name": "Filtronic plc",
@@ -8497,6 +8502,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Paramount Retail Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Park Dean Resorts": {
    "licensed": true,
    "register_name": "Parkdean Resorts UK Limited",
@@ -9136,6 +9146,11 @@
    "licensed": true,
    "register_name": "RBC Group",
    "match": "exact"
+  },
+  "RCQ Associates - Financial Markets Specialists": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "RD Financial Recruitment": {
    "licensed": false,

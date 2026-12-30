@@ -5528,4 +5528,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.adzuna.co.uk/jobs/details/6024433519 | Fisher German | Client Accountant | UK | posted: 2026-12-29 | note: via Adzuna
 - [ ] https://www.adzuna.co.uk/jobs/details/6024433561 | FreeAgent | Customer Support Accountant | UK | posted: 2026-12-29 | note: via Adzuna
 
+- [ ] https://careers.ey.com/ey/job/Consultant-junior-en-mod%C3%A9lisation-quantitative-HF/1469783033/ | EY | Consultant junior en modélisation quantitative H/F
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-%E2%80%93-manufacturing-at-paramount-retail-group-4507355561 | Paramount Retail Group | Management Accountant – Manufacturing | Sheffield, England, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/junior-credit-analyst-german-speaking-at-iwoca-4507368079 | iwoca | Junior Credit Analyst - German Speaking | London, England, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/real-estate-finance-associate-at-fiduciam-4507350862 | Fiduciam | Real Estate Finance Associate | Greater London, England, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/abf-investment-associate-at-rcq-associates-financial-markets-specialists-4505365268 | RCQ Associates - Financial Markets Specialists | ABF Investment Associate | London Area, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
+
 ## Processed

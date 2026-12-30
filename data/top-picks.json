@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T09:28:22.604Z",
+ "generated_at": "2026-12-30T11:29:52.451Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 258,
+   "matching": 259,
    "picks": [
     {
      "title": "Junior Commercial Finance Business Partner SBH",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 44,
+   "matching": 45,
    "picks": [
     {
      "title": "Wholesale Credit Risk – EMEA Emerging Markets - Associate",
@@ -152,7 +152,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 14,
+   "matching": 15,
    "picks": [
     {
      "title": "Strategy Analyst",
@@ -183,8 +183,20 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 15,
+   "matching": 16,
    "picks": [
+    {
+     "title": "Real Estate Finance Associate",
+     "company": "Fiduciam",
+     "location": "Greater London, England, United Kingdom",
+     "posted": "2026-12-30",
+     "url": "https://www.linkedin.com/jobs/view/real-estate-finance-associate-at-fiduciam-4507350862",
+     "score": 19,
+     "why": [
+      "Real Estate"
+     ],
+     "sponsor": true
+    },
     {
      "title": "Business Risk Partner - Private Markets, Real Estate",
      "company": "M&G",
@@ -194,18 +206,6 @@
      "score": 16,
      "why": [
       "Real Estate"
-     ],
-     "sponsor": true
-    },
-    {
-     "title": "Property Management Accountant",
-     "company": "Arora Group",
-     "location": "London, England, United Kingdom",
-     "posted": "2026-12-11",
-     "url": "https://www.linkedin.com/jobs/view/property-management-accountant-at-arora-group-4500175222",
-     "score": 14,
-     "why": [
-      "Property"
      ],
      "sponsor": true
     }
@@ -2994,11 +2994,6 @@
    "cv": "Credit CV",
    "score": 2
   },
-  "https://www.linkedin.com/jobs/view/sga-and-fp-a-expert-at-sony-europe-4488171943": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
-  },
   "https://www.linkedin.com/jobs/view/associate-accountant-%E2%80%93-healthcare-%E2%80%93-edinburgh-uk-at-dexcom-4488183506": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5589,11 +5584,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 14
   },
-  "https://www.s1jobs.com/job/regional-accountant-americas-127863457": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
-  },
   "https://www.linkedin.com/jobs/view/financial-planning-analyst-insurance-broker-at-woodland-partners-4497940935": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -7318,26 +7308,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
-  },
-  "https://www.s1jobs.com/job/assistant-accountant-127901663": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
-  },
-  "https://www.s1jobs.com/job/trainee-accountant-127901655": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
-  },
-  "https://www.s1jobs.com/job/assistant-accountant-127901646": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
-  },
-  "https://www.s1jobs.com/job/part-time-management-accountant-127901368": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
   },
   "https://job-boards.greenhouse.io/wpp/jobs/8986449002": {
    "id": "finance",
@@ -10783,6 +10753,31 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
+  },
+  "https://careers.ey.com/ey/job/Consultant-junior-en-mod%C3%A9lisation-quantitative-HF/1469783033/": {
+   "id": "consulting",
+   "cv": "Consulting CV",
+   "score": 11
+  },
+  "https://www.linkedin.com/jobs/view/management-accountant-%E2%80%93-manufacturing-at-paramount-retail-group-4507355561": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/junior-credit-analyst-german-speaking-at-iwoca-4507368079": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 22
+  },
+  "https://www.linkedin.com/jobs/view/real-estate-finance-associate-at-fiduciam-4507350862": {
+   "id": "real_estate",
+   "cv": "Real Estate CV",
+   "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/abf-investment-associate-at-rcq-associates-financial-markets-specialists-4505365268": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 10
   }
  }
 }
