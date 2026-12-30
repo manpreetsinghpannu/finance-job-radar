@@ -7,6 +7,11 @@
    "register_name": null,
    "match": "none"
   },
+  "01A Federal Reserve Bank of Boston": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "01Health": {
    "licensed": false,
    "register_name": null,
@@ -4132,6 +4137,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Fisher German": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Fitch Ratings": {
    "licensed": true,
    "register_name": "Fitch Ratings Limited",
@@ -4277,7 +4287,17 @@
    "register_name": "Frasers Group Plc",
    "match": "exact"
   },
+  "Freddie Mac": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Free-Work UK": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "FreeAgent": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -8912,6 +8932,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Prime Therapeutics": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Primer": {
    "licensed": true,
    "register_name": "Primer API Limited",
@@ -10408,6 +10433,11 @@
    "match": "exact"
   },
   "Sovereign Network Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Sovini": {
    "licensed": false,
    "register_name": null,
    "match": "none"

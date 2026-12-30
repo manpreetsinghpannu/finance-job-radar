@@ -1,12 +1,13 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-26 from https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv. 2593 firms checked, 1079 matched, 1514 not found.
+Register: downloaded 2026-12-26 from https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv. 2599 firms checked, 1079 matched, 1520 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1514)
+## Not found (1520)
 
 - &Dine
+- 01A Federal Reserve Bank of Boston
 - 01Health
 - 7IM
 - 93 MGMT
@@ -514,6 +515,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Finspire Talent Limited
 - First Western
 - Fisher Careers
+- Fisher German
 - Fitch Solutions
 - Fletcher George Recruitment Ltd
 - Flex
@@ -534,7 +536,9 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Four Squared
 - Four Squared Recruitment Ltd
 - Fram Search
+- Freddie Mac
 - Free-Work UK
+- FreeAgent
 - Freshminds
 - Front Row Recruitment
 - Front Row Recruitment Ltd
@@ -1061,6 +1065,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Preventx
 - Prime Personnel
 - Prime Personnel UK
+- Prime Therapeutics
 - Principality Building Society
 - Prospect Us
 - Prospectus
@@ -1234,6 +1239,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - South Tyneside College
 - South West Water
 - Sovereign Network Group
+- Sovini
 - Sowena Group
 - Spectacled Bear AI
 - Spectrum Control

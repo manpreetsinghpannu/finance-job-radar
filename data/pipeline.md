@@ -5515,5 +5515,17 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/management-accountant-at-stark-4506244851 | Stark | Management Accountant | Nottingham, England, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
 
 - [ ] https://jobs.janushenderson.com/job/London-Business-Finance-Analyst-EC2M-3AE/1461777700/ | Janus Henderson | Business Finance Analyst | London
+- [ ] https://www.adzuna.co.uk/jobs/details/6025256688 | Partners Group AG | Associate / Senior Associate, Liquid Credit Research | London, UK | posted: 2026-12-30 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6024934635 | Sovereign Network Group | Finance Analyst - Service Charges | Basingstoke, Hampshire | posted: 2026-12-30 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6024568567 | Prime Therapeutics | Pricing Analyst - REMOTE | UK | posted: 2026-12-29 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6024567878 | BDO | Insolvency Advisor, Personal Debt Solutions | UK | posted: 2026-12-29 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6024567664 | Freddie Mac | Underwriting Analyst | UK | posted: 2026-12-29 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6024567626 | 01A Federal Reserve Bank of Boston | Analyst - Credit Risk | UK | posted: 2026-12-29 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6024566662 | Hackajob Ltd | Assistant Finance Analyst - 7 month FTC | Leicester, Leicestershire | posted: 2026-12-29 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6024566164 | Sovini | Rent and Service Charge Accountant | North West England, UK | posted: 2026-12-29 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6024566042 | Sovini | Financial Planning and Development Analyst | North West England, UK | posted: 2026-12-29 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6024531736 | Vitae Financial Recruitment | Commercial Finance Analyst | Woodside, Luton | posted: 2026-12-29 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6024433519 | Fisher German | Client Accountant | UK | posted: 2026-12-29 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6024433561 | FreeAgent | Customer Support Accountant | UK | posted: 2026-12-29 | note: via Adzuna
 
 ## Processed
