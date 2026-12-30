@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Wed 30 Dec, 14:25** (UK time) · **2113 open roles** at 1287 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Wed 30 Dec, 15:29** (UK time) · **2112 open roles** at 1287 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Wed 30 Dec, 14:15** · hourly scan · checked 204 boards · **0 new roles**
+**Wed 30 Dec, 15:14** · hourly scan · checked 204 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Wed 30 Dec, 13:16** (5: Finance 3 · Credit 1 · Other 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Wednesday 30 December
 
-<sub>Nothing new at: 14:15</sub>
+<sub>Nothing new at: 15:14, 14:15</sub>
 
 <details>
 <summary><b>13:16</b> · hourly scan · <b>5 new</b> → Finance 3 · Credit 1 · Other 1</summary>
@@ -1574,29 +1574,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>15:10</b> · hourly scan · <b>3 new</b> → Finance 2 · Investment 1</summary>
-
-#### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-23 | [Assistant Accountant](https://www.linkedin.com/jobs/view/assistant-accountant-at-walker-hamill-4503815599) | Walker Hamill | London Area, United Kingdom | ✅ |
-| — | [Interim Assistant Accountant](https://www.reed.co.uk/jobs/interim-assistant-accountant/57709909) | Hays Specialist Recruitment Limited | Bristol, Avon | ❔ |
-
-#### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-23 | [Investment Banking Division - Media & Communications - Associate](https://www.linkedin.com/jobs/view/investment-banking-division-media-communications-associate-at-morgan-stanley-4496631785) | Morgan Stanley | London, England, United Kingdom | ✅ |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1355)](#finance-fpa-cv-1355) · [Credit (195)](#credit-cv-195) · [Equity (59)](#equity-cv-59) · [Investment (194)](#investment-ib--pe-cv-194) · [Consulting (33)](#consulting-cv-33) · [Real Estate (38)](#real-estate-cv-38) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (198)](#other-fits-no-cv-closely-may-still-be-worth-a-look-198)
+Everything matched so far, newest first within each CV: [Finance (1354)](#finance-fpa-cv-1354) · [Credit (195)](#credit-cv-195) · [Equity (59)](#equity-cv-59) · [Investment (194)](#investment-ib--pe-cv-194) · [Consulting (33)](#consulting-cv-33) · [Real Estate (38)](#real-estate-cv-38) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (198)](#other-fits-no-cv-closely-may-still-be-worth-a-look-198)
 
-### Finance (FP&A) CV: 1355
+### Finance (FP&A) CV: 1354
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2929,7 +2911,6 @@ Everything matched so far, newest first within each CV: [Finance (1355)](#financ
 | 2026-11-06 | [V.I.E. - 12 months - Financial Planning &amp; Analysis F/M - London](https://www.linkedin.com/jobs/view/v-i-e-12-months-financial-planning-amp-analysis-f-m-london-at-natixis-investment-managers-4401611824) | Natixis Investment Managers | London, England, United Kingdom | ✅ |
 | 2026-11-06 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-mears-group-plc-4434030589) | Mears Group PLC | Gloucestershire, England, United Kingdom | ✅ |
 | 2026-11-06 | [Finance Business Partner](https://scotjobsnet.co.uk/job/finance-business-partner/) | via ScotJobsNet | Lanarkshire, Scotland | ❔ |
-| 2026-11-06 | [Financial Accountant](https://scotjobsnet.co.uk/job/financial-accountant/) | via ScotJobsNet | Aberdeenshire, Scotland | ❔ |
 | 2026-11-06 | [Accountant](https://scotjobsnet.co.uk/job/accountant-2/) | via ScotJobsNet | Scotland, Scotland | ❔ |
 | — | [Financial Analyst - Corporate Finance (Healthcare)](https://hl.wd1.myworkdayjobs.com/lateral/job/London-UK/Financial-Analyst---Corporate-Finance--Healthcare-_R3620) | Houlihan Lokey | London, UK | ✅ |
 | — | [Management Accountant](https://umusic.wd5.myworkdayjobs.com/umguk/job/Kings-Cross-London/Management-Accountant_UMG-26262) | Universal Music UK | Kings Cross, London | ✅ |
@@ -3756,6 +3737,7 @@ Everything matched so far, newest first within each CV: [Finance (1355)](#financ
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Wed 30 Dec, 15:29 | Financial Accountant | via ScotJobsNet |
 | Wed 30 Dec, 14:23 | Analyst, FIG M&A, Investment Bank- ACAs considered | Greenwich Partners |
 | Wed 30 Dec, 13:17 | Graduate & Entry-Level Investment Management Programme | Citylife HR |
 | Wed 30 Dec, 12:27 | Financial Controller | GLOBAL HIGHLAND LIMITED |
@@ -4149,6 +4131,5 @@ Everything matched so far, newest first within each CV: [Finance (1355)](#financ
 | Wed 23 Dec, 18:13 | Assistant Accountant | COREcruitment Ltd |
 | Wed 23 Dec, 17:36 | Group Accountant | Investigo |
 | Wed 23 Dec, 16:51 | Systems Accountant | S1Jobs |
-| Wed 23 Dec, 15:15 | Financial Accountant (12-Month Fixed-Term Contract) | Waters Corporation |
 
 </details>

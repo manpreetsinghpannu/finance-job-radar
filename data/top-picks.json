@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T14:25:54.065Z",
+ "generated_at": "2026-12-30T15:29:36.970Z",
  "order": [
   "finance",
   "credit",
@@ -567,11 +567,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 7
-  },
-  "https://scotjobsnet.co.uk/job/financial-accountant/": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 1
   },
   "https://scotjobsnet.co.uk/job/accountant-2/": {
    "id": "finance",
