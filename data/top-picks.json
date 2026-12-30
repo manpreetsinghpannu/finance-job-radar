@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T00:02:24.805Z",
+ "generated_at": "2026-12-30T00:29:25.460Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 262,
+   "matching": 259,
    "picks": [
     {
      "title": "Junior Commercial Finance Business Partner SBH",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 44,
+   "matching": 43,
    "picks": [
     {
      "title": "Wholesale Credit Risk – EMEA Emerging Markets - Associate",
@@ -10249,16 +10249,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 13
   },
-  "https://www.adzuna.co.uk/jobs/details/6021380469": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 16
-  },
-  "https://www.adzuna.co.uk/jobs/land/ad/6021350453": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 13
-  },
   "https://www.s1jobs.com/job/financial-analyst-glasgow-127943258": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -10323,46 +10313,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 21
-  },
-  "https://www.adzuna.co.uk/jobs/details/6022029021": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 19
-  },
-  "https://www.adzuna.co.uk/jobs/details/6022027866": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 13
-  },
-  "https://www.adzuna.co.uk/jobs/details/6022027423": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 15
-  },
-  "https://www.adzuna.co.uk/jobs/details/6021940358": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 8
-  },
-  "https://www.adzuna.co.uk/jobs/details/6021940237": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 17
-  },
-  "https://www.adzuna.co.uk/jobs/details/6021710632": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 16
-  },
-  "https://www.adzuna.co.uk/jobs/details/6021703073": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
-  "https://www.adzuna.co.uk/jobs/details/6021702432": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 17
   },
   "https://www.s1jobs.com/job/quantity-surveyor-127944863": {
    "id": "other",
