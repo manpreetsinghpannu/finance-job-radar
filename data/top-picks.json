@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T21:30:46.346Z",
+ "generated_at": "2026-12-30T22:30:58.426Z",
  "order": [
   "finance",
   "credit",
@@ -3327,11 +3327,6 @@
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 14
-  },
-  "https://www.reed.co.uk/jobs/management-accountant/57626173": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
   },
   "https://www.linkedin.com/jobs/view/fp-a-analyst-at-generator-4496506167": {
    "id": "finance",

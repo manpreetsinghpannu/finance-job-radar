@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Wed 30 Dec, 21:30** (UK time) · **2114 open roles** at 1290 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Wed 30 Dec, 22:30** (UK time) · **2113 open roles** at 1289 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Wed 30 Dec, 21:14** · hourly scan · checked 204 boards · **0 new roles**
+**Wed 30 Dec, 22:16** · hourly scan · checked 204 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Wed 30 Dec, 18:16** (3: Finance 2 · Credit 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Wednesday 30 December
 
-<sub>Nothing new at: 21:14</sub>
+<sub>Nothing new at: 22:16, 21:14</sub>
 
 <details>
 <summary><b>18:16</b> · hourly scan · <b>3 new</b> → Finance 2 · Credit 1</summary>
@@ -1527,13 +1527,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 22:34, 21:46</sub>
+<sub>Nothing new at: 22:34</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1358)](#finance-fpa-cv-1358) · [Credit (197)](#credit-cv-197) · [Equity (57)](#equity-cv-57) · [Investment (193)](#investment-ib--pe-cv-193) · [Consulting (33)](#consulting-cv-33) · [Real Estate (38)](#real-estate-cv-38) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (197)](#other-fits-no-cv-closely-may-still-be-worth-a-look-197)
+Everything matched so far, newest first within each CV: [Finance (1357)](#finance-fpa-cv-1357) · [Credit (197)](#credit-cv-197) · [Equity (57)](#equity-cv-57) · [Investment (193)](#investment-ib--pe-cv-193) · [Consulting (33)](#consulting-cv-33) · [Real Estate (38)](#real-estate-cv-38) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (197)](#other-fits-no-cv-closely-may-still-be-worth-a-look-197)
 
-### Finance (FP&A) CV: 1358
+### Finance (FP&A) CV: 1357
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2577,7 +2577,6 @@ Everything matched so far, newest first within each CV: [Finance (1358)](#financ
 | 2026-11-30 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-whitetree-4496341321) | Whitetree | South West, England, United Kingdom | ❔ |
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57625113) | Macildowie Recruitment and Retention | Northampton, Northamptonshire | ❔ |
 | 2026-11-30 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-zigup-4494551486) | ZIGUP | Darlington, England, United Kingdom | ❔ |
-| — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57626173) | BTG Recruitment | Nottingham, Nottinghamshire | ❔ |
 | 2026-11-30 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-driver-and-vehicle-standards-agency-dvsa-4496509454) | Driver and Vehicle Standards Agency | Newcastle Upon Tyne, England, United Kingdom | ❔ |
 | 2026-11-30 | [Assistant Accountant - PE Backed Retail Group](https://www.linkedin.com/jobs/view/assistant-accountant-pe-backed-retail-group-at-altum-consulting-4496360065) | Altum Consulting | London, England, United Kingdom | ❔ |
 | 2026-11-30 | [Graduate Accountant](https://www.linkedin.com/jobs/view/graduate-accountant-at-citygrad-4496362084) | CityGrad | London Area, United Kingdom | ❔ |
@@ -3690,10 +3689,11 @@ Everything matched so far, newest first within each CV: [Finance (1358)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>394 roles taken off the list because the firm closed the posting</summary>
+<summary>391 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Wed 30 Dec, 22:29 | Management Accountant | BTG Recruitment |
 | Wed 30 Dec, 21:28 | Research Analyst - Michael Page | eFinancialCareers |
 | Wed 30 Dec, 21:28 | UK Fund Hiring Entry Level Quant Analysts - Systematic Equity Team | eFinancialCareers |
 | Wed 30 Dec, 21:18 | Investment Analyst – Emerging Market Credit | Confidential Global |
@@ -4084,9 +4084,5 @@ Everything matched so far, newest first within each CV: [Finance (1358)](#financ
 | Wed 23 Dec, 23:16 | Assistant Management Accountant | Scrumbles |
 | Wed 23 Dec, 22:39 | Finance Business Partner | Lord Search & Selection |
 | Wed 23 Dec, 22:38 | Stock Accountant | Nisbets |
-| Wed 23 Dec, 21:56 | FP&A Accountant | Resourcery Group |
-| Wed 23 Dec, 21:48 | Financial Credit Analyst | Cognitive Credit |
-| Wed 23 Dec, 21:48 | Interim Financial Accountant | Allen Lane |
-| Wed 23 Dec, 21:47 | Accountant - Commodities Trading | Handpicked Recruitment |
 
 </details>
