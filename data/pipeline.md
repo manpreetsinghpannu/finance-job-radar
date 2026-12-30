@@ -5514,4 +5514,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/finance-analyst-service-charges-at-sng-sovereign-network-group-4506252481 | SNG (Sovereign Network Group) | Finance Analyst - Service Charges | Basingstoke, England, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/management-accountant-at-stark-4506244851 | Stark | Management Accountant | Nottingham, England, United Kingdom | posted: 2026-12-29 | note: via LinkedIn
 
+- [ ] https://jobs.janushenderson.com/job/London-Business-Finance-Analyst-EC2M-3AE/1461777700/ | Janus Henderson | Business Finance Analyst | London
+
 ## Processed
