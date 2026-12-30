@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Wed 30 Dec, 00:29** (UK time) · **2114 open roles** at 1275 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Wed 30 Dec, 02:26** (UK time) · **2112 open roles** at 1274 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Wed 30 Dec, 00:17** · hourly scan · checked 204 boards · **0 new roles**
+**Wed 30 Dec, 02:15** · hourly scan · checked 204 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Tue 29 Dec, 23:16** (1: Finance 1); open it in the scan log below.
 
@@ -18,7 +18,7 @@ Nothing new this time. The last scan that found something was **Tue 29 Dec, 23:1
 
 Best two open roles for each CV from the last 21 days at firms with a sponsor licence, ranked on title fit, junior level, how recent, London and sponsor licence. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (259 matching)
+**Finance (FP&A) CV** (258 matching)
 
 1. [Junior Commercial Finance Business Partner SBH](https://diageo.wd3.myworkdayjobs.com/diageo_careers/job/London-England/Junior-Commercial-Finance-Business-Partner-SBH_JR1131384-1) · Diageo · London, England · posted 2026-12-15 · ✅
 2. [Commercial Finance Analyst](https://jobs.ashbyhq.com/multiverse/442c664c-b377-44d0-b820-1e766466ebc0) · Multiverse · London · UK · Remote · posted 2026-12-11 · ✅
@@ -59,11 +59,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Wednesday 30 December
 
-<sub>Nothing new at: 00:17</sub>
+<sub>Nothing new at: 02:15, 00:17</sub>
 
 ### Tuesday 29 December
-
-<sub>Nothing new at: 23:51</sub>
 
 <details>
 <summary><b>23:16</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -787,20 +785,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>15:12</b> · hourly scan · <b>1 new</b> → Fund 1</summary>
-
-#### Fund CV (written for India; tweak the header for UK roles): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-26 | [MSFS Fund Accountant – Analyst](https://scotjobsnet.co.uk/job/msfs-fund-accountant-analyst/) | via ScotJobsNet | Glasgow, Scotland | ❔ |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
-<sub>Nothing new at: 14:11</sub>
+<sub>Nothing new at: 15:12, 14:11</sub>
 
 <details>
 <summary><b>13:14</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1693,25 +1678,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 05:12, 04:12, 03:12, 02:36, 01:54</sub>
-
-<details>
-<summary><b>01:13</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
-
-#### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-22 | [Capital Accountant](https://www.reed.co.uk/jobs/capital-accountant/57702194) | Nigel Wright Group | Newcastle Upon Tyne, Tyne and Wear | ✅ |
-| 2026-12-22 | [Financial Accountant - International Technology Business](https://www.reed.co.uk/jobs/financial-accountant-international-technology-business/57706838) | Hays Specialist Recruitment Limited | London | ❔ |
-
-</details>
+<sub>Nothing new at: 05:12, 04:12, 03:12, 02:36</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1359)](#finance-fpa-cv-1359) · [Credit (190)](#credit-cv-190) · [Equity (59)](#equity-cv-59) · [Investment (196)](#investment-ib--pe-cv-196) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (199)](#other-fits-no-cv-closely-may-still-be-worth-a-look-199)
+Everything matched so far, newest first within each CV: [Finance (1358)](#finance-fpa-cv-1358) · [Credit (190)](#credit-cv-190) · [Equity (59)](#equity-cv-59) · [Investment (196)](#investment-ib--pe-cv-196) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (199)](#other-fits-no-cv-closely-may-still-be-worth-a-look-199)
 
-### Finance (FP&A) CV: 1359
+### Finance (FP&A) CV: 1358
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2204,7 +2177,6 @@ Everything matched so far, newest first within each CV: [Finance (1359)](#financ
 | 2026-12-15 | [Assistant Management Accountant](https://www.linkedin.com/jobs/view/assistant-management-accountant-at-cooper-parry-finance-recruitment-4502653521) | Cooper Parry Finance Recruitment | Blairgowrie, Scotland, United Kingdom | ❔ |
 | 2026-12-15 | [Junior Commercial Management Accountant](https://www.linkedin.com/jobs/view/junior-commercial-management-accountant-at-mitsubishi-heavy-industries-air-conditioning-europe-4502706590) | Mitsubishi Heavy Industries Air-Conditioning Europe | Uxbridge, England, United Kingdom | ❔ |
 | 2026-12-15 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-the-aa-4500707112) | The AA | Basingstoke, England, United Kingdom | ✅ |
-| 2026-12-15 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-mayflex-4500732736) | Mayflex | Birmingham, England, United Kingdom | ✅ |
 | 2026-12-15 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-the-hillingdon-hospitals-nhs-foundation-trust-4502674138) | The Hillingdon Hospitals NHS Foundation Trust | Matlock, England, United Kingdom | ✅ |
 | 2026-12-15 | [Treasury Operations Analyst](https://jobs.ashbyhq.com/allica-bank/a1d32b7a-9b62-4c37-b2c4-08e2c4365bc1) | Allica Bank | London Office · London · United Kingdom | ✅ |
 | — | [Graduate Treasury Settlement Officer (Energy Sector)](https://www.reed.co.uk/jobs/graduate-treasury-settlement-officer-energy-sector/57686550) | People First | London | ✅ |
@@ -3614,12 +3586,11 @@ Everything matched so far, newest first within each CV: [Finance (1359)](#financ
 | 2026-11-09 | [Associate, Commercial Real Estate Debt (London)](https://www.linkedin.com/jobs/view/associate-commercial-real-estate-debt-london-at-cvc-marathon-4409579927) | CVC Marathon | London, England, United Kingdom | ❔ |
 | — | [Analyst, Real Estate Asset Management](https://aresmgmt.wd1.myworkdayjobs.com/external/job/London-UK/Analyst--Real-Estate-Asset-Management_R7979-1) | Ares Management | London, UK | ✅ |
 
-### Fund CV (written for India; tweak the header for UK roles): 42
+### Fund CV (written for India; tweak the header for UK roles): 41
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-12-28 | [Investment Operations & Asset Servicing SME (Contract)](https://www.linkedin.com/jobs/view/investment-operations-asset-servicing-sme-contract-at-ovi-4506820782) | OVI | United Kingdom | ❔ |
-| 2026-12-26 | [MSFS Fund Accountant – Analyst](https://scotjobsnet.co.uk/job/msfs-fund-accountant-analyst/) | via ScotJobsNet | Glasgow, Scotland | ❔ |
 | 2026-12-24 | [Investment Operations Analyst](https://www.linkedin.com/jobs/view/investment-operations-analyst-at-jupiter-asset-management-4454389735) | Jupiter Asset Management | London Area, United Kingdom | ✅ |
 | 2026-12-22 | [Portfolio Monitoring & Valuations Associate](https://www.linkedin.com/jobs/view/portfolio-monitoring-valuations-associate-at-walker-hamill-4503529733) | Walker Hamill | London Area, United Kingdom | ✅ |
 | 2026-12-18 | [Investment Operations Associate](https://www.linkedin.com/jobs/view/investment-operations-associate-at-william-blake-group-4504105973) | William Blake Group | London Area, United Kingdom | ❔ |
@@ -3868,10 +3839,12 @@ Everything matched so far, newest first within each CV: [Finance (1359)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>397 roles taken off the list because the firm closed the posting</summary>
+<summary>393 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Wed 30 Dec, 02:24 | MSFS Fund Accountant – Analyst | via ScotJobsNet |
+| Wed 30 Dec, 02:18 | Finance Business Partner | Mayflex |
 | Wed 30 Dec, 00:29 | Operations Finance Analyst | Thermo Fisher Scientific |
 | Wed 30 Dec, 00:29 | Group Management Accountant | Lumi Global |
 | Wed 30 Dec, 00:29 | Assistant Management Accountant | Resulting Ltd |
@@ -4263,11 +4236,5 @@ Everything matched so far, newest first within each CV: [Finance (1359)](#financ
 | Wed 23 Dec, 02:39 | Management Accountant | Abacus Careers |
 | Wed 23 Dec, 02:38 | Management Accountant | Sensibal Recruitment |
 | Wed 23 Dec, 02:38 | Assistant Accountant | Skills Federation |
-| Wed 23 Dec, 02:21 | Big 4 Accounting Firm Accountant - Remote | DataCow |
-| Wed 23 Dec, 02:21 | Finance Business Partner | ICAEW |
-| Wed 23 Dec, 02:20 | Equity Research Analyst | MFS Investment Management |
-| Wed 23 Dec, 01:21 | Management Accountant | Harper May Ltd |
-| Wed 23 Dec, 01:16 | Workforce Finance Analyst | BMJ |
-| Wed 23 Dec, 01:15 | Assistant Management Accountant | SportPursuit |
 
 </details>

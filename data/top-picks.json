@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T00:29:25.460Z",
+ "generated_at": "2026-12-30T02:26:17.489Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 259,
+   "matching": 258,
    "picks": [
     {
      "title": "Junior Commercial Finance Business Partner SBH",
@@ -7094,11 +7094,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 11
   },
-  "https://www.linkedin.com/jobs/view/finance-business-partner-at-mayflex-4500732736": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 13
-  },
   "https://www.linkedin.com/jobs/view/finance-business-partner-at-kenny-recruit-4500728399": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -10263,11 +10258,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 7
-  },
-  "https://scotjobsnet.co.uk/job/msfs-fund-accountant-analyst/": {
-   "id": "fund",
-   "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 16
   },
   "https://www.linkedin.com/jobs/view/finance-analyst-at-lockheed-martin-4504708391": {
    "id": "finance",
