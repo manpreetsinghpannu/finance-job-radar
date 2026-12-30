@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-26 from https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv. 2611 firms checked, 1084 matched, 1527 not found.
+Register: downloaded 2026-12-26 from https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv. 2613 firms checked, 1085 matched, 1528 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1527)
+## Not found (1528)
 
 - &Dine
 - 01A Federal Reserve Bank of Boston
@@ -1239,6 +1239,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Smurfit Westrock
 - Social Care Locums
 - Societe Generale Corporate and Investment Banking - SGCIB
+- Sofina Foods Europe
 - Soho House & Co
 - Soluna London Flooring
 - South Buckinghamshire
@@ -1534,7 +1535,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - via ScotJobsNet
 - Şişecam
 
-## Matched automatically by close name; worth a glance (160)
+## Matched automatically by close name; worth a glance (161)
 
 - 3S Money → 3S Money Club Limited (prefix)
 - AVEVA → AVEVA Solutions Ltd (prefix)
@@ -1602,6 +1603,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - ICE → ICE Data Services Europe Limited (prefix)
 - ICF → ICF Consulting Services Limited (prefix)
 - IDX™ → IDX Technology Europe Ltd (prefix)
+- IRIS Software Group → iRiS Software Systems Ltd (prefix)
 - Ikarus Capital → Ikarus Capital Advisory (prefix)
 - Inchcape plc → Inchcape Management (Services) Limited (prefix)
 - Investec → Investec Bank PLC (prefix)

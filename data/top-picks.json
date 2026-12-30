@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T17:15:50.840Z",
+ "generated_at": "2026-12-30T18:28:26.462Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 265,
+   "matching": 264,
    "picks": [
     {
      "title": "Junior Commercial Finance Business Partner SBH",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 46,
+   "matching": 47,
    "picks": [
     {
      "title": "Wholesale Credit Risk – EMEA Emerging Markets - Associate",
@@ -6923,11 +6923,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 11
   },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-the-aa-4500707112": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 13
-  },
   "https://www.linkedin.com/jobs/view/finance-business-partner-revenue-growth-at-flightstory-4489756803": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -8543,16 +8538,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 4
   },
-  "https://www.reed.co.uk/jobs/front-office-quantitative-analyst-quanteam/57700539": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
-  "https://www.reed.co.uk/jobs/quant-macro-strategies-london--base-bonus/57700561": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
   "https://www.reed.co.uk/jobs/uk-fund-hiring-entry-level-quant-analysts-systematic-equity-team/57700912": {
    "id": "equity",
    "cv": "Equity CV",
@@ -9352,11 +9337,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 5
-  },
-  "https://www.reed.co.uk/jobs/financial-controller/57708790": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
   },
   "https://www.reed.co.uk/jobs/assistant-management-accountant/57708860": {
    "id": "finance",
@@ -10832,6 +10812,21 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10
+  },
+  "https://www.linkedin.com/jobs/view/group-risk-analyst-at-iris-software-group-4506553339": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 15
+  },
+  "https://www.linkedin.com/jobs/view/finance-analyst-at-sofina-foods-europe-4506553600": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
+  },
+  "https://www.reed.co.uk/jobs/practice-trained-accountant-opening-with-successful-independent-firm/57722037": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 4
   }
  }
 }
