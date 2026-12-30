@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T06:30:53.060Z",
+ "generated_at": "2026-12-30T06:59:55.330Z",
  "order": [
   "finance",
   "credit",
@@ -913,11 +913,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://gsk.wd5.myworkdayjobs.com/gskcareers/job/Durham-Blackwell-Street/Commercial-Finance-Partner_451127-1": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
   },
   "https://jobs.janushenderson.com/job/London-Corporate-Graduate-ETF-Capital-Markets-&-Product-EC2M-3AE/1450120000/": {
    "id": "investment",

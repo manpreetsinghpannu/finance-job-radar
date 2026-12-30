@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Wed 30 Dec, 06:30** (UK time) · **2101 open roles** at 1273 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Wed 30 Dec, 06:59** (UK time) · **2102 open roles** at 1272 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Wed 30 Dec, 06:15** · hourly scan · checked 204 boards · **0 new roles**
+**Wed 30 Dec, 06:47** · hourly scan · checked 204 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Tue 29 Dec, 23:16** (1: Finance 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Wednesday 30 December
 
-<sub>Nothing new at: 06:15, 05:16, 04:16, 03:15, 02:40, 00:17</sub>
+<sub>Nothing new at: 06:47, 05:16, 04:16, 03:15, 02:40, 00:17</sub>
 
 ### Tuesday 29 December
 
@@ -1648,9 +1648,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1352)](#finance-fpa-cv-1352) · [Credit (190)](#credit-cv-190) · [Equity (58)](#equity-cv-58) · [Investment (194)](#investment-ib--pe-cv-194) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (197)](#other-fits-no-cv-closely-may-still-be-worth-a-look-197)
+Everything matched so far, newest first within each CV: [Finance (1351)](#finance-fpa-cv-1351) · [Credit (190)](#credit-cv-190) · [Equity (58)](#equity-cv-58) · [Investment (194)](#investment-ib--pe-cv-194) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (199)](#other-fits-no-cv-closely-may-still-be-worth-a-look-199)
 
-### Finance (FP&A) CV: 1352
+### Finance (FP&A) CV: 1351
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2948,7 +2948,6 @@ Everything matched so far, newest first within each CV: [Finance (1352)](#financ
 | — | [Finance Analyst](https://www.reed.co.uk/jobs/finance-analyst/57561021) | Ambition Europe Limited | London | ✅ |
 | 2026-11-12 | [Finance (FP&A) Analyst - 12 month fixed-term contract](https://www.linkedin.com/jobs/view/finance-fp-a-analyst-12-month-fixed-term-contract-at-capital-one-4482153426) | Capital One | Nottingham, England, United Kingdom | ✅ |
 | 2026-11-12 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-cms-uk-4482137543) | CMS UK | Greater London, England, United Kingdom | ❔ |
-| 2026-11-12 | [Commercial Finance Partner](https://gsk.wd5.myworkdayjobs.com/gskcareers/job/Durham-Blackwell-Street/Commercial-Finance-Partner_451127-1) | GSK | Durham Blackwell Street | ✅ |
 | 2026-11-12 | [Commercial & Investment Bank GF&BM – Global Commodities Group – Product Control – Associate – London](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210767645) | JPMorgan Chase | LONDON, United Kingdom | ✅ |
 | 2026-11-12 | [Commercial Planning & Forecasting Accountant](https://www.linkedin.com/jobs/view/commercial-planning-forecasting-accountant-at-hargreaves-land-4489283547) | Hargreaves Land | Newcastle Upon Tyne, England, United Kingdom | ❔ |
 | — | [Financial Analyst](https://www.reed.co.uk/jobs/financial-analyst/57558031) | Morgan McKinley | London | ✅ |
@@ -3794,18 +3793,17 @@ Everything matched so far, newest first within each CV: [Finance (1352)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>393 roles taken off the list because the firm closed the posting</summary>
+<summary>392 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Wed 30 Dec, 06:29 | Project Accountant | S1Jobs |
-| Wed 30 Dec, 06:29 | Transaction Services Executive Scotland | S1Jobs |
-| Wed 30 Dec, 06:29 | Financial Analyst Glasgow | S1Jobs |
-| Wed 30 Dec, 06:28 | Management Accountant - 6m Contract | Marks Sattin |
-| Wed 30 Dec, 06:17 | Investment Associate | VIRTUS Data Centres |
-| Wed 30 Dec, 06:16 | 2027 Asset Management Investments - Equities - Analyst Training Program - London | JPMorgan Chase |
-| Wed 30 Dec, 06:16 | Quantitative Analytics Liquid Financing Analyst | Barclays |
-| Wed 30 Dec, 06:16 | Prime Finance Trader | Citi |
+| Wed 30 Dec, 06:58 | Project Accountant | S1Jobs |
+| Wed 30 Dec, 06:58 | Transaction Services Executive Scotland | S1Jobs |
+| Wed 30 Dec, 06:58 | Financial Analyst Glasgow | S1Jobs |
+| Wed 30 Dec, 06:56 | Management Accountant - 6m Contract | Marks Sattin |
+| Wed 30 Dec, 06:48 | Investment Associate | VIRTUS Data Centres |
+| Wed 30 Dec, 06:48 | 2027 Asset Management Investments - Equities - Analyst Training Program - London | JPMorgan Chase |
+| Wed 30 Dec, 06:48 | Commercial Finance Partner | GSK |
 | Wed 30 Dec, 05:19 | Interim Finance Business Partner - £400-500 Per Day | We Do Group |
 | Wed 30 Dec, 05:17 | Trainee Commercial Finance Broker | Martin Veasey Talent Solutions |
 | Wed 30 Dec, 02:49 | MSFS Fund Accountant – Analyst | via ScotJobsNet |
