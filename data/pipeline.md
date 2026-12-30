@@ -5533,5 +5533,12 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/junior-credit-analyst-german-speaking-at-iwoca-4507368079 | iwoca | Junior Credit Analyst - German Speaking | London, England, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/real-estate-finance-associate-at-fiduciam-4507350862 | Fiduciam | Real Estate Finance Associate | Greater London, England, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/abf-investment-associate-at-rcq-associates-financial-markets-specialists-4505365268 | RCQ Associates - Financial Markets Specialists | ABF Investment Associate | London Area, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-fushi-4505972467 | Fushi | Management Accountant | Greater London, England, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-analyst-at-tracsis-4507371085 | Tracsis | Financial Analyst | Leeds, England, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/equity-quant-researcher-hedge-fund-london-at-undisclosed-4507363363 | Undisclosed | Equity Quant Researcher | Hedge Fund, London | London Area, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/commercial-accountant-at-cpm-uk-4507355893 | CPM UK | Commercial Accountant | Stokenchurch, England, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-smollan-4505354708 | Smollan | Financial Accountant | Winnersh, England, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-solutions-consultant-at-affina-search-4507366363 | Affina Search | Treasury Solutions Consultant | England, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
+- [ ] https://www.s1jobs.com/job/management-accountant-127950227 | GLOBAL HIGHLAND LIMITED | Management Accountant | Highland, Scotland | posted: 2026-12-30 | note: via S1Jobs
 
 ## Processed

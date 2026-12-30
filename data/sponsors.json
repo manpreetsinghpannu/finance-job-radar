@@ -332,6 +332,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Affina Search": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Affinia": {
    "licensed": true,
    "register_name": "Affinia Limited",
@@ -2201,6 +2206,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "CPM UK": {
+   "licensed": true,
+   "register_name": "CPM Partners Limited",
+   "match": "prefix"
   },
   "CPS Group Limited": {
    "licensed": false,
@@ -4361,6 +4371,11 @@
    "licensed": true,
    "register_name": "Funko UK, Ltd",
    "match": "exact"
+  },
+  "Fushi": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Futures": {
    "licensed": false,
@@ -10341,6 +10356,11 @@
    "licensed": true,
    "register_name": "SmartestEnergy Limited",
    "match": "exact"
+  },
+  "Smollan": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Smurfit Westrock": {
    "licensed": false,

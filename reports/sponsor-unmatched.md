@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-26 from https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv. 2602 firms checked, 1080 matched, 1522 not found.
+Register: downloaded 2026-12-26 from https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv. 2606 firms checked, 1081 matched, 1525 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1522)
+## Not found (1525)
 
 - &Dine
 - 01A Federal Reserve Bank of Boston
@@ -51,6 +51,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Adele Carr Recruitment Limited
 - Adhesion
 - Adyen
+- Affina Search
 - AgileGrid Solutions
 - Agilis Search
 - Agility
@@ -544,6 +545,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Front Row Recruitment Ltd
 - Frontier Agriculture
 - FryerMiles
+- Fushi
 - Futures
 - G&M EUROTEX Ltd
 - G's Group
@@ -1231,6 +1233,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Skillfinder International
 - Skills Federation
 - Small Batch Standard
+- Smollan
 - Smurfit Westrock
 - Social Care Locums
 - Societe Generale Corporate and Investment Banking - SGCIB
@@ -1529,7 +1532,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - via ScotJobsNet
 - Şişecam
 
-## Matched automatically by close name; worth a glance (159)
+## Matched automatically by close name; worth a glance (160)
 
 - 3S Money → 3S Money Club Limited (prefix)
 - AVEVA → AVEVA Solutions Ltd (prefix)
@@ -1561,6 +1564,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Brunel University of London → Brunel University London (similar (0.94))
 - Buro Happold → Buro Happold Engineers Limited (prefix)
 - C&C Group → C & C ALPHA GROUP LIMITED (prefix)
+- CPM UK → CPM Partners Limited (prefix)
 - CSC → CSC MANAGEMENT SERVICES (UK) LIMITED (prefix)
 - Carter Jonas → Carter Jonas Service Company (prefix)
 - Catch Group → Catch Digital (prefix)
