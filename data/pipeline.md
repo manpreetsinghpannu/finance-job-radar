@@ -5545,5 +5545,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/deputy-business-accountant-at-northern-care-alliance-nhs-foundation-trust-4506510747 | Northern Care Alliance NHS Foundation Trust | Deputy Business Accountant | Salford, England, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-controller-at-kennedy-pearce-consulting-4505376138 | Kennedy Pearce Consulting | Financial Controller | London, England, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/business-finance-analyst-at-janus-henderson-investors-4505379202 | Janus Henderson Investors | Business Finance Analyst | London Area, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/financial-accountant-invenire-group/57721505 | eFinancialCareers | Financial Accountant - Invenire Group | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/financial-accountant-family-office-investments-michael-page/57721880 | eFinancialCareers | Financial Accountant - Family Office / Investments - Michael Page | London | note: via Reed
 
 ## Processed

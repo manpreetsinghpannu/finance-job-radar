@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Wed 30 Dec, 15:29** (UK time) · **2112 open roles** at 1287 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Wed 30 Dec, 16:29** (UK time) · **2112 open roles** at 1286 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,15 +10,20 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Wed 30 Dec, 15:14** · hourly scan · checked 204 boards · **0 new roles**
+**Wed 30 Dec, 16:14** · hourly scan · checked 204 boards · **2 new roles**
 
-Nothing new this time. The last scan that found something was **Wed 30 Dec, 13:16** (5: Finance 3 · Credit 1 · Other 1); open it in the scan log below.
+### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| — | [Financial Accountant - Invenire Group](https://www.reed.co.uk/jobs/financial-accountant-invenire-group/57721505) | eFinancialCareers | London | ✅ |
+| — | [Financial Accountant - Family Office / Investments - Michael Page](https://www.reed.co.uk/jobs/financial-accountant-family-office-investments-michael-page/57721880) | eFinancialCareers | London | ✅ |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days at firms with a sponsor licence, ranked on title fit, junior level, how recent, London and sponsor licence. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (262 matching)
+**Finance (FP&A) CV** (264 matching)
 
 1. [Junior Commercial Finance Business Partner SBH](https://diageo.wd3.myworkdayjobs.com/diageo_careers/job/London-England/Junior-Commercial-Finance-Business-Partner-SBH_JR1131384-1) · Diageo · London, England · posted 2026-12-15 · ✅
 2. [Commercial Finance Analyst](https://jobs.ashbyhq.com/multiverse/442c664c-b377-44d0-b820-1e766466ebc0) · Multiverse · London · UK · Remote · posted 2026-12-11 · ✅
@@ -58,6 +63,18 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Wednesday 30 December
+
+<details>
+<summary><b>16:14</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
+
+#### Finance (FP&A) CV: 2
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| — | [Financial Accountant - Invenire Group](https://www.reed.co.uk/jobs/financial-accountant-invenire-group/57721505) | eFinancialCareers | London | ✅ |
+| — | [Financial Accountant - Family Office / Investments - Michael Page](https://www.reed.co.uk/jobs/financial-accountant-family-office-investments-michael-page/57721880) | eFinancialCareers | London | ✅ |
+
+</details>
 
 <sub>Nothing new at: 15:14, 14:15</sub>
 
@@ -1576,9 +1593,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1354)](#finance-fpa-cv-1354) · [Credit (195)](#credit-cv-195) · [Equity (59)](#equity-cv-59) · [Investment (194)](#investment-ib--pe-cv-194) · [Consulting (33)](#consulting-cv-33) · [Real Estate (38)](#real-estate-cv-38) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (198)](#other-fits-no-cv-closely-may-still-be-worth-a-look-198)
+Everything matched so far, newest first within each CV: [Finance (1355)](#finance-fpa-cv-1355) · [Credit (195)](#credit-cv-195) · [Equity (59)](#equity-cv-59) · [Investment (194)](#investment-ib--pe-cv-194) · [Consulting (33)](#consulting-cv-33) · [Real Estate (38)](#real-estate-cv-38) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (197)](#other-fits-no-cv-closely-may-still-be-worth-a-look-197)
 
-### Finance (FP&A) CV: 1354
+### Finance (FP&A) CV: 1355
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -1594,6 +1611,8 @@ Everything matched so far, newest first within each CV: [Finance (1354)](#financ
 | 2026-12-30 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-kennedy-pearce-consulting-4505376138) | Kennedy Pearce Consulting | London, England, United Kingdom | ❔ |
 | 2026-12-30 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-smollan-4505354708) | Smollan | Winnersh, England, United Kingdom | ❔ |
 | 2026-12-30 | [Treasury Solutions Consultant](https://www.linkedin.com/jobs/view/treasury-solutions-consultant-at-affina-search-4507366363) | Affina Search | England, United Kingdom | ❔ |
+| — | [Financial Accountant - Invenire Group](https://www.reed.co.uk/jobs/financial-accountant-invenire-group/57721505) | eFinancialCareers | London | ✅ |
+| — | [Financial Accountant - Family Office / Investments - Michael Page](https://www.reed.co.uk/jobs/financial-accountant-family-office-investments-michael-page/57721880) | eFinancialCareers | London | ✅ |
 | 2026-12-29 | [Commercial Finance Analyst](https://www.adzuna.co.uk/jobs/details/6024531736) | Vitae Financial Recruitment | Woodside, Luton | ❔ |
 | — | [Commercial Finance Analyst](https://www.reed.co.uk/jobs/commercial-finance-analyst/57715475) | Vitae Financial Recruitment Limited | Luton, Bedfordshire | ❔ |
 | 2026-12-29 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-international-beverage-4507008964) | International Beverage | Airdrie, Scotland, United Kingdom | ✅ |
@@ -2396,7 +2415,6 @@ Everything matched so far, newest first within each CV: [Finance (1354)](#financ
 | 2026-12-06 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-mcl-finance-4498999028) | mcl finance | London, England, United Kingdom | ❔ |
 | 2026-12-06 | [Finance Business Partner - Reinsurance](https://www.linkedin.com/jobs/view/finance-business-partner-reinsurance-at-aon-4498942297) | Aon | London, England, United Kingdom | ✅ |
 | — | [Temporary Management Accountant](https://www.reed.co.uk/jobs/temporary-management-accountant/57645582) | Recruitment Solutions (North West) Ltd | Manchester, Lancashire | ✅ |
-| 2026-12-06 | [Assistant Accountant (18 months Fixed Term Contract)](https://www.linkedin.com/jobs/view/assistant-accountant-18-months-fixed-term-contract-at-bio-techne-4465689090) | Bio-Techne | Abingdon-On-Thames, England, United Kingdom | ✅ |
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57653295) | Oakhill Recruitment Ltd | Ipswich, Suffolk | ❔ |
 | — | [Interim Management Accountant](https://www.reed.co.uk/jobs/interim-management-accountant/57647428) | Marks Sattin | Chester, Cheshire | ❔ |
 | 2026-12-06 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-vero-recruitment-4497787925) | Vero Recruitment | Aberdeen, Scotland, United Kingdom | ❔ |
@@ -3527,7 +3545,7 @@ Everything matched so far, newest first within each CV: [Finance (1354)](#financ
 | 2026-11-08 | [Investment Operations Analyst](https://www.linkedin.com/jobs/view/investment-operations-analyst-at-lgps-central-4488771441) | LGPS Central | Wolverhampton, England, United Kingdom | ✅ |
 | 2026-11-03 | [UK Product Team – NAV & Valuation Oversight - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210804341) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 
-### Other (fits no CV closely, may still be worth a look): 198
+### Other (fits no CV closely, may still be worth a look): 197
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3728,15 +3746,16 @@ Everything matched so far, newest first within each CV: [Finance (1354)](#financ
 | 2026-10-22 | [Quant Trader - Quantitative Positional Trading (QPT)](https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/8268873) | Maven Securities | London | ✅ |
 | 2026-10-22 | [Trading Analyst - QPT (Quantitative Positional Trading)](https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/8263271) | Maven Securities | London | ✅ |
 | 2026-10-16 | [Trader, Market Making](https://job-boards.greenhouse.io/blockchain/jobs/8289231) | Blockchain.com · startup/SME | London | ❔ |
-| — | [PhD/Postdoc Quantitative Researcher](https://www.reed.co.uk/jobs/phd-postdoc-quantitative-researcher/57709964) | eFinancialCareers | London | ✅ |
 
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>394 roles taken off the list because the firm closed the posting</summary>
+<summary>396 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Wed 30 Dec, 16:28 | PhD/Postdoc Quantitative Researcher | eFinancialCareers |
+| Wed 30 Dec, 16:17 | Assistant Accountant (18 months Fixed Term Contract) | Bio-Techne |
 | Wed 30 Dec, 15:29 | Financial Accountant | via ScotJobsNet |
 | Wed 30 Dec, 14:23 | Analyst, FIG M&A, Investment Bank- ACAs considered | Greenwich Partners |
 | Wed 30 Dec, 13:17 | Graduate & Entry-Level Investment Management Programme | Citylife HR |

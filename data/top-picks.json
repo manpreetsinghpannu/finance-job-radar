@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T15:29:36.970Z",
+ "generated_at": "2026-12-30T16:29:14.901Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 262,
+   "matching": 264,
    "picks": [
     {
      "title": "Junior Commercial Finance Business Partner SBH",
@@ -4762,11 +4762,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/assistant-accountant-18-months-fixed-term-contract-at-bio-techne-4465689090": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
   },
   "https://www.linkedin.com/jobs/view/real-estate-credit-risk-officer-at-investec-4496405504": {
    "id": "credit",
@@ -10058,11 +10053,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 13
   },
-  "https://www.reed.co.uk/jobs/phd-postdoc-quantitative-researcher/57709964": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
   "https://www.linkedin.com/jobs/view/quantity-surveyor-at-tiptopjob-4506361082": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -10802,6 +10792,16 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 19
+  },
+  "https://www.reed.co.uk/jobs/financial-accountant-invenire-group/57721505": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.reed.co.uk/jobs/financial-accountant-family-office-investments-michael-page/57721880": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   }
  }
 }
