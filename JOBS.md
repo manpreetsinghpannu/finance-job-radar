@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Wed 30 Dec, 02:26** (UK time) · **2112 open roles** at 1274 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Wed 30 Dec, 02:51** (UK time) · **2111 open roles** at 1274 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Wed 30 Dec, 02:15** · hourly scan · checked 204 boards · **0 new roles**
+**Wed 30 Dec, 02:40** · hourly scan · checked 204 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Tue 29 Dec, 23:16** (1: Finance 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Wednesday 30 December
 
-<sub>Nothing new at: 02:15, 00:17</sub>
+<sub>Nothing new at: 02:40, 00:17</sub>
 
 ### Tuesday 29 December
 
@@ -1678,13 +1678,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 05:12, 04:12, 03:12, 02:36</sub>
+<sub>Nothing new at: 05:12, 04:12, 03:12</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1358)](#finance-fpa-cv-1358) · [Credit (190)](#credit-cv-190) · [Equity (59)](#equity-cv-59) · [Investment (196)](#investment-ib--pe-cv-196) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (199)](#other-fits-no-cv-closely-may-still-be-worth-a-look-199)
+Everything matched so far, newest first within each CV: [Finance (1357)](#finance-fpa-cv-1357) · [Credit (190)](#credit-cv-190) · [Equity (59)](#equity-cv-59) · [Investment (196)](#investment-ib--pe-cv-196) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (199)](#other-fits-no-cv-closely-may-still-be-worth-a-look-199)
 
-### Finance (FP&A) CV: 1358
+### Finance (FP&A) CV: 1357
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2546,7 +2546,6 @@ Everything matched so far, newest first within each CV: [Finance (1358)](#financ
 | 2026-12-04 | [Financial Control, Associate Accountant - 12 Month FTC](https://jobs.ashbyhq.com/clearbank/3f56399d-d086-4c7a-9a33-ecae95432ba7) | ClearBank | London Office - Hybrid · London - Hybrid · United  | ✅ |
 | 2026-12-04 | [Assistant Financial Accountant](https://www.linkedin.com/jobs/view/assistant-financial-accountant-at-ballymore-4498564908) | Ballymore | London, England, United Kingdom | ❔ |
 | 2026-12-04 | [Treasury Operations & FX](https://www.linkedin.com/jobs/view/treasury-operations-fx-at-zuba-4498272376) | Zuba | Greater London, England, United Kingdom | ✅ |
-| 2026-12-04 | [Graduate Trainee Accountant](https://www.linkedin.com/jobs/view/graduate-trainee-accountant-at-targetjobs-uk-4495782017) | targetjobs UK | Norwich, England, United Kingdom | ❔ |
 | 2026-12-04 | [Assistant Accountant](https://www.linkedin.com/jobs/view/assistant-accountant-at-the-safety-department-4498539736) | The Safety Department | Swindon, England, United Kingdom | ❔ |
 | — | [Assistant Accountant - Hybrid Working](https://www.reed.co.uk/jobs/assistant-accountant-hybrid-working/57651373) | Kenneth Brian Associates Limited | Leatherhead, Surrey | ❔ |
 | — | [Financial Reporting Analyst](https://www.reed.co.uk/jobs/financial-reporting-analyst/57651956) | Mitchell Adam | Solihull, West Midlands (County) | ❔ |
@@ -3839,12 +3838,13 @@ Everything matched so far, newest first within each CV: [Finance (1358)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>393 roles taken off the list because the firm closed the posting</summary>
+<summary>389 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Wed 30 Dec, 02:24 | MSFS Fund Accountant – Analyst | via ScotJobsNet |
-| Wed 30 Dec, 02:18 | Finance Business Partner | Mayflex |
+| Wed 30 Dec, 02:49 | MSFS Fund Accountant – Analyst | via ScotJobsNet |
+| Wed 30 Dec, 02:43 | Finance Business Partner | Mayflex |
+| Wed 30 Dec, 02:42 | Graduate Trainee Accountant | targetjobs UK |
 | Wed 30 Dec, 00:29 | Operations Finance Analyst | Thermo Fisher Scientific |
 | Wed 30 Dec, 00:29 | Group Management Accountant | Lumi Global |
 | Wed 30 Dec, 00:29 | Assistant Management Accountant | Resulting Ltd |
@@ -4231,10 +4231,5 @@ Everything matched so far, newest first within each CV: [Finance (1358)](#financ
 | Wed 23 Dec, 05:15 | Management Accountant | Resulting IT |
 | Wed 23 Dec, 05:14 | Financial Analyst | Vanilla Recruitment |
 | Wed 23 Dec, 05:13 | Practice Accountant | Fin Search |
-| Wed 23 Dec, 02:44 | Management Accountant- Part Time | PRATAP PARTNERSHIP LTD |
-| Wed 23 Dec, 02:40 | Finance Business Partner | Network Plus |
-| Wed 23 Dec, 02:39 | Management Accountant | Abacus Careers |
-| Wed 23 Dec, 02:38 | Management Accountant | Sensibal Recruitment |
-| Wed 23 Dec, 02:38 | Assistant Accountant | Skills Federation |
 
 </details>
