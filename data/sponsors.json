@@ -2622,6 +2622,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Christopher Brian Recruitment Limited": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Chromatography Direct Ltd": {
    "licensed": false,
    "register_name": null,
@@ -3146,6 +3151,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Cubico Sustainable Investments": {
+   "licensed": true,
+   "register_name": "Cubico Sustainable Investments Limited",
+   "match": "exact"
   },
   "Culina": {
    "licensed": false,
@@ -4178,6 +4188,11 @@
    "match": "exact"
   },
   "Fletcher George Recruitment Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Fletcher Risk Management Ltd": {
    "licensed": false,
    "register_name": null,
    "match": "none"

@@ -5547,5 +5547,13 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/business-finance-analyst-at-janus-henderson-investors-4505379202 | Janus Henderson Investors | Business Finance Analyst | London Area, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/financial-accountant-invenire-group/57721505 | eFinancialCareers | Financial Accountant - Invenire Group | London | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/financial-accountant-family-office-investments-michael-page/57721880 | eFinancialCareers | Financial Accountant - Family Office / Investments - Michael Page | London | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-outsourcing-at-christopher-brian-recruitment-limited-4507371455 | Christopher Brian Recruitment Limited | Management Accountant / Outsourcing | Rochester, England, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/operational-risk-associate-at-wtw-4507390564 | WTW | Operational Risk Associate | Redhill, England, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fire-risk-associate-at-fletcher-risk-management-ltd-4507385395 | Fletcher Risk Management Ltd | Fire Risk Associate | Chester, England, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-graduate-at-cubico-sustainable-investments-4507502048 | Cubico Sustainable Investments | Treasury Graduate | London, England, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/london-2026-global-markets-graduate-analyst-transversal-at-bnp-paribas-4507399078 | BNP Paribas | London - 2026 Global Markets Graduate Analyst - Transversal | London, England, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-univar-solutions-4483587935 | Univar Solutions | Financial Accountant | Bradford, England, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
+- [ ] https://www.reed.co.uk/jobs/python-quantitative-researcher-fx-multi-asset-class-systematic-trading/57721881 | eFinancialCareers | Python Quantitative Researcher - FX- Multi-Asset Class Systematic Trading | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/group-management-accountant/57721932 | Marks Sattin | Group Management Accountant | Chester, Cheshire | note: via Reed
 
 ## Processed
