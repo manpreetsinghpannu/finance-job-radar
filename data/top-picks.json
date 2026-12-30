@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T18:28:26.462Z",
+ "generated_at": "2026-12-30T21:30:46.346Z",
  "order": [
   "finance",
   "credit",
@@ -89,7 +89,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 19,
+   "matching": 17,
    "picks": [
     {
      "title": "Research Analyst",
@@ -213,7 +213,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 11,
+   "matching": 10,
    "picks": [
     {
      "title": "Investment Operations Analyst",
@@ -6298,11 +6298,6 @@
    "cv": "Credit CV",
    "score": 18
   },
-  "https://www.linkedin.com/jobs/view/investment-analyst-%E2%80%93-emerging-market-credit-at-confidential-global-4501385302": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 9
-  },
   "https://www.linkedin.com/jobs/view/opportunistic-credit-investment-professional-london-at-confidential-global-4501392019": {
    "id": "credit",
    "cv": "Credit CV",
@@ -8538,11 +8533,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 4
   },
-  "https://www.reed.co.uk/jobs/uk-fund-hiring-entry-level-quant-analysts-systematic-equity-team/57700912": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 12
-  },
   "https://www.linkedin.com/jobs/view/investment-analyst-hedge-funds-at-lgps-central-4503660585": {
    "id": "equity",
    "cv": "Equity CV",
@@ -9137,11 +9127,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
-  },
-  "https://www.reed.co.uk/jobs/research-analyst-michael-page/57706835": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 18
   },
   "https://www.s1jobs.com/job/quantity-surveyor-127929343": {
    "id": "other",
