@@ -2337,6 +2337,11 @@
    "register_name": "Canonical UK Limited",
    "match": "exact"
   },
+  "Canopius Group": {
+   "licensed": true,
+   "register_name": "Canopius Services Limited",
+   "match": "exact"
+  },
   "Capco": {
    "licensed": false,
    "register_name": null,
@@ -10396,6 +10401,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Solicitors Regulation Authority": {
+   "licensed": true,
+   "register_name": "Solicitors Regulation Authority Limited",
+   "match": "exact"
   },
   "Soluna London Flooring": {
    "licensed": false,

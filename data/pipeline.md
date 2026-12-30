@@ -5540,5 +5540,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-smollan-4505354708 | Smollan | Financial Accountant | Winnersh, England, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/treasury-solutions-consultant-at-affina-search-4507366363 | Affina Search | Treasury Solutions Consultant | England, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
 - [ ] https://www.s1jobs.com/job/management-accountant-127950227 | GLOBAL HIGHLAND LIMITED | Management Accountant | Highland, Scotland | posted: 2026-12-30 | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/risk-analyst-supervision-at-solicitors-regulation-authority-4505369477 | Solicitors Regulation Authority | Risk Analyst - Supervision | London Area, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/portfolio-management-analyst-at-canopius-group-4507380177 | Canopius Group | Portfolio Management Analyst | London, England, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/deputy-business-accountant-at-northern-care-alliance-nhs-foundation-trust-4506510747 | Northern Care Alliance NHS Foundation Trust | Deputy Business Accountant | Salford, England, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-controller-at-kennedy-pearce-consulting-4505376138 | Kennedy Pearce Consulting | Financial Controller | London, England, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/business-finance-analyst-at-janus-henderson-investors-4505379202 | Janus Henderson Investors | Business Finance Analyst | London Area, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
 
 ## Processed
