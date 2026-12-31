@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Thu 31 Dec, 18:27** (UK time) · **2104 open roles** at 1282 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Thu 31 Dec, 21:25** (UK time) · **2102 open roles** at 1282 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Thu 31 Dec, 18:16** · hourly scan · checked 204 boards · **0 new roles**
+**Thu 31 Dec, 21:14** · hourly scan · checked 204 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Thu 31 Dec, 16:28** (3: Finance 1 · Fund 1 · Other 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Thursday 31 December
 
-<sub>Nothing new at: 18:16, 17:14</sub>
+<sub>Nothing new at: 21:14, 18:16, 17:14</sub>
 
 <details>
 <summary><b>16:28</b> · hourly scan · <b>3 new</b> → Finance 1 · Fund 1 · Other 1</summary>
@@ -925,19 +925,15 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 <sub>Nothing new at: 12:12</sub>
 
 <details>
-<summary><b>11:13</b> · hourly scan · <b>2 new</b> → Finance 1 · Other 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-27 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-william-scott-associates-4504730498) | William Scott Associates | Hertfordshire, England, United Kingdom | ❔ |
+<summary><b>11:13</b> · hourly scan · <b>1 new</b> → Other 1</summary>
 
 #### Other (fits no CV closely, may still be worth a look): 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-12-27 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-rehlko-4482750278) | Rehlko | Nottingham, England, United Kingdom | ❔ |
+
+<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -1386,27 +1382,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 21:11, 20:11</sub>
-
-<details>
-<summary><b>19:11</b> · hourly scan · <b>4 new</b> → Finance 4</summary>
-
-#### Finance (FP&A) CV: 4
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-24 | [Financial Analyst, Derivatives and Capital Markets - req39993](https://www.linkedin.com/jobs/view/financial-analyst-derivatives-and-capital-markets-req39993-at-ifc-international-finance-corporation-4506187878) | IFC - International Finance Corporation | London, England, United Kingdom | ❔ |
-| 2026-12-24 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-university-hospitals-plymouth-nhs-trust-4506172684) | University Hospitals Plymouth NHS Trust | Plymouth, England, United Kingdom | ✅ |
-| 2026-12-24 | [Management Accountant (12 Month FTC)](https://www.linkedin.com/jobs/view/management-accountant-12-month-ftc-at-zenob%C4%93-4496922738) | Zenobē | London Area, United Kingdom | ❔ |
-| 2026-12-24 | [Assistant Accountant/ Bookkeeper](https://www.linkedin.com/jobs/view/assistant-accountant-bookkeeper-at-equifind-4506178951) | Equifind | London Area, United Kingdom | ❔ |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1359)](#finance-fpa-cv-1359) · [Credit (193)](#credit-cv-193) · [Equity (57)](#equity-cv-57) · [Investment (187)](#investment-ib--pe-cv-187) · [Consulting (32)](#consulting-cv-32) · [Real Estate (36)](#real-estate-cv-36) · [Fund (43)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-43) · [Other (197)](#other-fits-no-cv-closely-may-still-be-worth-a-look-197)
+Everything matched so far, newest first within each CV: [Finance (1358)](#finance-fpa-cv-1358) · [Credit (192)](#credit-cv-192) · [Equity (57)](#equity-cv-57) · [Investment (187)](#investment-ib--pe-cv-187) · [Consulting (32)](#consulting-cv-32) · [Real Estate (36)](#real-estate-cv-36) · [Fund (43)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-43) · [Other (197)](#other-fits-no-cv-closely-may-still-be-worth-a-look-197)
 
-### Finance (FP&A) CV: 1359
+### Finance (FP&A) CV: 1358
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -1512,7 +1492,6 @@ Everything matched so far, newest first within each CV: [Finance (1359)](#financ
 | — | [Financial Controller](https://www.reed.co.uk/jobs/financial-controller/57713222) | Atkins Clarke | Greater Manchester, Lancashire | ❔ |
 | 2026-12-28 | [Financial Reporting Specialist](https://www.linkedin.com/jobs/view/financial-reporting-specialist-at-anglo-american-4506689445) | Anglo American | London, England, United Kingdom | ✅ |
 | — | [Finance Analyst - Purchase to Pay](https://www.reed.co.uk/jobs/finance-analyst-purchase-to-pay/57713671) | Boots.com | Nottingham, Nottinghamshire | ❔ |
-| 2026-12-27 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-william-scott-associates-4504730498) | William Scott Associates | Hertfordshire, England, United Kingdom | ❔ |
 | 2026-12-27 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-confidential-4505535009) | Confidential | Warwick, England, United Kingdom | ❔ |
 | 2026-12-27 | [Deputy Financial Controller](https://www.linkedin.com/jobs/view/deputy-financial-controller-at-lion-academy-trust-4506650399) | Lion Academy Trust | London Area, United Kingdom | ✅ |
 | 2026-12-27 | [Junior Treasury Assistant](https://www.linkedin.com/jobs/view/junior-treasury-assistant-at-vistry-group-4504737859) | Vistry Group | Kings Hill, England, United Kingdom | ❔ |
@@ -2770,7 +2749,7 @@ Everything matched so far, newest first within each CV: [Finance (1359)](#financ
 | — | [assistant accountant](https://www.reed.co.uk/jobs/assistant-accountant/57658233) | Page Group | Cambridge, Cambridgeshire | ❔ |
 | — | [Financial Accountant](https://www.reed.co.uk/jobs/financial-accountant/57714446) | LHH Recruitment Solutions | Manchester, Lancashire | ✅ |
 
-### Credit CV: 193
+### Credit CV: 192
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2867,7 +2846,6 @@ Everything matched so far, newest first within each CV: [Finance (1359)](#financ
 | 2026-12-09 | [Trading Market Risk Advisor - EAME Freight](https://www.linkedin.com/jobs/view/trading-market-risk-advisor-eame-freight-at-exxonmobil-4421240877) | ExxonMobil | London, England, United Kingdom | ❔ |
 | 2026-12-08 | [Risk Analyst](https://www.linkedin.com/jobs/view/risk-analyst-at-ice-4500048345) | ICE | London, England, United Kingdom | ✅ |
 | 2026-12-08 | [Associate – Private Credit Asset Management](https://www.linkedin.com/jobs/view/associate-%E2%80%93-private-credit-asset-management-at-metis-search-4497416524) | Metis Search | London Area, United Kingdom | ❔ |
-| 2026-12-08 | [Real time Risk Analyst - In Play](https://www.linkedin.com/jobs/view/real-time-risk-analyst-in-play-at-entain-4499873105) | Entain | London, England, United Kingdom | ❔ |
 | 2026-12-08 | [Trading Market Risk Advisor- EMEA Power](https://www.linkedin.com/jobs/view/trading-market-risk-advisor-emea-power-at-exxonmobil-4421249677) | ExxonMobil | London, England, United Kingdom | ❔ |
 | 2026-12-08 | [Credit Support Specialist](https://ayvens.wd3.myworkdayjobs.com/ayvenscareers/job/Bristol-CEC/Credit-Support-Specialist_JR_10042682-1) | Ayvens | Bristol CEC | ✅ |
 | 2026-12-07 | [Credit Research Analyst](https://www.linkedin.com/jobs/view/credit-research-analyst-at-mason-blake-4457907505) | Mason Blake | London Area, United Kingdom | ❔ |
@@ -3553,10 +3531,12 @@ Everything matched so far, newest first within each CV: [Finance (1359)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>346 roles taken off the list because the firm closed the posting</summary>
+<summary>341 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Thu 31 Dec, 21:18 | Management Accountant | William Scott Associates |
+| Thu 31 Dec, 21:17 | Real time Risk Analyst - In Play | Entain |
 | Thu 31 Dec, 18:21 | EMEA Junior Accountant | Jimmy Choo |
 | Thu 31 Dec, 17:18 | CIO Strategy - Quantitative Analyst | Barclays |
 | Thu 31 Dec, 17:16 | Group Finance Analyst | Tennent Caledonian Breweries Ltd. |
@@ -3896,12 +3876,5 @@ Everything matched so far, newest first within each CV: [Finance (1359)](#financ
 | Thu 24 Dec, 23:34 | Research Analyst (ACA/ACCA Qualified or Metals & Mining experience required) | Rothschild & Co |
 | Thu 24 Dec, 22:41 | Finance Business Partner - Operations | ACCA Careers |
 | Thu 24 Dec, 22:41 | 2027 - Global Investment Banking Analyst Program - Full-Time - London | JPMorganChase |
-| Thu 24 Dec, 21:12 | Assistant Portfolio Accountant | Rendall & Rittner |
-| Thu 24 Dec, 20:14 | Management Accountant | Destination Sport |
-| Thu 24 Dec, 20:13 | M&A Financial Accountant | Alexander Daniels Finance Recruitment |
-| Thu 24 Dec, 19:16 | Financial Planning & Analysis Accountant | Knights |
-| Thu 24 Dec, 19:14 | Assistant Accountant | SF Partners |
-| Thu 24 Dec, 19:13 | Finance Business Partner | Forge Talent |
-| Thu 24 Dec, 19:13 | Assistant Accountant, Treasury and Banking | Haven |
 
 </details>

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T18:27:11.040Z",
+ "generated_at": "2026-12-31T21:25:34.966Z",
  "order": [
   "finance",
   "credit",
@@ -5204,11 +5204,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 10
   },
-  "https://www.linkedin.com/jobs/view/real-time-risk-analyst-in-play-at-entain-4499873105": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 9
-  },
   "https://www.linkedin.com/jobs/view/finance-analyst-newly-qualified-at-equifind-4499859515": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -9983,11 +9978,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-william-scott-associates-4504730498": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 12
   },
   "https://www.linkedin.com/jobs/view/quantity-surveyor-at-rehlko-4482750278": {
    "id": "other",
