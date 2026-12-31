@@ -5578,5 +5578,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://mgpru.wd3.myworkdayjobs.com/mandgprudential/job/London/Fund-Accounting-Oversight-Specialist---Private-Markets--UK-_R19332 | M&G | Fund Accounting Oversight Specialist – Private Markets (UK) | London | posted: 2026-12-31
 - [ ] https://www.linkedin.com/jobs/view/asset-management-advisor-at-mott-macdonald-4507800233 | Mott MacDonald | Asset Management Advisor | Brighton, England, United Kingdom | posted: 2026-12-31 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/pmo-finance-analyst-at-sgn-4506560008 | SGN | PMO Finance Analyst | Portsmouth, England, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-tenzing-search-4505758175 | Tenzing Search | Financial Accountant | London Area, United Kingdom | posted: 2026-12-31 | note: via LinkedIn
 
 ## Processed

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T14:28:52.814Z",
+ "generated_at": "2026-12-31T15:28:18.182Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 250,
+   "matching": 251,
    "picks": [
     {
      "title": "Junior Commercial Finance Business Partner SBH",
@@ -3439,11 +3439,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 18
   },
-  "https://www.linkedin.com/jobs/view/investment-analyst-associate-%E2%80%93-pan-european-real-estate-private-equity-spanish-speaker-at-aviary-consulting-4496729423": {
-   "id": "real_estate",
-   "cv": "Real Estate CV",
-   "score": 19
-  },
   "https://www.linkedin.com/jobs/view/emea-junior-accountant-at-jimmy-choo-4494860258": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -3458,11 +3453,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 6
-  },
-  "https://www.linkedin.com/jobs/view/risk-analyst-at-diversejobsmatter-4496754283": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 9
   },
   "https://www.linkedin.com/jobs/view/assistant-accountant-assistant-accountant-at-pilgrim-s-europe-4487953626": {
    "id": "finance",
@@ -7584,16 +7574,6 @@
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
   },
-  "https://www.s1jobs.com/job/managing-quantity-surveyor-127907582": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
-  "https://www.s1jobs.com/job/quantity-surveyor-127907572": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
   "https://www.linkedin.com/jobs/view/5050-financial-accountant-fp-a-role-at-altum-consulting-4503474784": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -7609,17 +7589,7 @@
    "cv": "Finance (FP&A) CV",
    "score": 4
   },
-  "https://www.s1jobs.com/job/valuation-surveyor-127907796": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 10
-  },
   "https://www.s1jobs.com/job/graduate-financial-control-analyst-127907784": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
-  "https://www.s1jobs.com/job/quantity-surveyor-127907561": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
@@ -10798,6 +10768,16 @@
    "id": "real_estate",
    "cv": "Real Estate CV",
    "score": 11
+  },
+  "https://www.linkedin.com/jobs/view/pmo-finance-analyst-at-sgn-4506560008": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 21
+  },
+  "https://www.linkedin.com/jobs/view/financial-accountant-at-tenzing-search-4505758175": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 9
   }
  }
 }
