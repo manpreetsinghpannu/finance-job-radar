@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Thu 31 Dec, 22:23** (UK time) · **2098 open roles** at 1278 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Thu 31 Dec, 23:25** (UK time) · **2098 open roles** at 1279 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,15 +10,19 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Thu 31 Dec, 22:13** · hourly scan · checked 204 boards · **0 new roles**
+**Thu 31 Dec, 23:14** · hourly scan · checked 204 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Thu 31 Dec, 21:45** (2: Finance 1 · Real Estate 1); open it in the scan log below.
+### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-31 | [Finance Analyst - Estates](https://www.linkedin.com/jobs/view/finance-analyst-estates-at-whitbread-4505767284) | Whitbread | Dunstable, England, United Kingdom | ✅ |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days at firms with a sponsor licence, ranked on title fit, junior level, how recent, London and sponsor licence. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (252 matching)
+**Finance (FP&A) CV** (253 matching)
 
 1. [Junior Commercial Finance Business Partner SBH](https://diageo.wd3.myworkdayjobs.com/diageo_careers/job/London-England/Junior-Commercial-Finance-Business-Partner-SBH_JR1131384-1) · Diageo · London, England · posted 2026-12-15 · ✅
 2. [Commercial Finance Analyst](https://jobs.ashbyhq.com/multiverse/442c664c-b377-44d0-b820-1e766466ebc0) · Multiverse · London · UK · Remote · posted 2026-12-11 · ✅
@@ -58,6 +62,17 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Thursday 31 December
+
+<details>
+<summary><b>23:14</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-31 | [Finance Analyst - Estates](https://www.linkedin.com/jobs/view/finance-analyst-estates-at-whitbread-4505767284) | Whitbread | Dunstable, England, United Kingdom | ✅ |
+
+</details>
 
 <sub>Nothing new at: 22:13</sub>
 
@@ -1390,27 +1405,17 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 23:33</sub>
 
-<details>
-<summary><b>22:38</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-24 | [Transactions and Consolidations Accountant](https://www.linkedin.com/jobs/view/transactions-and-consolidations-accountant-at-legora-4503800861) | Legora | London, England, United Kingdom | ✅ |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1356)](#finance-fpa-cv-1356) · [Credit (190)](#credit-cv-190) · [Equity (56)](#equity-cv-56) · [Investment (187)](#investment-ib--pe-cv-187) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (43)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-43) · [Other (197)](#other-fits-no-cv-closely-may-still-be-worth-a-look-197)
+Everything matched so far, newest first within each CV: [Finance (1357)](#finance-fpa-cv-1357) · [Credit (190)](#credit-cv-190) · [Equity (55)](#equity-cv-55) · [Investment (187)](#investment-ib--pe-cv-187) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (43)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-43) · [Other (197)](#other-fits-no-cv-closely-may-still-be-worth-a-look-197)
 
-### Finance (FP&A) CV: 1356
+### Finance (FP&A) CV: 1357
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-12-31 | [Junior Finance Analyst](https://www.linkedin.com/jobs/view/junior-finance-analyst-at-radius-4507571965) | Radius | Crewe, England, United Kingdom | ✅ |
 | 2026-12-31 | [Projects Finance Analyst](https://www.linkedin.com/jobs/view/projects-finance-analyst-at-robert-walters-4507591840) | Robert Walters | Glasgow, Scotland, United Kingdom | ✅ |
+| 2026-12-31 | [Finance Analyst - Estates](https://www.linkedin.com/jobs/view/finance-analyst-estates-at-whitbread-4505767284) | Whitbread | Dunstable, England, United Kingdom | ✅ |
 | 2026-12-31 | [Finance Business Partner, Private Banking & Wealth Management](https://rbs.wd3.myworkdayjobs.com/rbs/job/London/Finance-Business-Partner--Private-Banking---Wealth-Management_R-00287908-2) | NatWest Group | London | ✅ |
 | 2026-12-31 | [Assistant Management Accountant](https://www.linkedin.com/jobs/view/assistant-management-accountant-at-rd-financial-recruitment-limited-4507576879) | RD Financial Recruitment Limited | Slough, England, United Kingdom | ❔ |
 | 2026-12-31 | [Treasury Assistant](https://www.linkedin.com/jobs/view/treasury-assistant-at-crowe-uk-4498311198) | Crowe UK | Cheltenham, England, United Kingdom | ✅ |
@@ -2961,7 +2966,7 @@ Everything matched so far, newest first within each CV: [Finance (1356)](#financ
 | 2026-11-02 | [Credit Analyst](https://rothschildandco.wd3.myworkdayjobs.com/rothschildandco_lateral/job/London/Credit-Analyst_JR016652) | Rothschild & Co | London | ✅ |
 | 2026-10-28 | [Delegated Underwriting Analyst](https://msamlin.wd3.myworkdayjobs.com/msamlincareers/job/London/Delegated-Underwriting-Analyst_RQ14442) | MS Amlin | London | ✅ |
 
-### Equity CV: 56
+### Equity CV: 55
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2997,7 +3002,6 @@ Everything matched so far, newest first within each CV: [Finance (1356)](#financ
 | 2026-12-03 | [Investment Analyst](https://www.linkedin.com/jobs/view/investment-analyst-at-agora-talent-4495708510) | Agora Talent | London Area, United Kingdom | ✅ |
 | 2026-12-02 | [Global Equity Research Analyst](https://www.linkedin.com/jobs/view/global-equity-research-analyst-at-undisclosed-4486506467) | Undisclosed | London Area, United Kingdom | ❔ |
 | 2026-12-02 | [AIM Research Analyst](https://www.linkedin.com/jobs/view/aim-research-analyst-at-quilter-cheviot-4487011380) | Quilter Cheviot | London, England, United Kingdom | ❔ |
-| 2026-12-01 | [EMEA Equity Research - Oil & Gas: Oil Services and Exploration & Production Sector - Analyst or Associate](https://www.linkedin.com/jobs/view/emea-equity-research-oil-gas-oil-services-and-exploration-production-sector-analyst-or-associate-at-jpmorganchase-4496783679) | JPMorganChase | Greater London, England, United Kingdom | ❔ |
 | 2026-12-01 | [Global Investment Research, Global Macro Research, Interest Rates Strategy, London, Associate](https://www.linkedin.com/jobs/view/global-investment-research-global-macro-research-interest-rates-strategy-london-associate-at-goldman-sachs-4487938503) | Goldman Sachs | London, England, United Kingdom | ✅ |
 | 2026-12-01 | [Investment Analyst](https://www.linkedin.com/jobs/view/investment-analyst-at-lgps-central-4474286072) | LGPS Central | Wolverhampton, England, United Kingdom | ✅ |
 | — | [Associate, Index Exotic Trader, Equity Derivatives Trading, Equity Derivatives - CITIC Securities International Company Limited](https://www.reed.co.uk/jobs/associate-index-exotic-trader-equity-derivatives-trading-equity-derivatives-citic-securities-international-company-limited/57626799) | eFinancialCareers | London | ✅ |
@@ -3546,10 +3550,11 @@ Everything matched so far, newest first within each CV: [Finance (1356)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>347 roles taken off the list because the firm closed the posting</summary>
+<summary>346 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Thu 31 Dec, 23:17 | EMEA Equity Research - Oil & Gas: Oil Services and Exploration & Production Sector - Analyst or Associate | JPMorganChase |
 | Thu 31 Dec, 22:16 | Analyst, Utilities and Renewbles - Equity Research | HSBC |
 | Thu 31 Dec, 22:15 | Opportunistic Credit, Investment Professional - London | Confidential Global |
 | Thu 31 Dec, 21:55 | Management Accountant | Four Squared |
@@ -3895,7 +3900,5 @@ Everything matched so far, newest first within each CV: [Finance (1356)](#financ
 | Thu 24 Dec, 23:36 | Finance Business Partner | The University of Edinburgh |
 | Thu 24 Dec, 23:35 | 2027 Graduate Talent Program - Global Banking DCM - London | UBS |
 | Thu 24 Dec, 23:34 | Research Analyst (ACA/ACCA Qualified or Metals & Mining experience required) | Rothschild & Co |
-| Thu 24 Dec, 22:41 | Finance Business Partner - Operations | ACCA Careers |
-| Thu 24 Dec, 22:41 | 2027 - Global Investment Banking Analyst Program - Full-Time - London | JPMorganChase |
 
 </details>

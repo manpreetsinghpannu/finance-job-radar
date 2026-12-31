@@ -12642,6 +12642,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Whitbread": {
+   "licensed": true,
+   "register_name": "Whitbread Group Plc",
+   "match": "exact"
+  },
   "White Horse Employment": {
    "licensed": false,
    "register_name": null,

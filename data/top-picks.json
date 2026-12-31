@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T22:23:56.493Z",
+ "generated_at": "2026-12-31T23:25:18.299Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 252,
+   "matching": 253,
    "picks": [
     {
      "title": "Junior Commercial Finance Business Partner SBH",
@@ -3552,11 +3552,6 @@
   "https://www.linkedin.com/jobs/view/graduate-fp-a-analyst-at-atg-auction-technology-group-4494885408": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/emea-equity-research-oil-gas-oil-services-and-exploration-production-sector-analyst-or-associate-at-jpmorganchase-4496783679": {
-   "id": "equity",
-   "cv": "Equity CV",
    "score": 15
   },
   "https://www.reed.co.uk/jobs/finance-business-partner-fundraising/57632563": {
@@ -10733,6 +10728,11 @@
    "id": "real_estate",
    "cv": "Real Estate CV",
    "score": 19
+  },
+  "https://www.linkedin.com/jobs/view/finance-analyst-estates-at-whitbread-4505767284": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 21
   }
  }
 }
