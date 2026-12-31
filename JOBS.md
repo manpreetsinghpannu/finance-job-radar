@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Thu 31 Dec, 11:50** (UK time) · **2110 open roles** at 1287 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Thu 31 Dec, 13:29** (UK time) · **2110 open roles** at 1287 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,21 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Thu 31 Dec, 11:35** · hourly scan · checked 204 boards · **4 new roles**
+**Thu 31 Dec, 13:14** · hourly scan · checked 204 boards · **0 new roles**
 
-### Finance (FP&A) CV: 3
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-31 | [Junior Finance Analyst](https://www.linkedin.com/jobs/view/junior-finance-analyst-at-radius-4507571965) | Radius | Crewe, England, United Kingdom | ✅ |
-| 2026-12-31 | [Assistant Management Accountant](https://www.linkedin.com/jobs/view/assistant-management-accountant-at-rd-financial-recruitment-limited-4507576879) | RD Financial Recruitment Limited | Slough, England, United Kingdom | ❔ |
-| 2026-12-31 | [Treasury Assistant](https://www.linkedin.com/jobs/view/treasury-assistant-at-crowe-uk-4498311198) | Crowe UK | Cheltenham, England, United Kingdom | ✅ |
-
-### Credit CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-31 | [Commercial Credit Risk Analyst](https://www.linkedin.com/jobs/view/commercial-credit-risk-analyst-at-navan-4500292837) | Navan | London, England, United Kingdom | ✅ |
+Nothing new this time. The last scan that found something was **Thu 31 Dec, 11:35** (4: Finance 3 · Credit 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -48,7 +36,7 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 **Investment (IB / PE) CV** (44 matching)
 
 1. [Executive, Corporate Finance](https://www.linkedin.com/jobs/view/executive-corporate-finance-at-crowe-uk-4435902213) · Crowe UK · Maidstone, England, United Kingdom · posted 2026-12-29 · ✅
-2. [Associate 1-3 M&A - leading tech boutique London](https://www.linkedin.com/jobs/view/associate-1-3-m-a-leading-tech-boutique-london-at-circle-square-4506694847) · Circle Square · London Area, United Kingdom · posted 2026-12-28 · ✅
+2. [Graduate Programme 2027 - ACA Deal Advisory](https://www.linkedin.com/jobs/view/graduate-programme-2027-aca-deal-advisory-at-menzies-llp-4465627187) · Menzies LLP · Manchester, England, United Kingdom · posted 2026-12-25 · ✅
 
 **Consulting CV** (14 matching)
 
@@ -70,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Thursday 31 December
+
+<sub>Nothing new at: 13:14</sub>
 
 <details>
 <summary><b>11:35</b> · hourly scan · <b>4 new</b> → Finance 3 · Credit 1</summary>
@@ -518,10 +508,10 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | 2026-12-28 | [Junior Financial Accountant](https://www.adzuna.co.uk/jobs/details/6023523451) | Cabot Financial | UK | ❔ |
 | 2026-12-28 | [Junior Financial Controller](https://www.adzuna.co.uk/jobs/details/6023425516) | Nivoda | UK | ❔ |
 | 2026-12-28 | [Inflation Accountant](https://www.adzuna.co.uk/jobs/details/6023523424) | Pilgrim's Europe | UK | ✅ |
+| 2026-12-29 | [SCUK Project Accountant](https://www.linkedin.com/jobs/view/scuk-project-accountant-at-santander-consumer-uk-plc-4507008638) | Santander Consumer (UK) plc | Redhill, England, United Kingdom | ❔ |
 | 2026-12-28 | [Internal Controls Financial Accountant](https://www.adzuna.co.uk/jobs/details/6023523595) | Red Engine | London, UK | ❔ |
 | 2026-12-28 | [Cost Accountant](https://www.adzuna.co.uk/jobs/details/6023673950) | BTG Recruitment Ltd | UK | ❔ |
 | 2026-12-28 | [Asset Accountant](https://www.adzuna.co.uk/jobs/details/6023523476) | Hutcheon Mearns Ltd | UK | ❔ |
-| 2026-12-29 | [SCUK Project Accountant](https://www.linkedin.com/jobs/view/scuk-project-accountant-at-santander-consumer-uk-plc-4507008638) | Santander Consumer (UK) plc | Redhill, England, United Kingdom | ❔ |
 
 #### Equity CV: 1
 
@@ -1431,41 +1421,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<details>
-<summary><b>13:12</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-24 | [Assistant Management Accountant](https://www.linkedin.com/jobs/view/assistant-management-accountant-at-midland-heart-4504210416) | Midland Heart | Birmingham, England, United Kingdom | ❔ |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
-<details>
-<summary><b>12:12</b> · hourly scan · <b>7 new</b> → Finance 6 · Credit 1</summary>
-
-#### Finance (FP&A) CV: 6
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-24 | [Finance Analyst - Vintage](https://www.linkedin.com/jobs/view/finance-analyst-vintage-at-penguin-random-house-uk-4506179004) | Penguin Random House UK | London Area, United Kingdom | ❔ |
-| 2026-12-24 | [Commercial Analyst](https://www.linkedin.com/jobs/view/commercial-analyst-at-pets-at-home-4504203703) | Pets at Home | Handforth, England, United Kingdom | ✅ |
-| 2026-12-24 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-methods-4504215113) | Methods | Farringdon, England, United Kingdom | ❔ |
-| 2026-12-24 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-imagination-4504215030) | Imagination | London, England, United Kingdom | ✅ |
-| — | [Pricing Analyst (Contract)](https://www.reed.co.uk/jobs/pricing-analyst-contract/57712287) | Harnham - Data & Analytics Recruitment | London | ❔ |
-| — | [Financial Controller](https://www.reed.co.uk/jobs/financial-controller/57712205) | FD Recruit | Sittingbourne, Kent | ❔ |
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-24 | [Credit Strategy Analytics Talent - SME Lending](https://www.linkedin.com/jobs/view/credit-strategy-analytics-talent-sme-lending-at-harnham-4506160780) | Harnham | London Area, United Kingdom | ❔ |
-
-</details>
-
 ## All open roles by CV
 
 Everything matched so far, newest first within each CV: [Finance (1361)](#finance-fpa-cv-1361) · [Credit (194)](#credit-cv-194) · [Equity (57)](#equity-cv-57) · [Investment (189)](#investment-ib--pe-cv-189) · [Consulting (33)](#consulting-cv-33) · [Real Estate (36)](#real-estate-cv-36) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (199)](#other-fits-no-cv-closely-may-still-be-worth-a-look-199)
@@ -1569,9 +1524,9 @@ Everything matched so far, newest first within each CV: [Finance (1361)](#financ
 | 2026-12-28 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-sumeru-inc-4505038327) | Sumeru Inc | Glasgow, Scotland, United Kingdom | ❔ |
 | 2026-12-28 | [Cost Accountant](https://www.adzuna.co.uk/jobs/details/6023673950) | BTG Recruitment Ltd | UK | ❔ |
 | 2026-12-28 | [Asset Accountant](https://www.adzuna.co.uk/jobs/details/6023523476) | Hutcheon Mearns Ltd | UK | ❔ |
-| 2026-12-28 | [Financial Reporting Specialist](https://www.linkedin.com/jobs/view/financial-reporting-specialist-at-anglo-american-4506689445) | Anglo American | London, England, United Kingdom | ✅ |
 | — | [European Financial Controller](https://www.reed.co.uk/jobs/european-financial-controller/57714480) | Michael Page Finance | London | ❔ |
 | — | [Financial Controller](https://www.reed.co.uk/jobs/financial-controller/57713222) | Atkins Clarke | Greater Manchester, Lancashire | ❔ |
+| 2026-12-28 | [Financial Reporting Specialist](https://www.linkedin.com/jobs/view/financial-reporting-specialist-at-anglo-american-4506689445) | Anglo American | London, England, United Kingdom | ✅ |
 | — | [Finance Analyst - Purchase to Pay](https://www.reed.co.uk/jobs/finance-analyst-purchase-to-pay/57713671) | Boots.com | Nottingham, Nottinghamshire | ❔ |
 | 2026-12-27 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-william-scott-associates-4504730498) | William Scott Associates | Hertfordshire, England, United Kingdom | ❔ |
 | 2026-12-27 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-confidential-4505535009) | Confidential | Warwick, England, United Kingdom | ❔ |
@@ -1642,58 +1597,58 @@ Everything matched so far, newest first within each CV: [Finance (1361)](#financ
 | 2026-12-24 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-diamond-co-4504216674) | Diamond & Co | Glasgow, Scotland, United Kingdom | ❔ |
 | — | [Advisory Accountant](https://www.s1jobs.com/job/advisory-accountant-127936417) | S1Jobs | Scotland | ❔ |
 | — | [Financial Controller](https://www.reed.co.uk/jobs/financial-controller/57712205) | FD Recruit | Sittingbourne, Kent | ❔ |
-| 2026-12-23 | [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-marc-daniels-specialist-recruitment-4504905489) | Marc Daniels Specialist Recruitment | London Area, United Kingdom | ❔ |
 | — | [Commercial Finance Analyst](https://www.reed.co.uk/jobs/commercial-finance-analyst/57708450) | Lord Accounting & Finance | London | ❔ |
+| 2026-12-23 | [Commercial Finance Analyst](https://www.linkedin.com/jobs/view/commercial-finance-analyst-at-marc-daniels-specialist-recruitment-4504905489) | Marc Daniels Specialist Recruitment | London Area, United Kingdom | ❔ |
 | — | [Commercial Finance Analyst](https://www.reed.co.uk/jobs/commercial-finance-analyst/57710539) | Marc Daniels | London | ❔ |
 | 2026-12-23 | [Commercial Finance Business Partner](https://www.linkedin.com/jobs/view/commercial-finance-business-partner-at-powerverse-4505970288) | Powerverse | London, England, United Kingdom | ❔ |
 | 2026-12-23 | [Financial Analyst REAL Directs](https://www.linkedin.com/jobs/view/financial-analyst-real-directs-at-partners-group-4505936106) | Partners Group | London, England, United Kingdom | ✅ |
 | 2026-12-23 | [Assistant Cost and Management Accountant](https://www.linkedin.com/jobs/view/assistant-cost-and-management-accountant-at-university-college-london-hospitals-nhs-foundation-trust-4505956031) | University College London Hospitals NHS Foundation Trust | London, England, United Kingdom | ✅ |
+| — | [Finance Analyst](https://www.reed.co.uk/jobs/finance-analyst/57709647) | Bromley by Bow Health | London | ✅ |
 | 2026-12-23 | [Assistant Finance Business Partner](https://www.linkedin.com/jobs/view/assistant-finance-business-partner-at-network-rail-4505972182) | Network Rail | Milton Keynes, England, United Kingdom | ✅ |
 | 2026-12-23 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-princess-alexandra-hospital-nhs-trust-4505974574) | Princess Alexandra Hospital NHS Trust | Harlow, England, United Kingdom | ✅ |
-| — | [Finance Analyst](https://www.reed.co.uk/jobs/finance-analyst/57709647) | Bromley by Bow Health | London | ✅ |
 | 2026-12-23 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-disney-experiences-4505926891) | Disney Experiences | London, England, United Kingdom | ❔ |
+| — | [Assistant Management Accountant](https://www.reed.co.uk/jobs/assistant-management-accountant/57708860) | Ethos Talent | Leicester, Leicestershire | ❔ |
 | 2026-12-23 | [Assistant Finance Business Partner - Operations](https://www.linkedin.com/jobs/view/assistant-finance-business-partner-operations-at-aston-martin-f1-team-4503819084) | Aston Martin F1 Team | Silverstone, England, United Kingdom | ❔ |
+| — | [Assistant Management Accountant](https://www.reed.co.uk/jobs/assistant-management-accountant/57709617) | Flora Partners | Birmingham, West Midlands (County) | ❔ |
+| — | [Financial Analyst](https://www.reed.co.uk/jobs/financial-analyst/57710345) | Hays Specialist Recruitment Limited | Weybridge, Surrey | ❔ |
 | 2026-12-23 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-perkins-will-4505973870) | Perkins&Will | London, England, United Kingdom | ✅ |
 | 2026-12-23 | [Finance Business Partner - Commercial Projects](https://www.linkedin.com/jobs/view/finance-business-partner-commercial-projects-at-holland-barrett-4505918632) | Holland & Barrett | Nuneaton, England, United Kingdom | ✅ |
 | 2026-12-23 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-affinia-4447073502) | Affinia | Cambridge, England, United Kingdom | ✅ |
 | 2026-12-23 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-kier-group-4504905959) | Kier Group | Salford, England, United Kingdom | ✅ |
 | 2026-12-23 | [Financial Reporting Accountant (NQ)](https://www.linkedin.com/jobs/view/financial-reporting-accountant-nq-at-equifind-4505982645) | Equifind | London Area, United Kingdom | ❔ |
-| — | [Assistant Management Accountant](https://www.reed.co.uk/jobs/assistant-management-accountant/57708860) | Ethos Talent | Leicester, Leicestershire | ❔ |
-| — | [Assistant Management Accountant](https://www.reed.co.uk/jobs/assistant-management-accountant/57709617) | Flora Partners | Birmingham, West Midlands (County) | ❔ |
 | 2026-12-23 | [Assistant Accountant](https://www.linkedin.com/jobs/view/assistant-accountant-at-walker-hamill-4503815599) | Walker Hamill | London Area, United Kingdom | ✅ |
-| — | [Financial Analyst](https://www.reed.co.uk/jobs/financial-analyst/57710345) | Hays Specialist Recruitment Limited | Weybridge, Surrey | ❔ |
 | 2026-12-23 | [Treasury Ops Settlements - Analyst](https://www.linkedin.com/jobs/view/treasury-ops-settlements-analyst-at-mizuho-4504910716) | Mizuho | London Area, United Kingdom | ✅ |
 | 2026-12-23 | [Assistant Capital Accountant](https://www.linkedin.com/jobs/view/assistant-capital-accountant-at-sheffield-teaching-hospitals-nhs-foundation-trust-4505936875) | Sheffield Teaching Hospitals NHS Foundation Trust | Sheffield, England, United Kingdom | ✅ |
 | 2026-12-23 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-systemsaccountants-4505947097) | SystemsAccountants | England, United Kingdom | ✅ |
 | 2026-12-23 | [Group Management Accountant](https://www.linkedin.com/jobs/view/group-management-accountant-at-tenzing-search-4503818137) | Tenzing Search | London Area, United Kingdom | ❔ |
 | 2026-12-23 | [Assistant Financial Accountant](https://www.linkedin.com/jobs/view/assistant-financial-accountant-at-funko-4504905028) | Funko | Coventry, England, United Kingdom | ✅ |
 | 2026-12-23 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-powerverse-4505970288) | Powerverse | London, England, United Kingdom | ❔ |
+| — | [Management Accountant – Part Qualified](https://www.reed.co.uk/jobs/management-accountant--part-qualified/57708368) | Orka Financial | Bracknell, Berkshire | ❔ |
 | 2026-12-23 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-randox-4505926792) | Randox | Crumlin, Northern Ireland, United Kingdom | ❔ |
+| — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57709284) | Counted Recruitment | Coventry, West Midlands (County) | ❔ |
 | 2026-12-23 | [Finance Business Partner - Car Manufacturing](https://www.linkedin.com/jobs/view/finance-business-partner-car-manufacturing-at-aston-martin-f1-team-4503825409) | Aston Martin F1 Team | Silverstone, England, United Kingdom | ❔ |
 | 2026-12-23 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-anne-corder-recruitment-4505944899) | Anne Corder Recruitment | Peterborough, England, United Kingdom | ❔ |
 | 2026-12-23 | [Assistant Project Accountant](https://www.linkedin.com/jobs/view/assistant-project-accountant-at-skanska-costain-strabag-joint-venture-4505938371) | Skanska Costain STRABAG Joint Venture | London, England, United Kingdom | ❔ |
 | 2026-12-23 | [Financial Accountant – Treasury Finance (9-Month FTC)](https://www.linkedin.com/jobs/view/financial-accountant-%E2%80%93-treasury-finance-9-month-ftc-at-mw-recruitment-limited-4503804776) | MW Recruitment Limited | London Area, United Kingdom | ❔ |
 | 2026-12-23 | [Trainee Accountant](https://www.linkedin.com/jobs/view/trainee-accountant-at-citylife-hr-4505922569) | Citylife HR | London Area, United Kingdom | ❔ |
-| — | [Management Accountant – Part Qualified](https://www.reed.co.uk/jobs/management-accountant--part-qualified/57708368) | Orka Financial | Bracknell, Berkshire | ❔ |
 | 2026-12-23 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-beacon-4504681104) | Beacon | London Area, United Kingdom | ✅ |
-| — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57709284) | Counted Recruitment | Coventry, West Midlands (County) | ❔ |
+| — | [Assistant Accountant](https://www.reed.co.uk/jobs/assistant-accountant/57709315) | Sheridan Maine | Birmingham, West Midlands (County) | ❔ |
+| — | [Assistant Accountant -12mnth FTC](https://www.reed.co.uk/jobs/assistant-accountant-12mnth-ftc/57709260) | Macildowie Recruitment and Retention | Nottingham, Nottinghamshire | ❔ |
 | 2026-12-23 | [Treasury Accountant](https://www.linkedin.com/jobs/view/treasury-accountant-at-curo-4504681769) | Curo | Bath, England, United Kingdom | ❔ |
+| — | [Interim Assistant Accountant](https://www.reed.co.uk/jobs/interim-assistant-accountant/57709909) | Hays Specialist Recruitment Limited | Bristol, Avon | ❔ |
 | 2026-12-23 | [Group Financial Controller](https://www.linkedin.com/jobs/view/group-financial-controller-at-merje-4503826440) | MERJE | London Area, United Kingdom | ✅ |
 | 2026-12-23 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-apleona-uk-4504693556) | Apleona UK | Motherwell, Scotland, United Kingdom | ✅ |
 | 2026-12-23 | [Site Accountant](https://www.linkedin.com/jobs/view/site-accountant-at-beckett-s-foods-ltd-4503847201) | Beckett's Foods Ltd | Coventry, England, United Kingdom | ✅ |
-| — | [Assistant Accountant](https://www.reed.co.uk/jobs/assistant-accountant/57709315) | Sheridan Maine | Birmingham, West Midlands (County) | ❔ |
-| — | [Assistant Accountant -12mnth FTC](https://www.reed.co.uk/jobs/assistant-accountant-12mnth-ftc/57709260) | Macildowie Recruitment and Retention | Nottingham, Nottinghamshire | ❔ |
-| — | [Interim Assistant Accountant](https://www.reed.co.uk/jobs/interim-assistant-accountant/57709909) | Hays Specialist Recruitment Limited | Bristol, Avon | ❔ |
 | 2026-12-23 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-uk-p-i-club-4504650955) | UK P&I Club | London Area, United Kingdom | ❔ |
 | 2026-12-23 | [Mandarin Speaking-Treasury Operations Officer](https://www.linkedin.com/jobs/view/mandarin-speaking-treasury-operations-officer-at-abl-recruitment-4505935471) | ABL Recruitment | London Area, United Kingdom | ❔ |
 | 2026-12-23 | [Project Accountant - London](https://www.linkedin.com/jobs/view/project-accountant-london-at-acca-careers-4504911429) | ACCA Careers | London, England, United Kingdom | ❔ |
 | 2026-12-23 | [Accountant – Banking & Income](https://www.linkedin.com/jobs/view/accountant-%E2%80%93-banking-income-at-haringey-council-4503851689) | Haringey Council | London, England, United Kingdom | ❔ |
+| — | [Accountant](https://www.s1jobs.com/job/accountant-127930108) | S1Jobs | Scotland | ❔ |
 | 2026-12-23 | [Cost Accountant (4 Day Working Week)](https://www.linkedin.com/jobs/view/cost-accountant-4-day-working-week-at-ernest-gordon-recruitment-4505919391) | Ernest Gordon Recruitment | Keighley, England, United Kingdom | ❔ |
+| — | [Financial Accountant](https://www.reed.co.uk/jobs/financial-accountant/57708738) | Farrer Barnes Limited | Folkestone, Kent | ❔ |
 | 2026-12-23 | [Accountant Financial Control General Ledger 12m Ftc](https://www.s1jobs.com/job/accountant-financial-control-general-ledger-12m-ftc-127934378) | Wilkinson and Associates | City of Edinburgh, Scotland | ❔ |
 | 2026-12-23 | [Broker Dealer Accountant](https://www.linkedin.com/jobs/view/broker-dealer-accountant-at-td-securities-4505973498) | TD Securities | Belfast, Northern Ireland, United Kingdom | ❔ |
 | 2026-12-23 | [SCUK OPEX Accountant](https://www.linkedin.com/jobs/view/scuk-opex-accountant-at-santander-consumer-uk-plc-4505996247) | Santander Consumer (UK) plc | Redhill, England, United Kingdom | ❔ |
-| — | [Accountant](https://www.s1jobs.com/job/accountant-127930108) | S1Jobs | Scotland | ❔ |
-| — | [Financial Accountant](https://www.reed.co.uk/jobs/financial-accountant/57708738) | Farrer Barnes Limited | Folkestone, Kent | ❔ |
 | 2026-12-22 | [Finance Analyst (Rosebank Asset/Project)](https://www.linkedin.com/jobs/view/finance-analyst-rosebank-asset-project-at-orion-group-4505412714) | Orion Group | Aberdeen, Scotland, United Kingdom | ✅ |
 | 2026-12-22 | [FP&A & Finance Systems Analyst](https://www.linkedin.com/jobs/view/fp-a-finance-systems-analyst-at-raytheon-uk-4505439017) | Raytheon UK | Harlow, England, United Kingdom | ✅ |
 | 2026-12-22 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-ineos-4505146519) | INEOS | London Area, United Kingdom | ❔ |
@@ -2495,46 +2450,46 @@ Everything matched so far, newest first within each CV: [Finance (1361)](#financ
 | — | [Qualified Accountant](https://www.reed.co.uk/jobs/qualified-accountant/57628658) | Sheridan Maine | London | ❔ |
 | — | [Financial Accountant](https://www.reed.co.uk/jobs/financial-accountant/57627277) | Michael Page Scotland | Glasgow, Lanarkshire | ❔ |
 | — | [Qualified Accountant](https://www.reed.co.uk/jobs/qualified-accountant/57628358) | Trial Balance Consulting | Exeter, Devon | ❔ |
-| 2026-11-30 | [Leveraged Finance Analyst/Associate](https://www.linkedin.com/jobs/view/leveraged-finance-analyst-associate-at-pearse-partners-4495969543) | Pearse Partners | London Area, United Kingdom | ✅ |
 | — | [Financial Planning Analyst](https://www.reed.co.uk/jobs/financial-planning-analyst/57623815) | Reed | London | ❔ |
 | — | [FP&A Analyst](https://www.reed.co.uk/jobs/fp-a-analyst/57624080) | STONEMONT PARTNERS LIMITED | London | ❔ |
-| 2026-11-30 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-radley-green-4496354420) | Radley Green | London Area, United Kingdom | ❔ |
+| 2026-11-30 | [Leveraged Finance Analyst/Associate](https://www.linkedin.com/jobs/view/leveraged-finance-analyst-associate-at-pearse-partners-4495969543) | Pearse Partners | London Area, United Kingdom | ✅ |
 | — | [Assistant Management Accountant *RENEWABLE ENERGY*](https://www.reed.co.uk/jobs/assistant-management-accountant-renewable-energy/57624968) | Hays Specialist Recruitment Limited | South West London, London | ❔ |
+| — | [Assistant Management Accountant](https://www.reed.co.uk/jobs/assistant-management-accountant/57625625) | Mitchell Adam | Birmingham, West Midlands (County) | ❔ |
+| — | [Assistant Financial Accountant](https://www.reed.co.uk/jobs/assistant-financial-accountant/57624038) | MERJE Ltd | West London, London | ✅ |
+| 2026-11-30 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-radley-green-4496354420) | Radley Green | London Area, United Kingdom | ❔ |
 | 2026-11-30 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-generator-4496506167) | Generator | London, England, United Kingdom | ❔ |
 | 2026-11-30 | [Junior Financial Planning Associate](https://www.linkedin.com/jobs/view/junior-financial-planning-associate-at-atomos-wealth-4496370643) | atomos wealth | City Of London, England, United Kingdom | ❔ |
-| — | [Assistant Management Accountant](https://www.reed.co.uk/jobs/assistant-management-accountant/57625625) | Mitchell Adam | Birmingham, West Midlands (County) | ❔ |
-| 2026-11-30 | [Assistant Finance Analyst](https://www.linkedin.com/jobs/view/assistant-finance-analyst-at-vistry-group-4494561389) | Vistry Group | Stratford, England, United Kingdom | ❔ |
-| — | [Assistant Financial Accountant](https://www.reed.co.uk/jobs/assistant-financial-accountant/57624038) | MERJE Ltd | West London, London | ✅ |
 | — | [Management Accountant - Media](https://www.reed.co.uk/jobs/management-accountant-media/57618840) | Media Geeks Recruitment | London | ❔ |
+| 2026-11-30 | [Assistant Finance Analyst](https://www.linkedin.com/jobs/view/assistant-finance-analyst-at-vistry-group-4494561389) | Vistry Group | Stratford, England, United Kingdom | ❔ |
+| — | [Finance Business Partner](https://www.reed.co.uk/jobs/finance-business-partner/57620157) | Axon Moore Group Ltd | Liverpool, Merseyside | ❔ |
+| — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57624097) | Farrer Barnes Limited | Tunbridge Wells, Kent | ❔ |
+| — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57625113) | Macildowie Recruitment and Retention | Northampton, Northamptonshire | ❔ |
+| — | [Assistant Accountant](https://www.reed.co.uk/jobs/assistant-accountant/57625754) | No1 Legal and Professional | London | ❔ |
 | 2026-11-30 | [Revenue & Pricing Analyst](https://www.linkedin.com/jobs/view/revenue-pricing-analyst-at-investigo-4496327771) | Investigo | Leicester, England, United Kingdom | ✅ |
+| — | [Interim DSG Accountant - Early Years](https://www.reed.co.uk/jobs/interim-dsg-accountant-early-years/57623681) | MLC Partners | London | ✅ |
 | 2026-11-30 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-eunetworks-4490873861) | euNetworks | London Area, United Kingdom | ❔ |
+| — | [Assistant Accountant](https://www.reed.co.uk/jobs/assistant-accountant/57624695) | Office Angels | Tonbridge, Kent | ❔ |
 | 2026-11-30 | [Assistant Financial Accountant](https://www.linkedin.com/jobs/view/assistant-financial-accountant-at-merje-4494550061) | MERJE | Hammersmith, England, United Kingdom | ✅ |
+| — | [Branch Accountant](https://www.reed.co.uk/jobs/branch-accountant/57624938) | Venn Group | London | ✅ |
+| — | [Assistant Accountant](https://www.reed.co.uk/jobs/assistant-accountant/57625515) | Wade Macdonald | Wokingham, Berkshire | ❔ |
 | 2026-11-30 | [Accountant - Financial Reporting & Strategy](https://www.linkedin.com/jobs/view/accountant-financial-reporting-strategy-at-nottingham-city-council-4494564096) | Nottingham City Council | Nottinghamshire, England, United Kingdom | ✅ |
 | 2026-11-30 | [Assistant Accountant, Part-Qualified](https://www.linkedin.com/jobs/view/assistant-accountant-part-qualified-at-haven-4491155301) | Haven | Hemel Hempstead, England, United Kingdom | ✅ |
-| — | [Finance Business Partner](https://www.reed.co.uk/jobs/finance-business-partner/57620157) | Axon Moore Group Ltd | Liverpool, Merseyside | ❔ |
 | 2026-11-30 | [FP&A Partner](https://www.linkedin.com/jobs/view/fp-a-partner-at-sf-partners-4494501996) | SF Partners | Leeds, England, United Kingdom | ❔ |
 | 2026-11-30 | [Group Management Accountant](https://www.linkedin.com/jobs/view/group-management-accountant-at-fleximize-4494510898) | Fleximize | Ipswich, England, United Kingdom | ❔ |
 | 2026-11-30 | [Management Accountant (Productions)](https://www.linkedin.com/jobs/view/management-accountant-productions-at-ivy-rock-partners-4496336474) | Ivy Rock Partners | Surrey, England, United Kingdom | ❔ |
-| — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57624097) | Farrer Barnes Limited | Tunbridge Wells, Kent | ❔ |
 | 2026-11-30 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-ascent-recruitment-limited-4496352296) | Ascent Recruitment Limited | Stockport, England, United Kingdom | ❔ |
 | 2026-11-30 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-whitetree-4496341321) | Whitetree | South West, England, United Kingdom | ❔ |
-| — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57625113) | Macildowie Recruitment and Retention | Northampton, Northamptonshire | ❔ |
 | 2026-11-30 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-zigup-4494551486) | ZIGUP | Darlington, England, United Kingdom | ❔ |
 | 2026-11-30 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-driver-and-vehicle-standards-agency-dvsa-4496509454) | Driver and Vehicle Standards Agency | Newcastle Upon Tyne, England, United Kingdom | ❔ |
 | 2026-11-30 | [Assistant Accountant - PE Backed Retail Group](https://www.linkedin.com/jobs/view/assistant-accountant-pe-backed-retail-group-at-altum-consulting-4496360065) | Altum Consulting | London, England, United Kingdom | ❔ |
 | 2026-11-30 | [Graduate Accountant](https://www.linkedin.com/jobs/view/graduate-accountant-at-citygrad-4496362084) | CityGrad | London Area, United Kingdom | ❔ |
-| — | [Assistant Accountant](https://www.reed.co.uk/jobs/assistant-accountant/57625754) | No1 Legal and Professional | London | ❔ |
-| — | [Interim DSG Accountant - Early Years](https://www.reed.co.uk/jobs/interim-dsg-accountant-early-years/57623681) | MLC Partners | London | ✅ |
-| — | [Assistant Accountant](https://www.reed.co.uk/jobs/assistant-accountant/57624695) | Office Angels | Tonbridge, Kent | ❔ |
 | 2026-11-30 | [Equity Financial Accountant](https://www.linkedin.com/jobs/view/equity-financial-accountant-at-triple-point-4496350759) | Triple Point | London Area, United Kingdom | ✅ |
-| — | [Branch Accountant](https://www.reed.co.uk/jobs/branch-accountant/57624938) | Venn Group | London | ✅ |
-| — | [Assistant Accountant](https://www.reed.co.uk/jobs/assistant-accountant/57625515) | Wade Macdonald | Wokingham, Berkshire | ❔ |
 | 2026-11-30 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-investigo-4496368648) | Investigo | London Area, United Kingdom | ✅ |
+| — | [Interim Qualified Accountant](https://www.reed.co.uk/jobs/interim-qualified-accountant/57624594) | Michael Page Finance | Southampton, Hampshire | ❔ |
 | 2026-11-30 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-marks-sattin-4490440404) | Marks Sattin | London Area, United Kingdom | ❔ |
 | 2026-11-30 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-lutyens-advisory-4496393718) | Lutyens Advisory | London Area, United Kingdom | ❔ |
 | 2026-11-30 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-greentree-advisory-services-pvt-ltd-4494518163) | GreenTree Advisory Services Pvt Ltd | Suffolk, England, United Kingdom | ❔ |
 | 2026-11-30 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-refresco-4496332758) | Refresco | Kegworth, England, United Kingdom | ❔ |
-| — | [Interim Qualified Accountant](https://www.reed.co.uk/jobs/interim-qualified-accountant/57624594) | Michael Page Finance | Southampton, Hampshire | ❔ |
 | 2026-11-29 | [Technical & Reporting Accountant](https://www.linkedin.com/jobs/view/technical-reporting-accountant-at-canonical-4434708896) | Canonical | London, England, United Kingdom | ✅ |
 | 2026-11-29 | [Finance Business Partner](https://www.reed.co.uk/jobs/finance-business-partner/57621671) | Hays Specialist Recruitment Limited | Crawley, West Sussex | ❔ |
 | — | [Finance Accountant](https://www.reed.co.uk/jobs/finance-accountant/57615296) | Consula Group LTD | Greater Manchester, Lancashire | ❔ |
@@ -3022,6 +2977,7 @@ Everything matched so far, newest first within each CV: [Finance (1361)](#financ
 | 2026-11-11 | [Corporate Credit Funds - Associate / Associate Director (London)](https://www.linkedin.com/jobs/view/corporate-credit-funds-associate-associate-director-london-at-kbra-4473724603) | KBRA | London, England, United Kingdom | ❔ |
 | 2026-11-09 | [Credit Analyst - German Speaking](https://jobs.ashbyhq.com/wayflyer/0f3ac0c0-820f-4e39-ab2c-9a7af490ad93) | Wayflyer · startup/SME | London · Berlin · Dublin · UK · Remote | ✅ |
 | 2026-11-09 | [Security Risk Analyst](https://www.linkedin.com/jobs/view/security-risk-analyst-at-nominet-4487933171) | Nominet | Oxford, England, United Kingdom | ✅ |
+| 2026-11-08 | [Risk Analyst](https://www.linkedin.com/jobs/view/risk-analyst-at-arcadis-4461487070) | Arcadis | York, England, United Kingdom | ✅ |
 | 2026-11-07 | [Wholesale Credit Risk - EMEA Emerging Markets (MENA) Associate](https://www.linkedin.com/jobs/view/wholesale-credit-risk-emea-emerging-markets-mena-associate-at-jpmorganchase-4403159570) | JPMorganChase | Greater London, England, United Kingdom | ❔ |
 | 2026-11-07 | [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-propel-holdings-4472012111) | Propel Holdings | Nottingham, England, United Kingdom | ✅ |
 | — | [Credit Risk Reporting Analyst](https://careers.nomura.com/Nomura/job/London-Credit-Risk-Reporting-Analyst-Lond-EC4R-3AB/1416933700/) | Nomura | London | ✅ |
@@ -3202,11 +3158,11 @@ Everything matched so far, newest first within each CV: [Finance (1361)](#financ
 | 2026-12-01 | [Investment Associate](https://www.linkedin.com/jobs/view/investment-associate-at-cloud-capital-4496649535) | Cloud Capital | Greater London, England, United Kingdom | ✅ |
 | 2026-12-01 | [ETF Capital Markets - Associate](https://www.linkedin.com/jobs/view/etf-capital-markets-associate-at-deutsche-asset-management-4494814861) | Deutsche Asset Management | London Area, United Kingdom | ❔ |
 | 2026-11-30 | [Investment Banking Analyst/ Associate - Greece & Cyprus Coverage](https://www.linkedin.com/jobs/view/investment-banking-analyst-associate-greece-cyprus-coverage-at-bank-of-america-4496500107) | Bank of America | London, England, United Kingdom | ✅ |
+| — | [Abogado/a Corporate M&A (Valencia)](https://careers.ey.com/ey/job/Valencia-Abogadoa-Corporate-M&A-%28Valencia%29-46023/1402220733/) | EY |  | ✅ |
 | 2026-11-30 | [WMAM FIG M&A - Associate](https://www.linkedin.com/jobs/view/wmam-fig-m-a-associate-at-alvarez-marsal-4494512877) | Alvarez & Marsal | London Area, United Kingdom | ✅ |
 | 2026-11-30 | [FIG M&A - Associate](https://www.linkedin.com/jobs/view/fig-m-a-associate-at-alvarez-marsal-4496347253) | Alvarez & Marsal | London, England, United Kingdom | ✅ |
 | 2026-11-30 | [Investment Banking Associate - Industrial & Consumer](https://www.linkedin.com/jobs/view/investment-banking-associate-industrial-consumer-at-baird-4496209465) | Baird | London, England, United Kingdom | ✅ |
 | 2026-11-30 | [M&A Execution - Associate](https://www.linkedin.com/jobs/view/m-a-execution-associate-at-pearse-partners-4495997136) | Pearse Partners | London Area, United Kingdom | ✅ |
-| — | [Abogado/a Corporate M&A (Valencia)](https://careers.ey.com/ey/job/Valencia-Abogadoa-Corporate-M&A-%28Valencia%29-46023/1402220733/) | EY |  | ✅ |
 | 2026-11-30 | [Associate - Consumer Health - M&A](https://www.linkedin.com/jobs/view/associate-consumer-health-m-a-at-eaton-recruitment-4494541422) | Eaton Recruitment | London Area, United Kingdom | ❔ |
 | 2026-11-29 | [Corporate Graduate - ETF Capital Markets & Product](https://www.linkedin.com/jobs/view/corporate-graduate-etf-capital-markets-product-at-targetjobs-uk-4495395573) | targetjobs UK | London Area, United Kingdom | ❔ |
 | 2026-11-28 | [Investment Banking - Benelux Financial Institutions Group (FIG) / FinTech - Associate - London](https://www.linkedin.com/jobs/view/investment-banking-benelux-financial-institutions-group-fig-fintech-associate-london-at-jpmorganchase-4488137665) | JPMorganChase | Greater London, England, United Kingdom | ❔ |
@@ -3369,7 +3325,7 @@ Everything matched so far, newest first within each CV: [Finance (1361)](#financ
 | 2026-11-09 | [Associate, Commercial Real Estate Debt (London)](https://www.linkedin.com/jobs/view/associate-commercial-real-estate-debt-london-at-cvc-marathon-4409579927) | CVC Marathon | London, England, United Kingdom | ❔ |
 | — | [Analyst, Real Estate Asset Management](https://aresmgmt.wd1.myworkdayjobs.com/external/job/London-UK/Analyst--Real-Estate-Asset-Management_R7979-1) | Ares Management | London, UK | ✅ |
 
-### Fund CV (written for India; tweak the header for UK roles): 40
+### Fund CV (written for India; tweak the header for UK roles): 41
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3394,6 +3350,7 @@ Everything matched so far, newest first within each CV: [Finance (1361)](#financ
 | 2026-12-03 | [Private Credit Fund Accountant - Hedge Fund](https://www.linkedin.com/jobs/view/private-credit-fund-accountant-hedge-fund-at-black-swan-group-4477138008) | Black Swan Group | London Area, United Kingdom | ✅ |
 | 2026-12-03 | [Fund Accounting Specialist](https://www.linkedin.com/jobs/view/fund-accounting-specialist-at-deutsche-asset-management-4498156085) | Deutsche Asset Management | London, England, United Kingdom | ❔ |
 | 2026-12-02 | [Portfolio Pricing & Valuations Analyst [Global Hedge Fund]](https://www.linkedin.com/jobs/view/portfolio-pricing-valuations-analyst-global-hedge-fund-at-mondrian-alpha-4495423264) | Mondrian Alpha | London Area, United Kingdom | ✅ |
+| 2026-11-30 | [Fund Accountant, Macro Hedge Fund](https://www.linkedin.com/jobs/view/fund-accountant-macro-hedge-fund-at-ocr-alpha-4496381646) | OCR Alpha | London Area, United Kingdom | ✅ |
 | 2026-11-27 | [Investment Operations Analyst](https://www.linkedin.com/jobs/view/investment-operations-analyst-at-london-lgps-civ-limited-4495330963) | London LGPS CIV Limited | London, England, United Kingdom | ✅ |
 | — | [Fund Accountant](https://www.reed.co.uk/jobs/fund-accountant/57620891) | Equifind Group | London | ❔ |
 | — | [Pensions Fund Accountant](https://www.reed.co.uk/jobs/pensions-fund-accountant/57620488) | Alexander Lloyd | Belfast, County Antrim | ❔ |
@@ -3621,12 +3578,10 @@ Everything matched so far, newest first within each CV: [Finance (1361)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>360 roles taken off the list because the firm closed the posting</summary>
+<summary>350 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Thu 31 Dec, 11:14 | Risk Analyst | Arcadis |
-| Thu 31 Dec, 11:11 | Fund Accountant, Macro Hedge Fund | OCR Alpha |
 | Thu 31 Dec, 10:23 | BMW Assistant Accountant | Sytner Group |
 | Thu 31 Dec, 08:19 | Junior Capital Markets Operations Analyst | Funding Circle |
 | Thu 31 Dec, 07:43 | Finance Business Partner (Performance Steering) | Aldi UK |
@@ -3977,15 +3932,5 @@ Everything matched so far, newest first within each CV: [Finance (1361)](#financ
 | Thu 24 Dec, 14:16 | Assistant Accountant | TipTopJob |
 | Thu 24 Dec, 14:15 | Treasury Analyst | Arm |
 | Thu 24 Dec, 14:14 | R2R Accountant | SSE plc |
-| Thu 24 Dec, 13:19 | Accountant | Accountable Recruitment Limited |
-| Thu 24 Dec, 13:19 | Group Risk Analyst | MNK Group |
-| Thu 24 Dec, 13:19 | Commodity Trading Accountant | Centrica Energy |
-| Thu 24 Dec, 13:16 | Accounting & Finance Graduate, Warwick | National Grid |
-| Thu 24 Dec, 13:16 | Debt Strategy and Performance Analyst | British Gas |
-| Thu 24 Dec, 13:14 | Finance Graduate | Tarmac |
-| Thu 24 Dec, 13:14 | FP&A Analyst - Regulated Fintech | JSS |
-| Thu 24 Dec, 12:16 | Assistant Project Accountant | Roke |
-| Thu 24 Dec, 12:16 | Corporate Accountant | Torfaen County Borough Council |
-| Thu 24 Dec, 12:16 | Management Accountant | Amey |
 
 </details>
