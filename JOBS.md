@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Thu 31 Dec, 07:25** (UK time) · **2100 open roles** at 1280 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Thu 31 Dec, 07:53** (UK time) · **2100 open roles** at 1280 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Thu 31 Dec, 07:14** · hourly scan · checked 204 boards · **0 new roles**
+**Thu 31 Dec, 07:39** · hourly scan · checked 204 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Thu 31 Dec, 00:44** (2: Finance 2); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Thursday 31 December
 
-<sub>Nothing new at: 07:14, 06:15, 04:14, 03:17, 01:15</sub>
+<sub>Nothing new at: 07:39, 06:15, 04:14, 03:17, 01:15</sub>
 
 <details>
 <summary><b>00:44</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
@@ -3626,8 +3626,8 @@ Everything matched so far, newest first within each CV: [Finance (1353)](#financ
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Thu 31 Dec, 07:17 | Finance Business Partner (Performance Steering) | Aldi UK |
-| Thu 31 Dec, 07:16 | Credit Data Commercial Specialist | Monzo |
+| Thu 31 Dec, 07:43 | Finance Business Partner (Performance Steering) | Aldi UK |
+| Thu 31 Dec, 07:42 | Credit Data Commercial Specialist | Monzo |
 | Thu 31 Dec, 06:22 | Quant Researcher, Asset Management, London - eFinancialCareers | eFinancialCareers |
 | Thu 31 Dec, 06:22 | ETF Capital Markets, Asset Management, London - eFinancialCareers | eFinancialCareers |
 | Thu 31 Dec, 06:17 | Liquid Credit Investment Associate - Global Credit Fund | Confidential Global |
