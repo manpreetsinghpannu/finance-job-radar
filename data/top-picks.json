@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T00:58:13.374Z",
+ "generated_at": "2026-12-31T01:25:25.090Z",
  "order": [
   "finance",
   "credit",
@@ -6988,6 +6988,11 @@
    "cv": "Finance (FP&A) CV",
    "score": 11
   },
+  "https://www.linkedin.com/jobs/view/structured-credit-associate-at-just-group-plc-4502676752": {
+   "id": "credit",
+   "cv": "Credit CV",
+   "score": 9
+  },
   "https://www.linkedin.com/jobs/view/private-wealth-management-apex-financial-analyst-analyst-associate-london-at-goldman-sachs-4501473586": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -9173,6 +9178,11 @@
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 15
   },
+  "https://www.linkedin.com/jobs/view/graduate-equity-research-analyst-6-month-programme-at-chemanager-international-4504487337": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 25
+  },
   "https://www.linkedin.com/jobs/view/strategy-consultant-%E2%80%93-generalist-london-m-f-d-hybrid-arrangement-at-l-e-k-consulting-4503530494": {
    "id": "consulting",
    "cv": "Consulting CV",
@@ -10753,15 +10763,15 @@
    "cv": "Finance (FP&A) CV",
    "score": 4
   },
-  "https://rbs.wd3.myworkdayjobs.com/rbs/job/London/Finance-Business-Partner--Private-Banking---Wealth-Management_R-00287908-2": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 18
-  },
   "https://www.reed.co.uk/jobs/management-accountant/57720097": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 17
+  },
+  "https://rbs.wd3.myworkdayjobs.com/rbs/job/London/Finance-Business-Partner--Private-Banking---Wealth-Management_R-00287908-2": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
   }
  }
 }
