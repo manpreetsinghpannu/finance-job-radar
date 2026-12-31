@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T22:30:58.426Z",
+ "generated_at": "2026-12-31T00:29:46.575Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 264,
+   "matching": 245,
    "picks": [
     {
      "title": "Junior Commercial Finance Business Partner SBH",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 47,
+   "matching": 43,
    "picks": [
     {
      "title": "Wholesale Credit Risk – EMEA Emerging Markets - Associate",
@@ -89,7 +89,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 17,
+   "matching": 16,
    "picks": [
     {
      "title": "Research Analyst",
@@ -120,7 +120,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 50,
+   "matching": 47,
    "picks": [
     {
      "title": "Executive, Corporate Finance",
@@ -151,7 +151,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 15,
+   "matching": 14,
    "picks": [
     {
      "title": "Strategy Analyst",
@@ -182,7 +182,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 16,
+   "matching": 14,
    "picks": [
     {
      "title": "Real Estate Finance Associate",
@@ -213,7 +213,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 10,
+   "matching": 9,
    "picks": [
     {
      "title": "Investment Operations Analyst",
@@ -1362,11 +1362,6 @@
    "id": "real_estate",
    "cv": "Real Estate CV",
    "score": 12
-  },
-  "https://www.reed.co.uk/jobs/management-accountant/57586637": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
   },
   "https://job-boards.greenhouse.io/drweng/jobs/8392316": {
    "id": "equity",
@@ -6998,11 +6993,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 11
   },
-  "https://www.linkedin.com/jobs/view/structured-credit-associate-at-just-group-plc-4502676752": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 9
-  },
   "https://www.linkedin.com/jobs/view/private-wealth-management-apex-financial-analyst-analyst-associate-london-at-goldman-sachs-4501473586": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -8538,11 +8528,6 @@
    "cv": "Credit CV",
    "score": 19
   },
-  "https://www.reed.co.uk/jobs/fig-m-a-analyst-leading-fig-platform-goodman-masson/57701328": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 18
-  },
   "https://www.linkedin.com/jobs/view/associate-fp-a-analyst-at-buro-happold-engineer-india-private-limited-4504573710": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -9192,11 +9177,6 @@
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/graduate-equity-research-analyst-6-month-programme-at-chemanager-international-4504487337": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 25
   },
   "https://www.linkedin.com/jobs/view/strategy-consultant-%E2%80%93-generalist-london-m-f-d-hybrid-arrangement-at-l-e-k-consulting-4503530494": {
    "id": "consulting",
@@ -10093,11 +10073,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 14
   },
-  "https://www.adzuna.co.uk/jobs/details/6022389627": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 19
-  },
   "https://www.s1jobs.com/job/quantity-surveyor-127944863": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -10172,31 +10147,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 12
-  },
-  "https://www.adzuna.co.uk/jobs/details/6022906905": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 9
-  },
-  "https://www.adzuna.co.uk/jobs/details/6022839180": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 16
-  },
-  "https://www.adzuna.co.uk/jobs/details/6022839158": {
-   "id": "real_estate",
-   "cv": "Real Estate CV",
-   "score": 13
-  },
-  "https://www.adzuna.co.uk/jobs/details/6022839146": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 16
-  },
-  "https://www.adzuna.co.uk/jobs/details/6022838985": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 16
   },
   "https://www.linkedin.com/jobs/view/quantity-surveyor-at-combined-structures-ltd-4506690354": {
    "id": "other",
@@ -10807,6 +10757,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
+  },
+  "https://www.reed.co.uk/jobs/management-accountant/57720097": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 17
   }
  }
 }

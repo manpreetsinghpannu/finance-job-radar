@@ -5558,5 +5558,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/group-risk-analyst-at-iris-software-group-4506553339 | IRIS Software Group | Group Risk Analyst | Slough, England, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-analyst-at-sofina-foods-europe-4506553600 | Sofina Foods Europe | Finance Analyst | Livingston, Scotland, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/practice-trained-accountant-opening-with-successful-independent-firm/57722037 | Reed | Practice trained Accountant opening with successful independent firm | Ipswich, Suffolk | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57720097 | OCS | Management Accountant | Ipswich, Suffolk | posted: 2026-12-30 | note: via Reed
 
 ## Processed
