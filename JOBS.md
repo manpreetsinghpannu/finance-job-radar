@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Thu 31 Dec, 03:29** (UK time) · **2106 open roles** at 1281 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Thu 31 Dec, 04:24** (UK time) · **2105 open roles** at 1281 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Thu 31 Dec, 03:17** · hourly scan · checked 204 boards · **0 new roles**
+**Thu 31 Dec, 04:14** · hourly scan · checked 204 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Thu 31 Dec, 00:44** (2: Finance 2); open it in the scan log below.
 
@@ -23,7 +23,7 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 1. [Junior Commercial Finance Business Partner SBH](https://diageo.wd3.myworkdayjobs.com/diageo_careers/job/London-England/Junior-Commercial-Finance-Business-Partner-SBH_JR1131384-1) · Diageo · London, England · posted 2026-12-15 · ✅
 2. [Commercial Finance Analyst](https://jobs.ashbyhq.com/multiverse/442c664c-b377-44d0-b820-1e766466ebc0) · Multiverse · London · UK · Remote · posted 2026-12-11 · ✅
 
-**Credit CV** (44 matching)
+**Credit CV** (43 matching)
 
 1. [Wholesale Credit Risk – EMEA Emerging Markets - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210817814) · JPMorgan Chase · LONDON, United Kingdom · posted 2026-12-18 · ✅
 2. [Junior Credit Analyst - German Speaking](https://www.linkedin.com/jobs/view/junior-credit-analyst-german-speaking-at-iwoca-4507368079) · iwoca · London, England, United Kingdom · posted 2026-12-30 · ✅
@@ -33,7 +33,7 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 1. [Research Analyst](https://www.linkedin.com/jobs/view/research-analyst-at-michael-page-4505179635) · Michael Page · City Of London, England, United Kingdom · posted 2026-12-22 · ✅
 2. [Macro Research Analyst](https://www.linkedin.com/jobs/view/macro-research-analyst-at-binance-4479336874) · Binance · London, England, United Kingdom · posted 2026-12-19 · ✅
 
-**Investment (IB / PE) CV** (47 matching)
+**Investment (IB / PE) CV** (46 matching)
 
 1. [Executive, Corporate Finance](https://www.linkedin.com/jobs/view/executive-corporate-finance-at-crowe-uk-4435902213) · Crowe UK · Maidstone, England, United Kingdom · posted 2026-12-29 · ✅
 2. [Associate 1-3 M&A - leading tech boutique London](https://www.linkedin.com/jobs/view/associate-1-3-m-a-leading-tech-boutique-london-at-circle-square-4506694847) · Circle Square · London Area, United Kingdom · posted 2026-12-28 · ✅
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Thursday 31 December
 
-<sub>Nothing new at: 03:17, 01:15</sub>
+<sub>Nothing new at: 04:14, 03:17, 01:15</sub>
 
 <details>
 <summary><b>00:44</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
@@ -1247,13 +1247,12 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <details>
-<summary><b>00:15</b> · hourly scan · <b>3 new</b> → Credit 2 · Other 1</summary>
+<summary><b>00:15</b> · hourly scan · <b>2 new</b> → Credit 1 · Other 1</summary>
 
-#### Credit CV: 2
+#### Credit CV: 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2026-12-24 | [Leveraged Finance Credit Risk 2LoD - Michael Page](https://www.reed.co.uk/jobs/leveraged-finance-credit-risk-2lod-michael-page/57712594) | eFinancialCareers | London | ✅ |
 | 2026-12-24 | [XVA Trader, Cross Asset - Citi](https://www.reed.co.uk/jobs/xva-trader-cross-asset-citi/57709985) | eFinancialCareers | London | ✅ |
 
 #### Other (fits no CV closely, may still be worth a look): 1
@@ -1261,6 +1260,8 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-12-24 | [Quant Researcher - Macro; Futures / FX - Man Group plc](https://www.reed.co.uk/jobs/quant-researcher-macro-futures-fx-man-group-plc/57710700) | eFinancialCareers | London | ✅ |
+
+<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -1491,9 +1492,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1353)](#finance-fpa-cv-1353) · [Credit (196)](#credit-cv-196) · [Equity (57)](#equity-cv-57) · [Investment (191)](#investment-ib--pe-cv-191) · [Consulting (33)](#consulting-cv-33) · [Real Estate (37)](#real-estate-cv-37) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (197)](#other-fits-no-cv-closely-may-still-be-worth-a-look-197)
+Everything matched so far, newest first within each CV: [Finance (1354)](#finance-fpa-cv-1354) · [Credit (195)](#credit-cv-195) · [Equity (57)](#equity-cv-57) · [Investment (191)](#investment-ib--pe-cv-191) · [Consulting (33)](#consulting-cv-33) · [Real Estate (37)](#real-estate-cv-37) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (197)](#other-fits-no-cv-closely-may-still-be-worth-a-look-197)
 
-### Finance (FP&A) CV: 1353
+### Finance (FP&A) CV: 1354
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2801,6 +2802,7 @@ Everything matched so far, newest first within each CV: [Finance (1353)](#financ
 | 2026-11-11 | [Commercial Finance Graduate](https://www.linkedin.com/jobs/view/commercial-finance-graduate-at-colgate-palmolive-4488699009) | Colgate-Palmolive | Surrey, England, United Kingdom | ✅ |
 | 2026-11-11 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-fitch-ratings-4489005926) | Fitch Ratings | Glasgow, Scotland, United Kingdom | ✅ |
 | 2026-11-11 | [EMEA Finance Analyst](https://www.linkedin.com/jobs/view/emea-finance-analyst-at-watson-marlow-fluid-technology-solutions-4488699091) | Watson-Marlow Fluid Technology Solutions | Cheltenham, England, United Kingdom | ❔ |
+| 2026-11-11 | [Associate, Financial Planning & Analysis - Private Markets](https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/Edinburgh-Scotland/Associate--Financial-Planning---Analysis---Private-Markets_R267090) | BlackRock | Edinburgh, Scotland | ✅ |
 | 2026-11-11 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-kier-group-4462967894) | Kier Group | Glasgow, Scotland, United Kingdom | ✅ |
 | — | [Assistant Accountant (Insurance)](https://www.reed.co.uk/jobs/assistant-accountant-insurance/57558777) | Hays Specialist Recruitment Limited | London | ❔ |
 | 2026-11-11 | [Financial Controller](https://job-boards.greenhouse.io/liberis/jobs/8378630) | Liberis | London | ✅ |
@@ -2851,7 +2853,7 @@ Everything matched so far, newest first within each CV: [Finance (1353)](#financ
 | — | [assistant accountant](https://www.reed.co.uk/jobs/assistant-accountant/57658233) | Page Group | Cambridge, Cambridgeshire | ❔ |
 | — | [Financial Accountant](https://www.reed.co.uk/jobs/financial-accountant/57714446) | LHH Recruitment Solutions | Manchester, Lancashire | ✅ |
 
-### Credit CV: 196
+### Credit CV: 195
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2867,7 +2869,6 @@ Everything matched so far, newest first within each CV: [Finance (1353)](#financ
 | 2026-12-28 | [Market Risk Equity Volatility](https://www.linkedin.com/jobs/view/market-risk-equity-volatility-at-dymon-asia-capital-4506684442) | Dymon Asia Capital | London, England, United Kingdom | ❔ |
 | 2026-12-25 | [Credit Est Operations Specialist II](https://www.linkedin.com/jobs/view/credit-est-operations-specialist-ii-at-moody-s-corporation-4498212061) | Moody's Corporation | London, England, United Kingdom | ✅ |
 | — | [SME Policy and Credit Risk Analyst](https://jobs.smartrecruiters.com/shawbrook/744000168874614-sme-policy-and-credit-risk-analyst) | Shawbrook | London, England, United Kingdom | ✅ |
-| 2026-12-24 | [Leveraged Finance Credit Risk 2LoD - Michael Page](https://www.reed.co.uk/jobs/leveraged-finance-credit-risk-2lod-michael-page/57712594) | eFinancialCareers | London | ✅ |
 | 2026-12-24 | [Credit Strategy Analytics Talent - SME Lending](https://www.linkedin.com/jobs/view/credit-strategy-analytics-talent-sme-lending-at-harnham-4506160780) | Harnham | London Area, United Kingdom | ❔ |
 | — | [MT&F In-Business Market Risk Analyst - Citi](https://www.reed.co.uk/jobs/mt-f-in-business-market-risk-analyst-citi/57712628) | eFinancialCareers | London | ✅ |
 | 2026-12-24 | [Credit Risk officer, Subscription Finance EMEA Credit](https://www.linkedin.com/jobs/view/credit-risk-officer-subscription-finance-emea-credit-at-deutsche-bank-4480529518) | Deutsche Bank | London, England, United Kingdom | ❔ |
@@ -3641,11 +3642,11 @@ Everything matched so far, newest first within each CV: [Finance (1353)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>376 roles taken off the list because the firm closed the posting</summary>
+<summary>377 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Thu 31 Dec, 02:54 | Associate, Financial Planning & Analysis - Private Markets | BlackRock |
+| Thu 31 Dec, 04:22 | Leveraged Finance Credit Risk 2LoD - Michael Page | eFinancialCareers |
 | Thu 31 Dec, 00:58 | Financial Analyst - Retail | Deckers |
 | Thu 31 Dec, 00:58 | Financial Accountant | BUCKINGHAMSHIRE NEW UNIVERSITY |
 | Thu 31 Dec, 00:58 | Associate, Investment Banking | Bank of Montreal |

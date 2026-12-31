@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T03:29:38.339Z",
+ "generated_at": "2026-12-31T04:24:51.856Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 44,
+   "matching": 43,
    "picks": [
     {
      "title": "Wholesale Credit Risk – EMEA Emerging Markets - Associate",
@@ -120,7 +120,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 47,
+   "matching": 46,
    "picks": [
     {
      "title": "Executive, Corporate Finance",
@@ -852,6 +852,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 9
+  },
+  "https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/Edinburgh-Scotland/Associate--Financial-Planning---Analysis---Private-Markets_R267090": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 11
   },
   "https://www.linkedin.com/jobs/view/credit-risk-analyst-at-cumberland-farms-uk-4488240143": {
    "id": "credit",
@@ -9812,11 +9817,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 10
-  },
-  "https://www.reed.co.uk/jobs/leveraged-finance-credit-risk-2lod-michael-page/57712594": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 20
   },
   "https://www.reed.co.uk/jobs/quant-researcher-macro-futures-fx-man-group-plc/57710700": {
    "id": "other",
