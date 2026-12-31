@@ -5580,5 +5580,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/asset-management-advisor-at-mott-macdonald-4507800233 | Mott MacDonald | Asset Management Advisor | Brighton, England, United Kingdom | posted: 2026-12-31 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/pmo-finance-analyst-at-sgn-4506560008 | SGN | PMO Finance Analyst | Portsmouth, England, United Kingdom | posted: 2026-12-30 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/financial-accountant-at-tenzing-search-4505758175 | Tenzing Search | Financial Accountant | London Area, United Kingdom | posted: 2026-12-31 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/freight-trading-analyst-asset-book-at-exxonmobil-4448648102 | ExxonMobil | Freight Trading Analyst, Asset Book | London, England, United Kingdom | posted: 2026-12-31 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/fund-accountant-hedge-fund-at-jss-4505739974 | JSS | Fund Accountant - Hedge Fund | London Area, United Kingdom | posted: 2026-12-31 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/projects-finance-analyst-at-robert-walters-4507591840 | Robert Walters | Projects Finance Analyst | Glasgow, Scotland, United Kingdom | posted: 2026-12-31 | note: via LinkedIn
 
 ## Processed
