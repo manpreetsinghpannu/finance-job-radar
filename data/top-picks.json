@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T04:24:51.856Z",
+ "generated_at": "2026-12-31T06:24:05.530Z",
  "order": [
   "finance",
   "credit",
@@ -120,7 +120,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 46,
+   "matching": 45,
    "picks": [
     {
      "title": "Executive, Corporate Finance",
@@ -182,7 +182,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 14,
+   "matching": 12,
    "picks": [
     {
      "title": "Real Estate Finance Associate",
@@ -8023,11 +8023,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 17
   },
-  "https://www.linkedin.com/jobs/view/liquid-credit-investment-associate-global-credit-fund-at-confidential-global-4504115094": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 12
-  },
   "https://www.linkedin.com/jobs/view/assistant-accountant-at-bede-gaming-4502529746": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -8853,11 +8848,6 @@
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
   },
-  "https://www.reed.co.uk/jobs/etf-capital-markets-asset-management-london-efinancialcareers/57701414": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 8
-  },
   "https://www.reed.co.uk/jobs/financial-controller/57704648": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -9507,11 +9497,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.reed.co.uk/jobs/quant-researcher-asset-management-london-efinancialcareers/57710013": {
-   "id": "real_estate",
-   "cv": "Real Estate CV",
-   "score": 8
   },
   "https://www.s1jobs.com/job/accountant-financial-control-general-ledger-12m-ftc-127934378": {
    "id": "finance",
