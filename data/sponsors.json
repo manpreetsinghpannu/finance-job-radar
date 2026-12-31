@@ -1982,6 +1982,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Bryson Charitable Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Buckinghamshire Council": {
    "licensed": false,
    "register_name": null,
@@ -3146,6 +3151,11 @@
    "licensed": true,
    "register_name": "CROWE U.K. LLP",
    "match": "exact"
+  },
+  "Crowne Plaza London Gatwick Airport": {
+   "licensed": true,
+   "register_name": "Gatwick Investment Limited T/A Crowne Plaza London - Gatwick Airport",
+   "match": "trading name"
   },
   "Cubic Corporation": {
    "licensed": false,
@@ -4951,6 +4961,11 @@
    "licensed": true,
    "register_name": "Handle Recruitment",
    "match": "exact"
+  },
+  "Handley James Consulting Ltd": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Handpicked Recruitment": {
    "licensed": false,
@@ -9982,6 +9997,11 @@
    "register_name": "Sanctuary Ltd",
    "match": "exact"
   },
+  "Sand Cherry Associates": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Sandvik": {
    "licensed": true,
    "register_name": "Sandvik Holdings Limited",
@@ -10616,6 +10636,11 @@
    "licensed": true,
    "register_name": "St Charles Catholic Sixth Form College",
    "match": "prefix"
+  },
+  "St Mungo's": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "St Peter s Hospice": {
    "licensed": false,

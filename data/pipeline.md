@@ -5564,4 +5564,12 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/management-accountant/57720097 | OCS | Management Accountant | Ipswich, Suffolk | posted: 2026-12-30 | note: via Reed
 - [ ] https://www.linkedin.com/jobs/view/portfolio-and-trading-analyst-at-maseco-private-wealth-4507564931 | MASECO Private Wealth | Portfolio and Trading Analyst | London Area, United Kingdom | posted: 2026-12-31 | note: via LinkedIn
 
+- [ ] https://careers.ey.com/ey/job/Barcelona-Consultora-de-Riesgo-de-Cr%C3%A9dito-08017/1469956033/ | EY | Consultor/a de Riesgo de Crédito
+- [ ] https://www.adzuna.co.uk/jobs/details/6026084494 | St Mungo's | Assistant Financial Controller | London, UK | posted: 2026-12-31 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6025899507 | Stark | Group Accountant | Horley, Surrey | posted: 2026-12-30 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6025721962 | Sand Cherry Associates | Accountant - Grant Disbursements | UK | posted: 2026-12-30 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6025676234 | Bryson Charitable Group | Qualified By Experience Accountant | Belfast, Northern Ireland | posted: 2026-12-30 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6025540826 | Handley James Consulting Ltd | Assistant Accountant | UK | posted: 2026-12-30 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6025504649 | Crowne Plaza London Gatwick Airport | Cluster Financial Controller | Crawley, West Sussex | posted: 2026-12-30 | note: via Adzuna
+
 ## Processed
