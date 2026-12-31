@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Thu 31 Dec, 01:25** (UK time) · **2106 open roles** at 1281 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Thu 31 Dec, 03:02** (UK time) · **2105 open roles** at 1281 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Thu 31 Dec, 01:15** · hourly scan · checked 204 boards · **0 new roles**
+**Thu 31 Dec, 02:53** · hourly scan · checked 204 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Thu 31 Dec, 00:44** (2: Finance 2); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Thursday 31 December
 
-<sub>Nothing new at: 01:15</sub>
+<sub>Nothing new at: 02:53, 01:15</sub>
 
 <details>
 <summary><b>00:44</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
@@ -1489,13 +1489,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 03:17, 02:28</sub>
+<sub>Nothing new at: 03:17</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1354)](#finance-fpa-cv-1354) · [Credit (196)](#credit-cv-196) · [Equity (57)](#equity-cv-57) · [Investment (191)](#investment-ib--pe-cv-191) · [Consulting (33)](#consulting-cv-33) · [Real Estate (37)](#real-estate-cv-37) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (197)](#other-fits-no-cv-closely-may-still-be-worth-a-look-197)
+Everything matched so far, newest first within each CV: [Finance (1353)](#finance-fpa-cv-1353) · [Credit (196)](#credit-cv-196) · [Equity (57)](#equity-cv-57) · [Investment (191)](#investment-ib--pe-cv-191) · [Consulting (33)](#consulting-cv-33) · [Real Estate (37)](#real-estate-cv-37) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (197)](#other-fits-no-cv-closely-may-still-be-worth-a-look-197)
 
-### Finance (FP&A) CV: 1354
+### Finance (FP&A) CV: 1353
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2803,7 +2803,6 @@ Everything matched so far, newest first within each CV: [Finance (1354)](#financ
 | 2026-11-11 | [Commercial Finance Graduate](https://www.linkedin.com/jobs/view/commercial-finance-graduate-at-colgate-palmolive-4488699009) | Colgate-Palmolive | Surrey, England, United Kingdom | ✅ |
 | 2026-11-11 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-fitch-ratings-4489005926) | Fitch Ratings | Glasgow, Scotland, United Kingdom | ✅ |
 | 2026-11-11 | [EMEA Finance Analyst](https://www.linkedin.com/jobs/view/emea-finance-analyst-at-watson-marlow-fluid-technology-solutions-4488699091) | Watson-Marlow Fluid Technology Solutions | Cheltenham, England, United Kingdom | ❔ |
-| 2026-11-11 | [Associate, Financial Planning & Analysis - Private Markets](https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/Edinburgh-Scotland/Associate--Financial-Planning---Analysis---Private-Markets_R267090) | BlackRock | Edinburgh, Scotland | ✅ |
 | 2026-11-11 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-kier-group-4462967894) | Kier Group | Glasgow, Scotland, United Kingdom | ✅ |
 | — | [Assistant Accountant (Insurance)](https://www.reed.co.uk/jobs/assistant-accountant-insurance/57558777) | Hays Specialist Recruitment Limited | London | ❔ |
 | 2026-11-11 | [Financial Controller](https://job-boards.greenhouse.io/liberis/jobs/8378630) | Liberis | London | ✅ |
@@ -3648,6 +3647,7 @@ Everything matched so far, newest first within each CV: [Finance (1354)](#financ
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Thu 31 Dec, 02:54 | Associate, Financial Planning & Analysis - Private Markets | BlackRock |
 | Thu 31 Dec, 00:58 | Financial Analyst - Retail | Deckers |
 | Thu 31 Dec, 00:58 | Financial Accountant | BUCKINGHAMSHIRE NEW UNIVERSITY |
 | Thu 31 Dec, 00:58 | Associate, Investment Banking | Bank of Montreal |
@@ -4025,6 +4025,5 @@ Everything matched so far, newest first within each CV: [Finance (1354)](#financ
 | Thu 24 Dec, 05:21 | Credit & Collections Specialist | DWF |
 | Thu 24 Dec, 05:19 | Finance Associate | Wordsmith AI |
 | Thu 24 Dec, 03:22 | Governance Assistant Accountant | BAE Systems |
-| Thu 24 Dec, 02:32 | Technology Risk Graduate, Glasgow or Edinburgh, September 2027 | targetjobs UK |
 
 </details>
