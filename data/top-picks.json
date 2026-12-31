@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T21:56:39.510Z",
+ "generated_at": "2026-12-31T22:23:56.493Z",
  "order": [
   "finance",
   "credit",
@@ -3664,11 +3664,6 @@
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
   },
-  "https://www.linkedin.com/jobs/view/analyst-utilities-and-renewbles-equity-research-at-hsbc-4497644334": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 18
-  },
   "https://www.linkedin.com/jobs/view/finance-graduate-at-network-plus-4497647160": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -6213,11 +6208,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 18
-  },
-  "https://www.linkedin.com/jobs/view/opportunistic-credit-investment-professional-london-at-confidential-global-4501392019": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 5
   },
   "https://www.linkedin.com/jobs/view/business-development-m-a-associate-at-ge-vernova-4500179541": {
    "id": "investment",

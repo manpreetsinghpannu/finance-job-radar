@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Thu 31 Dec, 21:56** (UK time) · **2100 open roles** at 1279 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Thu 31 Dec, 22:23** (UK time) · **2098 open roles** at 1278 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,19 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Thu 31 Dec, 21:45** · hourly scan · checked 204 boards · **2 new roles**
+**Thu 31 Dec, 22:13** · hourly scan · checked 204 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-31 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-the-openwork-partnership-4506730551) | The Openwork Partnership | Swindon, England, United Kingdom | ❔ |
-
-### Real Estate CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-31 | [Associate / Senior Associate - Restructuring, Real Estate](https://www.linkedin.com/jobs/view/associate-senior-associate-restructuring-real-estate-at-alvarez-marsal-4440348227) | Alvarez & Marsal | London, England, United Kingdom | ✅ |
+Nothing new this time. The last scan that found something was **Thu 31 Dec, 21:45** (2: Finance 1 · Real Estate 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -68,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Thursday 31 December
+
+<sub>Nothing new at: 22:13</sub>
 
 <details>
 <summary><b>21:45</b> · hourly scan · <b>2 new</b> → Finance 1 · Real Estate 1</summary>
@@ -1411,7 +1403,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1356)](#finance-fpa-cv-1356) · [Credit (191)](#credit-cv-191) · [Equity (57)](#equity-cv-57) · [Investment (187)](#investment-ib--pe-cv-187) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (43)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-43) · [Other (197)](#other-fits-no-cv-closely-may-still-be-worth-a-look-197)
+Everything matched so far, newest first within each CV: [Finance (1356)](#finance-fpa-cv-1356) · [Credit (190)](#credit-cv-190) · [Equity (56)](#equity-cv-56) · [Investment (187)](#investment-ib--pe-cv-187) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (43)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-43) · [Other (197)](#other-fits-no-cv-closely-may-still-be-worth-a-look-197)
 
 ### Finance (FP&A) CV: 1356
 
@@ -2774,7 +2766,7 @@ Everything matched so far, newest first within each CV: [Finance (1356)](#financ
 | — | [assistant accountant](https://www.reed.co.uk/jobs/assistant-accountant/57658233) | Page Group | Cambridge, Cambridgeshire | ❔ |
 | — | [Financial Accountant](https://www.reed.co.uk/jobs/financial-accountant/57714446) | LHH Recruitment Solutions | Manchester, Lancashire | ✅ |
 
-### Credit CV: 191
+### Credit CV: 190
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2856,7 +2848,6 @@ Everything matched so far, newest first within each CV: [Finance (1356)](#financ
 | 2026-12-11 | [Ratings Associate Structured Finance Group](https://www.linkedin.com/jobs/view/ratings-associate-structured-finance-group-at-moody-s-corporation-4501333868) | Moody's Corporation | London, England, United Kingdom | ✅ |
 | 2026-12-11 | [Risk Analyst](https://www.linkedin.com/jobs/view/risk-analyst-at-bmc-recruitment-group-4501361874) | BMC Recruitment Group | Newcastle Upon Tyne, England, United Kingdom | ❔ |
 | 2026-12-11 | [Investment Professional, Credit](https://mlp.eightfold.ai/careers/job/755960293155) | Millennium |  | ✅ |
-| 2026-12-11 | [Opportunistic Credit, Investment Professional - London](https://www.linkedin.com/jobs/view/opportunistic-credit-investment-professional-london-at-confidential-global-4501392019) | Confidential Global | London Area, United Kingdom | ❔ |
 | — | [Business Rates Debt Management Officer Eal13328](https://www.s1jobs.com/job/business-rates-debt-management-officer-eal13328-127871105) | S1Jobs | Scotland | ❔ |
 | 2026-12-11 | [Credit Partner](https://www.linkedin.com/jobs/view/credit-partner-at-clarks-4499510061) | Clarks | Street, England, United Kingdom | ❔ |
 | 2026-12-10 | [Credit Risk and Debt Investigator](https://www.linkedin.com/jobs/view/credit-risk-and-debt-investigator-at-verastar-4499691977) | Verastar | Sale, England, United Kingdom | ✅ |
@@ -2970,7 +2961,7 @@ Everything matched so far, newest first within each CV: [Finance (1356)](#financ
 | 2026-11-02 | [Credit Analyst](https://rothschildandco.wd3.myworkdayjobs.com/rothschildandco_lateral/job/London/Credit-Analyst_JR016652) | Rothschild & Co | London | ✅ |
 | 2026-10-28 | [Delegated Underwriting Analyst](https://msamlin.wd3.myworkdayjobs.com/msamlincareers/job/London/Delegated-Underwriting-Analyst_RQ14442) | MS Amlin | London | ✅ |
 
-### Equity CV: 57
+### Equity CV: 56
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3005,7 +2996,6 @@ Everything matched so far, newest first within each CV: [Finance (1356)](#financ
 | 2026-12-04 | [Quantitative Researcher - Equities](https://www.linkedin.com/jobs/view/quantitative-researcher-equities-at-imc-trading-4320373474) | IMC Trading | London, England, United Kingdom | ❔ |
 | 2026-12-03 | [Investment Analyst](https://www.linkedin.com/jobs/view/investment-analyst-at-agora-talent-4495708510) | Agora Talent | London Area, United Kingdom | ✅ |
 | 2026-12-02 | [Global Equity Research Analyst](https://www.linkedin.com/jobs/view/global-equity-research-analyst-at-undisclosed-4486506467) | Undisclosed | London Area, United Kingdom | ❔ |
-| 2026-12-02 | [Analyst, Utilities and Renewbles - Equity Research](https://www.linkedin.com/jobs/view/analyst-utilities-and-renewbles-equity-research-at-hsbc-4497644334) | HSBC | London, England, United Kingdom | ✅ |
 | 2026-12-02 | [AIM Research Analyst](https://www.linkedin.com/jobs/view/aim-research-analyst-at-quilter-cheviot-4487011380) | Quilter Cheviot | London, England, United Kingdom | ❔ |
 | 2026-12-01 | [EMEA Equity Research - Oil & Gas: Oil Services and Exploration & Production Sector - Analyst or Associate](https://www.linkedin.com/jobs/view/emea-equity-research-oil-gas-oil-services-and-exploration-production-sector-analyst-or-associate-at-jpmorganchase-4496783679) | JPMorganChase | Greater London, England, United Kingdom | ❔ |
 | 2026-12-01 | [Global Investment Research, Global Macro Research, Interest Rates Strategy, London, Associate](https://www.linkedin.com/jobs/view/global-investment-research-global-macro-research-interest-rates-strategy-london-associate-at-goldman-sachs-4487938503) | Goldman Sachs | London, England, United Kingdom | ✅ |
@@ -3556,10 +3546,12 @@ Everything matched so far, newest first within each CV: [Finance (1356)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>345 roles taken off the list because the firm closed the posting</summary>
+<summary>347 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Thu 31 Dec, 22:16 | Analyst, Utilities and Renewbles - Equity Research | HSBC |
+| Thu 31 Dec, 22:15 | Opportunistic Credit, Investment Professional - London | Confidential Global |
 | Thu 31 Dec, 21:55 | Management Accountant | Four Squared |
 | Thu 31 Dec, 21:55 | Treasury & Process Assistant | Parkside Office Professional |
 | Thu 31 Dec, 21:49 | Commercial Analyst | &Dine |
