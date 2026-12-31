@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Thu 31 Dec, 17:27** (UK time) · **2105 open roles** at 1283 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Thu 31 Dec, 18:27** (UK time) · **2104 open roles** at 1282 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Thu 31 Dec, 17:14** · hourly scan · checked 204 boards · **0 new roles**
+**Thu 31 Dec, 18:16** · hourly scan · checked 204 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Thu 31 Dec, 16:28** (3: Finance 1 · Fund 1 · Other 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Thursday 31 December
 
-<sub>Nothing new at: 17:14</sub>
+<sub>Nothing new at: 18:16, 17:14</sub>
 
 <details>
 <summary><b>16:28</b> · hourly scan · <b>3 new</b> → Finance 1 · Fund 1 · Other 1</summary>
@@ -1402,13 +1402,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 18:17</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1360)](#finance-fpa-cv-1360) · [Credit (193)](#credit-cv-193) · [Equity (57)](#equity-cv-57) · [Investment (187)](#investment-ib--pe-cv-187) · [Consulting (32)](#consulting-cv-32) · [Real Estate (36)](#real-estate-cv-36) · [Fund (43)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-43) · [Other (197)](#other-fits-no-cv-closely-may-still-be-worth-a-look-197)
+Everything matched so far, newest first within each CV: [Finance (1359)](#finance-fpa-cv-1359) · [Credit (193)](#credit-cv-193) · [Equity (57)](#equity-cv-57) · [Investment (187)](#investment-ib--pe-cv-187) · [Consulting (32)](#consulting-cv-32) · [Real Estate (36)](#real-estate-cv-36) · [Fund (43)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-43) · [Other (197)](#other-fits-no-cv-closely-may-still-be-worth-a-look-197)
 
-### Finance (FP&A) CV: 1360
+### Finance (FP&A) CV: 1359
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2419,7 +2417,6 @@ Everything matched so far, newest first within each CV: [Finance (1360)](#financ
 | — | [Finance Business Partner - Fundraising](https://www.reed.co.uk/jobs/finance-business-partner-fundraising/57632563) | Next Best Move | West London, London | ❔ |
 | 2026-12-01 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-trusted-growth-partners-4494887046) | Trusted Growth Partners | Sheffield, England, United Kingdom | ❔ |
 | — | [Assistant Theatre Accountant](https://www.reed.co.uk/jobs/assistant-theatre-accountant/57628714) | VisionFR Ltd | London | ❔ |
-| 2026-12-01 | [EMEA Junior Accountant](https://www.linkedin.com/jobs/view/emea-junior-accountant-at-jimmy-choo-4494860258) | Jimmy Choo | Greater London, England, United Kingdom | ❔ |
 | — | [Treasury Assistant](https://www.reed.co.uk/jobs/treasury-assistant/57630861) | Huntress | London | ❔ |
 | 2026-12-01 | [Risk Pricing Analyst](https://www.linkedin.com/jobs/view/risk-pricing-analyst-at-policy-expert-4496780395) | Policy Expert | London, England, United Kingdom | ❔ |
 | 2026-12-01 | [Financial Controller – Enhanced Debt (Loan Asset Management)](https://www.linkedin.com/jobs/view/financial-controller-%E2%80%93-enhanced-debt-loan-asset-management-at-bnp-paribas-asset-management-4496711930) | BNP Paribas Asset Management | London, England, United Kingdom | ✅ |
@@ -3556,10 +3553,11 @@ Everything matched so far, newest first within each CV: [Finance (1360)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>349 roles taken off the list because the firm closed the posting</summary>
+<summary>346 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Thu 31 Dec, 18:21 | EMEA Junior Accountant | Jimmy Choo |
 | Thu 31 Dec, 17:18 | CIO Strategy - Quantitative Analyst | Barclays |
 | Thu 31 Dec, 17:16 | Group Finance Analyst | Tennent Caledonian Breweries Ltd. |
 | Thu 31 Dec, 16:36 | Management Accountant | Acuity Associates |
@@ -3905,9 +3903,5 @@ Everything matched so far, newest first within each CV: [Finance (1360)](#financ
 | Thu 24 Dec, 19:14 | Assistant Accountant | SF Partners |
 | Thu 24 Dec, 19:13 | Finance Business Partner | Forge Talent |
 | Thu 24 Dec, 19:13 | Assistant Accountant, Treasury and Banking | Haven |
-| Thu 24 Dec, 18:25 | Treasury Analyst- 6 month Contract | eFinancialCareers |
-| Thu 24 Dec, 18:23 | Investment Associate, Secondaries | Finatal |
-| Thu 24 Dec, 18:19 | Commercial Analyst | CDW |
-| Thu 24 Dec, 17:35 | Accountant | P&L Recruitment Ltd |
 
 </details>
