@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Thu 31 Dec, 13:29** (UK time) · **2110 open roles** at 1287 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Thu 31 Dec, 14:28** (UK time) · **2111 open roles** at 1288 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,9 +10,19 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Thu 31 Dec, 13:14** · hourly scan · checked 204 boards · **0 new roles**
+**Thu 31 Dec, 14:13** · hourly scan · checked 204 boards · **2 new roles**
 
-Nothing new this time. The last scan that found something was **Thu 31 Dec, 11:35** (4: Finance 3 · Credit 1); open it in the scan log below.
+### Real Estate CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-31 | [Asset Management Advisor](https://www.linkedin.com/jobs/view/asset-management-advisor-at-mott-macdonald-4507800233) | Mott MacDonald | Brighton, England, United Kingdom | ✅ |
+
+### Fund CV (written for India; tweak the header for UK roles): 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-31 | [Fund Accounting Oversight Specialist – Private Markets (UK)](https://mgpru.wd3.myworkdayjobs.com/mandgprudential/job/London/Fund-Accounting-Oversight-Specialist---Private-Markets--UK-_R19332) | M&G | London | ✅ |
 
 ## Top picks for each CV
 
@@ -33,7 +43,7 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 1. [Research Analyst](https://www.linkedin.com/jobs/view/research-analyst-at-michael-page-4505179635) · Michael Page · City Of London, England, United Kingdom · posted 2026-12-22 · ✅
 2. [Macro Research Analyst](https://www.linkedin.com/jobs/view/macro-research-analyst-at-binance-4479336874) · Binance · London, England, United Kingdom · posted 2026-12-19 · ✅
 
-**Investment (IB / PE) CV** (44 matching)
+**Investment (IB / PE) CV** (45 matching)
 
 1. [Executive, Corporate Finance](https://www.linkedin.com/jobs/view/executive-corporate-finance-at-crowe-uk-4435902213) · Crowe UK · Maidstone, England, United Kingdom · posted 2026-12-29 · ✅
 2. [Graduate Programme 2027 - ACA Deal Advisory](https://www.linkedin.com/jobs/view/graduate-programme-2027-aca-deal-advisory-at-menzies-llp-4465627187) · Menzies LLP · Manchester, England, United Kingdom · posted 2026-12-25 · ✅
@@ -43,12 +53,12 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 1. [Strategy Analyst](https://www.linkedin.com/jobs/view/strategy-analyst-at-plentific-4503590983) · Plentific · London Area, United Kingdom · posted 2026-12-23 · ✅
 2. [Business Strategy Analyst](https://www.linkedin.com/jobs/view/business-strategy-analyst-at-fido-tech-4505959069) · FIDO Tech · Wigan, England, United Kingdom · posted 2026-12-23 · ✅
 
-**Real Estate CV** (12 matching)
+**Real Estate CV** (13 matching)
 
 1. [Real Estate Finance Associate](https://www.linkedin.com/jobs/view/real-estate-finance-associate-at-fiduciam-4507350862) · Fiduciam · Greater London, England, United Kingdom · posted 2026-12-30 · ✅
 2. [Business Risk Partner - Private Markets, Real Estate](https://mgpru.wd3.myworkdayjobs.com/mandgprudential/job/London/Business-Risk-Partner----Private-Markets--Real-Estate_R20998) · M&G · London · posted 2026-12-22 · ✅
 
-**Fund CV (written for India; tweak the header for UK roles)** (9 matching)
+**Fund CV (written for India; tweak the header for UK roles)** (10 matching)
 
 1. [Investment Operations Analyst](https://www.linkedin.com/jobs/view/investment-operations-analyst-at-jupiter-asset-management-4454389735) · Jupiter Asset Management · London Area, United Kingdom · posted 2026-12-24 · ✅
 2. [Finance Analyst – Portfolio Monitoring & Valuations](https://www.linkedin.com/jobs/view/finance-analyst-%E2%80%93-portfolio-monitoring-valuations-at-goodman-masson-4501457680) · Goodman Masson · London Area, United Kingdom · posted 2026-12-15 · ✅
@@ -58,6 +68,23 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Thursday 31 December
+
+<details>
+<summary><b>14:13</b> · hourly scan · <b>2 new</b> → Real Estate 1 · Fund 1</summary>
+
+#### Real Estate CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-31 | [Asset Management Advisor](https://www.linkedin.com/jobs/view/asset-management-advisor-at-mott-macdonald-4507800233) | Mott MacDonald | Brighton, England, United Kingdom | ✅ |
+
+#### Fund CV (written for India; tweak the header for UK roles): 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2026-12-31 | [Fund Accounting Oversight Specialist – Private Markets (UK)](https://mgpru.wd3.myworkdayjobs.com/mandgprudential/job/London/Fund-Accounting-Oversight-Specialist---Private-Markets--UK-_R19332) | M&G | London | ✅ |
+
+</details>
 
 <sub>Nothing new at: 13:14</sub>
 
@@ -1403,29 +1430,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 15:12</sub>
 
-<details>
-<summary><b>14:13</b> · hourly scan · <b>3 new</b> → Finance 2 · Fund 1</summary>
-
-#### Finance (FP&A) CV: 2
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-24 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-kingston-and-richmond-nhs-foundation-trust-4506175652) | Kingston and Richmond NHS Foundation Trust | Kingston, England, United Kingdom | ✅ |
-| 2026-12-24 | [Assistant Client Accountant - Development Plan](https://www.linkedin.com/jobs/view/assistant-client-accountant-development-plan-at-workman-llp-4506179676) | Workman LLP | Bristol, England, United Kingdom | ❔ |
-
-#### Fund CV (written for India; tweak the header for UK roles): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-24 | [Investment Operations Analyst](https://www.linkedin.com/jobs/view/investment-operations-analyst-at-jupiter-asset-management-4454389735) | Jupiter Asset Management | London Area, United Kingdom | ✅ |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1361)](#finance-fpa-cv-1361) · [Credit (194)](#credit-cv-194) · [Equity (57)](#equity-cv-57) · [Investment (189)](#investment-ib--pe-cv-189) · [Consulting (33)](#consulting-cv-33) · [Real Estate (36)](#real-estate-cv-36) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (199)](#other-fits-no-cv-closely-may-still-be-worth-a-look-199)
+Everything matched so far, newest first within each CV: [Finance (1360)](#finance-fpa-cv-1360) · [Credit (194)](#credit-cv-194) · [Equity (57)](#equity-cv-57) · [Investment (189)](#investment-ib--pe-cv-189) · [Consulting (33)](#consulting-cv-33) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (199)](#other-fits-no-cv-closely-may-still-be-worth-a-look-199)
 
-### Finance (FP&A) CV: 1361
+### Finance (FP&A) CV: 1360
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -1918,7 +1927,6 @@ Everything matched so far, newest first within each CV: [Finance (1361)](#financ
 | 2026-12-16 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-inspired-thinking-group-itg-4503058802) | Inspired Thinking Group | Birmingham, England, United Kingdom | ✅ |
 | 2026-12-16 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-invenire-group-4503216731) | Invenire Group | London Area, United Kingdom | ❔ |
 | 2026-12-16 | [Fund Financial Controller / Fund Ops - 6 month FTC](https://www.linkedin.com/jobs/view/fund-financial-controller-fund-ops-6-month-ftc-at-aria-partners-4503065424) | Aria Partners | London Area, United Kingdom | ❔ |
-| 2026-12-16 | [Part Qualified Accountant](https://www.linkedin.com/jobs/view/part-qualified-accountant-at-gleeson-recruitment-group-4503055439) | Gleeson Recruitment Group | Solihull, England, United Kingdom | ❔ |
 | 2026-12-16 | [Part-Qualified Accountant](https://www.linkedin.com/jobs/view/part-qualified-accountant-at-meraki-talent-4502139148) | Meraki Talent | Edinburgh, Scotland, United Kingdom | ❔ |
 | — | [Treasury and Accounts Receivable](https://www.reed.co.uk/jobs/treasury-and-accounts-receivable/57689949) | Michael Page Finance | Reading, Berkshire | ❔ |
 | — | [Group Financial Accountant](https://www.reed.co.uk/jobs/group-financial-accountant/57690960) | one2one Recruitment | Northampton, Northamptonshire | ❔ |
@@ -3284,10 +3292,11 @@ Everything matched so far, newest first within each CV: [Finance (1361)](#financ
 | 2026-10-07 | [Oracle ERP Finance Transformation Consultant](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/London/Oracle-ERP-Finance-Transformation-Consultant_R00361406) | Accenture | London | ❔ |
 | 2026-10-06 | [Intercompany Finance Transformation Consultant](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/London/Intercompany-Finance-Transformation-Consultant_R00359314) | Accenture | London | ❔ |
 
-### Real Estate CV: 36
+### Real Estate CV: 37
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| 2026-12-31 | [Asset Management Advisor](https://www.linkedin.com/jobs/view/asset-management-advisor-at-mott-macdonald-4507800233) | Mott MacDonald | Brighton, England, United Kingdom | ✅ |
 | 2026-12-30 | [Real Estate Finance Associate](https://www.linkedin.com/jobs/view/real-estate-finance-associate-at-fiduciam-4507350862) | Fiduciam | Greater London, England, United Kingdom | ✅ |
 | 2026-12-25 | [Graduate Asset Management Plan & Price Control Asset Operations, Asset Operations, Warwick](https://www.linkedin.com/jobs/view/graduate-asset-management-plan-price-control-asset-operations-asset-operations-warwick-at-national-grid-4495767138) | National Grid | Warwick, England, United Kingdom | ✅ |
 | — | [Services Specialist Asset Management](https://www.s1jobs.com/job/services-specialist-asset-management-127935090) | S1Jobs | Scotland | ❔ |
@@ -3325,10 +3334,11 @@ Everything matched so far, newest first within each CV: [Finance (1361)](#financ
 | 2026-11-09 | [Associate, Commercial Real Estate Debt (London)](https://www.linkedin.com/jobs/view/associate-commercial-real-estate-debt-london-at-cvc-marathon-4409579927) | CVC Marathon | London, England, United Kingdom | ❔ |
 | — | [Analyst, Real Estate Asset Management](https://aresmgmt.wd1.myworkdayjobs.com/external/job/London-UK/Analyst--Real-Estate-Asset-Management_R7979-1) | Ares Management | London, UK | ✅ |
 
-### Fund CV (written for India; tweak the header for UK roles): 41
+### Fund CV (written for India; tweak the header for UK roles): 42
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| 2026-12-31 | [Fund Accounting Oversight Specialist – Private Markets (UK)](https://mgpru.wd3.myworkdayjobs.com/mandgprudential/job/London/Fund-Accounting-Oversight-Specialist---Private-Markets--UK-_R19332) | M&G | London | ✅ |
 | 2026-12-28 | [Investment Operations & Asset Servicing SME (Contract)](https://www.linkedin.com/jobs/view/investment-operations-asset-servicing-sme-contract-at-ovi-4506820782) | OVI | United Kingdom | ❔ |
 | 2026-12-24 | [Investment Operations Analyst](https://www.linkedin.com/jobs/view/investment-operations-analyst-at-jupiter-asset-management-4454389735) | Jupiter Asset Management | London Area, United Kingdom | ✅ |
 | 2026-12-22 | [Portfolio Monitoring & Valuations Associate](https://www.linkedin.com/jobs/view/portfolio-monitoring-valuations-associate-at-walker-hamill-4503529733) | Walker Hamill | London Area, United Kingdom | ✅ |
@@ -3578,10 +3588,11 @@ Everything matched so far, newest first within each CV: [Finance (1361)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>350 roles taken off the list because the firm closed the posting</summary>
+<summary>348 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Thu 31 Dec, 14:17 | Part Qualified Accountant | Gleeson Recruitment Group |
 | Thu 31 Dec, 10:23 | BMW Assistant Accountant | Sytner Group |
 | Thu 31 Dec, 08:19 | Junior Capital Markets Operations Analyst | Funding Circle |
 | Thu 31 Dec, 07:43 | Finance Business Partner (Performance Steering) | Aldi UK |
@@ -3929,8 +3940,5 @@ Everything matched so far, newest first within each CV: [Finance (1361)](#financ
 | Thu 24 Dec, 15:13 | Quantitative Analyst (Market Risk Modelling) | Quanteam UK |
 | Thu 24 Dec, 15:13 | Trainee Accountant | Gen II Fund Services |
 | Thu 24 Dec, 15:13 | Credit Underwriter - Leveraged Finance | Bank of America |
-| Thu 24 Dec, 14:16 | Assistant Accountant | TipTopJob |
-| Thu 24 Dec, 14:15 | Treasury Analyst | Arm |
-| Thu 24 Dec, 14:14 | R2R Accountant | SSE plc |
 
 </details>

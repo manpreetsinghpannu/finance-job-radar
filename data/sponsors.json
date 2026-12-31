@@ -7707,6 +7707,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Mott MacDonald": {
+   "licensed": true,
+   "register_name": "Mott MacDonald Ltd",
+   "match": "exact"
+  },
   "Multiverse": {
    "licensed": true,
    "register_name": "Multiverse Group Limited",

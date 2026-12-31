@@ -5576,4 +5576,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/treasury-assistant-at-crowe-uk-4498311198 | Crowe UK | Treasury Assistant | Cheltenham, England, United Kingdom | posted: 2026-12-31 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-rd-financial-recruitment-limited-4507576879 | RD Financial Recruitment Limited | Assistant Management Accountant | Slough, England, United Kingdom | posted: 2026-12-31 | note: via LinkedIn
 
+- [ ] https://mgpru.wd3.myworkdayjobs.com/mandgprudential/job/London/Fund-Accounting-Oversight-Specialist---Private-Markets--UK-_R19332 | M&G | Fund Accounting Oversight Specialist – Private Markets (UK) | London | posted: 2026-12-31
+- [ ] https://www.linkedin.com/jobs/view/asset-management-advisor-at-mott-macdonald-4507800233 | Mott MacDonald | Asset Management Advisor | Brighton, England, United Kingdom | posted: 2026-12-31 | note: via LinkedIn
+
 ## Processed

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T13:29:26.417Z",
+ "generated_at": "2026-12-31T14:28:52.814Z",
  "order": [
   "finance",
   "credit",
@@ -121,7 +121,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 44,
+   "matching": 45,
    "picks": [
     {
      "title": "Executive, Corporate Finance",
@@ -183,7 +183,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 12,
+   "matching": 13,
    "picks": [
     {
      "title": "Real Estate Finance Associate",
@@ -214,7 +214,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 9,
+   "matching": 10,
    "picks": [
     {
      "title": "Investment Operations Analyst",
@@ -7184,11 +7184,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 10
   },
-  "https://www.linkedin.com/jobs/view/part-qualified-accountant-at-gleeson-recruitment-group-4503055439": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
-  },
   "https://www.linkedin.com/jobs/view/part-qualified-accountant-at-meraki-talent-4502139148": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -10793,6 +10788,16 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
+  },
+  "https://mgpru.wd3.myworkdayjobs.com/mandgprudential/job/London/Fund-Accounting-Oversight-Specialist---Private-Markets--UK-_R19332": {
+   "id": "fund",
+   "cv": "Fund CV (written for India; tweak the header for UK roles)",
+   "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/asset-management-advisor-at-mott-macdonald-4507800233": {
+   "id": "real_estate",
+   "cv": "Real Estate CV",
+   "score": 11
   }
  }
 }
