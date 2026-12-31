@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Thu 31 Dec, 16:43** (UK time) · **2107 open roles** at 1284 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Thu 31 Dec, 17:27** (UK time) · **2105 open roles** at 1283 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,25 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Thu 31 Dec, 16:28** · hourly scan · checked 204 boards · **3 new roles**
+**Thu 31 Dec, 17:14** · hourly scan · checked 204 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-31 | [Projects Finance Analyst](https://www.linkedin.com/jobs/view/projects-finance-analyst-at-robert-walters-4507591840) | Robert Walters | Glasgow, Scotland, United Kingdom | ✅ |
-
-### Fund CV (written for India; tweak the header for UK roles): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-31 | [Fund Accountant - Hedge Fund](https://www.linkedin.com/jobs/view/fund-accountant-hedge-fund-at-jss-4505739974) | JSS | London Area, United Kingdom | ❔ |
-
-### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-31 | [Freight Trading Analyst, Asset Book](https://www.linkedin.com/jobs/view/freight-trading-analyst-asset-book-at-exxonmobil-4448648102) | ExxonMobil | London, England, United Kingdom | ❔ |
+Nothing new this time. The last scan that found something was **Thu 31 Dec, 16:28** (3: Finance 1 · Fund 1 · Other 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -74,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Thursday 31 December
+
+<sub>Nothing new at: 17:14</sub>
 
 <details>
 <summary><b>16:28</b> · hourly scan · <b>3 new</b> → Finance 1 · Fund 1 · Other 1</summary>
@@ -1418,36 +1404,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 18:17</sub>
 
-<details>
-<summary><b>17:24</b> · hourly scan · <b>5 new</b> → Finance 3 · Credit 1 · Investment 1</summary>
-
-#### Finance (FP&A) CV: 3
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-24 | [Trainee Finance Business Partner](https://www.linkedin.com/jobs/view/trainee-finance-business-partner-at-stellantis-4505212306) | Stellantis | Coventry, England, United Kingdom | ✅ |
-| 2026-12-24 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-finnebrogue-4503894918) | Finnebrogue | Downpatrick, Northern Ireland, United Kingdom | ❔ |
-| 2026-12-24 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-d%C5%B5r-cymru-welsh-water-4506300320) | Dŵr Cymru Welsh Water | Cardiff, Wales, United Kingdom | ❔ |
-
-#### Credit CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-24 | [Credit Risk officer, Subscription Finance EMEA Credit](https://www.linkedin.com/jobs/view/credit-risk-officer-subscription-finance-emea-credit-at-deutsche-bank-4480529518) | Deutsche Bank | London, England, United Kingdom | ❔ |
-
-#### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-24 | [Buy-Side M&A Consultant](https://www.linkedin.com/jobs/view/buy-side-m-a-consultant-at-biomeq-4506172960) | BiomeQ | United Kingdom | ❔ |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1361)](#finance-fpa-cv-1361) · [Credit (193)](#credit-cv-193) · [Equity (57)](#equity-cv-57) · [Investment (187)](#investment-ib--pe-cv-187) · [Consulting (33)](#consulting-cv-33) · [Real Estate (36)](#real-estate-cv-36) · [Fund (43)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-43) · [Other (197)](#other-fits-no-cv-closely-may-still-be-worth-a-look-197)
+Everything matched so far, newest first within each CV: [Finance (1360)](#finance-fpa-cv-1360) · [Credit (193)](#credit-cv-193) · [Equity (57)](#equity-cv-57) · [Investment (187)](#investment-ib--pe-cv-187) · [Consulting (32)](#consulting-cv-32) · [Real Estate (36)](#real-estate-cv-36) · [Fund (43)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-43) · [Other (197)](#other-fits-no-cv-closely-may-still-be-worth-a-look-197)
 
-### Finance (FP&A) CV: 1361
+### Finance (FP&A) CV: 1360
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2442,7 +2403,6 @@ Everything matched so far, newest first within each CV: [Finance (1361)](#financ
 | — | [Finance Analyst](https://www.reed.co.uk/jobs/finance-analyst/57631703) | Stellantis &You | London | ✅ |
 | 2026-12-01 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-stellantis-you-uk-4494867602) | Stellantis &You UK | London Area, United Kingdom | ✅ |
 | 2026-12-01 | [Finance Analyst - Operations (FTC up to 12 months)](https://www.linkedin.com/jobs/view/finance-analyst-operations-ftc-up-to-12-months-at-pernod-ricard-4494938280) | Pernod Ricard | Glasgow, Scotland, United Kingdom | ✅ |
-| 2026-12-01 | [Group Finance Analyst](https://www.linkedin.com/jobs/view/group-finance-analyst-at-tennent-caledonian-breweries-ltd-4494858895) | Tennent Caledonian Breweries Ltd. | Glasgow, Scotland, United Kingdom | ✅ |
 | 2026-12-01 | [Regulatory Reporting Accountant (6 month FTC)](https://msamlin.wd3.myworkdayjobs.com/msamlincareers/job/London/Regulatory-Reporting-Accountant--6-month-FTC-_RQ14437) | MS Amlin | London | ✅ |
 | — | [Finance Analyst](https://www.reed.co.uk/jobs/finance-analyst/57628701) | Spencer Clarke Group | North London, London | ❔ |
 | 2026-12-01 | [FP&A Analyst – Power BI & FP&A - Private Credit Fund - 1 year FTC - £90k-£110k + Bonus - West End](https://www.linkedin.com/jobs/view/fp-a-analyst-%E2%80%93-power-bi-fp-a-private-credit-fund-1-year-ftc-%C2%A390k-%C2%A3110k-%2B-bonus-west-end-at-autumnal-partners-4496610325) | Autumnal Partners | London Area, United Kingdom | ❔ |
@@ -3265,7 +3225,7 @@ Everything matched so far, newest first within each CV: [Finance (1361)](#financ
 | 2026-10-21 | [Associate - Corporate Finance (Business Services M&A)](https://hl.wd1.myworkdayjobs.com/lateral/job/London-UK/Associate---Corporate-Finance--Business-Services-M-A-_R3635) | Houlihan Lokey | London, UK | ✅ |
 | 2026-10-20 | [Investment Banking – France & Benelux Corp DCM - Analyst - London](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210801986) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 
-### Consulting CV: 33
+### Consulting CV: 32
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3281,7 +3241,6 @@ Everything matched so far, newest first within each CV: [Finance (1361)](#financ
 | 2026-12-15 | [Strategy Consultant - B2B Tech](https://www.linkedin.com/jobs/view/strategy-consultant-b2b-tech-at-tarka-talent-4500727822) | Tarka Talent | London Area, United Kingdom | ❔ |
 | 2026-12-12 | [Strategy Analyst, Governance and Experience - TikTok Shop](https://www.linkedin.com/jobs/view/strategy-analyst-governance-and-experience-tiktok-shop-at-tiktok-4500598034) | TikTok | London, England, United Kingdom | ❔ |
 | 2026-12-11 | [Asset & Wealth Management Strategy Associate](https://www.linkedin.com/jobs/view/asset-wealth-management-strategy-associate-at-jpmorganchase-4477144181) | JPMorganChase | Greater London, England, United Kingdom | ❔ |
-| 2026-12-07 | [CIO Strategy - Quantitative Analyst](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Canary-Wharf-1-Churchill-Place/CIO-Strategy---Quantitative-Analyst_JR-0000136207-1) | Barclays | Canary Wharf, 1 Churchill Place | ✅ |
 | 2026-12-05 | [Strategy Consultant (m/f/d)](https://www.linkedin.com/jobs/view/strategy-consultant-m-f-d-at-altman-solon-4471350417) | Altman Solon | London, England, United Kingdom | ✅ |
 | 2026-12-04 | [Interim Corporate Strategy Associate (12 month FTC)](https://www.linkedin.com/jobs/view/interim-corporate-strategy-associate-12-month-ftc-at-jupiter-asset-management-4490393031) | Jupiter Asset Management | London Area, United Kingdom | ✅ |
 | 2026-12-04 | [Strategy Consultant - Industrials](https://www.linkedin.com/jobs/view/strategy-consultant-industrials-at-freshminds-4485516466) | Freshminds | London Area, United Kingdom | ❔ |
@@ -3601,6 +3560,8 @@ Everything matched so far, newest first within each CV: [Finance (1361)](#financ
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Thu 31 Dec, 17:18 | CIO Strategy - Quantitative Analyst | Barclays |
+| Thu 31 Dec, 17:16 | Group Finance Analyst | Tennent Caledonian Breweries Ltd. |
 | Thu 31 Dec, 16:36 | Management Accountant | Acuity Associates |
 | Thu 31 Dec, 16:29 | ETF Capital Markets - Associate | Deutsche Asset Management |
 | Thu 31 Dec, 16:29 | Finance Analyst | Yolk Expressa |
@@ -3948,7 +3909,5 @@ Everything matched so far, newest first within each CV: [Finance (1361)](#financ
 | Thu 24 Dec, 18:23 | Investment Associate, Secondaries | Finatal |
 | Thu 24 Dec, 18:19 | Commercial Analyst | CDW |
 | Thu 24 Dec, 17:35 | Accountant | P&L Recruitment Ltd |
-| Thu 24 Dec, 17:27 | Financial Planning Analyst | Latus Group |
-| Thu 24 Dec, 17:25 | Commercial Trading Analyst | Currys plc |
 
 </details>
