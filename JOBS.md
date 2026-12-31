@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Thu 31 Dec, 03:02** (UK time) · **2105 open roles** at 1281 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Thu 31 Dec, 03:29** (UK time) · **2106 open roles** at 1281 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Thu 31 Dec, 02:53** · hourly scan · checked 204 boards · **0 new roles**
+**Thu 31 Dec, 03:17** · hourly scan · checked 204 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Thu 31 Dec, 00:44** (2: Finance 2); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Thursday 31 December
 
-<sub>Nothing new at: 02:53, 01:15</sub>
+<sub>Nothing new at: 03:17, 01:15</sub>
 
 <details>
 <summary><b>00:44</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
@@ -1488,8 +1488,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 <sub>7 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
-
-<sub>Nothing new at: 03:17</sub>
 
 ## All open roles by CV
 
@@ -3643,7 +3641,7 @@ Everything matched so far, newest first within each CV: [Finance (1353)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>378 roles taken off the list because the firm closed the posting</summary>
+<summary>376 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -4024,6 +4022,5 @@ Everything matched so far, newest first within each CV: [Finance (1353)](#financ
 | Thu 24 Dec, 05:24 | Commercial Analyst Role | DHL |
 | Thu 24 Dec, 05:21 | Credit & Collections Specialist | DWF |
 | Thu 24 Dec, 05:19 | Finance Associate | Wordsmith AI |
-| Thu 24 Dec, 03:22 | Governance Assistant Accountant | BAE Systems |
 
 </details>
