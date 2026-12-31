@@ -5583,5 +5583,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/freight-trading-analyst-asset-book-at-exxonmobil-4448648102 | ExxonMobil | Freight Trading Analyst, Asset Book | London, England, United Kingdom | posted: 2026-12-31 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/fund-accountant-hedge-fund-at-jss-4505739974 | JSS | Fund Accountant - Hedge Fund | London Area, United Kingdom | posted: 2026-12-31 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/projects-finance-analyst-at-robert-walters-4507591840 | Robert Walters | Projects Finance Analyst | Glasgow, Scotland, United Kingdom | posted: 2026-12-31 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-business-partner-at-the-openwork-partnership-4506730551 | The Openwork Partnership | Finance Business Partner | Swindon, England, United Kingdom | posted: 2026-12-31 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/associate-senior-associate-restructuring-real-estate-at-alvarez-marsal-4440348227 | Alvarez & Marsal | Associate / Senior Associate - Restructuring, Real Estate | London, England, United Kingdom | posted: 2026-12-31 | note: via LinkedIn
 
 ## Processed

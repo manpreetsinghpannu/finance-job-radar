@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T21:25:34.966Z",
+ "generated_at": "2026-12-31T21:56:39.510Z",
  "order": [
   "finance",
   "credit",
@@ -121,7 +121,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 45,
+   "matching": 46,
    "picks": [
     {
      "title": "Executive, Corporate Finance",
@@ -183,14 +183,14 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 13,
+   "matching": 14,
    "picks": [
     {
-     "title": "Real Estate Finance Associate",
-     "company": "Fiduciam",
-     "location": "Greater London, England, United Kingdom",
-     "posted": "2026-12-30",
-     "url": "https://www.linkedin.com/jobs/view/real-estate-finance-associate-at-fiduciam-4507350862",
+     "title": "Associate / Senior Associate - Restructuring, Real Estate",
+     "company": "Alvarez & Marsal",
+     "location": "London, England, United Kingdom",
+     "posted": "2026-12-31",
+     "url": "https://www.linkedin.com/jobs/view/associate-senior-associate-restructuring-real-estate-at-alvarez-marsal-4440348227",
      "score": 19,
      "why": [
       "Real Estate"
@@ -198,12 +198,12 @@
      "sponsor": true
     },
     {
-     "title": "Business Risk Partner - Private Markets, Real Estate",
-     "company": "M&G",
-     "location": "London",
-     "posted": "2026-12-22",
-     "url": "https://mgpru.wd3.myworkdayjobs.com/mandgprudential/job/London/Business-Risk-Partner----Private-Markets--Real-Estate_R20998",
-     "score": 14,
+     "title": "Real Estate Finance Associate",
+     "company": "Fiduciam",
+     "location": "Greater London, England, United Kingdom",
+     "posted": "2026-12-30",
+     "url": "https://www.linkedin.com/jobs/view/real-estate-finance-associate-at-fiduciam-4507350862",
+     "score": 19,
      "why": [
       "Real Estate"
      ],
@@ -3554,11 +3554,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 15
   },
-  "https://www.linkedin.com/jobs/view/group-risk-analyst-at-iga-talent-solutions-4497029674": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 8
-  },
   "https://www.linkedin.com/jobs/view/emea-equity-research-oil-gas-oil-services-and-exploration-production-sector-analyst-or-associate-at-jpmorganchase-4496783679": {
    "id": "equity",
    "cv": "Equity CV",
@@ -3683,11 +3678,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 7
-  },
-  "https://www.linkedin.com/jobs/view/commercial-analyst-at-dine-4497617373": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 9
   },
   "https://www.linkedin.com/jobs/view/regional-finance-business-partner-at-medlock-partners-4497633971": {
    "id": "finance",
@@ -4059,11 +4049,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 4
   },
-  "https://www.reed.co.uk/jobs/treasury-process-assistant/57646490": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 9
-  },
   "https://careers.moodys.com/en/job/london/credit-est-operations-specialist-ii/49841/104123918144": {
    "id": "credit",
    "cv": "Credit CV",
@@ -4235,11 +4220,6 @@
    "score": 8
   },
   "https://www.reed.co.uk/jobs/management-accountant/57647515": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
-  "https://www.reed.co.uk/jobs/management-accountant/57645949": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10
@@ -10753,6 +10733,16 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 21
+  },
+  "https://www.linkedin.com/jobs/view/finance-business-partner-at-the-openwork-partnership-4506730551": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
+  },
+  "https://www.linkedin.com/jobs/view/associate-senior-associate-restructuring-real-estate-at-alvarez-marsal-4440348227": {
+   "id": "real_estate",
+   "cv": "Real Estate CV",
+   "score": 19
   }
  }
 }

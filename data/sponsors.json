@@ -11477,6 +11477,11 @@
    "register_name": "One Retail Group Limited",
    "match": "prefix"
   },
+  "The Openwork Partnership": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "The Opportunity Provider Ltd": {
    "licensed": false,
    "register_name": null,

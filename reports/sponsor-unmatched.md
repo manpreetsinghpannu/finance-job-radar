@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-26 from https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv. 2621 firms checked, 1089 matched, 1532 not found.
+Register: downloaded 2026-12-26 from https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv. 2622 firms checked, 1089 matched, 1533 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1532)
+## Not found (1533)
 
 - &Dine
 - 01A Federal Reserve Bank of Boston
@@ -1343,6 +1343,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - The List - The Services Business Network
 - The Newt in Somerset
 - The Niche Partnership
+- The Openwork Partnership
 - The Opportunity Provider Ltd
 - The Percy Hedley Foundation
 - The Portfolio Group
