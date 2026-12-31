@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T06:24:05.530Z",
+ "generated_at": "2026-12-31T07:25:49.353Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 43,
+   "matching": 42,
    "picks": [
     {
      "title": "Wholesale Credit Risk – EMEA Emerging Markets - Associate",
@@ -3848,11 +3848,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 10
   },
-  "https://www.linkedin.com/jobs/view/finance-business-partner-performance-steering-at-aldi-uk-4495409347": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
   "https://www.linkedin.com/jobs/view/risk-analyst-at-rwe-4497680733": {
    "id": "credit",
    "cv": "Credit CV",
@@ -7607,11 +7602,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://job-boards.greenhouse.io/monzo/jobs/8487400": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 2
   },
   "https://www.linkedin.com/jobs/view/5050-financial-accountant-fp-a-role-at-altum-consulting-4503474784": {
    "id": "finance",
