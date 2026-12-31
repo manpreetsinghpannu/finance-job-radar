@@ -6857,6 +6857,11 @@
    "register_name": null,
    "match": "none"
   },
+  "MASECO Private Wealth": {
+   "licensed": true,
+   "register_name": "MASECO LLP t/a MASECO Private Wealth",
+   "match": "trading name"
+  },
   "MBD Ventures": {
    "licensed": false,
    "register_name": null,
