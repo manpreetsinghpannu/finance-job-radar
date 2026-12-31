@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Thu 31 Dec, 08:26** (UK time) · **2100 open roles** at 1280 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Thu 31 Dec, 09:26** (UK time) · **2100 open roles** at 1280 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Thu 31 Dec, 08:15** · hourly scan · checked 204 boards · **1 new role**
+**Thu 31 Dec, 09:15** · hourly scan · checked 204 boards · **0 new roles**
 
-### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-31 | [Portfolio and Trading Analyst](https://www.linkedin.com/jobs/view/portfolio-and-trading-analyst-at-maseco-private-wealth-4507564931) | MASECO Private Wealth | London Area, United Kingdom | ✅ |
+Nothing new this time. The last scan that found something was **Thu 31 Dec, 08:15** (1: Other 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Thursday 31 December
+
+<sub>Nothing new at: 09:15</sub>
 
 <details>
 <summary><b>08:15</b> · hourly scan · <b>1 new</b> → Other 1</summary>
