@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:24:03.953Z",
+ "generated_at": "2026-12-31T11:21:42.870Z",
  "order": [
   "finance",
   "credit",
@@ -682,11 +682,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 1
-  },
-  "https://www.linkedin.com/jobs/view/risk-analyst-at-arcadis-4461487070": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 8
   },
   "https://www.linkedin.com/jobs/view/private-equity-associate-at-metlife-uk-4462199488": {
    "id": "investment",
@@ -3312,11 +3307,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 18
-  },
-  "https://www.linkedin.com/jobs/view/fund-accountant-macro-hedge-fund-at-ocr-alpha-4496381646": {
-   "id": "fund",
-   "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 14
   },
   "https://www.linkedin.com/jobs/view/fp-a-analyst-at-generator-4496506167": {
    "id": "finance",
@@ -10772,6 +10762,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 11
+  },
+  "https://www.linkedin.com/jobs/view/assistant-management-accountant-at-rd-financial-recruitment-limited-4507576879": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
   }
  }
 }
