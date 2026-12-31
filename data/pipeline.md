@@ -5560,4 +5560,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/practice-trained-accountant-opening-with-successful-independent-firm/57722037 | Reed | Practice trained Accountant opening with successful independent firm | Ipswich, Suffolk | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/management-accountant/57720097 | OCS | Management Accountant | Ipswich, Suffolk | posted: 2026-12-30 | note: via Reed
 
+- [ ] https://rbs.wd3.myworkdayjobs.com/rbs/job/London/Finance-Business-Partner--Private-Banking---Wealth-Management_R-00287908-2 | NatWest Group | Finance Business Partner, Private Banking & Wealth Management | London | posted: 2026-12-31
+- [ ] https://www.reed.co.uk/jobs/management-accountant/57720097 | OCS | Management Accountant | Ipswich, Suffolk | posted: 2026-12-30 | note: via Reed
+
 ## Processed

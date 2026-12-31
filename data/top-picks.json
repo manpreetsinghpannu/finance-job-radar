@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T00:29:46.575Z",
+ "generated_at": "2026-12-31T00:58:13.374Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 245,
+   "matching": 246,
    "picks": [
     {
      "title": "Junior Commercial Finance Business Partner SBH",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 43,
+   "matching": 44,
    "picks": [
     {
      "title": "Wholesale Credit Risk – EMEA Emerging Markets - Associate",
@@ -1872,11 +1872,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 1
-  },
-  "https://www.linkedin.com/jobs/view/treasury-controller-at-hill-dickinson-llp-4485391409": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
   },
   "https://www.linkedin.com/jobs/view/commercial-finance-graduate-at-targetjobs-uk-4492876180": {
    "id": "finance",
@@ -10757,6 +10752,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
+  },
+  "https://rbs.wd3.myworkdayjobs.com/rbs/job/London/Finance-Business-Partner--Private-Banking---Wealth-Management_R-00287908-2": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 18
   },
   "https://www.reed.co.uk/jobs/management-accountant/57720097": {
    "id": "finance",

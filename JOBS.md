@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Thu 31 Dec, 00:29** (UK time) · **2104 open roles** at 1280 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Thu 31 Dec, 00:58** (UK time) · **2106 open roles** at 1281 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,24 +10,25 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Thu 31 Dec, 00:19** · hourly scan · checked 204 boards · **1 new role**
+**Thu 31 Dec, 00:44** · hourly scan · checked 204 boards · **2 new roles**
 
-### Finance (FP&A) CV: 1
+### Finance (FP&A) CV: 2
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| 2026-12-31 | [Finance Business Partner, Private Banking & Wealth Management](https://rbs.wd3.myworkdayjobs.com/rbs/job/London/Finance-Business-Partner--Private-Banking---Wealth-Management_R-00287908-2) | NatWest Group | London | ✅ |
 | 2026-12-30 | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57720097) | OCS | Ipswich, Suffolk | ✅ |
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days at firms with a sponsor licence, ranked on title fit, junior level, how recent, London and sponsor licence. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (245 matching)
+**Finance (FP&A) CV** (246 matching)
 
 1. [Junior Commercial Finance Business Partner SBH](https://diageo.wd3.myworkdayjobs.com/diageo_careers/job/London-England/Junior-Commercial-Finance-Business-Partner-SBH_JR1131384-1) · Diageo · London, England · posted 2026-12-15 · ✅
 2. [Commercial Finance Analyst](https://jobs.ashbyhq.com/multiverse/442c664c-b377-44d0-b820-1e766466ebc0) · Multiverse · London · UK · Remote · posted 2026-12-11 · ✅
 
-**Credit CV** (43 matching)
+**Credit CV** (44 matching)
 
 1. [Wholesale Credit Risk – EMEA Emerging Markets - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210817814) · JPMorgan Chase · LONDON, United Kingdom · posted 2026-12-18 · ✅
 2. [Junior Credit Analyst - German Speaking](https://www.linkedin.com/jobs/view/junior-credit-analyst-german-speaking-at-iwoca-4507368079) · iwoca · London, England, United Kingdom · posted 2026-12-30 · ✅
@@ -64,12 +65,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Thursday 31 December
 
 <details>
-<summary><b>00:19</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+<summary><b>00:44</b> · hourly scan · <b>2 new</b> → Finance 2</summary>
 
-#### Finance (FP&A) CV: 1
+#### Finance (FP&A) CV: 2
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| 2026-12-31 | [Finance Business Partner, Private Banking & Wealth Management](https://rbs.wd3.myworkdayjobs.com/rbs/job/London/Finance-Business-Partner--Private-Banking---Wealth-Management_R-00287908-2) | NatWest Group | London | ✅ |
 | 2026-12-30 | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57720097) | OCS | Ipswich, Suffolk | ✅ |
 
 </details>
@@ -1494,12 +1496,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1354)](#finance-fpa-cv-1354) · [Credit (195)](#credit-cv-195) · [Equity (56)](#equity-cv-56) · [Investment (191)](#investment-ib--pe-cv-191) · [Consulting (33)](#consulting-cv-33) · [Real Estate (37)](#real-estate-cv-37) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (197)](#other-fits-no-cv-closely-may-still-be-worth-a-look-197)
+Everything matched so far, newest first within each CV: [Finance (1354)](#finance-fpa-cv-1354) · [Credit (196)](#credit-cv-196) · [Equity (57)](#equity-cv-57) · [Investment (191)](#investment-ib--pe-cv-191) · [Consulting (33)](#consulting-cv-33) · [Real Estate (37)](#real-estate-cv-37) · [Fund (41)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-41) · [Other (197)](#other-fits-no-cv-closely-may-still-be-worth-a-look-197)
 
 ### Finance (FP&A) CV: 1354
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| 2026-12-31 | [Finance Business Partner, Private Banking & Wealth Management](https://rbs.wd3.myworkdayjobs.com/rbs/job/London/Finance-Business-Partner--Private-Banking---Wealth-Management_R-00287908-2) | NatWest Group | London | ✅ |
 | 2026-12-30 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-tracsis-4507371085) | Tracsis | Leeds, England, United Kingdom | ✅ |
 | 2026-12-30 | [Business Finance Analyst](https://www.linkedin.com/jobs/view/business-finance-analyst-at-janus-henderson-investors-4505379202) | Janus Henderson Investors | London Area, United Kingdom | ❔ |
 | — | [Business Finance Analyst](https://jobs.janushenderson.com/job/London-Business-Finance-Analyst-EC2M-3AE/1461777700/) | Janus Henderson | London | ✅ |
@@ -2695,7 +2698,6 @@ Everything matched so far, newest first within each CV: [Finance (1354)](#financ
 | 2026-11-21 | [Assistant Financial Accountant](https://www.linkedin.com/jobs/view/assistant-financial-accountant-at-csl-4490701998) | CSL | Merseyside, England, United Kingdom | ✅ |
 | 2026-11-21 | [Interim Accountant - Local Government](https://www.linkedin.com/jobs/view/interim-accountant-local-government-at-grant-thornton-uk-4476829156) | Grant Thornton UK | Edinburgh, Scotland, United Kingdom | ✅ |
 | 2026-11-21 | [Accountant](https://www.linkedin.com/jobs/view/accountant-at-ds-smith-4439892855) | DS Smith | Caerphilly, Wales, United Kingdom | ✅ |
-| 2026-11-21 | [Treasury Controller](https://www.linkedin.com/jobs/view/treasury-controller-at-hill-dickinson-llp-4485391409) | Hill Dickinson LLP | Liverpool, England, United Kingdom | ✅ |
 | 2026-11-21 | [Partnership Accountant](https://www.linkedin.com/jobs/view/partnership-accountant-at-ampa-legal-professional-services-4484876306) | Ampa - Legal & Professional Services | England, United Kingdom | ❔ |
 | — | [Interim Finance Analyst](https://www.reed.co.uk/jobs/interim-finance-analyst/57595642) | Morgan McKinley | Northampton, Northamptonshire | ✅ |
 | — | [Accounts Assistant (Path to Assistant / Management Accountant)](https://www.reed.co.uk/jobs/accounts-assistant-path-to-assistant-management-accountant/57583219) | MM recruitment | Wembley Central, London | ❔ |
@@ -2855,7 +2857,7 @@ Everything matched so far, newest first within each CV: [Finance (1354)](#financ
 | — | [assistant accountant](https://www.reed.co.uk/jobs/assistant-accountant/57658233) | Page Group | Cambridge, Cambridgeshire | ❔ |
 | — | [Financial Accountant](https://www.reed.co.uk/jobs/financial-accountant/57714446) | LHH Recruitment Solutions | Manchester, Lancashire | ✅ |
 
-### Credit CV: 195
+### Credit CV: 196
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3643,20 +3645,19 @@ Everything matched so far, newest first within each CV: [Finance (1354)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>379 roles taken off the list because the firm closed the posting</summary>
+<summary>378 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Thu 31 Dec, 00:29 | Financial Analyst - Retail | Deckers |
-| Thu 31 Dec, 00:29 | Financial Accountant | BUCKINGHAMSHIRE NEW UNIVERSITY |
-| Thu 31 Dec, 00:29 | Associate, Investment Banking | Bank of Montreal |
-| Thu 31 Dec, 00:29 | Commercial Real Estate Finance Associate | Colliers Securities LLC |
-| Thu 31 Dec, 00:29 | Financial Analyst | Alta Sciences |
-| Thu 31 Dec, 00:29 | Financial Institutions Credit Analyst | M&T Bank |
-| Thu 31 Dec, 00:29 | Management Accountant | FryerMiles |
-| Thu 31 Dec, 00:29 | FIG M&A Analyst - leading FIG platform - Goodman Masson | eFinancialCareers |
-| Thu 31 Dec, 00:22 | Graduate Equity Research Analyst - 6-Month Programme | CHEManager International |
-| Thu 31 Dec, 00:22 | Structured Credit Associate | Just Group plc |
+| Thu 31 Dec, 00:58 | Financial Analyst - Retail | Deckers |
+| Thu 31 Dec, 00:58 | Financial Accountant | BUCKINGHAMSHIRE NEW UNIVERSITY |
+| Thu 31 Dec, 00:58 | Associate, Investment Banking | Bank of Montreal |
+| Thu 31 Dec, 00:58 | Commercial Real Estate Finance Associate | Colliers Securities LLC |
+| Thu 31 Dec, 00:58 | Financial Analyst | Alta Sciences |
+| Thu 31 Dec, 00:58 | Financial Institutions Credit Analyst | M&T Bank |
+| Thu 31 Dec, 00:55 | Management Accountant | FryerMiles |
+| Thu 31 Dec, 00:55 | FIG M&A Analyst - leading FIG platform - Goodman Masson | eFinancialCareers |
+| Thu 31 Dec, 00:46 | Treasury Controller | Hill Dickinson LLP |
 | Wed 30 Dec, 22:29 | Management Accountant | BTG Recruitment |
 | Wed 30 Dec, 21:28 | Research Analyst - Michael Page | eFinancialCareers |
 | Wed 30 Dec, 21:28 | UK Fund Hiring Entry Level Quant Analysts - Systematic Equity Team | eFinancialCareers |
