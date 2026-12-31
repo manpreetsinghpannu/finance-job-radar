@@ -5571,6 +5571,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.adzuna.co.uk/jobs/details/6025676234 | Bryson Charitable Group | Qualified By Experience Accountant | Belfast, Northern Ireland | posted: 2026-12-30 | note: via Adzuna
 - [ ] https://www.adzuna.co.uk/jobs/details/6025540826 | Handley James Consulting Ltd | Assistant Accountant | UK | posted: 2026-12-30 | note: via Adzuna
 - [ ] https://www.adzuna.co.uk/jobs/details/6025504649 | Crowne Plaza London Gatwick Airport | Cluster Financial Controller | Crawley, West Sussex | posted: 2026-12-30 | note: via Adzuna
+- [ ] https://www.linkedin.com/jobs/view/commercial-credit-risk-analyst-at-navan-4500292837 | Navan | Commercial Credit Risk Analyst | London, England, United Kingdom | posted: 2026-12-31 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/junior-finance-analyst-at-radius-4507571965 | Radius | Junior Finance Analyst | Crewe, England, United Kingdom | posted: 2026-12-31 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/treasury-assistant-at-crowe-uk-4498311198 | Crowe UK | Treasury Assistant | Cheltenham, England, United Kingdom | posted: 2026-12-31 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/assistant-management-accountant-at-rd-financial-recruitment-limited-4507576879 | RD Financial Recruitment Limited | Assistant Management Accountant | Slough, England, United Kingdom | posted: 2026-12-31 | note: via LinkedIn
 
 ## Processed

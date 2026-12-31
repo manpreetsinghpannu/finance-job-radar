@@ -7847,6 +7847,11 @@
    "register_name": "Natixis Investment Managers UK LImited",
    "match": "exact"
   },
+  "Navan": {
+   "licensed": true,
+   "register_name": "Navan Labs UK Limited",
+   "match": "prefix"
+  },
   "Navantia UK": {
    "licensed": true,
    "register_name": "Navantia UK Ltd",
