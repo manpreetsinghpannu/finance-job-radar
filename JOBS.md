@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Fri 1 Jan, 09:24** (UK time) · **2062 open roles** at 1251 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Fri 1 Jan, 10:27** (UK time) · **2062 open roles** at 1251 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Fri 1 Jan, 09:14** · hourly scan · checked 204 boards · **0 new roles**
+**Fri 1 Jan, 10:15** · hourly scan · checked 204 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Fri 1 Jan, 08:39** (3: Finance 1 · Equity 1 · Fund 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Friday 1 January
 
-<sub>Nothing new at: 09:14</sub>
+<sub>Nothing new at: 10:15, 09:14</sub>
 
 <details>
 <summary><b>08:39</b> · hourly scan · <b>3 new</b> → Finance 1 · Equity 1 · Fund 1</summary>
@@ -1324,8 +1324,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | 2026-12-24 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-wgm-engineering-ltd-4506192351) | WGM Engineering Ltd | Glasgow, Scotland, United Kingdom | ❔ |
 
 </details>
-
-<sub>Nothing new at: 10:12, 09:43</sub>
 
 ## All open roles by CV
 
@@ -3436,7 +3434,7 @@ Everything matched so far, newest first within each CV: [Finance (1329)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>360 roles taken off the list because the firm closed the posting</summary>
+<summary>356 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -3796,9 +3794,5 @@ Everything matched so far, newest first within each CV: [Finance (1329)](#financ
 | Fri 25 Dec, 13:15 | Reporting Accountant | CBRE |
 | Fri 25 Dec, 12:15 | Risk Underwriter- Trade Credit | Swiss Re |
 | Fri 25 Dec, 10:42 | Accountant | ACCA Careers |
-| Fri 25 Dec, 10:19 | Financial Accountant | The Travel Corporation |
-| Fri 25 Dec, 10:13 | Credit Risk Modeller - Permanent | Collective.work |
-| Fri 25 Dec, 09:52 | Statutory Accountant Part Qualified | S1Jobs |
-| Fri 25 Dec, 09:44 | Finance Analyst | De Beers Group |
 
 </details>
