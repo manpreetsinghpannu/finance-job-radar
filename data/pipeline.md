@@ -5608,5 +5608,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/mergers-acquisitions-m-a-financial-analyst-remote-at-lsa-london-success-academy-4507893706 | LSA : London Success Academy | Mergers & Acquisitions (M&A) & Financial Analyst (Remote) | United Kingdom | posted: 2027-01-01 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-systems-accountant-at-jss-4505791780 | JSS | Finance Systems Accountant | London Area, United Kingdom | posted: 2027-01-01 | note: via LinkedIn
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-127955943 | Blue Arrow Ltd. Glasgow | Quantity Surveyor | Glasgow Area, Scotland | posted: 2026-12-31 | note: via S1Jobs
+- [ ] https://www.linkedin.com/jobs/view/management-accountant-at-fanatics-4499720108 | Fanatics | Management Accountant | Manchester, England, United Kingdom | posted: 2027-01-01 | note: via LinkedIn
 
 ## Processed
