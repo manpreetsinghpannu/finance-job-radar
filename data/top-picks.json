@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T00:23:52.055Z",
+ "generated_at": "2027-01-01T01:01:18.692Z",
  "order": [
   "finance",
   "credit",
@@ -503,11 +503,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 9
-  },
-  "https://jobs.ashbyhq.com/clearbank/f3231b04-9538-4931-b7d5-1d0aea6c4c77": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 5
   },
   "https://icg.wd3.myworkdayjobs.com/external_careers/job/London/Associate--Credit-Analysis_R3367-1": {
    "id": "credit",
@@ -3944,11 +3939,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 8
   },
-  "https://www.linkedin.com/jobs/view/treasury-accountant-%E2%80%93-12-month-ftc-at-centrica-4497143291": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
-  },
   "https://www.linkedin.com/jobs/view/financial-analyst-at-scg-connected-4498135781": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -3960,11 +3950,6 @@
    "score": 5
   },
   "https://www.linkedin.com/jobs/view/pension-plan-accountant-at-hymans-robertson-4498135801": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 7
-  },
-  "https://www.linkedin.com/jobs/view/financial-accountant-uk-at-worldwide-clinical-trials-4496964051": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 7

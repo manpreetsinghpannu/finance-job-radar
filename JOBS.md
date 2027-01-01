@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Fri 1 Jan, 00:23** (UK time) · **2083 open roles** at 1267 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Fri 1 Jan, 01:01** (UK time) · **2080 open roles** at 1266 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Fri 1 Jan, 00:14** · hourly scan · checked 204 boards · **1 new role**
+**Fri 1 Jan, 00:46** · hourly scan · checked 204 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-31 | [Finance Business Partner](https://www.reed.co.uk/jobs/finance-business-partner/57724493) | Broster Buchanan | Bradford, West Yorkshire | ❔ |
+Nothing new this time. The last scan that found something was **Fri 1 Jan, 00:14** (1: Finance 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Friday 1 January
+
+<sub>Nothing new at: 00:46</sub>
 
 <details>
 <summary><b>00:14</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1383,9 +1381,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1347)](#finance-fpa-cv-1347) · [Credit (189)](#credit-cv-189) · [Equity (52)](#equity-cv-52) · [Investment (186)](#investment-ib--pe-cv-186) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (43)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-43) · [Other (197)](#other-fits-no-cv-closely-may-still-be-worth-a-look-197)
+Everything matched so far, newest first within each CV: [Finance (1344)](#finance-fpa-cv-1344) · [Credit (189)](#credit-cv-189) · [Equity (52)](#equity-cv-52) · [Investment (186)](#investment-ib--pe-cv-186) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (43)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-43) · [Other (197)](#other-fits-no-cv-closely-may-still-be-worth-a-look-197)
 
-### Finance (FP&A) CV: 1347
+### Finance (FP&A) CV: 1344
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2288,7 +2286,6 @@ Everything matched so far, newest first within each CV: [Finance (1347)](#financ
 | 2026-12-03 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-corona-energy-4498189404) | Corona Energy | Watford, England, United Kingdom | ✅ |
 | 2026-12-03 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-the-cake-crew-4495706411) | The Cake Crew | Y Bala, Wales, United Kingdom | ✅ |
 | 2026-12-03 | [Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-at-stella-mccartney-4488245024) | Stella McCartney | London, England, United Kingdom | ✅ |
-| 2026-12-03 | [Treasury Accountant – 12-month FTC](https://www.linkedin.com/jobs/view/treasury-accountant-%E2%80%93-12-month-ftc-at-centrica-4497143291) | Centrica | Reading, England, United Kingdom | ✅ |
 | 2026-12-03 | [Assistant Accountant](https://www.linkedin.com/jobs/view/assistant-accountant-at-azets-4490092660) | Azets | Huntingdon, England, United Kingdom | ✅ |
 | 2026-12-03 | [Group Treasury Assistant](https://www.linkedin.com/jobs/view/group-treasury-assistant-at-sumitomo-electric-4498209569) | Sumitomo Electric | Newcastle-Under-Lyme, England, United Kingdom | ✅ |
 | 2026-12-03 | [Management Accountant (OPEX) - Retail](https://www.reed.co.uk/jobs/management-accountant-opex-retail/57646683) | Hays Specialist Recruitment Limited | South West London, London | ❔ |
@@ -2353,7 +2350,6 @@ Everything matched so far, newest first within each CV: [Finance (1347)](#financ
 | 2026-12-02 | [Accountant - Group Energy & People Costs](https://www.linkedin.com/jobs/view/accountant-group-energy-people-costs-at-morrisons-4495188573) | Morrisons | Bradford, England, United Kingdom | ✅ |
 | 2026-12-02 | [Accountant - Group Energy](https://www.linkedin.com/jobs/view/accountant-group-energy-at-morrisons-4495188573) | Morrisons | Bradford, England, United Kingdom | ✅ |
 | 2026-12-02 | [Systems Accountant (Oracle)](https://www.linkedin.com/jobs/view/systems-accountant-oracle-at-investigo-4497681589) | Investigo | Hertfordshire, England, United Kingdom | ✅ |
-| 2026-12-02 | [Financial Accountant (UK)](https://www.linkedin.com/jobs/view/financial-accountant-uk-at-worldwide-clinical-trials-4496964051) | Worldwide Clinical Trials | England, United Kingdom | ✅ |
 | 2026-12-02 | [Finance Associate](https://www.linkedin.com/jobs/view/finance-associate-at-uk-regulators-%E2%80%8B-network-4495125434) | UK Regulators' Network | Salford, England, United Kingdom | ❔ |
 | 2026-12-02 | [Investment Fund Finance Accountant](https://www.linkedin.com/jobs/view/investment-fund-finance-accountant-at-camden-recruitment-partners-4497666374) | Camden Recruitment Partners | London Area, United Kingdom | ❔ |
 | — | [Group Accountant](https://www.reed.co.uk/jobs/group-accountant/57642557) | Halliday Marx | London | ❔ |
@@ -2719,7 +2715,6 @@ Everything matched so far, newest first within each CV: [Finance (1347)](#financ
 | 2026-11-05 | [Commercial Analyst](https://umusic.wd5.myworkdayjobs.com/umguk/job/Kings-Cross-London/Commercial-Analyst_UMG-27761) | Universal Music UK | Kings Cross, London | ✅ |
 | — | [Blackstone Credit & Insurance (BXCI) Investment Fund Modeling & Forecasting](https://blackstone.wd1.myworkdayjobs.com/blackstone_careers/job/London/Blackstone-Credit---Insurance----FP-A--Associate_41787) | Blackstone | London | ✅ |
 | — | [Fund Services - Associate, Financial Reporting (Glasgow)](https://morganstanley.eightfold.ai/careers?pid=549800576733&domain=morganstanley.com) | Morgan Stanley | Glasgow, United Kingdom | ✅ |
-| 2026-11-05 | [Financial Control, Accountant](https://jobs.ashbyhq.com/clearbank/f3231b04-9538-4931-b7d5-1d0aea6c4c77) | ClearBank | London Office - Hybrid · London - Hybrid · United  | ✅ |
 | 2026-11-04 | [FP&A Analyst - Commercial & Schemes](https://hyperiongrp.wd3.myworkdayjobs.com/hyperion_external/job/London/FP-A-Analyst---Commercial---Schemes_R0019496-1) | Howden | London · Cheltenham - St James House | ✅ |
 | 2026-11-04 | [Finance Analyst](https://mlp.eightfold.ai/careers/job/755959615920) | Millennium | London, United Kingdom | ✅ |
 | 2026-11-02 | [Financial Controller](https://jobs.ashbyhq.com/flagstone/448c1cb5-e1b4-4a20-a967-e6ef8ffff780) | Flagstone · startup/SME | London Office · United Kingdom · Remote | ✅ |
@@ -3511,10 +3506,13 @@ Everything matched so far, newest first within each CV: [Finance (1347)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>356 roles taken off the list because the firm closed the posting</summary>
+<summary>350 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Fri 1 Jan, 00:47 | Financial Accountant (UK) | Worldwide Clinical Trials |
+| Fri 1 Jan, 00:47 | Treasury Accountant – 12-month FTC | Centrica |
+| Fri 1 Jan, 00:47 | Financial Control, Accountant | ClearBank |
 | Fri 1 Jan, 00:23 | Analyst, Sponsor and Leveraged Finance | Huntington |
 | Fri 1 Jan, 00:23 | Quantitative Research Analyst | WMC Wellington Management Company LLP |
 | Fri 1 Jan, 00:23 | Assistant Cost Accountant | BTG Recruitment Ltd |
@@ -3862,14 +3860,5 @@ Everything matched so far, newest first within each CV: [Finance (1347)](#financ
 | Fri 25 Dec, 03:17 | FP&A Analyst | Goodman Masson |
 | Fri 25 Dec, 01:17 | Treasury Transformation Analyst | Tradeweb |
 | Fri 25 Dec, 01:16 | Financial Accountant | Confidential |
-| Fri 25 Dec, 00:25 | Credit Hire Handler | Vermelo RPO |
-| Fri 25 Dec, 00:25 | Finance Analyst | Pertemps Harrow |
-| Fri 25 Dec, 00:25 | Commercial Accountant | Transaction Recruitment |
-| Fri 25 Dec, 00:25 | Financial Accountant | Ocho |
-| Fri 25 Dec, 00:25 | Group Financial Accountant | Ocho |
-| Fri 25 Dec, 00:25 | Group Accountant | Nicholl Oil Group |
-| Fri 25 Dec, 00:25 | RTR Accountant | Robert Walters |
-| Fri 25 Dec, 00:25 | Level 2 Treasury Support Analyst with FIS Quantum or Integrity (IT) | Nexus Jobs Limited |
-| Fri 25 Dec, 00:25 | Finance Business Partner | The Dean Trust |
 
 </details>
