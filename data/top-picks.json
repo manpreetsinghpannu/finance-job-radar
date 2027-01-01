@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T08:26:12.586Z",
+ "generated_at": "2027-01-01T08:54:38.118Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 239,
+   "matching": 240,
    "picks": [
     {
      "title": "Junior Commercial Finance Business Partner SBH",
@@ -90,7 +90,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 13,
+   "matching": 14,
    "picks": [
     {
      "title": "Research Analyst",
@@ -214,7 +214,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 9,
+   "matching": 11,
    "picks": [
     {
      "title": "Investment Operations Analyst",
@@ -4323,11 +4323,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 9
-  },
-  "https://www.linkedin.com/jobs/view/assistant-accountant-at-shoosmiths-4498565895": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
   },
   "https://www.linkedin.com/jobs/view/management-accountant-at-haven-4496142002": {
    "id": "finance",
@@ -10553,6 +10548,21 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
+  },
+  "https://www.reed.co.uk/jobs/quantitative-research-analyst-mortgages-pimco/57725925": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 18
+  },
+  "https://www.reed.co.uk/jobs/financial-controller-hedge-fund-invenire-group/57725967": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.reed.co.uk/jobs/investment-operations-operational-effectiveness/57726425": {
+   "id": "fund",
+   "cv": "Fund CV (written for India; tweak the header for UK roles)",
+   "score": 13
   }
  }
 }

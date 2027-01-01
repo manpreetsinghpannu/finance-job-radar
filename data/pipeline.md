@@ -5588,5 +5588,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/finance-analyst-estates-at-whitbread-4505767284 | Whitbread | Finance Analyst - Estates | Dunstable, England, United Kingdom | posted: 2026-12-31 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/finance-business-partner/57724493 | Broster Buchanan | Finance Business Partner | Bradford, West Yorkshire | posted: 2026-12-31 | note: via Reed
 - [ ] https://scotjobsnet.co.uk/job/group-financial-accountant/ | via ScotJobsNet | Group Financial Accountant | Aberdeenshire, Scotland | posted: 2027-01-01 | note: via ScotJobsNet
+- [ ] https://www.reed.co.uk/jobs/quantitative-research-analyst-mortgages-pimco/57725925 | eFinancialCareers | Quantitative Research Analyst, Mortgages - PIMCO | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/financial-controller-hedge-fund-invenire-group/57725967 | eFinancialCareers | Financial Controller - Hedge Fund - Invenire Group | London | note: via Reed
+- [ ] https://www.reed.co.uk/jobs/investment-operations-operational-effectiveness/57726425 | eFinancialCareers | Investment Operations - Operational Effectiveness | Glasgow, Lanarkshire | note: via Reed
 
 ## Processed
