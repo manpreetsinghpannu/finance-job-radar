@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T12:27:36.687Z",
+ "generated_at": "2027-01-01T13:24:46.335Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 244,
+   "matching": 243,
    "picks": [
     {
      "title": "Junior Commercial Finance Business Partner SBH",
@@ -1208,11 +1208,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/pension-fund-accountant-at-xps-group-4490686616": {
-   "id": "fund",
-   "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 7
   },
   "https://www.reed.co.uk/jobs/fp-a-analyst/57579760": {
    "id": "finance",
@@ -2954,11 +2949,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 2
   },
-  "https://www.linkedin.com/jobs/view/credit-specialist-%E2%80%93-financial-support-team-start-date-monday-1st-february-2027-at-american-express-4487316873": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 2
-  },
   "https://www.linkedin.com/jobs/view/systems-accountant-3e-at-ashurst-perkins-coie-4486242861": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -3389,11 +3379,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 8
   },
-  "https://www.linkedin.com/jobs/view/fp-a-analyst-%E2%80%93-power-bi-fp-a-private-credit-fund-1-year-ftc-%C2%A390k-%C2%A3110k-%2B-bonus-west-end-at-autumnal-partners-4496610325": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 12
-  },
   "https://www.reed.co.uk/jobs/graduate-finance-broker/57630418": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -3523,11 +3508,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/commercial-operations-accountant-at-burgess-pet-care-4497615353": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 4
   },
   "https://www.linkedin.com/jobs/view/corporate-finance-consultant-at-marks-sattin-4476647434": {
    "id": "investment",
@@ -5019,11 +4999,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 4
   },
-  "https://www.linkedin.com/jobs/view/treasury-%E2%80%93-cff-working-capital-and-risk-at-mace-4499862041": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
-  },
   "https://www.reed.co.uk/jobs/assistant-accountant/57660799": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -5908,11 +5883,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/commercial-finance-business-partner-at-hays-4500144126": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 23
   },
   "https://www.linkedin.com/jobs/view/finance-analyst-6-month-ftc-at-bestway-healthcare-uk-4485855042": {
    "id": "finance",
@@ -10608,6 +10578,11 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 8
+  },
+  "https://www.linkedin.com/jobs/view/treasury-assistant-at-birmingham-women-s-and-children-s-hospital-and-charity-4507903052": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 12
   }
  }
 }
