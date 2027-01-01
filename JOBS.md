@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Fri 1 Jan, 19:01** (UK time) · **2067 open roles** at 1259 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Fri 1 Jan, 19:24** (UK time) · **2070 open roles** at 1260 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Fri 1 Jan, 18:46** · hourly scan · checked 204 boards · **1 new role**
+**Fri 1 Jan, 19:15** · hourly scan · checked 204 boards · **1 new role**
 
-### Finance (FP&A) CV: 1
+### Fund CV (written for India; tweak the header for UK roles): 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2027-01-01 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-fanatics-4499720108) | Fanatics | Manchester, England, United Kingdom | ✅ |
+| — | [Systematic Macro Quantitative Researcher Multi-Strat Hedge Fund - eFinancialCareers](https://www.reed.co.uk/jobs/systematic-macro-quantitative-researcher-multi-strat-hedge-fund-efinancialcareers/57726258) | eFinancialCareers | London | ✅ |
 
 ## Top picks for each CV
 
@@ -52,7 +52,7 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 1. [Associate / Senior Associate - Restructuring, Real Estate](https://www.linkedin.com/jobs/view/associate-senior-associate-restructuring-real-estate-at-alvarez-marsal-4440348227) · Alvarez & Marsal · London, England, United Kingdom · posted 2026-12-31 · ✅
 2. [Real Estate Finance Associate](https://www.linkedin.com/jobs/view/real-estate-finance-associate-at-fiduciam-4507350862) · Fiduciam · Greater London, England, United Kingdom · posted 2026-12-30 · ✅
 
-**Fund CV (written for India; tweak the header for UK roles)** (11 matching)
+**Fund CV (written for India; tweak the header for UK roles)** (12 matching)
 
 1. [Investment Operations Analyst](https://www.linkedin.com/jobs/view/investment-operations-analyst-at-jupiter-asset-management-4454389735) · Jupiter Asset Management · London Area, United Kingdom · posted 2026-12-24 · ✅
 2. [Finance Analyst – Portfolio Monitoring & Valuations](https://www.linkedin.com/jobs/view/finance-analyst-%E2%80%93-portfolio-monitoring-valuations-at-goodman-masson-4501457680) · Goodman Masson · London Area, United Kingdom · posted 2026-12-15 · ✅
@@ -64,13 +64,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Friday 1 January
 
 <details>
-<summary><b>18:46</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+<summary><b>19:15</b> · hourly scan · <b>1 new</b> → Fund 1</summary>
 
-#### Finance (FP&A) CV: 1
+#### Fund CV (written for India; tweak the header for UK roles): 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2027-01-01 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-fanatics-4499720108) | Fanatics | Manchester, England, United Kingdom | ✅ |
+| — | [Systematic Macro Quantitative Researcher Multi-Strat Hedge Fund - eFinancialCareers](https://www.reed.co.uk/jobs/systematic-macro-quantitative-researcher-multi-strat-hedge-fund-efinancialcareers/57726258) | eFinancialCareers | London | ✅ |
 
 </details>
 
@@ -1277,22 +1277,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 22:32, 21:11, 20:11</sub>
 
-<details>
-<summary><b>19:12</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-25 | [Assistant Group Accountant](https://www.linkedin.com/jobs/view/assistant-group-accountant-at-sophos-4489251859) | Sophos | United Kingdom | ✅ |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1334)](#finance-fpa-cv-1334) · [Credit (188)](#credit-cv-188) · [Equity (52)](#equity-cv-52) · [Investment (185)](#investment-ib--pe-cv-185) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (42)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-42) · [Other (197)](#other-fits-no-cv-closely-may-still-be-worth-a-look-197)
+Everything matched so far, newest first within each CV: [Finance (1335)](#finance-fpa-cv-1335) · [Credit (189)](#credit-cv-189) · [Equity (52)](#equity-cv-52) · [Investment (185)](#investment-ib--pe-cv-185) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (43)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-43) · [Other (197)](#other-fits-no-cv-closely-may-still-be-worth-a-look-197)
 
 ### Finance (FP&A) CV: 1334
 
@@ -3152,11 +3139,12 @@ Everything matched so far, newest first within each CV: [Finance (1334)](#financ
 | 2026-11-09 | [Associate, Commercial Real Estate Debt (London)](https://www.linkedin.com/jobs/view/associate-commercial-real-estate-debt-london-at-cvc-marathon-4409579927) | CVC Marathon | London, England, United Kingdom | ❔ |
 | — | [Analyst, Real Estate Asset Management](https://aresmgmt.wd1.myworkdayjobs.com/external/job/London-UK/Analyst--Real-Estate-Asset-Management_R7979-1) | Ares Management | London, UK | ✅ |
 
-### Fund CV (written for India; tweak the header for UK roles): 42
+### Fund CV (written for India; tweak the header for UK roles): 43
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | — | [Investment Operations - Operational Effectiveness](https://www.reed.co.uk/jobs/investment-operations-operational-effectiveness/57726425) | eFinancialCareers | Glasgow, Lanarkshire | ✅ |
+| — | [Systematic Macro Quantitative Researcher Multi-Strat Hedge Fund - eFinancialCareers](https://www.reed.co.uk/jobs/systematic-macro-quantitative-researcher-multi-strat-hedge-fund-efinancialcareers/57726258) | eFinancialCareers | London | ✅ |
 | 2026-12-31 | [Fund Accountant - Hedge Fund](https://www.linkedin.com/jobs/view/fund-accountant-hedge-fund-at-jss-4505739974) | JSS | London Area, United Kingdom | ❔ |
 | 2026-12-31 | [Fund Accounting Oversight Specialist – Private Markets (UK)](https://mgpru.wd3.myworkdayjobs.com/mandgprudential/job/London/Fund-Accounting-Oversight-Specialist---Private-Markets--UK-_R19332) | M&G | London | ✅ |
 | 2026-12-24 | [Investment Operations Analyst](https://www.linkedin.com/jobs/view/investment-operations-analyst-at-jupiter-asset-management-4454389735) | Jupiter Asset Management | London Area, United Kingdom | ✅ |
@@ -3404,7 +3392,7 @@ Everything matched so far, newest first within each CV: [Finance (1334)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>353 roles taken off the list because the firm closed the posting</summary>
+<summary>350 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|

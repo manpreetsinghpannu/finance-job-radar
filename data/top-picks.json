@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T19:01:05.918Z",
+ "generated_at": "2027-01-01T19:24:19.183Z",
  "order": [
   "finance",
   "credit",
@@ -214,7 +214,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 11,
+   "matching": 12,
    "picks": [
     {
      "title": "Investment Operations Analyst",
@@ -10574,10 +10574,10 @@
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
   },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-fanatics-4499720108": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 17
+  "https://www.reed.co.uk/jobs/systematic-macro-quantitative-researcher-multi-strat-hedge-fund-efinancialcareers/57726258": {
+   "id": "fund",
+   "cv": "Fund CV (written for India; tweak the header for UK roles)",
+   "score": 8
   }
  }
 }
