@@ -662,6 +662,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Angle Finance": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Anglian Water Services": {
    "licensed": true,
    "register_name": "Anglian Water Services Ltd",
@@ -1268,6 +1273,11 @@
    "match": "exact"
   },
   "BHP, Chartered Accountants": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "BHUK Bright Horizons Family Solutions Limited UK": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -2342,6 +2352,11 @@
    "register_name": "Canonical UK Limited",
    "match": "exact"
   },
+  "Canopius": {
+   "licensed": true,
+   "register_name": "Canopius Services Limited",
+   "match": "exact"
+  },
   "Canopius Group": {
    "licensed": true,
    "register_name": "Canopius Services Limited",
@@ -2963,6 +2978,11 @@
    "match": "none"
   },
   "Conrad Consulting": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Constellation Software": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -5293,6 +5313,11 @@
    "match": "none"
   },
   "HireIQ": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Hiredonline Ltd": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -9022,6 +9047,11 @@
    "register_name": "Primer API Limited",
    "match": "alias"
   },
+  "Prince Personnel Limited": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Princess Alexandra Hospital NHS Trust": {
    "licensed": true,
    "register_name": "THE PRINCESS ALEXANDRA HOSPITAL NHS TRUST",
@@ -9686,6 +9716,11 @@
    "licensed": true,
    "register_name": "Royal Bank of Canada",
    "match": "exact"
+  },
+  "Royal Berkshire Fire & Rescue Service": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Royal Caribbean Group": {
    "licensed": false,
@@ -11752,6 +11787,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Travel Counsellors": {
+   "licensed": true,
+   "register_name": "Travel Counsellors LTD",
+   "match": "exact"
+  },
   "Trayport": {
    "licensed": true,
    "register_name": "Trayport Limited",
@@ -11926,6 +11966,11 @@
    "licensed": false,
    "register_name": null,
    "match": "none"
+  },
+  "Uk Sport": {
+   "licensed": true,
+   "register_name": "London Sport",
+   "match": "exact"
   },
   "Ultimate Banking": {
    "licensed": false,

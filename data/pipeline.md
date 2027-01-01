@@ -5591,5 +5591,17 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/quantitative-research-analyst-mortgages-pimco/57725925 | eFinancialCareers | Quantitative Research Analyst, Mortgages - PIMCO | London | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/financial-controller-hedge-fund-invenire-group/57725967 | eFinancialCareers | Financial Controller - Hedge Fund - Invenire Group | London | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/investment-operations-operational-effectiveness/57726425 | eFinancialCareers | Investment Operations - Operational Effectiveness | Glasgow, Lanarkshire | note: via Reed
+- [ ] https://www.adzuna.co.uk/jobs/details/6027761599 | Uk Sport | Sport Accountant - 3 month secondment | Canary Wharf, East London | posted: 2027-01-01 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6027755324 | Canopius | Portfolio Management Analyst | London, UK | posted: 2027-01-01 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/6027431282 | Prince Personnel Limited | Assistant Management Accountant | UK | posted: 2027-01-01 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/6026604896 | Royal Berkshire Fire & Rescue Service | Management Accountant | Reading, Berkshire | posted: 2026-12-31 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6026596664 | Constellation Software | Analyst, M&A Operations and AI Enablement | UK | posted: 2026-12-31 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6026596359 | Bank of Montreal | Financial Analyst | UK | posted: 2026-12-31 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6026596360 | Bank of Montreal | Financial Analyst, Contract Management | UK | posted: 2026-12-31 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6026596280 | Angle Finance | Financial Accountant | UK | posted: 2026-12-31 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6026596212 | BHUK Bright Horizons Family Solutions Limited UK | Finance Analyst | Northampton, Northamptonshire | posted: 2026-12-31 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6026594195 | Hiredonline Ltd | Management Accountant | UK | posted: 2026-12-31 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6026415388 | Travel Counsellors | Treasury Assistant | UK | posted: 2026-12-31 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6026415231 | Partners Group | Associate (Credit) | London, UK | posted: 2026-12-31 | note: via Adzuna
 
 ## Processed

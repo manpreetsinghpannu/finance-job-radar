@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-26 from https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv. 2623 firms checked, 1090 matched, 1533 not found.
+Register: downloaded 2026-12-26 from https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv. 2632 firms checked, 1093 matched, 1539 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1533)
+## Not found (1539)
 
 - &Dine
 - 01A Federal Reserve Bank of Boston
@@ -90,6 +90,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Ancient + Brave
 - Anderson Knight
 - Angela Mortimer
+- Angle Finance
 - Anne Corder Recruitment
 - Annonymous
 - Anonymous
@@ -165,6 +166,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - BEAUTY BAY
 - BEDE GAMING LIMITED
 - BHP, Chartered Accountants
+- BHUK Bright Horizons Family Solutions Limited UK
 - BMC Recruitment Group
 - BMJ
 - BMSI
@@ -362,6 +364,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Connections The Recruitment Specialists
 - Connells Survey and Valuation
 - Conrad Consulting
+- Constellation Software
 - Consula Group LTD
 - Consumer Additions and Consumer Exec
 - Cooper Parry Finance Recruitment
@@ -659,6 +662,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Hire Rightt - Executive Search & HR Advisory
 - HireForce
 - HireIQ
+- Hiredonline Ltd
 - Hiring People
 - Hometree
 - Hoop Recruitment
@@ -1073,6 +1077,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Prime Personnel
 - Prime Personnel UK
 - Prime Therapeutics
+- Prince Personnel Limited
 - Principality Building Society
 - Prospect Us
 - Prospectus
@@ -1151,6 +1156,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Room At The Top Recruitment
 - Rose BioSolutions
 - Rothstein Recruitment
+- Royal Berkshire Fire & Rescue Service
 - Royal Caribbean Group
 - Royal College Of Physicians & Surgeons Of Glasgow
 - Royal College of Paediatrics and Child Health
