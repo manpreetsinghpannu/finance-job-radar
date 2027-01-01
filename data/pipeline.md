@@ -5603,5 +5603,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.adzuna.co.uk/jobs/details/6026594195 | Hiredonline Ltd | Management Accountant | UK | posted: 2026-12-31 | note: via Adzuna
 - [ ] https://www.adzuna.co.uk/jobs/details/6026415388 | Travel Counsellors | Treasury Assistant | UK | posted: 2026-12-31 | note: via Adzuna
 - [ ] https://www.adzuna.co.uk/jobs/details/6026415231 | Partners Group | Associate (Credit) | London, UK | posted: 2026-12-31 | note: via Adzuna
+- [ ] https://www.linkedin.com/jobs/view/credit-collections-representative-german-speaker-at-thermo-fisher-scientific-4506006065 | Thermo Fisher Scientific | Credit & Collections Representative (German Speaker) | Paisley, Scotland, United Kingdom | posted: 2027-01-01 | note: via LinkedIn
 
 ## Processed
