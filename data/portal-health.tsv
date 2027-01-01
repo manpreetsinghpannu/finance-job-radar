@@ -269107,3 +269107,207 @@ timestamp	company	status
 2027-01-01T20:03:10.578Z	Capgemini	reachable
 2027-01-01T20:03:10.578Z	Bank of America	auth
 2027-01-01T20:03:10.578Z	Kearney	reachable
+2027-01-01T21:02:53.288Z	Barclays	unknown
+2027-01-01T21:02:53.288Z	Lloyds Banking Group	unknown
+2027-01-01T21:02:53.288Z	Lloyds Banking Group (Graduates)	unknown
+2027-01-01T21:02:53.288Z	NatWest Group	unknown
+2027-01-01T21:02:53.288Z	Santander	unknown
+2027-01-01T21:02:53.288Z	Skipton Building Society	unknown
+2027-01-01T21:02:53.288Z	JPMorgan Chase	reachable
+2027-01-01T21:02:53.288Z	RBC	unknown
+2027-01-01T21:02:53.288Z	RBC (Early Talent)	unknown
+2027-01-01T21:02:53.288Z	BMO	unknown
+2027-01-01T21:02:53.288Z	MUFG	unknown
+2027-01-01T21:02:53.288Z	Julius Baer	unknown
+2027-01-01T21:02:53.288Z	Lombard Odier	unknown
+2027-01-01T21:02:53.288Z	Rothschild & Co	unknown
+2027-01-01T21:02:53.288Z	Moelis	reachable
+2027-01-01T21:02:53.288Z	Moelis (University)	reachable
+2027-01-01T21:02:53.288Z	PJT Partners	reachable
+2027-01-01T21:02:53.288Z	BlackRock	unknown
+2027-01-01T21:02:53.288Z	abrdn	unknown
+2027-01-01T21:02:53.288Z	Fidelity International	unknown
+2027-01-01T21:02:53.288Z	Invesco	reachable
+2027-01-01T21:02:53.288Z	Invesco (Early Careers)	reachable
+2027-01-01T21:02:53.288Z	Baillie Gifford	unknown
+2027-01-01T21:02:53.288Z	Baillie Gifford (Early Careers)	unknown
+2027-01-01T21:02:53.288Z	Aviva Investors	unknown
+2027-01-01T21:02:53.288Z	Vanguard	unknown
+2027-01-01T21:02:53.288Z	Franklin Templeton	unknown
+2027-01-01T21:02:53.288Z	T. Rowe Price	unknown
+2027-01-01T21:02:53.288Z	Wellington Management	unknown
+2027-01-01T21:02:53.288Z	Wellington Management (Campus)	unknown
+2027-01-01T21:02:53.288Z	PIMCO	unknown
+2027-01-01T21:02:53.288Z	MFS	unknown
+2027-01-01T21:02:53.288Z	Dimensional Fund Advisors	unknown
+2027-01-01T21:02:53.288Z	Hargreaves Lansdown	unknown
+2027-01-01T21:02:53.288Z	Blackstone	unknown
+2027-01-01T21:02:53.288Z	Blackstone (Campus)	unknown
+2027-01-01T21:02:53.288Z	ICG	unknown
+2027-01-01T21:02:53.288Z	Ares Management	unknown
+2027-01-01T21:02:53.288Z	Ardian	unknown
+2027-01-01T21:02:53.288Z	Bain Capital	unknown
+2027-01-01T21:02:53.288Z	Man Group	unknown
+2027-01-01T21:02:53.288Z	Brevan Howard	unknown
+2027-01-01T21:02:53.288Z	GSA Capital	reachable
+2027-01-01T21:02:53.288Z	Squarepoint Capital	reachable
+2027-01-01T21:02:53.288Z	Point72	reachable
+2027-01-01T21:02:53.288Z	Winton	reachable
+2027-01-01T21:02:53.288Z	Graham Capital	reachable
+2027-01-01T21:02:53.288Z	Quadrature Capital	reachable
+2027-01-01T21:02:53.288Z	Qube Research & Technologies	reachable
+2027-01-01T21:02:53.288Z	WorldQuant	reachable
+2027-01-01T21:02:53.288Z	Blenheim Chalcot	reachable
+2027-01-01T21:02:53.288Z	LSEG	unknown
+2027-01-01T21:02:53.288Z	LSEG (Graduates)	unknown
+2027-01-01T21:02:53.288Z	S&P Global	unknown
+2027-01-01T21:02:53.288Z	Nasdaq	unknown
+2027-01-01T21:02:53.288Z	CME Group	unknown
+2027-01-01T21:02:53.288Z	CMC Markets	unknown
+2027-01-01T21:02:53.288Z	Jane Street	reachable
+2027-01-01T21:02:53.288Z	XTX Markets	reachable
+2027-01-01T21:02:53.288Z	Flow Traders	reachable
+2027-01-01T21:02:53.288Z	IMC Trading	reachable
+2027-01-01T21:02:53.288Z	DRW	reachable
+2027-01-01T21:02:53.288Z	Tower Research Capital	reachable
+2027-01-01T21:02:53.288Z	Jump Trading	reachable
+2027-01-01T21:02:53.288Z	Maven Securities	reachable
+2027-01-01T21:02:53.288Z	iCapital	reachable
+2027-01-01T21:02:53.288Z	Wintermute	reachable
+2027-01-01T21:02:53.288Z	Financial Times	reachable
+2027-01-01T21:02:53.288Z	Aviva	unknown
+2027-01-01T21:02:53.288Z	Hiscox	unknown
+2027-01-01T21:02:53.288Z	Lloyd's of London	unknown
+2027-01-01T21:02:53.288Z	AIG	unknown
+2027-01-01T21:02:53.288Z	Simply Business	reachable
+2027-01-01T21:02:53.288Z	PwC (Experienced)	unknown
+2027-01-01T21:02:53.288Z	PwC (Campus)	unknown
+2027-01-01T21:02:53.288Z	BDO UK	unknown
+2027-01-01T21:02:53.288Z	Accenture	unknown
+2027-01-01T21:02:53.288Z	Marsh McLennan	unknown
+2027-01-01T21:02:53.288Z	Mastercard	unknown
+2027-01-01T21:02:53.288Z	Visa	reachable
+2027-01-01T21:02:53.288Z	PayPal	unknown
+2027-01-01T21:02:53.288Z	Worldpay	reachable
+2027-01-01T21:02:53.288Z	Stripe	reachable
+2027-01-01T21:02:53.288Z	Monzo	reachable
+2027-01-01T21:02:53.288Z	Revolut	empty
+2027-01-01T21:02:53.288Z	GoCardless	reachable
+2027-01-01T21:02:53.288Z	Tide	reachable
+2027-01-01T21:02:53.288Z	Ebury	reachable
+2027-01-01T21:02:53.288Z	ClearScore	reachable
+2027-01-01T21:02:53.288Z	Modulr	reachable
+2027-01-01T21:02:53.288Z	Salary Finance	reachable
+2027-01-01T21:02:53.288Z	Paddle	reachable
+2027-01-01T21:02:53.288Z	Cleo	empty
+2027-01-01T21:02:53.288Z	Zopa	reachable
+2027-01-01T21:02:53.288Z	Moneybox	empty
+2027-01-01T21:02:53.288Z	Airwallex	reachable
+2027-01-01T21:02:53.288Z	Freetrade	reachable
+2027-01-01T21:02:53.288Z	Funding Circle	reachable
+2027-01-01T21:02:53.288Z	Lendable	slug_gone
+2027-01-01T21:02:53.288Z	ClearBank	reachable
+2027-01-01T21:02:53.288Z	Allica Bank	reachable
+2027-01-01T21:02:53.288Z	Trading 212	reachable
+2027-01-01T21:02:53.288Z	Smarkets	reachable
+2027-01-01T21:02:53.288Z	Pleo	reachable
+2027-01-01T21:02:53.288Z	Primer	reachable
+2027-01-01T21:02:53.288Z	AstraZeneca	unknown
+2027-01-01T21:02:53.288Z	AstraZeneca (Emerging Talent)	unknown
+2027-01-01T21:02:53.288Z	GSK	unknown
+2027-01-01T21:02:53.288Z	Unilever	unknown
+2027-01-01T21:02:53.288Z	Unilever (Early Careers)	unknown
+2027-01-01T21:02:53.288Z	Diageo	unknown
+2027-01-01T21:02:53.288Z	Shell	unknown
+2027-01-01T21:02:53.288Z	Centrica	unknown
+2027-01-01T21:02:53.288Z	Rolls-Royce	unknown
+2027-01-01T21:02:53.288Z	Sky	reachable
+2027-01-01T21:02:53.288Z	Houlihan Lokey (Campus)	unknown
+2027-01-01T21:02:53.288Z	Houlihan Lokey (Lateral)	unknown
+2027-01-01T21:02:53.288Z	BBVA	unknown
+2027-01-01T21:02:53.288Z	Howden (Hyperion)	unknown
+2027-01-01T21:02:53.288Z	MS Amlin	unknown
+2027-01-01T21:02:53.288Z	Capital One UK	reachable
+2027-01-01T21:02:53.288Z	Aztec Group	unknown
+2027-01-01T21:02:53.288Z	Ayvens	unknown
+2027-01-01T21:02:53.288Z	Landsec	unknown
+2027-01-01T21:02:53.288Z	Universal Music UK	unknown
+2027-01-01T21:02:53.288Z	Rothesay (Graduates)	empty
+2027-01-01T21:02:53.288Z	Liberis	reachable
+2027-01-01T21:02:53.288Z	Octus	reachable
+2027-01-01T21:02:53.288Z	Tandem Bank	reachable
+2027-01-01T21:02:53.288Z	Octopus Energy	reachable
+2027-01-01T21:02:53.288Z	Shawbrook	reachable
+2027-01-01T21:02:53.288Z	Starling Bank	reachable
+2027-01-01T21:02:53.288Z	OakNorth	reachable
+2027-01-01T21:02:53.288Z	Stifel	reachable
+2027-01-01T21:02:53.288Z	Teneo	reachable
+2027-01-01T21:02:53.288Z	Marex	reachable
+2027-01-01T21:02:53.288Z	PKF	reachable
+2027-01-01T21:02:53.288Z	Quilter	reachable
+2027-01-01T21:02:53.288Z	Cinven	reachable
+2027-01-01T21:02:53.288Z	BGF	reachable
+2027-01-01T21:02:53.288Z	Pemberton	reachable
+2027-01-01T21:02:53.288Z	Markel	empty
+2027-01-01T21:02:53.288Z	TrueLayer	slug_gone
+2027-01-01T21:02:53.288Z	Thought Machine	reachable
+2027-01-01T21:02:53.288Z	Marshmallow	reachable
+2027-01-01T21:02:53.288Z	Zilch	reachable
+2027-01-01T21:02:53.288Z	Seccl	reachable
+2027-01-01T21:02:53.288Z	Experian	reachable
+2027-01-01T21:02:53.288Z	WPP	reachable
+2027-01-01T21:02:53.288Z	Morgan Stanley	reachable
+2027-01-01T21:02:53.288Z	Citi	reachable
+2027-01-01T21:02:53.288Z	Mizuho	unknown
+2027-01-01T21:02:53.288Z	State Street	unknown
+2027-01-01T21:02:53.288Z	BNY	reachable
+2027-01-01T21:02:53.288Z	Northern Trust	reachable
+2027-01-01T21:02:53.288Z	ING	reachable
+2027-01-01T21:02:53.288Z	OSB Group	network
+2027-01-01T21:02:53.288Z	Lazard	reachable
+2027-01-01T21:02:53.288Z	Perella Weinberg	reachable
+2027-01-01T21:02:53.288Z	Panmure Liberum	reachable
+2027-01-01T21:02:53.288Z	Interpath Advisory	reachable
+2027-01-01T21:02:53.288Z	IG Group	unknown
+2027-01-01T21:02:53.288Z	Boston Consulting Group	reachable
+2027-01-01T21:02:53.288Z	Berkeley Research Group	unknown
+2027-01-01T21:02:53.288Z	Schroders	reachable
+2027-01-01T21:02:53.288Z	M&G	reachable
+2027-01-01T21:02:53.288Z	Evelyn Partners	reachable
+2027-01-01T21:02:53.288Z	Interactive Investor	reachable
+2027-01-01T21:02:53.288Z	MSCI	network
+2027-01-01T21:02:53.288Z	Moody's	reachable
+2027-01-01T21:02:53.288Z	EQT	reachable
+2027-01-01T21:02:53.288Z	Coller Capital	reachable
+2027-01-01T21:02:53.288Z	Millennium	reachable
+2027-01-01T21:02:53.288Z	Phoenix Group	server
+2027-01-01T21:02:53.288Z	Chubb	reachable
+2027-01-01T21:02:53.288Z	QBE	reachable
+2027-01-01T21:02:53.288Z	Next	reachable
+2027-01-01T21:02:53.288Z	10x Banking	empty
+2027-01-01T21:02:53.288Z	Chip	reachable
+2027-01-01T21:02:53.288Z	Moneyfarm	reachable
+2027-01-01T21:02:53.288Z	Calastone	reachable
+2027-01-01T21:02:53.288Z	Sainsbury's	reachable
+2027-01-01T21:02:53.288Z	BP	unknown
+2027-01-01T21:02:53.288Z	BAE Systems	reachable
+2027-01-01T21:02:53.288Z	Rightmove	reachable
+2027-01-01T21:02:53.288Z	Auto Trader	reachable
+2027-01-01T21:02:53.288Z	Marks & Spencer	reachable
+2027-01-01T21:02:53.288Z	Pearson	reachable
+2027-01-01T21:02:53.288Z	Informa	reachable
+2027-01-01T21:02:53.288Z	Talan	reachable
+2027-01-01T21:02:53.288Z	Nomura	reachable
+2027-01-01T21:02:53.288Z	SMBC	reachable
+2027-01-01T21:02:53.288Z	Sopra Steria	reachable
+2027-01-01T21:02:53.288Z	ICF	unknown
+2027-01-01T21:02:53.288Z	Janus Henderson	reachable
+2027-01-01T21:02:53.288Z	Royal London	reachable
+2027-01-01T21:02:53.288Z	AXA UK	network
+2027-01-01T21:02:53.288Z	BT Group	reachable
+2027-01-01T21:02:53.288Z	Reckitt	reachable
+2027-01-01T21:02:53.288Z	EY	reachable
+2027-01-01T21:02:53.288Z	Wipro	reachable
+2027-01-01T21:02:53.288Z	Capgemini	reachable
+2027-01-01T21:02:53.288Z	Bank of America	auth
+2027-01-01T21:02:53.288Z	Kearney	reachable
