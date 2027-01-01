@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T08:54:38.118Z",
+ "generated_at": "2027-01-01T09:24:59.987Z",
  "order": [
   "finance",
   "credit",
@@ -2438,11 +2438,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 5
-  },
-  "https://www.linkedin.com/jobs/view/finance-analyst-at-euro-car-parts-ltd-4479249437": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
   },
   "https://www.linkedin.com/jobs/view/finance-analyst-supply-chain-capital-equipment-uk-at-agratas-%E2%80%93-a-tata-enterprise-4479072913": {
    "id": "finance",
@@ -10393,11 +10388,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
-  },
-  "https://www.reed.co.uk/jobs/python-quantitative-researcher-fx-multi-asset-class-systematic-trading/57721881": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
   },
   "https://www.reed.co.uk/jobs/group-management-accountant/57721932": {
    "id": "finance",

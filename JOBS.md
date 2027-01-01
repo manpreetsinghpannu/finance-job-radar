@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Fri 1 Jan, 08:54** (UK time) · **2064 open roles** at 1252 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Fri 1 Jan, 09:24** (UK time) · **2062 open roles** at 1251 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,25 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Fri 1 Jan, 08:39** · hourly scan · checked 204 boards · **3 new roles**
+**Fri 1 Jan, 09:14** · hourly scan · checked 204 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| — | [Financial Controller - Hedge Fund - Invenire Group](https://www.reed.co.uk/jobs/financial-controller-hedge-fund-invenire-group/57725967) | eFinancialCareers | London | ✅ |
-
-### Equity CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| — | [Quantitative Research Analyst, Mortgages - PIMCO](https://www.reed.co.uk/jobs/quantitative-research-analyst-mortgages-pimco/57725925) | eFinancialCareers | London | ✅ |
-
-### Fund CV (written for India; tweak the header for UK roles): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| — | [Investment Operations - Operational Effectiveness](https://www.reed.co.uk/jobs/investment-operations-operational-effectiveness/57726425) | eFinancialCareers | Glasgow, Lanarkshire | ✅ |
+Nothing new this time. The last scan that found something was **Fri 1 Jan, 08:39** (3: Finance 1 · Equity 1 · Fund 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -75,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Friday 1 January
 
-<sub>Nothing new at: 08:14</sub>
+<sub>Nothing new at: 09:14</sub>
 
 <details>
 <summary><b>08:39</b> · hourly scan · <b>3 new</b> → Finance 1 · Equity 1 · Fund 1</summary>
@@ -303,7 +287,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 </details>
 
 <details>
-<summary><b>17:08</b> · hourly scan · <b>8 new</b> → Finance 4 · Credit 2 · Other 2</summary>
+<summary><b>17:08</b> · hourly scan · <b>7 new</b> → Finance 4 · Credit 2 · Other 1</summary>
 
 #### Finance (FP&A) CV: 4
 
@@ -321,12 +305,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | 2026-12-30 | [Operational Risk Associate](https://www.linkedin.com/jobs/view/operational-risk-associate-at-wtw-4507390564) | WTW | Redhill, England, United Kingdom | ❔ |
 | 2026-12-30 | [Fire Risk Associate](https://www.linkedin.com/jobs/view/fire-risk-associate-at-fletcher-risk-management-ltd-4507385395) | Fletcher Risk Management Ltd | Chester, England, United Kingdom | ❔ |
 
-#### Other (fits no CV closely, may still be worth a look): 2
+#### Other (fits no CV closely, may still be worth a look): 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-12-30 | [London - 2026 Global Markets Graduate Analyst - Transversal](https://www.linkedin.com/jobs/view/london-2026-global-markets-graduate-analyst-transversal-at-bnp-paribas-4507399078) | BNP Paribas | London, England, United Kingdom | ✅ |
-| — | [Python Quantitative Researcher - FX- Multi-Asset Class Systematic Trading](https://www.reed.co.uk/jobs/python-quantitative-researcher-fx-multi-asset-class-systematic-trading/57721881) | eFinancialCareers | London | ✅ |
+
+<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
 
 </details>
 
@@ -1342,28 +1327,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 10:12, 09:43</sub>
 
-<details>
-<summary><b>09:12</b> · hourly scan · <b>2 new</b> → Investment 1 · Consulting 1</summary>
-
-#### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-25 | [Graduate Programme 2027 - ACA Deal Advisory](https://www.linkedin.com/jobs/view/graduate-programme-2027-aca-deal-advisory-at-menzies-llp-4465627187) | Menzies LLP | Manchester, England, United Kingdom | ✅ |
-
-#### Consulting CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-25 | [Graduate Programme 2027 - ACCA / CIA - Risk Assurance and Advisory](https://www.linkedin.com/jobs/view/graduate-programme-2027-acca-cia-risk-assurance-and-advisory-at-menzies-llp-4465616985) | Menzies LLP | London, England, United Kingdom | ✅ |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1330)](#finance-fpa-cv-1330) · [Credit (189)](#credit-cv-189) · [Equity (53)](#equity-cv-53) · [Investment (183)](#investment-ib--pe-cv-183) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (43)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-43) · [Other (197)](#other-fits-no-cv-closely-may-still-be-worth-a-look-197)
+Everything matched so far, newest first within each CV: [Finance (1329)](#finance-fpa-cv-1329) · [Credit (189)](#credit-cv-189) · [Equity (53)](#equity-cv-53) · [Investment (183)](#investment-ib--pe-cv-183) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (43)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-43) · [Other (196)](#other-fits-no-cv-closely-may-still-be-worth-a-look-196)
 
-### Finance (FP&A) CV: 1330
+### Finance (FP&A) CV: 1329
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2467,7 +2435,6 @@ Everything matched so far, newest first within each CV: [Finance (1330)](#financ
 | — | [Assistant Management Accountant](https://www.reed.co.uk/jobs/assistant-management-accountant/57612917) | SF Partners | Leicester, Leicestershire | ❔ |
 | 2026-11-25 | [Assistant Management Accountant](https://www.linkedin.com/jobs/view/assistant-management-accountant-at-vervlife-4493421050) | VervLife | Harrogate, England, United Kingdom | ❔ |
 | — | [Management Accountant - London](https://www.reed.co.uk/jobs/management-accountant-london/57611563) | Marks Sattin | London | ❔ |
-| 2026-11-25 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-euro-car-parts-ltd-4479249437) | Euro Car Parts Ltd. | Birchmoor, England, United Kingdom | ❔ |
 | 2026-11-25 | [Finance Analyst - Supply Chain & Capital Equipment UK](https://www.linkedin.com/jobs/view/finance-analyst-supply-chain-capital-equipment-uk-at-agratas-%E2%80%93-a-tata-enterprise-4479072913) | Agratas – A Tata Enterprise | Bridgwater, England, United Kingdom | ❔ |
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57612569) | MM recruitment | Belfast, County Antrim | ❔ |
 | 2026-11-25 | [Management Accountant (Research)](https://www.linkedin.com/jobs/view/management-accountant-research-at-nottingham-trent-university-4494939403) | Nottingham Trent University | Nottingham, England, United Kingdom | ✅ |
@@ -3217,7 +3184,7 @@ Everything matched so far, newest first within each CV: [Finance (1330)](#financ
 | 2026-11-09 | [Associate, Commercial Real Estate Debt (London)](https://www.linkedin.com/jobs/view/associate-commercial-real-estate-debt-london-at-cvc-marathon-4409579927) | CVC Marathon | London, England, United Kingdom | ❔ |
 | — | [Analyst, Real Estate Asset Management](https://aresmgmt.wd1.myworkdayjobs.com/external/job/London-UK/Analyst--Real-Estate-Asset-Management_R7979-1) | Ares Management | London, UK | ✅ |
 
-### Fund CV (written for India; tweak the header for UK roles): 42
+### Fund CV (written for India; tweak the header for UK roles): 43
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3265,7 +3232,7 @@ Everything matched so far, newest first within each CV: [Finance (1330)](#financ
 | 2026-11-08 | [Investment Operations Analyst](https://www.linkedin.com/jobs/view/investment-operations-analyst-at-lgps-central-4488771441) | LGPS Central | Wolverhampton, England, United Kingdom | ✅ |
 | 2026-11-03 | [UK Product Team – NAV & Valuation Oversight - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210804341) | JPMorgan Chase | LONDON, LONDON, United Kingdom | ✅ |
 
-### Other (fits no CV closely, may still be worth a look): 197
+### Other (fits no CV closely, may still be worth a look): 196
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -3274,7 +3241,6 @@ Everything matched so far, newest first within each CV: [Finance (1330)](#financ
 | 2026-12-31 | [Freight Trading Analyst, Asset Book](https://www.linkedin.com/jobs/view/freight-trading-analyst-asset-book-at-exxonmobil-4448648102) | ExxonMobil | London, England, United Kingdom | ❔ |
 | 2026-12-30 | [Portfolio Management Analyst](https://www.linkedin.com/jobs/view/portfolio-management-analyst-at-canopius-group-4507380177) | Canopius Group | London, England, United Kingdom | ✅ |
 | 2026-12-30 | [London - 2026 Global Markets Graduate Analyst - Transversal](https://www.linkedin.com/jobs/view/london-2026-global-markets-graduate-analyst-transversal-at-bnp-paribas-4507399078) | BNP Paribas | London, England, United Kingdom | ✅ |
-| — | [Python Quantitative Researcher - FX- Multi-Asset Class Systematic Trading](https://www.reed.co.uk/jobs/python-quantitative-researcher-fx-multi-asset-class-systematic-trading/57721881) | eFinancialCareers | London | ✅ |
 | 2026-12-29 | [Commodity Quantitative Analyst](https://www.linkedin.com/jobs/view/commodity-quantitative-analyst-at-camber-morris-quantitative-talent-4505054005) | Camber Morris - Quantitative Talent | London Area, United Kingdom | ❔ |
 | 2026-12-29 | [Graduate Finance Broker](https://www.linkedin.com/jobs/view/graduate-finance-broker-at-martin-veasey-talent-solutions-4505886198) | Martin Veasey Talent Solutions | City Of London, England, United Kingdom | ❔ |
 | 2026-12-28 | [Graduate Investment Platform Analyst](https://www.linkedin.com/jobs/view/graduate-investment-platform-analyst-at-targetjobs-uk-4505546237) | targetjobs UK | London Area, United Kingdom | ❔ |
@@ -3470,10 +3436,12 @@ Everything matched so far, newest first within each CV: [Finance (1330)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>358 roles taken off the list because the firm closed the posting</summary>
+<summary>360 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Fri 1 Jan, 09:24 | Python Quantitative Researcher - FX- Multi-Asset Class Systematic Trading | eFinancialCareers |
+| Fri 1 Jan, 09:18 | Finance Analyst | Euro Car Parts Ltd. |
 | Fri 1 Jan, 08:51 | Financial Accountant - Family Office / Investments - Michael Page | eFinancialCareers |
 | Fri 1 Jan, 08:51 | Financial Accountant - Invenire Group | eFinancialCareers |
 | Fri 1 Jan, 08:43 | Assistant Accountant | Shoosmiths |
