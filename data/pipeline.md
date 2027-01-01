@@ -5609,5 +5609,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/finance-systems-accountant-at-jss-4505791780 | JSS | Finance Systems Accountant | London Area, United Kingdom | posted: 2027-01-01 | note: via LinkedIn
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-127955943 | Blue Arrow Ltd. Glasgow | Quantity Surveyor | Glasgow Area, Scotland | posted: 2026-12-31 | note: via S1Jobs
 - [ ] https://www.reed.co.uk/jobs/systematic-macro-quantitative-researcher-multi-strat-hedge-fund-efinancialcareers/57726258 | eFinancialCareers | Systematic Macro Quantitative Researcher Multi-Strat Hedge Fund - eFinancialCareers | London | note: via Reed
+- [ ] https://www.linkedin.com/jobs/view/client-accountant-at-stockport-nub-news-4506769898 | Stockport Nub News | Client Accountant | Stockport, England, United Kingdom | posted: 2027-01-01 | note: via LinkedIn
 
 ## Processed

@@ -4052,11 +4052,6 @@
    "register_name": null,
    "match": "none"
   },
-  "Fanatics": {
-   "licensed": true,
-   "register_name": "Fanatics International Limited",
-   "match": "exact"
-  },
   "Fanatics Commerce": {
    "licensed": false,
    "register_name": null,
@@ -10831,6 +10826,11 @@
    "licensed": true,
    "register_name": "Stifel Nicolaus Europe Limited",
    "match": "alias"
+  },
+  "Stockport Nub News": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Stonbury": {
    "licensed": true,
