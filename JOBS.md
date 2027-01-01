@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Fri 1 Jan, 23:10** (UK time) · **2065 open roles** at 1259 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Fri 1 Jan, 23:35** (UK time) · **2066 open roles** at 1260 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Fri 1 Jan, 22:57** · hourly scan · checked 204 boards · **0 new roles**
+**Fri 1 Jan, 23:24** · hourly scan · checked 204 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Fri 1 Jan, 22:14** (1: Finance 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Friday 1 January
 
-<sub>Nothing new at: 22:57</sub>
+<sub>Nothing new at: 23:24</sub>
 
 <details>
 <summary><b>22:14</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1281,19 +1281,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | — | [8 Month FTC - Management Accountant (AAT Qual)](https://www.reed.co.uk/jobs/8-month-ftc-management-accountant-aat-qual/57708575) | Hays Specialist Recruitment Limited | Bristol, Avon | ❔ |
 | — | [Accountant](https://www.reed.co.uk/jobs/accountant/57709218) | Cripps Recruitment | Wokingham, Berkshire | ❔ |
 | — | [Project Fixed Asset Accountant](https://www.reed.co.uk/jobs/project-fixed-asset-accountant/57710600) | Axon Moore Group Ltd | Greater Manchester, Lancashire | ❔ |
-
-</details>
-
-### Friday 25 December
-
-<details>
-<summary><b>23:29</b> · hourly scan · <b>1 new</b> → Other 1</summary>
-
-#### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-25 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-tiptopjob-4506361082) | TipTopJob | Basingstoke, England, United Kingdom | ❔ |
 
 </details>
 
@@ -3409,7 +3396,7 @@ Everything matched so far, newest first within each CV: [Finance (1331)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>354 roles taken off the list because the firm closed the posting</summary>
+<summary>352 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -3766,6 +3753,5 @@ Everything matched so far, newest first within each CV: [Finance (1331)](#financ
 | Sat 26 Dec, 00:21 | Finance Business Partner | Redhill Academy Trust |
 | Sat 26 Dec, 00:16 | Quantum Computational Science Specialist | Rolls-Royce |
 | Fri 25 Dec, 23:36 | Investment Banking Expert (Remote) | Crewlia |
-| Fri 25 Dec, 23:33 | Management Accountant | Debenhams Group |
 
 </details>
