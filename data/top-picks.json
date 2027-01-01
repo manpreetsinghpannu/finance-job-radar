@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T07:26:04.331Z",
+ "generated_at": "2027-01-01T08:26:12.586Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 241,
+   "matching": 239,
    "picks": [
     {
      "title": "Junior Commercial Finance Business Partner SBH",
@@ -3309,11 +3309,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 12
   },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-driver-and-vehicle-standards-agency-dvsa-4496509454": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 7
-  },
   "https://www.linkedin.com/jobs/view/m-a-execution-associate-at-pearse-partners-4495997136": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -5368,11 +5363,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/financial-planning-analyst-insurance-broker-at-woodland-partners-4497940935": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 15
   },
   "https://www.linkedin.com/jobs/view/real-estate-investment-analyst-german-speaking-at-foundation-recruitment-4497434877": {
    "id": "real_estate",
@@ -10004,11 +9994,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 11
   },
-  "https://www.linkedin.com/jobs/view/investment-operations-asset-servicing-sme-contract-at-ovi-4506820782": {
-   "id": "fund",
-   "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "score": 12
-  },
   "https://www.reed.co.uk/jobs/financial-accountant/57714446": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -10383,16 +10368,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 19
-  },
-  "https://www.reed.co.uk/jobs/financial-accountant-invenire-group/57721505": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
-  },
-  "https://www.reed.co.uk/jobs/financial-accountant-family-office-investments-michael-page/57721880": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
   },
   "https://www.linkedin.com/jobs/view/management-accountant-outsourcing-at-christopher-brian-recruitment-limited-4507371455": {
    "id": "finance",
