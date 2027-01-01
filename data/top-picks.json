@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T16:29:49.179Z",
+ "generated_at": "2027-01-01T17:44:26.966Z",
  "order": [
   "finance",
   "credit",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 41,
+   "matching": 40,
    "picks": [
     {
      "title": "Commercial Credit Risk Analyst",
@@ -121,7 +121,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 44,
+   "matching": 43,
    "picks": [
     {
      "title": "Executive, Corporate Finance",
@@ -9513,16 +9513,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 8
-  },
-  "https://www.reed.co.uk/jobs/quant-researcher-macro-futures-fx-man-group-plc/57710700": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
-  "https://www.reed.co.uk/jobs/corporate-banking-associate-aviation-citi/57709983": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 9
   },
   "https://www.linkedin.com/jobs/view/graduate-finance-development-programme-at-targetjobs-uk-4505237153": {
    "id": "other",
