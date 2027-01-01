@@ -5587,5 +5587,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/associate-senior-associate-restructuring-real-estate-at-alvarez-marsal-4440348227 | Alvarez & Marsal | Associate / Senior Associate - Restructuring, Real Estate | London, England, United Kingdom | posted: 2026-12-31 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/finance-analyst-estates-at-whitbread-4505767284 | Whitbread | Finance Analyst - Estates | Dunstable, England, United Kingdom | posted: 2026-12-31 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/finance-business-partner/57724493 | Broster Buchanan | Finance Business Partner | Bradford, West Yorkshire | posted: 2026-12-31 | note: via Reed
+- [ ] https://scotjobsnet.co.uk/job/group-financial-accountant/ | via ScotJobsNet | Group Financial Accountant | Aberdeenshire, Scotland | posted: 2027-01-01 | note: via ScotJobsNet
 
 ## Processed

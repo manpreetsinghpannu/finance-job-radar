@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Fri 1 Jan, 05:23** (UK time) · **2069 open roles** at 1258 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Fri 1 Jan, 07:26** (UK time) · **2067 open roles** at 1256 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,9 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Fri 1 Jan, 05:14** · hourly scan · checked 204 boards · **0 new roles**
+**Fri 1 Jan, 07:13** · hourly scan · checked 204 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Fri 1 Jan, 00:14** (1: Finance 1); open it in the scan log below.
+### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2027-01-01 | [Group Financial Accountant](https://scotjobsnet.co.uk/job/group-financial-accountant/) | via ScotJobsNet | Aberdeenshire, Scotland | ❔ |
 
 ## Top picks for each CV
 
@@ -58,6 +62,17 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Friday 1 January
+
+<details>
+<summary><b>07:13</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2027-01-01 | [Group Financial Accountant](https://scotjobsnet.co.uk/job/group-financial-accountant/) | via ScotJobsNet | Aberdeenshire, Scotland | ❔ |
+
+</details>
 
 <sub>Nothing new at: 05:14, 04:14, 03:14, 02:44, 00:46</sub>
 
@@ -1330,29 +1345,15 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 07:13</sub>
-
-<details>
-<summary><b>06:12</b> · hourly scan · <b>1 new</b> → Other 1</summary>
-
-#### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-24 | [Commodities Model Validation Quantitative Analyst](https://www.linkedin.com/jobs/view/commodities-model-validation-quantitative-analyst-at-deutsche-bank-4489637193) | Deutsche Bank | London, England, United Kingdom | ❔ |
-
-<sub>13 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1336)](#finance-fpa-cv-1336) · [Credit (189)](#credit-cv-189) · [Equity (52)](#equity-cv-52) · [Investment (183)](#investment-ib--pe-cv-183) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (43)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-43) · [Other (197)](#other-fits-no-cv-closely-may-still-be-worth-a-look-197)
+Everything matched so far, newest first within each CV: [Finance (1334)](#finance-fpa-cv-1334) · [Credit (189)](#credit-cv-189) · [Equity (52)](#equity-cv-52) · [Investment (183)](#investment-ib--pe-cv-183) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (43)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-43) · [Other (197)](#other-fits-no-cv-closely-may-still-be-worth-a-look-197)
 
-### Finance (FP&A) CV: 1336
+### Finance (FP&A) CV: 1334
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| 2027-01-01 | [Group Financial Accountant](https://scotjobsnet.co.uk/job/group-financial-accountant/) | via ScotJobsNet | Aberdeenshire, Scotland | ❔ |
 | 2026-12-31 | [Junior Finance Analyst](https://www.linkedin.com/jobs/view/junior-finance-analyst-at-radius-4507571965) | Radius | Crewe, England, United Kingdom | ✅ |
 | 2026-12-31 | [Projects Finance Analyst](https://www.linkedin.com/jobs/view/projects-finance-analyst-at-robert-walters-4507591840) | Robert Walters | Glasgow, Scotland, United Kingdom | ✅ |
 | 2026-12-31 | [Finance Analyst - Estates](https://www.linkedin.com/jobs/view/finance-analyst-estates-at-whitbread-4505767284) | Whitbread | Dunstable, England, United Kingdom | ✅ |
@@ -2336,7 +2337,6 @@ Everything matched so far, newest first within each CV: [Finance (1336)](#financ
 | — | [Assistant Finance Business Partner](https://www.reed.co.uk/jobs/assistant-finance-business-partner/57632264) | Elevation Recruitment Group | Sheffield, South Yorkshire | ❔ |
 | 2026-12-01 | [Management Accountant, Integrations – Global Business Services - Fixed Term Contract](https://www.linkedin.com/jobs/view/management-accountant-integrations-%E2%80%93-global-business-services-fixed-term-contract-at-inspiring-vet-care-4496780077) | Inspiring Vet Care | Bristol, England, United Kingdom | ✅ |
 | 2026-12-01 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-splendid-hospitality-group-4497024091) | Splendid Hospitality Group | Watford, England, United Kingdom | ✅ |
-| 2026-12-01 | [Commercial Analyst](https://www.linkedin.com/jobs/view/commercial-analyst-at-sonoco-4454527394) | Sonoco | Chesterfield, England, United Kingdom | ✅ |
 | 2026-12-01 | [Treasury Analyst, Treasury Analyst](https://www.linkedin.com/jobs/view/treasury-analyst-treasury-analyst-at-pilgrim-s-europe-4487957561) | Pilgrim's Europe | Craigavon, Northern Ireland, United Kingdom | ✅ |
 | 2026-12-01 | [Assistant Accountant, Assistant Accountant](https://www.linkedin.com/jobs/view/assistant-accountant-assistant-accountant-at-pilgrim-s-europe-4487953626) | Pilgrim's Europe | Cambridge, England, United Kingdom | ✅ |
 | 2026-12-01 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-publicis-groupe-uk-4487930306) | Publicis Groupe UK | London, England, United Kingdom | ❔ |
@@ -2385,9 +2385,7 @@ Everything matched so far, newest first within each CV: [Finance (1336)](#financ
 | 2026-11-30 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-zigup-4494551486) | ZIGUP | Darlington, England, United Kingdom | ❔ |
 | 2026-11-30 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-driver-and-vehicle-standards-agency-dvsa-4496509454) | Driver and Vehicle Standards Agency | Newcastle Upon Tyne, England, United Kingdom | ❔ |
 | 2026-11-30 | [Assistant Accountant - PE Backed Retail Group](https://www.linkedin.com/jobs/view/assistant-accountant-pe-backed-retail-group-at-altum-consulting-4496360065) | Altum Consulting | London, England, United Kingdom | ❔ |
-| 2026-11-30 | [Graduate Accountant](https://www.linkedin.com/jobs/view/graduate-accountant-at-citygrad-4496362084) | CityGrad | London Area, United Kingdom | ❔ |
 | 2026-11-30 | [Equity Financial Accountant](https://www.linkedin.com/jobs/view/equity-financial-accountant-at-triple-point-4496350759) | Triple Point | London Area, United Kingdom | ✅ |
-| 2026-11-30 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-investigo-4496368648) | Investigo | London Area, United Kingdom | ✅ |
 | — | [Interim Qualified Accountant](https://www.reed.co.uk/jobs/interim-qualified-accountant/57624594) | Michael Page Finance | Southampton, Hampshire | ❔ |
 | 2026-11-30 | [Financial Accountant](https://www.linkedin.com/jobs/view/financial-accountant-at-marks-sattin-4490440404) | Marks Sattin | London Area, United Kingdom | ❔ |
 | 2026-11-30 | [Financial Controller](https://www.linkedin.com/jobs/view/financial-controller-at-lutyens-advisory-4496393718) | Lutyens Advisory | London Area, United Kingdom | ❔ |
@@ -3461,10 +3459,13 @@ Everything matched so far, newest first within each CV: [Finance (1336)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>351 roles taken off the list because the firm closed the posting</summary>
+<summary>354 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Fri 1 Jan, 07:17 | Commercial Analyst | Sonoco |
+| Fri 1 Jan, 07:16 | Graduate Accountant | CityGrad |
+| Fri 1 Jan, 07:16 | Financial Accountant | Investigo |
 | Fri 1 Jan, 05:23 | Interim Financial Accountant | Grant Thornton |
 | Fri 1 Jan, 05:18 | Analyst, Leveraged Finance Capital Markets | Wells Fargo |
 | Fri 1 Jan, 05:16 | Associate - Consumer Health - M&A | Eaton Recruitment |

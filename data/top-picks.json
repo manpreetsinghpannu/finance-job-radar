@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T05:23:53.123Z",
+ "generated_at": "2027-01-01T07:26:04.331Z",
  "order": [
   "finance",
   "credit",
@@ -3254,16 +3254,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 7
   },
-  "https://www.linkedin.com/jobs/view/graduate-accountant-at-citygrad-4496362084": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 6
-  },
-  "https://www.linkedin.com/jobs/view/financial-accountant-at-investigo-4496368648": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 5
-  },
   "https://www.reed.co.uk/jobs/assistant-accountant/57625754": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -3343,11 +3333,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 4
-  },
-  "https://www.linkedin.com/jobs/view/commercial-analyst-at-sonoco-4454527394": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
   },
   "https://www.reed.co.uk/jobs/qualified-accountant/57628358": {
    "id": "finance",
@@ -10588,6 +10573,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
+  },
+  "https://scotjobsnet.co.uk/job/group-financial-accountant/": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   }
  }
 }
