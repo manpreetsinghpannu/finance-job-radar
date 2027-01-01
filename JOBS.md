@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Fri 1 Jan, 22:27** (UK time) · **2066 open roles** at 1260 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Fri 1 Jan, 23:10** (UK time) · **2065 open roles** at 1259 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Fri 1 Jan, 22:14** · hourly scan · checked 204 boards · **1 new role**
+**Fri 1 Jan, 22:57** · hourly scan · checked 204 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2027-01-01 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-fanatics-4499720108) | Fanatics | Manchester, England, United Kingdom | ✅ |
+Nothing new this time. The last scan that found something was **Fri 1 Jan, 22:14** (1: Finance 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Friday 1 January
+
+<sub>Nothing new at: 22:57</sub>
 
 <details>
 <summary><b>22:14</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1299,13 +1297,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 22:32</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1332)](#finance-fpa-cv-1332) · [Credit (189)](#credit-cv-189) · [Equity (52)](#equity-cv-52) · [Investment (185)](#investment-ib--pe-cv-185) · [Consulting (32)](#consulting-cv-32) · [Real Estate (36)](#real-estate-cv-36) · [Fund (43)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-43) · [Other (197)](#other-fits-no-cv-closely-may-still-be-worth-a-look-197)
+Everything matched so far, newest first within each CV: [Finance (1331)](#finance-fpa-cv-1331) · [Credit (189)](#credit-cv-189) · [Equity (52)](#equity-cv-52) · [Investment (185)](#investment-ib--pe-cv-185) · [Consulting (32)](#consulting-cv-32) · [Real Estate (36)](#real-estate-cv-36) · [Fund (43)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-43) · [Other (197)](#other-fits-no-cv-closely-may-still-be-worth-a-look-197)
 
-### Finance (FP&A) CV: 1332
+### Finance (FP&A) CV: 1331
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2368,7 +2364,6 @@ Everything matched so far, newest first within each CV: [Finance (1332)](#financ
 | 2026-11-27 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-acca-careers-4496022637) | ACCA Careers | East Sussex, England, United Kingdom | ❔ |
 | 2026-11-27 | [Commercial Finance Broker](https://job-boards.greenhouse.io/tide/jobs/8218239003) | Tide | United Kingdom | ✅ |
 | — | [Part Qualified Management Accountant](https://www.reed.co.uk/jobs/part-qualified-management-accountant/57618880) | BRD Search Limited | Berkshire | ❔ |
-| 2026-11-27 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-balfour-beatty-plc-4494203887) | Balfour Beatty plc | Newcastle Upon Tyne, England, United Kingdom | ✅ |
 | 2026-11-27 | [Commercial Analyst](https://www.linkedin.com/jobs/view/commercial-analyst-at-universal-music-group-uk-4487784227) | Universal Music Group UK | London, England, United Kingdom | ✅ |
 | 2026-11-27 | [Junior Commercial Analyst](https://www.linkedin.com/jobs/view/junior-commercial-analyst-at-vml-4495819858) | VML | London Area, United Kingdom | ✅ |
 | — | [Assistant Accountant](https://www.reed.co.uk/jobs/assistant-accountant/57621137) | Arlington Resource Management | London | ❔ |
@@ -3414,10 +3409,11 @@ Everything matched so far, newest first within each CV: [Finance (1332)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>355 roles taken off the list because the firm closed the posting</summary>
+<summary>354 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Fri 1 Jan, 22:59 | Management Accountant | Balfour Beatty plc |
 | Fri 1 Jan, 21:23 | Commercial Finance Business Partner | Otto James Consulting |
 | Fri 1 Jan, 21:15 | Revenue & Pricing Analyst | Investigo |
 | Fri 1 Jan, 21:14 | Management Accountant | LHH |
@@ -3771,7 +3767,5 @@ Everything matched so far, newest first within each CV: [Finance (1332)](#financ
 | Sat 26 Dec, 00:16 | Quantum Computational Science Specialist | Rolls-Royce |
 | Fri 25 Dec, 23:36 | Investment Banking Expert (Remote) | Crewlia |
 | Fri 25 Dec, 23:33 | Management Accountant | Debenhams Group |
-| Fri 25 Dec, 22:36 | Treasury Administration Officer | Sibanye-Stillwater |
-| Fri 25 Dec, 22:36 | Assistant Accountant | Altum Consulting |
 
 </details>

@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T22:27:27.549Z",
+ "generated_at": "2027-01-01T23:10:25.750Z",
  "order": [
   "finance",
   "credit",
@@ -2858,11 +2858,6 @@
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
    "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/management-accountant-at-balfour-beatty-plc-4494203887": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
   },
   "https://www.linkedin.com/jobs/view/analyst-ii-restructuring-at-kroll-4477716412": {
    "id": "investment",
