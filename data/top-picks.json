@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T14:24:26.987Z",
+ "generated_at": "2027-01-01T16:29:49.179Z",
  "order": [
   "finance",
   "credit",
@@ -10583,6 +10583,21 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 12
+  },
+  "https://www.linkedin.com/jobs/view/mergers-acquisitions-m-a-financial-analyst-remote-at-lsa-london-success-academy-4507893706": {
+   "id": "investment",
+   "cv": "Investment (IB / PE) CV",
+   "score": 28
+  },
+  "https://www.linkedin.com/jobs/view/finance-systems-accountant-at-jss-4505791780": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 9
+  },
+  "https://www.s1jobs.com/job/quantity-surveyor-127955943": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }

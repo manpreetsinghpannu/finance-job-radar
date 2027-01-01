@@ -5605,5 +5605,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.adzuna.co.uk/jobs/details/6026415231 | Partners Group | Associate (Credit) | London, UK | posted: 2026-12-31 | note: via Adzuna
 - [ ] https://www.linkedin.com/jobs/view/credit-collections-representative-german-speaker-at-thermo-fisher-scientific-4506006065 | Thermo Fisher Scientific | Credit & Collections Representative (German Speaker) | Paisley, Scotland, United Kingdom | posted: 2027-01-01 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/treasury-assistant-at-birmingham-women-s-and-children-s-hospital-and-charity-4507903052 | Birmingham Women's and Children's Hospital and Charity | Treasury Assistant | Birmingham, England, United Kingdom | posted: 2027-01-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/mergers-acquisitions-m-a-financial-analyst-remote-at-lsa-london-success-academy-4507893706 | LSA : London Success Academy | Mergers & Acquisitions (M&A) & Financial Analyst (Remote) | United Kingdom | posted: 2027-01-01 | note: via LinkedIn
+- [ ] https://www.linkedin.com/jobs/view/finance-systems-accountant-at-jss-4505791780 | JSS | Finance Systems Accountant | London Area, United Kingdom | posted: 2027-01-01 | note: via LinkedIn
+- [ ] https://www.s1jobs.com/job/quantity-surveyor-127955943 | Blue Arrow Ltd. Glasgow | Quantity Surveyor | Glasgow Area, Scotland | posted: 2026-12-31 | note: via S1Jobs
 
 ## Processed

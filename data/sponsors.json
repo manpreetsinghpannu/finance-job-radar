@@ -1757,6 +1757,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Blue Arrow Ltd. Glasgow": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "BlueCrest Capital": {
    "licensed": true,
    "register_name": "BlueCrest Capital Management (UK) LLP",
@@ -6396,6 +6401,11 @@
    "licensed": true,
    "register_name": "LMAX Limited",
    "match": "exact"
+  },
+  "LSA : London Success Academy": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "LSEG": {
    "licensed": true,
