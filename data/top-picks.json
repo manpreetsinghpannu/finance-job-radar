@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T23:25:18.299Z",
+ "generated_at": "2027-01-01T00:23:52.055Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 253,
+   "matching": 241,
    "picks": [
     {
      "title": "Junior Commercial Finance Business Partner SBH",
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 43,
+   "matching": 40,
    "picks": [
     {
      "title": "Commercial Credit Risk Analyst",
@@ -90,7 +90,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 16,
+   "matching": 13,
    "picks": [
     {
      "title": "Research Analyst",
@@ -121,7 +121,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 46,
+   "matching": 44,
    "picks": [
     {
      "title": "Executive, Corporate Finance",
@@ -152,7 +152,7 @@
   {
    "id": "consulting",
    "cv": "Consulting CV",
-   "matching": 14,
+   "matching": 13,
    "picks": [
     {
      "title": "Strategy Analyst",
@@ -214,7 +214,7 @@
   {
    "id": "fund",
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
-   "matching": 10,
+   "matching": 9,
    "picks": [
     {
      "title": "Investment Operations Analyst",
@@ -3499,11 +3499,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 7
   },
-  "https://www.linkedin.com/jobs/view/financial-analyst-at-stellantis-you-uk-4494867602": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 18
-  },
   "https://www.linkedin.com/jobs/view/media-communications-investment-banking-analyst-ldn-global-advisory-at-rothschild-co-4496771720": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -3573,11 +3568,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 13
-  },
-  "https://www.linkedin.com/jobs/view/assistant-accountant-at-beauty-bay-4494867977": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
   },
   "https://www.linkedin.com/jobs/view/risk-pricing-analyst-at-policy-expert-4496780395": {
    "id": "finance",
@@ -4558,11 +4548,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/analyst-utilities-and-renewbles-equity-research-at-archer-4498892089": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 18
   },
   "https://www.linkedin.com/jobs/view/operations-finance-business-partner-at-elevation-recruitment-group-4496134214": {
    "id": "finance",
@@ -6904,11 +6889,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 11
   },
-  "https://www.linkedin.com/jobs/view/structured-credit-associate-at-just-group-plc-4502676752": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 9
-  },
   "https://www.linkedin.com/jobs/view/private-wealth-management-apex-financial-analyst-analyst-associate-london-at-goldman-sachs-4501473586": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -9049,11 +9029,6 @@
    "cv": "Fund CV (written for India; tweak the header for UK roles)",
    "score": 15
   },
-  "https://www.linkedin.com/jobs/view/graduate-equity-research-analyst-6-month-programme-at-chemanager-international-4504487337": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 25
-  },
   "https://www.linkedin.com/jobs/view/strategy-consultant-%E2%80%93-generalist-london-m-f-d-hybrid-arrangement-at-l-e-k-consulting-4503530494": {
    "id": "consulting",
    "cv": "Consulting CV",
@@ -10199,61 +10174,6 @@
    "cv": "Investment (IB / PE) CV",
    "score": 10
   },
-  "https://www.adzuna.co.uk/jobs/details/6023675103": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 16
-  },
-  "https://www.adzuna.co.uk/jobs/details/6023675072": {
-   "id": "equity",
-   "cv": "Equity CV",
-   "score": 16
-  },
-  "https://www.adzuna.co.uk/jobs/details/6023673955": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
-  "https://www.adzuna.co.uk/jobs/details/6023673950": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 6
-  },
-  "https://www.adzuna.co.uk/jobs/details/6023646697": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 13
-  },
-  "https://www.adzuna.co.uk/jobs/details/6023523595": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 7
-  },
-  "https://www.adzuna.co.uk/jobs/details/6023523476": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 6
-  },
-  "https://www.adzuna.co.uk/jobs/details/6023523424": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 9
-  },
-  "https://www.adzuna.co.uk/jobs/details/6023523451": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
-  "https://www.adzuna.co.uk/jobs/details/6023523434": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 13
-  },
-  "https://www.adzuna.co.uk/jobs/details/6023425516": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
   "https://www.linkedin.com/jobs/view/scuk-project-accountant-at-santander-consumer-uk-plc-4507008638": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -10733,6 +10653,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 21
+  },
+  "https://www.reed.co.uk/jobs/finance-business-partner/57724493": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
   }
  }
 }
