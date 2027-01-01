@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Fri 1 Jan, 13:24** (UK time) · **2068 open roles** at 1258 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Fri 1 Jan, 14:24** (UK time) · **2068 open roles** at 1258 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Fri 1 Jan, 13:15** · hourly scan · checked 204 boards · **1 new role**
+**Fri 1 Jan, 14:13** · hourly scan · checked 204 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2027-01-01 | [Treasury Assistant](https://www.linkedin.com/jobs/view/treasury-assistant-at-birmingham-women-s-and-children-s-hospital-and-charity-4507903052) | Birmingham Women's and Children's Hospital and Charity | Birmingham, England, United Kingdom | ❔ |
+Nothing new this time. The last scan that found something was **Fri 1 Jan, 13:15** (1: Finance 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Friday 1 January
+
+<sub>Nothing new at: 14:13</sub>
 
 <details>
 <summary><b>13:15</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1315,23 +1313,6 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
 | 2026-12-25 | [Graduate Asset Management Plan & Price Control Asset Operations, Asset Operations, Warwick](https://www.linkedin.com/jobs/view/graduate-asset-management-plan-price-control-asset-operations-asset-operations-warwick-at-national-grid-4495767138) | National Grid | Warwick, England, United Kingdom | ✅ |
-
-</details>
-
-<details>
-<summary><b>14:11</b> · hourly scan · <b>2 new</b> → Finance 1 · Investment 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-25 | [Accountant - 6 months FTC](https://www.linkedin.com/jobs/view/accountant-6-months-ftc-at-ds-smith-4497196809) | DS Smith | Caerphilly, Wales, United Kingdom | ✅ |
-
-#### Investment (IB / PE) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-25 | [Interim Enterprise Architect - M&A](https://www.linkedin.com/jobs/view/interim-enterprise-architect-m-a-at-grant-thornton-uk-4505238128) | Grant Thornton UK | Reading, England, United Kingdom | ✅ |
 
 </details>
 
@@ -3450,7 +3431,7 @@ Everything matched so far, newest first within each CV: [Finance (1334)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>359 roles taken off the list because the firm closed the posting</summary>
+<summary>355 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
@@ -3809,9 +3790,5 @@ Everything matched so far, newest first within each CV: [Finance (1334)](#financ
 | Fri 25 Dec, 15:16 | Junior Commercial Analyst | Booker |
 | Fri 25 Dec, 15:15 | Finance Business Partner | Believ |
 | Fri 25 Dec, 15:15 | Management Accountant | Wolseley Group |
-| Fri 25 Dec, 14:14 | Reporting & Performance Accountant | Investigo |
-| Fri 25 Dec, 14:14 | Commercial Finance Analyst - Global Travel Retail | William Grant & Sons |
-| Fri 25 Dec, 14:14 | Quantity Surveyor | OnSite Central Limited |
-| Fri 25 Dec, 14:13 | FP&A Analyst | NoteMachine UK Ltd |
 
 </details>
