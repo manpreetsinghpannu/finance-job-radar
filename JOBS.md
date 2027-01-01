@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Fri 1 Jan, 03:23** (UK time) · **2075 open roles** at 1261 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Fri 1 Jan, 04:26** (UK time) · **2074 open roles** at 1260 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Fri 1 Jan, 03:14** · hourly scan · checked 204 boards · **0 new roles**
+**Fri 1 Jan, 04:14** · hourly scan · checked 204 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Fri 1 Jan, 00:14** (1: Finance 1); open it in the scan log below.
 
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Friday 1 January
 
-<sub>Nothing new at: 03:14, 02:44, 00:46</sub>
+<sub>Nothing new at: 04:14, 03:14, 02:44, 00:46</sub>
 
 <details>
 <summary><b>00:14</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1347,30 +1347,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 05:13</sub>
 
-<details>
-<summary><b>04:12</b> · hourly scan · <b>2 new</b> → Finance 1 · Other 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-24 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-hilti-great-britain-4493832499) | Hilti Great Britain | Manchester, England, United Kingdom | ❔ |
-
-#### Other (fits no CV closely, may still be worth a look): 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-25 | [Graduate Finance Development Programme](https://www.linkedin.com/jobs/view/graduate-finance-development-programme-at-targetjobs-uk-4505237153) | targetjobs UK | Crewe, England, United Kingdom | ❔ |
-
-<sub>1 more found by this scan are no longer listed (posting closed, or filtered out by a later filter change).</sub>
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1340)](#finance-fpa-cv-1340) · [Credit (189)](#credit-cv-189) · [Equity (52)](#equity-cv-52) · [Investment (185)](#investment-ib--pe-cv-185) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (43)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-43) · [Other (197)](#other-fits-no-cv-closely-may-still-be-worth-a-look-197)
+Everything matched so far, newest first within each CV: [Finance (1339)](#finance-fpa-cv-1339) · [Credit (189)](#credit-cv-189) · [Equity (52)](#equity-cv-52) · [Investment (185)](#investment-ib--pe-cv-185) · [Consulting (32)](#consulting-cv-32) · [Real Estate (37)](#real-estate-cv-37) · [Fund (43)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-43) · [Other (197)](#other-fits-no-cv-closely-may-still-be-worth-a-look-197)
 
-### Finance (FP&A) CV: 1340
+### Finance (FP&A) CV: 1339
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2238,7 +2219,6 @@ Everything matched so far, newest first within each CV: [Finance (1340)](#financ
 | 2026-12-04 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-lusona-consultancy-4496109186) | Lusona Consultancy | Glasgow, Scotland, United Kingdom | ❔ |
 | — | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57651032) | TIME Appointments Ltd | Ipswich, Suffolk | ❔ |
 | 2026-12-04 | [Operations Finance Business Partner](https://www.linkedin.com/jobs/view/operations-finance-business-partner-at-elevation-recruitment-group-4496134214) | Elevation Recruitment Group | Leeds, England, United Kingdom | ❔ |
-| 2026-12-04 | [Financial Control, Associate Accountant - 12 Month FTC](https://jobs.ashbyhq.com/clearbank/3f56399d-d086-4c7a-9a33-ecae95432ba7) | ClearBank | London Office - Hybrid · London - Hybrid · United  | ✅ |
 | 2026-12-04 | [Assistant Financial Accountant](https://www.linkedin.com/jobs/view/assistant-financial-accountant-at-ballymore-4498564908) | Ballymore | London, England, United Kingdom | ❔ |
 | 2026-12-04 | [Treasury Operations & FX](https://www.linkedin.com/jobs/view/treasury-operations-fx-at-zuba-4498272376) | Zuba | Greater London, England, United Kingdom | ✅ |
 | 2026-12-04 | [Assistant Accountant](https://www.linkedin.com/jobs/view/assistant-accountant-at-the-safety-department-4498539736) | The Safety Department | Swindon, England, United Kingdom | ❔ |
@@ -3488,10 +3468,11 @@ Everything matched so far, newest first within each CV: [Finance (1340)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>350 roles taken off the list because the firm closed the posting</summary>
+<summary>347 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Fri 1 Jan, 04:17 | Financial Control, Associate Accountant - 12 Month FTC | ClearBank |
 | Fri 1 Jan, 03:23 | Part-Time Company Accountant | Platinum Recruitment Group |
 | Fri 1 Jan, 03:22 | Group Development and Fixed Asset Accountant | hireful. |
 | Fri 1 Jan, 03:16 | Accountant - UK Fuels | ASCO - Workforce Solutions |
@@ -3838,9 +3819,5 @@ Everything matched so far, newest first within each CV: [Finance (1340)](#financ
 | Fri 25 Dec, 08:14 | Assistant Fund Accountant | Langham Hall |
 | Fri 25 Dec, 08:13 | Interim Accountant | s1jobs |
 | Fri 25 Dec, 05:21 | Commercial Analyst | Keeler Recruitment |
-| Fri 25 Dec, 04:14 | Quantity Surveyor - Construction | Siemens Energy |
-| Fri 25 Dec, 04:14 | VAT Accountant | Informa |
-| Fri 25 Dec, 04:13 | FP&A Analyst | s1jobs |
-| Fri 25 Dec, 04:13 | Assistant Management Accountant | NFU |
 
 </details>

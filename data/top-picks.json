@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T03:23:23.255Z",
+ "generated_at": "2027-01-01T04:26:52.755Z",
  "order": [
   "finance",
   "credit",
@@ -4353,11 +4353,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
-  },
-  "https://jobs.ashbyhq.com/clearbank/3f56399d-d086-4c7a-9a33-ecae95432ba7": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 9
   },
   "https://www.linkedin.com/jobs/view/credit-risk-partner-at-principality-building-society-4497524921": {
    "id": "credit",
