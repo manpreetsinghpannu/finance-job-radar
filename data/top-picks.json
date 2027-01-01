@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T04:26:52.755Z",
+ "generated_at": "2027-01-01T05:23:53.123Z",
  "order": [
   "finance",
   "credit",
@@ -1874,11 +1874,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 11
   },
-  "https://www.reed.co.uk/jobs/interim-financial-accountant/57592368": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 7
-  },
   "https://www.linkedin.com/jobs/view/quantity-surveyor-at-m-group-4389712794": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
@@ -3199,20 +3194,10 @@
    "cv": "Finance (FP&A) CV",
    "score": 12
   },
-  "https://www.linkedin.com/jobs/view/leveraged-finance-analyst-associate-at-pearse-partners-4495969543": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 15
-  },
   "https://www.linkedin.com/jobs/view/lng-trading-analyst-at-pangea-4496358214": {
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.linkedin.com/jobs/view/associate-consumer-health-m-a-at-eaton-recruitment-4494541422": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 9
   },
   "https://www.linkedin.com/jobs/view/assistant-financial-accountant-at-merje-4494550061": {
    "id": "finance",
@@ -3558,11 +3543,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/analyst-leveraged-finance-capital-markets-at-wells-fargo-4497234594": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 22
   },
   "https://www.linkedin.com/jobs/view/finance-associate-at-uk-regulators-%E2%80%8B-network-4495125434": {
    "id": "finance",
@@ -4268,11 +4248,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10
-  },
-  "https://www.linkedin.com/jobs/view/fp-a-analyst-at-hitachi-rail-4496114168": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 18
   },
   "https://www.linkedin.com/jobs/view/valuations-analyst-graduate-scheme-aca-thames-valley-september-2027-at-targetjobs-uk-4497516679": {
    "id": "other",
