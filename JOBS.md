@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sat 2 Jan, 08:25** (UK time) · **2038 open roles** at 1245 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sat 2 Jan, 09:29** (UK time) · **2038 open roles** at 1245 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,9 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sat 2 Jan, 08:13** · hourly scan · checked 204 boards · **0 new roles**
+**Sat 2 Jan, 09:14** · hourly scan · checked 204 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Sat 2 Jan, 07:14** (1: Equity 1); open it in the scan log below.
+### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| — | [Quantity Surveyor](https://www.s1jobs.com/job/quantity-surveyor-127959213) | S1Jobs | Scotland | ❔ |
 
 ## Top picks for each CV
 
@@ -58,6 +62,17 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Saturday 2 January
+
+<details>
+<summary><b>09:14</b> · hourly scan · <b>1 new</b> → Other 1</summary>
+
+#### Other (fits no CV closely, may still be worth a look): 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| — | [Quantity Surveyor](https://www.s1jobs.com/job/quantity-surveyor-127959213) | S1Jobs | Scotland | ❔ |
+
+</details>
 
 <sub>Nothing new at: 08:13</sub>
 
@@ -3166,6 +3181,7 @@ Everything matched so far, newest first within each CV: [Finance (1313)](#financ
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| — | [Quantity Surveyor](https://www.s1jobs.com/job/quantity-surveyor-127959213) | S1Jobs | Scotland | ❔ |
 | 2027-01-01 | [Portfolio Management Analyst](https://www.adzuna.co.uk/jobs/details/6027755324) | Canopius | London, UK | ✅ |
 | 2026-12-31 | [Portfolio and Trading Analyst](https://www.linkedin.com/jobs/view/portfolio-and-trading-analyst-at-maseco-private-wealth-4507564931) | MASECO Private Wealth | London Area, United Kingdom | ✅ |
 | — | [Consultor/a de Riesgo de Crédito](https://careers.ey.com/ey/job/Barcelona-Consultora-de-Riesgo-de-Cr%C3%A9dito-08017/1469956033/) | EY |  | ✅ |
@@ -3254,7 +3270,6 @@ Everything matched so far, newest first within each CV: [Finance (1313)](#financ
 | — | [Strategist (Quant dev) - STRC Platform & AI](https://careers.nomura.com/Nomura/job/London-Strategist-%28Quant-dev%29-STRC-Platform-&-AI-Lond-EC4R-3AB/1375202900/) | Nomura | London | ✅ |
 | — | [Graduate Investment Management Associate](https://www.reed.co.uk/jobs/graduate-investment-management-associate/57682857) | Regal Brooke Limited | Manchester, Lancashire | ❔ |
 | 2026-12-13 | [Quantity Surveyor](https://www.linkedin.com/jobs/view/quantity-surveyor-at-walker-sime-4497068126) | Walker Sime | North West, England, United Kingdom | ✅ |
-| — | [Managing Quantity Surveyor](https://www.s1jobs.com/job/managing-quantity-surveyor-127880839) | S1Jobs | Scotland | ❔ |
 | 2026-12-12 | [Quantity Surveyor - Wales](https://www.linkedin.com/jobs/view/quantity-surveyor-wales-at-breedon-group-plc-4449463946) | Breedon Group plc | Wrexham, Wales, United Kingdom | ✅ |
 | 2026-12-11 | [Portfolio Management Analyst - Graduate](https://www.linkedin.com/jobs/view/portfolio-management-analyst-graduate-at-swiss-re-4499768622) | Swiss Re | London, England, United Kingdom | ✅ |
 | — | [Commercial Trading Analyst](https://www.reed.co.uk/jobs/commercial-trading-analyst/57677804) | Quest Search and Selection Ltd | London | ❔ |
@@ -3365,10 +3380,11 @@ Everything matched so far, newest first within each CV: [Finance (1313)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>352 roles taken off the list because the firm closed the posting</summary>
+<summary>353 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sat 2 Jan, 09:29 | Managing Quantity Surveyor | S1Jobs |
 | Sat 2 Jan, 08:23 | Finance Business Partner | Farrer Barnes Limited |
 | Sat 2 Jan, 07:17 | Strategic Finance Associate UK | Prima |
 | Sat 2 Jan, 07:17 | Corporate Finance / M&A Associate | Headpoint Advisors |

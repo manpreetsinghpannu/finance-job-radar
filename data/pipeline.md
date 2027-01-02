@@ -5616,5 +5616,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.linkedin.com/jobs/view/finance-business-partner-people-workforce-planning-at-helsing-4499153565 | Helsing | Finance Business Partner - People & Workforce Planning | London, England, United Kingdom | posted: 2027-01-01 | note: via LinkedIn
 - [ ] https://www.reed.co.uk/jobs/junior-trainee-accountant-a-genuine-role-that-will-develop-your-accounting-career/57721412 | Reed | Junior / Trainee Accountant - a genuine role that will develop your accounting career | Ipswich, Suffolk | note: via Reed
 - [ ] https://www.s1jobs.com/job/web-survey-associate-equity-research-127957700 | S1Jobs | Web Survey Associate Equity Research | Scotland | note: via S1Jobs
+- [ ] https://www.s1jobs.com/job/quantity-surveyor-127959213 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
 
 ## Processed

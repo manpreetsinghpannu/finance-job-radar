@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T08:25:59.042Z",
+ "generated_at": "2027-01-02T09:29:35.390Z",
  "order": [
   "finance",
   "credit",
@@ -5954,11 +5954,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 7
   },
-  "https://www.s1jobs.com/job/managing-quantity-surveyor-127880839": {
-   "id": "other",
-   "cv": "Other (fits no CV closely, may still be worth a look)",
-   "score": 0
-  },
   "https://www.reed.co.uk/jobs/assistant-management-accountant/57680029": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -10433,6 +10428,11 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 11
+  },
+  "https://www.s1jobs.com/job/quantity-surveyor-127959213": {
+   "id": "other",
+   "cv": "Other (fits no CV closely, may still be worth a look)",
+   "score": 0
   }
  }
 }
