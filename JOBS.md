@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sat 2 Jan, 06:28** (UK time) · **2041 open roles** at 1247 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sat 2 Jan, 07:25** (UK time) · **2039 open roles** at 1245 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,9 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sat 2 Jan, 06:14** · hourly scan · checked 204 boards · **0 new roles**
+**Sat 2 Jan, 07:14** · hourly scan · checked 204 boards · **1 new role**
 
-Nothing new this time. The last scan that found something was **Sat 2 Jan, 03:13** (1: Finance 1); open it in the scan log below.
+### Equity CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| — | [Web Survey Associate Equity Research](https://www.s1jobs.com/job/web-survey-associate-equity-research-127957700) | S1Jobs | Scotland | ❔ |
 
 ## Top picks for each CV
 
@@ -58,6 +62,17 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Saturday 2 January
+
+<details>
+<summary><b>07:14</b> · hourly scan · <b>1 new</b> → Equity 1</summary>
+
+#### Equity CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| — | [Web Survey Associate Equity Research](https://www.s1jobs.com/job/web-survey-associate-equity-research-127957700) | S1Jobs | Scotland | ❔ |
+
+</details>
 
 <sub>Nothing new at: 06:14, 05:14, 04:13</sub>
 
@@ -1265,13 +1280,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 09:41, 08:14, 07:13</sub>
+<sub>Nothing new at: 09:41, 08:14</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1315)](#finance-fpa-cv-1315) · [Credit (186)](#credit-cv-186) · [Equity (52)](#equity-cv-52) · [Investment (183)](#investment-ib--pe-cv-183) · [Consulting (32)](#consulting-cv-32) · [Real Estate (35)](#real-estate-cv-35) · [Fund (43)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-43) · [Other (195)](#other-fits-no-cv-closely-may-still-be-worth-a-look-195)
+Everything matched so far, newest first within each CV: [Finance (1314)](#finance-fpa-cv-1314) · [Credit (185)](#credit-cv-185) · [Equity (53)](#equity-cv-53) · [Investment (182)](#investment-ib--pe-cv-182) · [Consulting (32)](#consulting-cv-32) · [Real Estate (35)](#real-estate-cv-35) · [Fund (43)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-43) · [Other (195)](#other-fits-no-cv-closely-may-still-be-worth-a-look-195)
 
-### Finance (FP&A) CV: 1315
+### Finance (FP&A) CV: 1314
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2392,7 +2407,6 @@ Everything matched so far, newest first within each CV: [Finance (1315)](#financ
 | 2026-11-24 | [Management Accountant](https://www.reed.co.uk/jobs/management-accountant/57608780) | KFM | Denmark Hill, London | ❔ |
 | 2026-11-24 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-greencore-4399530096) | Greencore | Freiston, England, United Kingdom | ❔ |
 | 2026-11-24 | [Finance Business Partner - Supply Chain](https://www.linkedin.com/jobs/view/finance-business-partner-supply-chain-at-neal-s-yard-remedies-4493039372) | Neal's Yard Remedies | Gillingham, England, United Kingdom | ❔ |
-| 2026-11-24 | [Strategic Finance Associate UK](https://www.linkedin.com/jobs/view/strategic-finance-associate-uk-at-prima-4478502563) | Prima | London Area, United Kingdom | ✅ |
 | 2026-11-24 | [Corporate Treasury-Funding Execution Trader- Associate - London](https://www.linkedin.com/jobs/view/corporate-treasury-funding-execution-trader-associate-london-at-goldman-sachs-4486045523) | Goldman Sachs | London, England, United Kingdom | ✅ |
 | 2026-11-24 | [Assistant Financial Accountant - European Language Speaker](https://www.linkedin.com/jobs/view/assistant-financial-accountant-european-language-speaker-at-univar-solutions-4494126276) | Univar Solutions | Bradford, England, United Kingdom | ❔ |
 | — | [Treasury Controller](https://www.reed.co.uk/jobs/treasury-controller/57608042) | Adele Carr Recruitment Limited | Liverpool, Merseyside | ❔ |
@@ -2591,7 +2605,7 @@ Everything matched so far, newest first within each CV: [Finance (1315)](#financ
 | — | [assistant accountant](https://www.reed.co.uk/jobs/assistant-accountant/57658233) | Page Group | Cambridge, Cambridgeshire | ❔ |
 | — | [Financial Accountant](https://www.reed.co.uk/jobs/financial-accountant/57714446) | LHH Recruitment Solutions | Manchester, Lancashire | ✅ |
 
-### Credit CV: 186
+### Credit CV: 185
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2769,7 +2783,6 @@ Everything matched so far, newest first within each CV: [Finance (1315)](#financ
 | 2026-11-11 | [Corporate Credit Funds - Associate / Associate Director (London)](https://www.linkedin.com/jobs/view/corporate-credit-funds-associate-associate-director-london-at-kbra-4473724603) | KBRA | London, England, United Kingdom | ❔ |
 | 2026-11-09 | [Credit Analyst - German Speaking](https://jobs.ashbyhq.com/wayflyer/0f3ac0c0-820f-4e39-ab2c-9a7af490ad93) | Wayflyer · startup/SME | London · Berlin · Dublin · UK · Remote | ✅ |
 | 2026-11-09 | [Security Risk Analyst](https://www.linkedin.com/jobs/view/security-risk-analyst-at-nominet-4487933171) | Nominet | Oxford, England, United Kingdom | ✅ |
-| 2026-11-08 | [Risk Analyst](https://www.linkedin.com/jobs/view/risk-analyst-at-arcadis-4461487070) | Arcadis | York, England, United Kingdom | ✅ |
 | 2026-11-07 | [Wholesale Credit Risk - EMEA Emerging Markets (MENA) Associate](https://www.linkedin.com/jobs/view/wholesale-credit-risk-emea-emerging-markets-mena-associate-at-jpmorganchase-4403159570) | JPMorganChase | Greater London, England, United Kingdom | ❔ |
 | 2026-11-07 | [Credit Risk Analyst](https://www.linkedin.com/jobs/view/credit-risk-analyst-at-propel-holdings-4472012111) | Propel Holdings | Nottingham, England, United Kingdom | ✅ |
 | — | [Credit Risk Reporting Analyst](https://careers.nomura.com/Nomura/job/London-Credit-Risk-Reporting-Analyst-Lond-EC4R-3AB/1416933700/) | Nomura | London | ✅ |
@@ -2782,10 +2795,11 @@ Everything matched so far, newest first within each CV: [Finance (1315)](#financ
 | 2026-11-02 | [Credit Analyst](https://rothschildandco.wd3.myworkdayjobs.com/rothschildandco_lateral/job/London/Credit-Analyst_JR016652) | Rothschild & Co | London | ✅ |
 | 2026-10-28 | [Delegated Underwriting Analyst](https://msamlin.wd3.myworkdayjobs.com/msamlincareers/job/London/Delegated-Underwriting-Analyst_RQ14442) | MS Amlin | London | ✅ |
 
-### Equity CV: 52
+### Equity CV: 53
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| — | [Web Survey Associate Equity Research](https://www.s1jobs.com/job/web-survey-associate-equity-research-127957700) | S1Jobs | Scotland | ❔ |
 | — | [Quantitative Research Analyst, Mortgages - PIMCO](https://www.reed.co.uk/jobs/quantitative-research-analyst-mortgages-pimco/57725925) | eFinancialCareers | London | ✅ |
 | 2026-12-30 | [Equity Quant Researcher](https://www.linkedin.com/jobs/view/equity-quant-researcher-hedge-fund-london-at-undisclosed-4507363363) | Undisclosed | Hedge Fund, London | ❔ |
 | 2026-12-28 | [Portfolio Analyst - Part Time - 21 hours per week](https://www.linkedin.com/jobs/view/portfolio-analyst-part-time-21-hours-per-week-at-great-places-housing-group-4504789651) | Great Places Housing Group | Manchester Area, United Kingdom | ❔ |
@@ -2839,7 +2853,7 @@ Everything matched so far, newest first within each CV: [Finance (1315)](#financ
 | 2026-10-21 | [Quantitative Research Analyst](https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/London-GBR/Quantitative-Research-Analyst_R107074) | PIMCO | London, GBR | ✅ |
 | 2026-10-19 | [Quantitative Investment Analyst - Investment Data Insights](https://troweprice.wd5.myworkdayjobs.com/trowepriceinternational/job/London-Warwick-Court/Quantitative-Investment-Analyst---Investment-Data-Insights_83998-1) | T. Rowe Price | London, Warwick Court | ✅ |
 
-### Investment (IB / PE) CV: 183
+### Investment (IB / PE) CV: 182
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2917,7 +2931,6 @@ Everything matched so far, newest first within each CV: [Finance (1315)](#financ
 | 2026-12-09 | [Associate - Valuation Advisory](https://www.linkedin.com/jobs/view/associate-valuation-advisory-at-cushman-wakefield-4413978155) | Cushman & Wakefield | Leeds, England, United Kingdom | ✅ |
 | 2026-12-09 | [Investment Banking Associate](https://www.linkedin.com/jobs/view/investment-banking-associate-at-infrassocs-4500286950) | Infrassocs | London Area, United Kingdom | ❔ |
 | 2026-12-09 | [Investment Banking Associate 1-2 (Generalist)](https://www.linkedin.com/jobs/view/investment-banking-associate-1-2-generalist-4499601073) | Global investment bank | London Area, United Kingdom | ❔ |
-| 2026-12-08 | [Corporate Finance / M&A Associate](https://www.linkedin.com/jobs/view/corporate-finance-m-a-associate-at-headpoint-advisors-4499829508) | Headpoint Advisors | Birmingham, England, United Kingdom | ❔ |
 | 2026-12-08 | [2027 Black Heritage M&A Insight Day](https://hl.wd1.myworkdayjobs.com/campus/job/London-UK/XMLNAME-2027-Black-Heritage-M-A-Insight-Day_R3837) | Houlihan Lokey | London, UK | ✅ |
 | 2026-12-08 | [Investment Banking Associate, Technology](https://www.linkedin.com/jobs/view/investment-banking-associate-technology-at-metis-search-4497472397) | Metis Search | London Area, United Kingdom | ❔ |
 | 2026-12-08 | [Materials & Natural Resources Investment Banking Associate](https://www.linkedin.com/jobs/view/materials-natural-resources-investment-banking-associate-at-metis-search-4497480201) | Metis Search | London Area, United Kingdom | ❔ |
@@ -3355,10 +3368,13 @@ Everything matched so far, newest first within each CV: [Finance (1315)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>354 roles taken off the list because the firm closed the posting</summary>
+<summary>353 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sat 2 Jan, 07:17 | Strategic Finance Associate UK | Prima |
+| Sat 2 Jan, 07:17 | Corporate Finance / M&A Associate | Headpoint Advisors |
+| Sat 2 Jan, 07:16 | Risk Analyst | Arcadis |
 | Sat 2 Jan, 06:21 | Management Accountant - Grants | Hays |
 | Sat 2 Jan, 05:17 | Financial Controller | Lutyens Advisory |
 | Sat 2 Jan, 05:17 | Real Estate Debt Analyst | Nuveen, a TIAA company |
@@ -3709,9 +3725,5 @@ Everything matched so far, newest first within each CV: [Finance (1315)](#financ
 | Sat 26 Dec, 10:32 | Market Risk Analyst | RJC Group |
 | Sat 26 Dec, 08:20 | Pricing Analyst | Vermelo RPO |
 | Sat 26 Dec, 08:17 | Management Accountant | Ashley Kate HR & Finance |
-| Sat 26 Dec, 07:20 | Finance Analyst Uk I | S1Jobs |
-| Sat 26 Dec, 07:16 | Assistant Accountant/Accountant | Hays |
-| Sat 26 Dec, 07:15 | Financial Planning Analyst | BMS Group |
-| Sat 26 Dec, 07:14 | Manufacturing Accountant | Meridian Business Support |
 
 </details>

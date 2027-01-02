@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T06:28:48.761Z",
+ "generated_at": "2027-01-02T07:25:54.899Z",
  "order": [
   "finance",
   "credit",
@@ -673,11 +673,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 1
-  },
-  "https://www.linkedin.com/jobs/view/risk-analyst-at-arcadis-4461487070": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 8
   },
   "https://www.linkedin.com/jobs/view/private-equity-associate-at-metlife-uk-4462199488": {
    "id": "investment",
@@ -2183,11 +2178,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 7
-  },
-  "https://www.linkedin.com/jobs/view/strategic-finance-associate-uk-at-prima-4478502563": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 6
   },
   "https://www.linkedin.com/jobs/view/management-accountant-management-accountant-at-pilgrim-s-europe-4494384571": {
    "id": "finance",
@@ -4863,11 +4853,6 @@
    "id": "credit",
    "cv": "Credit CV",
    "score": 10
-  },
-  "https://www.linkedin.com/jobs/view/corporate-finance-m-a-associate-at-headpoint-advisors-4499829508": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 21
   },
   "https://www.linkedin.com/jobs/view/management-accountant-at-accountancy-action-a-factotum-company-4499833511": {
    "id": "finance",
@@ -10448,6 +10433,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
+  },
+  "https://www.s1jobs.com/job/web-survey-associate-equity-research-127957700": {
+   "id": "equity",
+   "cv": "Equity CV",
+   "score": 11
   }
  }
 }
