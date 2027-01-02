@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T03:28:53.686Z",
+ "generated_at": "2027-01-02T04:27:46.907Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 223,
+   "matching": 222,
    "picks": [
     {
      "title": "Junior Commercial Finance Business Partner SBH",
@@ -1668,11 +1668,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 10
-  },
-  "https://www.reed.co.uk/jobs/investment-associate/57596246": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 5
   },
   "https://www.reed.co.uk/jobs/management-accountant/57596416": {
    "id": "finance",
@@ -4088,11 +4083,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 15
-  },
-  "https://www.linkedin.com/jobs/view/ds-coe-finance-analyst-at-pfizer-4498525398": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 17
   },
   "https://www.linkedin.com/jobs/view/associate-fund-accountant-at-accountancy-action-a-factotum-company-4498514332": {
    "id": "fund",
@@ -7658,11 +7648,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/group-finance-business-partner-project-accountant-at-michael-page-4503969971": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 17
   },
   "https://www.linkedin.com/jobs/view/assistant-accountant-at-bede-gaming-4502529746": {
    "id": "finance",

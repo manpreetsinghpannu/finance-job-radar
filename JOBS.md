@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sat 2 Jan, 03:28** (UK time) · **2047 open roles** at 1250 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sat 2 Jan, 04:27** (UK time) · **2044 open roles** at 1248 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,19 +10,15 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sat 2 Jan, 03:13** · hourly scan · checked 204 boards · **1 new role**
+**Sat 2 Jan, 04:13** · hourly scan · checked 204 boards · **0 new roles**
 
-### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| — | [Junior / Trainee Accountant - a genuine role that will develop your accounting career](https://www.reed.co.uk/jobs/junior-trainee-accountant-a-genuine-role-that-will-develop-your-accounting-career/57721412) | Reed | Ipswich, Suffolk | ❔ |
+Nothing new this time. The last scan that found something was **Sat 2 Jan, 03:13** (1: Finance 1); open it in the scan log below.
 
 ## Top picks for each CV
 
 Best two open roles for each CV from the last 21 days at firms with a sponsor licence, ranked on title fit, junior level, how recent, London and sponsor licence. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (223 matching)
+**Finance (FP&A) CV** (222 matching)
 
 1. [Junior Commercial Finance Business Partner SBH](https://diageo.wd3.myworkdayjobs.com/diageo_careers/job/London-England/Junior-Commercial-Finance-Business-Partner-SBH_JR1131384-1) · Diageo · London, England · posted 2026-12-15 · ✅
 2. [Commercial Finance Business Partner](https://www.linkedin.com/jobs/view/commercial-finance-business-partner-at-c-c-group-4503106235) · C&C Group · Greater Bristol Area, United Kingdom · posted 2026-12-21 · ✅
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Saturday 2 January
+
+<sub>Nothing new at: 04:13</sub>
 
 <details>
 <summary><b>03:13</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1280,13 +1278,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 04:12</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1319)](#finance-fpa-cv-1319) · [Credit (186)](#credit-cv-186) · [Equity (52)](#equity-cv-52) · [Investment (184)](#investment-ib--pe-cv-184) · [Consulting (32)](#consulting-cv-32) · [Real Estate (36)](#real-estate-cv-36) · [Fund (43)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-43) · [Other (195)](#other-fits-no-cv-closely-may-still-be-worth-a-look-195)
+Everything matched so far, newest first within each CV: [Finance (1317)](#finance-fpa-cv-1317) · [Credit (186)](#credit-cv-186) · [Equity (52)](#equity-cv-52) · [Investment (183)](#investment-ib--pe-cv-183) · [Consulting (32)](#consulting-cv-32) · [Real Estate (36)](#real-estate-cv-36) · [Fund (43)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-43) · [Other (195)](#other-fits-no-cv-closely-may-still-be-worth-a-look-195)
 
-### Finance (FP&A) CV: 1319
+### Finance (FP&A) CV: 1317
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -1648,7 +1644,6 @@ Everything matched so far, newest first within each CV: [Finance (1319)](#financ
 | 2026-12-18 | [Assistant Management Accountant](https://www.linkedin.com/jobs/view/assistant-management-accountant-at-bpx-electro-mechanical-co-ltd-4502908861) | BPX Electro Mechanical Co. Ltd | Rothley, England, United Kingdom | ✅ |
 | 2026-12-18 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-betsi-cadwaladr-university-health-board-4503975602) | Betsi Cadwaladr University Health Board | Bangor, Wales, United Kingdom | ✅ |
 | 2026-12-18 | [Assistant Finance Analyst - 7 month FTC](https://ekeq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/77740) | Next | Leicester, Leicestershire, United Kingdom | ✅ |
-| 2026-12-18 | [Group Finance Business Partner/Project Accountant](https://www.linkedin.com/jobs/view/group-finance-business-partner-project-accountant-at-michael-page-4503969971) | Michael Page | Chorley, England, United Kingdom | ✅ |
 | 2026-12-18 | [Assistant Management Accountant](https://www.linkedin.com/jobs/view/assistant-management-accountant-at-sustainable-energy-first-4504113830) | Sustainable Energy First | Fulwood, England, United Kingdom | ✅ |
 | 2026-12-18 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-bank-of-america-4504138384) | Bank of America | Chester, England, United Kingdom | ✅ |
 | 2026-12-18 | [Navy Command - Assistant Finance Business Partner](https://www.linkedin.com/jobs/view/navy-command-assistant-finance-business-partner-at-uk-ministry-of-defence-4502969081) | UK Ministry of Defence | Faslane Port, Scotland, United Kingdom | ✅ |
@@ -2132,7 +2127,6 @@ Everything matched so far, newest first within each CV: [Finance (1319)](#financ
 | 2026-12-04 | [Real Estate Fund Accountant / Financial Analyst or Associate](https://www.linkedin.com/jobs/view/real-estate-fund-accountant-financial-analyst-or-associate-at-aviary-consulting-4498508767) | Aviary Consulting | London Area, United Kingdom | ❔ |
 | 2026-12-04 | [Finance Analyst](https://www.linkedin.com/jobs/view/finance-analyst-at-sotheby-s-4498838277) | Sotheby's | London Area, United Kingdom | ✅ |
 | 2026-12-04 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-flint-bishop-4498524333) | Flint Bishop | Derby, England, United Kingdom | ✅ |
-| 2026-12-04 | [DS CoE Finance Analyst](https://www.linkedin.com/jobs/view/ds-coe-finance-analyst-at-pfizer-4498525398) | Pfizer | Tadworth, England, United Kingdom | ✅ |
 | — | [Supply Chain Finance Analyst](https://www.reed.co.uk/jobs/supply-chain-finance-analyst/57651855) | Robert Half | Milton Keynes, Buckinghamshire | ✅ |
 | 2026-12-04 | [Financial Reporting Accountant - UK & France](https://www.linkedin.com/jobs/view/financial-reporting-accountant-uk-france-at-side-4497593268) | Side | London, England, United Kingdom | ✅ |
 | 2026-12-04 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-found-u-4498520575) | Found-U | London Area, United Kingdom | ❔ |
@@ -2858,7 +2852,7 @@ Everything matched so far, newest first within each CV: [Finance (1319)](#financ
 | 2026-10-21 | [Quantitative Research Analyst](https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/London-GBR/Quantitative-Research-Analyst_R107074) | PIMCO | London, GBR | ✅ |
 | 2026-10-19 | [Quantitative Investment Analyst - Investment Data Insights](https://troweprice.wd5.myworkdayjobs.com/trowepriceinternational/job/London-Warwick-Court/Quantitative-Investment-Analyst---Investment-Data-Insights_83998-1) | T. Rowe Price | London, Warwick Court | ✅ |
 
-### Investment (IB / PE) CV: 184
+### Investment (IB / PE) CV: 183
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2998,7 +2992,6 @@ Everything matched so far, newest first within each CV: [Finance (1319)](#financ
 | 2026-11-20 | [EIC Leeds Valuation & Advisory Graduate Programme](https://www.linkedin.com/jobs/view/eic-leeds-valuation-advisory-graduate-programme-at-cushman-wakefield-4492999328) | Cushman & Wakefield | Leeds, England, United Kingdom | ✅ |
 | 2026-11-20 | [Investment Banking Associate, Technology](https://www.linkedin.com/jobs/view/investment-banking-associate-technology-at-william-blair-4437622721) | William Blair | London, England, United Kingdom | ✅ |
 | 2026-11-20 | [Interim Investment Banking Consultant](https://www.linkedin.com/jobs/view/interim-investment-banking-consultant-at-aptura-4492842485) | Aptura | London, England, United Kingdom | ✅ |
-| — | [Investment Associate](https://www.reed.co.uk/jobs/investment-associate/57596246) | AMS Public Sector Resourcing | Aberdeen, Aberdeenshire | ❔ |
 | 2026-11-20 | [Experienced Analysts, Investment Banking](https://www.linkedin.com/jobs/view/experienced-analysts-investment-banking-at-financial-technology-partners-ft-partners-4457289463) | Financial Technology Partners / FT Partners | London Area, United Kingdom | ❔ |
 | — | [M&A Analyst](https://www.reed.co.uk/jobs/m-a-analyst/57591863) | High Finance (UK) Limited T/A HFG | London | ❔ |
 | 2026-11-19 | [Investment Banking - France FIG - Associate](https://www.linkedin.com/jobs/view/investment-banking-france-fig-associate-at-morgan-stanley-4466877888) | Morgan Stanley | London, England, United Kingdom | ✅ |
@@ -3376,10 +3369,13 @@ Everything matched so far, newest first within each CV: [Finance (1319)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>353 roles taken off the list because the firm closed the posting</summary>
+<summary>352 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sat 2 Jan, 04:25 | Investment Associate | AMS Public Sector Resourcing |
+| Sat 2 Jan, 04:16 | DS CoE Finance Analyst | Pfizer |
+| Sat 2 Jan, 04:14 | Group Finance Business Partner/Project Accountant | Michael Page |
 | Sat 2 Jan, 03:20 | Assistant Financial Accountant | MERJE |
 | Sat 2 Jan, 03:17 | Risk Pricing Analyst | Policy Expert |
 | Sat 2 Jan, 03:17 | Assistant Accountant - PE Backed Retail Group | Altum Consulting |
@@ -3729,9 +3725,5 @@ Everything matched so far, newest first within each CV: [Finance (1319)](#financ
 | Sat 26 Dec, 07:15 | Financial Planning Analyst | BMS Group |
 | Sat 26 Dec, 07:14 | Manufacturing Accountant | Meridian Business Support |
 | Sat 26 Dec, 06:13 | Credit Strategy Analyst | iwoca |
-| Sat 26 Dec, 04:16 | Graduate trainee accountant 2027 | Old Mill |
-| Sat 26 Dec, 04:13 | Stock Management Accountant | Jobssistant |
-| Sat 26 Dec, 04:12 | Capital Modelling Risk Analyst | AIG |
-| Sat 26 Dec, 03:29 | Financial Controller (12 Months Fixed Term Contract) | BNP Paribas Asset Management |
 
 </details>
