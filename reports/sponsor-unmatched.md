@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2027-01-02 from https://assets.publishing.service.gov.uk/media/6b36134c783c967acaf71028/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-31.csv. 2640 firms checked, 1094 matched, 1546 not found.
+Register: downloaded 2027-01-02 from https://assets.publishing.service.gov.uk/media/6b36134c783c967acaf71028/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-31.csv. 2649 firms checked, 1098 matched, 1551 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1546)
+## Not found (1551)
 
 - &Dine
 - 01A Federal Reserve Bank of Boston
@@ -283,6 +283,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - CYA Ltd
 - CZ
 - Cabot Financial
+- Cairn Hotel Group
 - Calastone
 - Camber Morris - Quantitative Talent
 - Camden Recruitment Partners
@@ -1037,6 +1038,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Parkside Recruitment
 - Partners Group AG
 - Partou Childcare
+- Paul Boardman Associates
 - Pave Bank
 - Pavilion Recruitment Solutions
 - Pavion
@@ -1127,6 +1129,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Randstad Finance
 - Raymond James, Thorpe Park Leeds
 - Reading Industrial Pertemps
+- Real Life Options
 - Realise HR
 - Reckitt
 - Record Currency Management
@@ -1310,6 +1313,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - TD Securities
 - TEKsystems
 - TEMPLEWOOD RECRUITMENT LTD
+- THE ROOF GARDENS
 - THG Ingenuity
 - TIME Appointments Ltd
 - TMR Group Ltd
@@ -1417,6 +1421,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Ultimate Banking
 - Underwood Barron LLP
 - Undisclosed
+- Uniguest
 - Univar Solutions
 - University Hospitals Tees
 - UofL Health
@@ -1553,7 +1558,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - via ScotJobsNet
 - Şişecam
 
-## Matched automatically by close name; worth a glance (161)
+## Matched automatically by close name; worth a glance (163)
 
 - 3S Money → 3S Money Club Limited (prefix)
 - AVEVA → AVEVA Solutions Ltd (prefix)
@@ -1633,12 +1638,14 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Kitt → Kitt Technology Ltd (prefix)
 - Kroll → Kroll Advisory Ltd (prefix)
 - Kroo → Kroo Bank Ltd (prefix)
+- LGT → LGT Wealth Management UK LLP (prefix)
 - LHH → LHH Investments Ltd (prefix)
 - Ledger → Ledger Technologies UK LTD (prefix)
 - Legal & General → Legal & General Resources Ltd (prefix)
 - Levy → LEVY + PARTNERS LIMITED (prefix)
 - Life Services Group → Life Trading UK Limited (prefix)
 - Lightfoot → Lightfoot Advisors (prefix)
+- Look Ahead → Look Ahead Care and Support Ltd (prefix)
 - MediaKind → MediaKind Systems UK Limited (prefix)
 - Mercury → Mercury Capital (W12) LTD (prefix)
 - Metro → METRO BANK PLC (prefix)

@@ -5618,5 +5618,21 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.s1jobs.com/job/web-survey-associate-equity-research-127957700 | S1Jobs | Web Survey Associate Equity Research | Scotland | note: via S1Jobs
 - [ ] https://www.s1jobs.com/job/quantity-surveyor-127959213 | S1Jobs | Quantity Surveyor | Scotland | note: via S1Jobs
 - [ ] https://www.linkedin.com/jobs/view/undergraduate-business-controlling-financial-planning-reporting-analysis-at-targetjobs-uk-4507128385 | targetjobs UK | Undergraduate Business Controlling: Financial Planning, Reporting & Analysis | Birmingham, England, United Kingdom | posted: 2027-01-02 | note: via LinkedIn
+- [ ] https://www.adzuna.co.uk/jobs/details/6029274628 | Uniguest | Jr. Accountant | UK | posted: 2027-01-02 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/6028977612 | Paul Boardman Associates | Financial Controller | Manchester, Greater Manchester | posted: 2027-01-02 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6028976458 | Sand Cherry Associates | Accountant | UK | posted: 2027-01-02 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6028249836 | Cairn Hotel Group | Financial Controller - Double Tree by Hilton Newcastle Airport | Newcastle Upon Tyne, Tyne & Wear | posted: 2027-01-01 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6028247371 | THE ROOF GARDENS | Management Accountant - London | London, UK | posted: 2027-01-01 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6028247053 | Legends Global | Finance Business Partner - Aberdeen | Aberdeen, Aberdeenshire | posted: 2027-01-01 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6028245921 | Look Ahead | Systems Accountant - Islington, London | London, UK | posted: 2027-01-01 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6028187195 | LGT | Capital Markets Analyst | UK | posted: 2027-01-01 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6028186858 | Huntington | Credit Analyst - Corporate Banking | UK | posted: 2027-01-01 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6028186903 | Freddie Mac | Multifamily Capital Markets Analyst | UK | posted: 2027-01-01 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6028179656 | Dimensions | Commercial Accountant | UK | posted: 2027-01-01 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/details/6028037579 | Real Life Options | Assistant Accountant | Springboig, Glasgow | posted: 2027-01-01 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/6028032490 | DealGlobe | M&A Associate | The City, Central London | posted: 2027-01-01 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/6028032502 | JD.COM | Logistics Finance Business Partner | The City, Central London | posted: 2027-01-01 | note: via Adzuna
+- [ ] https://www.adzuna.co.uk/jobs/land/ad/6028032518 | One Ten Associates | Trading Assistant - Loans/CLO | London, UK | posted: 2027-01-01 | note: via Adzuna
+- [ ] https://www.linkedin.com/jobs/view/portfolio-analyst-at-neuberger-4507150043 | Neuberger | Portfolio Analyst | London Area, United Kingdom | posted: 2027-01-02 | note: via LinkedIn
 
 ## Processed

@@ -2297,6 +2297,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Cairn Hotel Group": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Calastone": {
    "licensed": false,
    "register_name": null,
@@ -3397,6 +3402,11 @@
    "register_name": "DE BEERS UK LIMITED",
    "match": "exact"
   },
+  "DealGlobe": {
+   "licensed": true,
+   "register_name": "Dealglobe Limited",
+   "match": "exact"
+  },
   "Debbie Burbage Recruitment": {
    "licensed": false,
    "register_name": null,
@@ -3491,6 +3501,11 @@
    "licensed": true,
    "register_name": "Dimensional Fund Advisors Ltd",
    "match": "alias"
+  },
+  "Dimensions": {
+   "licensed": true,
+   "register_name": "Dimensions (UK) Limited",
+   "match": "exact"
   },
   "Diocese of Lincoln": {
    "licensed": false,
@@ -6392,6 +6407,11 @@
    "register_name": "LGPS Central Limited",
    "match": "exact"
   },
+  "LGT": {
+   "licensed": true,
+   "register_name": "LGT Wealth Management UK LLP",
+   "match": "prefix"
+  },
   "LH Partners": {
    "licensed": false,
    "register_name": null,
@@ -6781,6 +6801,11 @@
    "licensed": true,
    "register_name": "London & Quadrant Housing Trust",
    "match": "exact"
+  },
+  "Look Ahead": {
+   "licensed": true,
+   "register_name": "Look Ahead Care and Support Ltd",
+   "match": "prefix"
   },
   "Look Ahead Care and Support": {
    "licensed": true,
@@ -8667,6 +8692,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Paul Boardman Associates": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Pave Bank": {
    "licensed": false,
    "register_name": null,
@@ -9438,6 +9468,11 @@
    "match": "prefix"
   },
   "Reading Industrial Pertemps": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Real Life Options": {
    "licensed": false,
    "register_name": null,
    "match": "none"
@@ -11122,6 +11157,11 @@
    "register_name": null,
    "match": "none"
   },
+  "THE ROOF GARDENS": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "THG": {
    "licensed": true,
    "register_name": "THG PLC",
@@ -12023,6 +12063,11 @@
    "match": "none"
   },
   "Undisclosed": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Uniguest": {
    "licensed": false,
    "register_name": null,
    "match": "none"
