@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sat 2 Jan, 05:27** (UK time) · **2042 open roles** at 1247 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sat 2 Jan, 06:28** (UK time) · **2041 open roles** at 1247 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,7 +10,7 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sat 2 Jan, 05:14** · hourly scan · checked 204 boards · **0 new roles**
+**Sat 2 Jan, 06:14** · hourly scan · checked 204 boards · **0 new roles**
 
 Nothing new this time. The last scan that found something was **Sat 2 Jan, 03:13** (1: Finance 1); open it in the scan log below.
 
@@ -18,7 +18,7 @@ Nothing new this time. The last scan that found something was **Sat 2 Jan, 03:13
 
 Best two open roles for each CV from the last 21 days at firms with a sponsor licence, ranked on title fit, junior level, how recent, London and sponsor licence. One pick per firm, so a role can be a pick for two CVs.
 
-**Finance (FP&A) CV** (222 matching)
+**Finance (FP&A) CV** (221 matching)
 
 1. [Junior Commercial Finance Business Partner SBH](https://diageo.wd3.myworkdayjobs.com/diageo_careers/job/London-England/Junior-Commercial-Finance-Business-Partner-SBH_JR1131384-1) · Diageo · London, England · posted 2026-12-15 · ✅
 2. [Commercial Finance Business Partner](https://www.linkedin.com/jobs/view/commercial-finance-business-partner-at-c-c-group-4503106235) · C&C Group · Greater Bristol Area, United Kingdom · posted 2026-12-21 · ✅
@@ -59,7 +59,7 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ### Saturday 2 January
 
-<sub>Nothing new at: 05:14, 04:13</sub>
+<sub>Nothing new at: 06:14, 05:14, 04:13</sub>
 
 <details>
 <summary><b>03:13</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
@@ -1267,22 +1267,11 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 <sub>Nothing new at: 09:41, 08:14, 07:13</sub>
 
-<details>
-<summary><b>06:12</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
-
-#### Finance (FP&A) CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| 2026-12-26 | [Junior Location Accountant- NEC](https://www.linkedin.com/jobs/view/junior-location-accountant-nec-at-levy-4506394208) | Levy | Birmingham, England, United Kingdom | ✅ |
-
-</details>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1316)](#finance-fpa-cv-1316) · [Credit (186)](#credit-cv-186) · [Equity (52)](#equity-cv-52) · [Investment (183)](#investment-ib--pe-cv-183) · [Consulting (32)](#consulting-cv-32) · [Real Estate (35)](#real-estate-cv-35) · [Fund (43)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-43) · [Other (195)](#other-fits-no-cv-closely-may-still-be-worth-a-look-195)
+Everything matched so far, newest first within each CV: [Finance (1315)](#finance-fpa-cv-1315) · [Credit (186)](#credit-cv-186) · [Equity (52)](#equity-cv-52) · [Investment (183)](#investment-ib--pe-cv-183) · [Consulting (32)](#consulting-cv-32) · [Real Estate (35)](#real-estate-cv-35) · [Fund (43)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-43) · [Other (195)](#other-fits-no-cv-closely-may-still-be-worth-a-look-195)
 
-### Finance (FP&A) CV: 1316
+### Finance (FP&A) CV: 1315
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -1660,7 +1649,6 @@ Everything matched so far, newest first within each CV: [Finance (1316)](#financ
 | 2026-12-18 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-claranet-4503986973) | Claranet | Gloucester, England, United Kingdom | ✅ |
 | 2026-12-18 | [Financial Management Accountant](https://www.linkedin.com/jobs/view/financial-management-accountant-at-investigo-4503990241) | Investigo | Stevenage, England, United Kingdom | ✅ |
 | 2026-12-18 | [Revenue Finance Business Partner](https://www.linkedin.com/jobs/view/revenue-finance-business-partner-at-equifax-4502972849) | Equifax | Nottingham, England, United Kingdom | ✅ |
-| 2026-12-18 | [Management Accountant - Grants](https://www.linkedin.com/jobs/view/management-accountant-grants-at-hays-4502958713) | Hays | Harpenden, England, United Kingdom | ✅ |
 | 2026-12-18 | [Trainee Accountant](https://www.linkedin.com/jobs/view/trainee-accountant-at-tc-group-4503984267) | TC Group | Portsmouth, England, United Kingdom | ✅ |
 | — | [Finance Business Partner](https://www.reed.co.uk/jobs/finance-business-partner/57697288) | VisionFR Ltd | London | ❔ |
 | 2026-12-18 | [Assistant Financial Accountant](https://www.linkedin.com/jobs/view/assistant-financial-accountant-at-the-university-of-edinburgh-4502560473) | The University of Edinburgh | Edinburgh, Scotland, United Kingdom | ✅ |
@@ -3371,6 +3359,7 @@ Everything matched so far, newest first within each CV: [Finance (1316)](#financ
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sat 2 Jan, 06:21 | Management Accountant - Grants | Hays |
 | Sat 2 Jan, 05:17 | Financial Controller | Lutyens Advisory |
 | Sat 2 Jan, 05:17 | Real Estate Debt Analyst | Nuveen, a TIAA company |
 | Sat 2 Jan, 04:25 | Investment Associate | AMS Public Sector Resourcing |
@@ -3724,6 +3713,5 @@ Everything matched so far, newest first within each CV: [Finance (1316)](#financ
 | Sat 26 Dec, 07:16 | Assistant Accountant/Accountant | Hays |
 | Sat 26 Dec, 07:15 | Financial Planning Analyst | BMS Group |
 | Sat 26 Dec, 07:14 | Manufacturing Accountant | Meridian Business Support |
-| Sat 26 Dec, 06:13 | Credit Strategy Analyst | iwoca |
 
 </details>
