@@ -5611,8 +5611,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.reed.co.uk/jobs/systematic-macro-quantitative-researcher-multi-strat-hedge-fund-efinancialcareers/57726258 | eFinancialCareers | Systematic Macro Quantitative Researcher Multi-Strat Hedge Fund - eFinancialCareers | London | note: via Reed
 - [ ] https://www.linkedin.com/jobs/view/client-accountant-at-stockport-nub-news-4506769898 | Stockport Nub News | Client Accountant | Stockport, England, United Kingdom | posted: 2027-01-01 | note: via LinkedIn
 - [ ] https://www.linkedin.com/jobs/view/management-accountant-at-fanatics-4499720108 | Fanatics | Management Accountant | Manchester, England, United Kingdom | posted: 2027-01-01 | note: via LinkedIn
-- [ ] https://www.linkedin.com/jobs/view/commercial-finance-business-partner-at-realise-hr-4507877873 | Realise HR | Commercial Finance Business Partner | Carlisle, England, United Kingdom | posted: 2027-01-01 | note: via LinkedIn
-- [ ] https://www.reed.co.uk/jobs/junior-trainee-accountant-a-genuine-role-that-will-develop-your-accounting-career/57721412 | Reed | Junior / Trainee Accountant - a genuine role that will develop your accounting career | Ipswich, Suffolk | note: via Reed
 - [ ] https://www.reed.co.uk/jobs/commercial-finance-broker/57723304 | Premier Jobs UK Limited | Commercial Finance Broker | Guildford, Surrey | posted: 2027-01-01 | note: via Reed
 
 ## Processed

@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sat 2 Jan, 00:29** (UK time) · **2053 open roles** at 1251 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sat 2 Jan, 00:56** (UK time) · **2053 open roles** at 1250 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,15 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sat 2 Jan, 00:18** · hourly scan · checked 204 boards · **3 new roles**
+**Sat 2 Jan, 00:43** · hourly scan · checked 204 boards · **1 new role**
 
-### Finance (FP&A) CV: 3
+### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2027-01-01 | [Commercial Finance Business Partner](https://www.linkedin.com/jobs/view/commercial-finance-business-partner-at-realise-hr-4507877873) | Realise HR | Carlisle, England, United Kingdom | ❔ |
 | 2027-01-01 | [Commercial Finance Broker](https://www.reed.co.uk/jobs/commercial-finance-broker/57723304) | Premier Jobs UK Limited | Guildford, Surrey | ❔ |
-| — | [Junior / Trainee Accountant - a genuine role that will develop your accounting career](https://www.reed.co.uk/jobs/junior-trainee-accountant-a-genuine-role-that-will-develop-your-accounting-career/57721412) | Reed | Ipswich, Suffolk | ❔ |
 
 ## Top picks for each CV
 
@@ -66,15 +64,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 ### Saturday 2 January
 
 <details>
-<summary><b>00:18</b> · hourly scan · <b>3 new</b> → Finance 3</summary>
+<summary><b>00:43</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
 
-#### Finance (FP&A) CV: 3
+#### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| 2027-01-01 | [Commercial Finance Business Partner](https://www.linkedin.com/jobs/view/commercial-finance-business-partner-at-realise-hr-4507877873) | Realise HR | Carlisle, England, United Kingdom | ❔ |
 | 2027-01-01 | [Commercial Finance Broker](https://www.reed.co.uk/jobs/commercial-finance-broker/57723304) | Premier Jobs UK Limited | Guildford, Surrey | ❔ |
-| — | [Junior / Trainee Accountant - a genuine role that will develop your accounting career](https://www.reed.co.uk/jobs/junior-trainee-accountant-a-genuine-role-that-will-develop-your-accounting-career/57721412) | Reed | Ipswich, Suffolk | ❔ |
 
 </details>
 
@@ -1277,9 +1273,9 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1324)](#finance-fpa-cv-1324) · [Credit (186)](#credit-cv-186) · [Equity (52)](#equity-cv-52) · [Investment (184)](#investment-ib--pe-cv-184) · [Consulting (32)](#consulting-cv-32) · [Real Estate (35)](#real-estate-cv-35) · [Fund (43)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-43) · [Other (197)](#other-fits-no-cv-closely-may-still-be-worth-a-look-197)
+Everything matched so far, newest first within each CV: [Finance (1323)](#finance-fpa-cv-1323) · [Credit (186)](#credit-cv-186) · [Equity (52)](#equity-cv-52) · [Investment (184)](#investment-ib--pe-cv-184) · [Consulting (32)](#consulting-cv-32) · [Real Estate (36)](#real-estate-cv-36) · [Fund (43)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-43) · [Other (197)](#other-fits-no-cv-closely-may-still-be-worth-a-look-197)
 
-### Finance (FP&A) CV: 1324
+### Finance (FP&A) CV: 1323
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -1666,7 +1662,6 @@ Everything matched so far, newest first within each CV: [Finance (1324)](#financ
 | 2026-12-18 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-john-wainwright-co-ltd-4503965424) | John Wainwright & Co Ltd | Shepton Mallet, England, United Kingdom | ❔ |
 | 2026-12-18 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-autoglass%C2%AE-4503978717) | Autoglass® | Bedford, England, United Kingdom | ❔ |
 | 2026-12-18 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-sig-insulation-dry-lining-4502098657) | SIG Insulation & Dry Lining | Manchester, England, United Kingdom | ❔ |
-| 2026-12-18 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-head4talent-4504107381) | Head4Talent | Cardiff, Wales, United Kingdom | ❔ |
 | 2026-12-18 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-ardeta-search-4504113824) | Ardeta Search | Barnsley, England, United Kingdom | ❔ |
 | 2026-12-18 | [Europe & LAC Retail Finance Business Partner](https://www.linkedin.com/jobs/view/europe-lac-retail-finance-business-partner-at-millerknoll-4502950942) | MillerKnoll | Melksham, England, United Kingdom | ❔ |
 | 2026-12-18 | [Junior Accountant/Mathematician - Quant Hedge Fund - London, UK](https://www.linkedin.com/jobs/view/junior-accountant-mathematician-quant-hedge-fund-london-uk-at-vennbridge-4500839497) | Vennbridge | London Area, United Kingdom | ❔ |
@@ -2220,7 +2215,6 @@ Everything matched so far, newest first within each CV: [Finance (1324)](#financ
 | — | [Financial Analyst](https://www.reed.co.uk/jobs/financial-analyst/57640888) | Tate Milton Keynes | Northampton, Northamptonshire | ❔ |
 | 2026-12-02 | [Transformation Finance Analyst](https://www.linkedin.com/jobs/view/transformation-finance-analyst-at-rentokil-initial-careers-4497655942) | Rentokil Initial Careers | Crawley, England, United Kingdom | ❔ |
 | 2026-12-02 | [FP&A Analyst](https://www.linkedin.com/jobs/view/fp-a-analyst-at-atari-4497670195) | Atari | Newcastle Upon Tyne, England, United Kingdom | ❔ |
-| 2026-12-02 | [Assistant Management Accountant](https://www.linkedin.com/jobs/view/assistant-management-accountant-at-scg-connected-4497662610) | SCG Connected | Dummer, England, United Kingdom | ❔ |
 | 2026-12-02 | [Finance Analyst (12 Month Fixed Term Contract)](https://www.linkedin.com/jobs/view/finance-analyst-12-month-fixed-term-contract-at-screwfix-4496954110) | Screwfix | Yeovil, England, United Kingdom | ❔ |
 | 2026-12-02 | [Financial Analyst](https://www.linkedin.com/jobs/view/financial-analyst-at-tate-recruitment-4496980299) | Tate Recruitment | Northampton, England, United Kingdom | ❔ |
 | 2026-12-02 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-speedy-hire-4495170727) | Speedy Hire | St Helens, England, United Kingdom | ✅ |
@@ -3375,26 +3369,24 @@ Everything matched so far, newest first within each CV: [Finance (1324)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>353 roles taken off the list because the firm closed the posting</summary>
+<summary>351 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
-| Sat 2 Jan, 00:29 | Assistant Management Accountant | RECfinancial |
-| Sat 2 Jan, 00:29 | Restructuring & Insolvency Associate (3PQE) | QED Legal |
-| Sat 2 Jan, 00:29 | Pricing Analyst - REMOTE | Prime Therapeutics |
-| Sat 2 Jan, 00:29 | Insolvency Advisor, Personal Debt Solutions | BDO |
-| Sat 2 Jan, 00:29 | Underwriting Analyst | Freddie Mac |
-| Sat 2 Jan, 00:29 | Analyst - Credit Risk | 01A Federal Reserve Bank of Boston |
-| Sat 2 Jan, 00:29 | Assistant Finance Analyst - 7 month FTC | Hackajob Ltd |
-| Sat 2 Jan, 00:29 | Rent and Service Charge Accountant | Sovini |
-| Sat 2 Jan, 00:29 | Financial Planning and Development Analyst | Sovini |
-| Sat 2 Jan, 00:29 | Commercial Finance Analyst | Vitae Financial Recruitment |
-| Sat 2 Jan, 00:29 | Client Accountant | Fisher German |
-| Sat 2 Jan, 00:29 | Customer Support Accountant | FreeAgent |
-| Sat 2 Jan, 00:21 | Portfolio Services Analyst - Asset Management | MERJE |
-| Sat 2 Jan, 00:21 | Financial Planning Analyst | LHH |
-| Sat 2 Jan, 00:21 | Finance Business Partner | Investigo |
-| Sat 2 Jan, 00:20 | Investment Fund Finance Accountant | Camden Recruitment Partners |
+| Sat 2 Jan, 00:56 | Assistant Management Accountant | RECfinancial |
+| Sat 2 Jan, 00:56 | Restructuring & Insolvency Associate (3PQE) | QED Legal |
+| Sat 2 Jan, 00:56 | Pricing Analyst - REMOTE | Prime Therapeutics |
+| Sat 2 Jan, 00:56 | Insolvency Advisor, Personal Debt Solutions | BDO |
+| Sat 2 Jan, 00:56 | Underwriting Analyst | Freddie Mac |
+| Sat 2 Jan, 00:56 | Analyst - Credit Risk | 01A Federal Reserve Bank of Boston |
+| Sat 2 Jan, 00:56 | Assistant Finance Analyst - 7 month FTC | Hackajob Ltd |
+| Sat 2 Jan, 00:56 | Rent and Service Charge Accountant | Sovini |
+| Sat 2 Jan, 00:56 | Financial Planning and Development Analyst | Sovini |
+| Sat 2 Jan, 00:56 | Commercial Finance Analyst | Vitae Financial Recruitment |
+| Sat 2 Jan, 00:56 | Client Accountant | Fisher German |
+| Sat 2 Jan, 00:56 | Customer Support Accountant | FreeAgent |
+| Sat 2 Jan, 00:46 | Assistant Management Accountant | SCG Connected |
+| Sat 2 Jan, 00:45 | Management Accountant | Head4Talent |
 | Fri 1 Jan, 21:23 | Commercial Finance Business Partner | Otto James Consulting |
 | Fri 1 Jan, 21:15 | Revenue & Pricing Analyst | Investigo |
 | Fri 1 Jan, 21:14 | Management Accountant | LHH |
