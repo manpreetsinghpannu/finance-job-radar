@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sat 2 Jan, 09:29** (UK time) · **2038 open roles** at 1245 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sat 2 Jan, 10:23** (UK time) · **2039 open roles** at 1245 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,13 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sat 2 Jan, 09:14** · hourly scan · checked 204 boards · **1 new role**
+**Sat 2 Jan, 10:14** · hourly scan · checked 204 boards · **1 new role**
 
-### Other (fits no CV closely, may still be worth a look): 1
+### Finance (FP&A) CV: 1
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
-| — | [Quantity Surveyor](https://www.s1jobs.com/job/quantity-surveyor-127959213) | S1Jobs | Scotland | ❔ |
+| 2027-01-02 | [Undergraduate Business Controlling: Financial Planning, Reporting & Analysis](https://www.linkedin.com/jobs/view/undergraduate-business-controlling-financial-planning-reporting-analysis-at-targetjobs-uk-4507128385) | targetjobs UK | Birmingham, England, United Kingdom | ❔ |
 
 ## Top picks for each CV
 
@@ -62,6 +62,17 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Saturday 2 January
+
+<details>
+<summary><b>10:14</b> · hourly scan · <b>1 new</b> → Finance 1</summary>
+
+#### Finance (FP&A) CV: 1
+
+| Posted | Role | Firm | Location | Sponsor |
+|---|---|---|---|---|
+| 2027-01-02 | [Undergraduate Business Controlling: Financial Planning, Reporting & Analysis](https://www.linkedin.com/jobs/view/undergraduate-business-controlling-financial-planning-reporting-analysis-at-targetjobs-uk-4507128385) | targetjobs UK | Birmingham, England, United Kingdom | ❔ |
+
+</details>
 
 <details>
 <summary><b>09:14</b> · hourly scan · <b>1 new</b> → Other 1</summary>
@@ -1293,16 +1304,15 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 09:41</sub>
-
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1313)](#finance-fpa-cv-1313) · [Credit (185)](#credit-cv-185) · [Equity (53)](#equity-cv-53) · [Investment (182)](#investment-ib--pe-cv-182) · [Consulting (32)](#consulting-cv-32) · [Real Estate (35)](#real-estate-cv-35) · [Fund (43)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-43) · [Other (195)](#other-fits-no-cv-closely-may-still-be-worth-a-look-195)
+Everything matched so far, newest first within each CV: [Finance (1314)](#finance-fpa-cv-1314) · [Credit (185)](#credit-cv-185) · [Equity (53)](#equity-cv-53) · [Investment (182)](#investment-ib--pe-cv-182) · [Consulting (32)](#consulting-cv-32) · [Real Estate (35)](#real-estate-cv-35) · [Fund (43)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-43) · [Other (195)](#other-fits-no-cv-closely-may-still-be-worth-a-look-195)
 
-### Finance (FP&A) CV: 1313
+### Finance (FP&A) CV: 1314
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
+| 2027-01-02 | [Undergraduate Business Controlling: Financial Planning, Reporting & Analysis](https://www.linkedin.com/jobs/view/undergraduate-business-controlling-financial-planning-reporting-analysis-at-targetjobs-uk-4507128385) | targetjobs UK | Birmingham, England, United Kingdom | ❔ |
 | — | [Junior / Trainee Accountant - a genuine role that will develop your accounting career](https://www.reed.co.uk/jobs/junior-trainee-accountant-a-genuine-role-that-will-develop-your-accounting-career/57721412) | Reed | Ipswich, Suffolk | ❔ |
 | 2027-01-01 | [Commercial Finance Business Partner](https://www.linkedin.com/jobs/view/commercial-finance-business-partner-at-realise-hr-4507877873) | Realise HR | Carlisle, England, United Kingdom | ❔ |
 | 2027-01-01 | [Assistant Management Accountant](https://www.adzuna.co.uk/jobs/land/ad/6027431282) | Prince Personnel Limited | UK | ❔ |

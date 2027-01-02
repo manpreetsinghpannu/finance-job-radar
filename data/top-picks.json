@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T09:29:35.390Z",
+ "generated_at": "2027-01-02T10:23:23.444Z",
  "order": [
   "finance",
   "credit",
@@ -10433,6 +10433,11 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
+  },
+  "https://www.linkedin.com/jobs/view/undergraduate-business-controlling-financial-planning-reporting-analysis-at-targetjobs-uk-4507128385": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
   }
  }
 }
