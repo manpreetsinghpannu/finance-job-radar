@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T04:27:46.907Z",
+ "generated_at": "2027-01-02T05:27:21.786Z",
  "order": [
   "finance",
   "credit",
@@ -3234,11 +3234,6 @@
    "cv": "Credit CV",
    "score": 15
   },
-  "https://www.linkedin.com/jobs/view/financial-controller-at-lutyens-advisory-4496393718": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 2
-  },
   "https://www.linkedin.com/jobs/view/accountant-financial-reporting-strategy-at-nottingham-city-council-4494564096": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -3938,11 +3933,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/real-estate-debt-analyst-at-nuveen-a-tiaa-company-4497305629": {
-   "id": "real_estate",
-   "cv": "Real Estate CV",
-   "score": 15
   },
   "https://www.linkedin.com/jobs/view/management-accountant-at-corona-energy-4498189404": {
    "id": "finance",
