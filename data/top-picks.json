@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T23:35:44.444Z",
+ "generated_at": "2027-01-02T00:29:10.925Z",
  "order": [
   "finance",
   "credit",
@@ -24,7 +24,7 @@
   {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
-   "matching": 244,
+   "matching": 223,
    "picks": [
     {
      "title": "Junior Commercial Finance Business Partner SBH",
@@ -40,15 +40,15 @@
      "sponsor": true
     },
     {
-     "title": "Commercial Finance Analyst",
-     "company": "Multiverse",
-     "location": "London · UK · Remote",
-     "posted": "2026-12-11",
-     "url": "https://jobs.ashbyhq.com/multiverse/442c664c-b377-44d0-b820-1e766466ebc0",
-     "score": 28,
+     "title": "Commercial Finance Business Partner",
+     "company": "C&C Group",
+     "location": "Greater Bristol Area, United Kingdom",
+     "posted": "2026-12-21",
+     "url": "https://www.linkedin.com/jobs/view/commercial-finance-business-partner-at-c-c-group-4503106235",
+     "score": 23,
      "why": [
-      "Finance Analyst",
-      "Commercial Finance"
+      "Commercial Finance",
+      "Finance Business Partner"
      ],
      "sponsor": true
     }
@@ -57,7 +57,7 @@
   {
    "id": "credit",
    "cv": "Credit CV",
-   "matching": 40,
+   "matching": 34,
    "picks": [
     {
      "title": "Commercial Credit Risk Analyst",
@@ -90,7 +90,7 @@
   {
    "id": "equity",
    "cv": "Equity CV",
-   "matching": 14,
+   "matching": 13,
    "picks": [
     {
      "title": "Research Analyst",
@@ -121,7 +121,7 @@
   {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
-   "matching": 43,
+   "matching": 39,
    "picks": [
     {
      "title": "Executive, Corporate Finance",
@@ -183,7 +183,7 @@
   {
    "id": "real_estate",
    "cv": "Real Estate CV",
-   "matching": 14,
+   "matching": 13,
    "picks": [
     {
      "title": "Associate / Senior Associate - Restructuring, Real Estate",
@@ -2859,6 +2859,11 @@
    "cv": "Investment (IB / PE) CV",
    "score": 15
   },
+  "https://www.linkedin.com/jobs/view/management-accountant-at-balfour-beatty-plc-4494203887": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 10
+  },
   "https://www.linkedin.com/jobs/view/analyst-ii-restructuring-at-kroll-4477716412": {
    "id": "investment",
    "cv": "Investment (IB / PE) CV",
@@ -3143,11 +3148,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 8
-  },
-  "https://www.linkedin.com/jobs/view/portfolio-services-analyst-asset-management-at-merje-4494516502": {
-   "id": "real_estate",
-   "cv": "Real Estate CV",
-   "score": 9
   },
   "https://www.reed.co.uk/jobs/assistant-accountant/57624695": {
    "id": "finance",
@@ -3509,11 +3509,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 13
   },
-  "https://www.linkedin.com/jobs/view/finance-business-partner-at-investigo-4497632404": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 13
-  },
   "https://www.linkedin.com/jobs/view/management-accountant-at-octapharma-4497639009": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -3579,11 +3574,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 4
   },
-  "https://www.linkedin.com/jobs/view/financial-planning-analyst-at-lhh-4495189733": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 17
-  },
   "https://www.linkedin.com/jobs/view/assistant-accountant-cma-at-vertu-motors-plc-4488698240": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -3638,11 +3628,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 14
-  },
-  "https://www.linkedin.com/jobs/view/investment-fund-finance-accountant-at-camden-recruitment-partners-4497666374": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 5
   },
   "https://www.linkedin.com/jobs/view/assistant-management-accountant-at-scg-connected-4497662610": {
    "id": "finance",
@@ -9969,16 +9954,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 7
   },
-  "https://www.adzuna.co.uk/jobs/details/6024302294": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 16
-  },
-  "https://www.adzuna.co.uk/jobs/details/6024102245": {
-   "id": "investment",
-   "cv": "Investment (IB / PE) CV",
-   "score": 8
-  },
   "https://www.linkedin.com/jobs/view/scuk-project-accountant-at-santander-consumer-uk-plc-4507008638": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -10138,56 +10113,6 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
-  },
-  "https://www.adzuna.co.uk/jobs/details/6024568567": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
-  },
-  "https://www.adzuna.co.uk/jobs/details/6024567878": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 9
-  },
-  "https://www.adzuna.co.uk/jobs/details/6024567664": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 16
-  },
-  "https://www.adzuna.co.uk/jobs/details/6024567626": {
-   "id": "credit",
-   "cv": "Credit CV",
-   "score": 16
-  },
-  "https://www.adzuna.co.uk/jobs/details/6024566662": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 19
-  },
-  "https://www.adzuna.co.uk/jobs/details/6024566164": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 6
-  },
-  "https://www.adzuna.co.uk/jobs/details/6024566042": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 16
-  },
-  "https://www.adzuna.co.uk/jobs/details/6024531736": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 26
-  },
-  "https://www.adzuna.co.uk/jobs/details/6024433519": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 6
-  },
-  "https://www.adzuna.co.uk/jobs/details/6024433561": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 6
   },
   "https://careers.ey.com/ey/job/Consultant-junior-en-mod%C3%A9lisation-quantitative-HF/1469783033/": {
    "id": "consulting",
@@ -10568,6 +10493,21 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 17
+  },
+  "https://www.linkedin.com/jobs/view/commercial-finance-business-partner-at-realise-hr-4507877873": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 24
+  },
+  "https://www.reed.co.uk/jobs/junior-trainee-accountant-a-genuine-role-that-will-develop-your-accounting-career/57721412": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
+  },
+  "https://www.reed.co.uk/jobs/commercial-finance-broker/57723304": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 14
   }
  }
 }

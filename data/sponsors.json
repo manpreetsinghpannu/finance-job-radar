@@ -1,5 +1,5 @@
 {
- "source": "UK Home Office register of licensed sponsors (Skilled Worker), downloaded 2026-12-26 from https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv",
+ "source": "UK Home Office register of licensed sponsors (Skilled Worker), downloaded 2027-01-02 from https://assets.publishing.service.gov.uk/media/6b36134c783c967acaf71028/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-31.csv",
  "note": "A licence does not mean a given role will sponsor; check the advert.",
  "firms": {
   "&Dine": {
@@ -4384,7 +4384,7 @@
   },
   "Freetrade": {
    "licensed": true,
-   "register_name": "Freetrade Limited",
+   "register_name": "FREETRADE LIMITED",
    "match": "alias"
   },
   "Freshminds": {
@@ -5979,7 +5979,7 @@
   },
   "Jack Morton Worldwide": {
    "licensed": true,
-   "register_name": "Jack Morton Worldwide",
+   "register_name": "Jack Morton Worldwide Limited",
    "match": "exact"
   },
   "Jacob Grey": {
@@ -7963,9 +7963,9 @@
    "match": "none"
   },
   "Next Generation Ltd": {
-   "licensed": true,
-   "register_name": "Next Generation ICT LTD (TA Fractional Teams)",
-   "match": "prefix"
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
   },
   "Next Ventures": {
    "licensed": true,
@@ -9017,6 +9017,11 @@
    "register_name": "Premier Foods",
    "match": "exact"
   },
+  "Premier Jobs UK Limited": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
   "Premier Research": {
    "licensed": true,
    "register_name": "Premier Research Group Limited",
@@ -9428,6 +9433,11 @@
    "match": "prefix"
   },
   "Reading Industrial Pertemps": {
+   "licensed": false,
+   "register_name": null,
+   "match": "none"
+  },
+  "Realise HR": {
    "licensed": false,
    "register_name": null,
    "match": "none"

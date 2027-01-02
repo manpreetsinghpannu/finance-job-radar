@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2026-12-26 from https://assets.publishing.service.gov.uk/media/6b2ce5edcca583e1904cd448/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-24.csv. 2637 firms checked, 1094 matched, 1543 not found.
+Register: downloaded 2027-01-02 from https://assets.publishing.service.gov.uk/media/6b36134c783c967acaf71028/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-31.csv. 2639 firms checked, 1093 matched, 1546 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1543)
+## Not found (1546)
 
 - &Dine
 - 01A Federal Reserve Bank of Boston
@@ -957,6 +957,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Newstaff Employment
 - Nexans
 - Next Best Move
+- Next Generation Ltd
 - Nexus Jobs
 - Nexus Jobs Limited
 - Nicholl Oil Group
@@ -1075,6 +1076,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Praxis Group
 - Precept Recruit
 - Premier Estates Limited
+- Premier Jobs UK Limited
 - Prevail Partners Limited
 - Preventx
 - Prime Personnel
@@ -1125,6 +1127,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - Randstad Finance
 - Raymond James, Thorpe Park Leeds
 - Reading Industrial Pertemps
+- Realise HR
 - Reckitt
 - Record Currency Management
 - Recruiit
@@ -1550,7 +1553,7 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - via ScotJobsNet
 - Şişecam
 
-## Matched automatically by close name; worth a glance (162)
+## Matched automatically by close name; worth a glance (161)
 
 - 3S Money → 3S Money Club Limited (prefix)
 - AVEVA → AVEVA Solutions Ltd (prefix)
@@ -1645,7 +1648,6 @@ Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a fi
 - National Gas → National Gas Transmission plc (prefix)
 - Navan → Navan Labs UK Limited (prefix)
 - Network Rail → Network Rail Infrastructure (prefix)
-- Next Generation Ltd → Next Generation ICT LTD (TA Fractional Teams) (prefix)
 - Nigel Wright Group → Nigel Wright Consultancy Limited (prefix)
 - Nium → Nium Fintech Ltd (prefix)
 - Norfolk and Norwich University Hospital → Norfolk and Norwich University Hospitals NHS Foundation Trust (prefix)
