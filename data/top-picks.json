@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T02:29:57.798Z",
+ "generated_at": "2027-01-02T03:28:53.686Z",
  "order": [
   "finance",
   "credit",
@@ -3164,20 +3164,10 @@
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
   },
-  "https://www.linkedin.com/jobs/view/assistant-financial-accountant-at-merje-4494550061": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 8
-  },
   "https://www.linkedin.com/jobs/view/finance-business-partner-at-whitetree-4496341321": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 7
-  },
-  "https://www.linkedin.com/jobs/view/assistant-accountant-pe-backed-retail-group-at-altum-consulting-4496360065": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 6
   },
   "https://www.linkedin.com/jobs/view/equity-financial-accountant-at-triple-point-4496350759": {
    "id": "finance",
@@ -3464,11 +3454,6 @@
    "cv": "Finance (FP&A) CV",
    "score": 10
   },
-  "https://www.linkedin.com/jobs/view/risk-pricing-analyst-at-policy-expert-4496780395": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 6
-  },
   "https://www.linkedin.com/jobs/view/assistant-management-accountant-at-metropolitan-gaming-4495101657": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
@@ -3718,11 +3703,6 @@
    "id": "equity",
    "cv": "Equity CV",
    "score": 25
-  },
-  "https://www.linkedin.com/jobs/view/commercial-analyst-at-sage-4497689896": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
   },
   "https://www.reed.co.uk/jobs/management-accountant/57644677": {
    "id": "finance",
@@ -4130,11 +4110,6 @@
    "score": 13
   },
   "https://www.linkedin.com/jobs/view/assistant-accountant-at-taxassist-accountants-4498516360": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 11
-  },
-  "https://www.linkedin.com/jobs/view/assistant-accountant-at-nottinghamshire-county-council-4498530066": {
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 11
@@ -10498,6 +10473,11 @@
    "id": "finance",
    "cv": "Finance (FP&A) CV",
    "score": 18
+  },
+  "https://www.reed.co.uk/jobs/junior-trainee-accountant-a-genuine-role-that-will-develop-your-accounting-career/57721412": {
+   "id": "finance",
+   "cv": "Finance (FP&A) CV",
+   "score": 8
   }
  }
 }
