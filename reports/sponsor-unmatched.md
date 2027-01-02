@@ -1,10 +1,10 @@
 # Sponsor licence: firms to review
 
-Register: downloaded 2027-01-02 from https://assets.publishing.service.gov.uk/media/6b36134c783c967acaf71028/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-31.csv. 2638 firms checked, 1093 matched, 1545 not found.
+Register: downloaded 2027-01-02 from https://assets.publishing.service.gov.uk/media/6b36134c783c967acaf71028/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-31.csv. 2640 firms checked, 1094 matched, 1546 not found.
 
 Roles at firms **not found** are kept on JOBS.md but not sent as alerts. If a firm here does hold a licence under a different name, add it to `sponsor-aliases.yml` (firm: "Register Name Ltd").
 
-## Not found (1545)
+## Not found (1546)
 
 - &Dine
 - 01A Federal Reserve Bank of Boston

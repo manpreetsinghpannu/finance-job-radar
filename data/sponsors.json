@@ -5257,6 +5257,11 @@
    "register_name": null,
    "match": "none"
   },
+  "Helsing": {
+   "licensed": true,
+   "register_name": "Helsing Limited",
+   "match": "exact"
+  },
   "Henderson Loggie": {
    "licensed": false,
    "register_name": null,
