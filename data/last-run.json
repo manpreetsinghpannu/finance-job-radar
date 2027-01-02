@@ -1,29 +1,17 @@
 {
-  "finished_at": "2027-01-02T07:25:56.154Z",
+  "finished_at": "2027-01-02T08:26:00.468Z",
   "alerts_configured": {
     "ntfy": true,
     "slack": false
   },
   "boards_scanned": 204,
-  "postings_seen": 23865,
-  "filtered_out": 23856,
-  "new_matches": 1,
-  "boards_failed": 88,
+  "postings_seen": 23645,
+  "filtered_out": 23636,
+  "new_matches": 0,
+  "boards_failed": 96,
   "failed": [
     {
       "company": "Lloyds Banking Group",
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
-      "company": "RBC (Early Talent)",
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
-      "company": "Barclays",
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
-      "company": "Lloyds Banking Group (Graduates)",
       "error": "HTTP 429 Too Many Requests"
     },
     {
@@ -35,7 +23,11 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
-      "company": "RBC",
+      "company": "RBC (Early Talent)",
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
+      "company": "Lloyds Banking Group (Graduates)",
       "error": "HTTP 429 Too Many Requests"
     },
     {
@@ -47,24 +39,64 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
-      "company": "PJT Partners",
+      "company": "RBC",
       "error": "HTTP 429 Too Many Requests"
     },
     {
-      "company": "Moelis (University)",
+      "company": "Barclays",
       "error": "HTTP 429 Too Many Requests"
     },
     {
       "company": "Moelis",
-      "error": "HTTP 429 Too Many Requests"
+      "error": "fetch failed"
     },
     {
       "company": "BlackRock",
-      "error": "HTTP 429 Too Many Requests"
+      "error": "fetch failed"
+    },
+    {
+      "company": "Moelis (University)",
+      "error": "fetch failed"
+    },
+    {
+      "company": "PJT Partners",
+      "error": "fetch failed"
+    },
+    {
+      "company": "Invesco (Early Careers)",
+      "error": "fetch failed"
+    },
+    {
+      "company": "Invesco",
+      "error": "fetch failed"
+    },
+    {
+      "company": "Aviva Investors",
+      "error": "fetch failed"
+    },
+    {
+      "company": "Vanguard",
+      "error": "fetch failed"
+    },
+    {
+      "company": "Franklin Templeton",
+      "error": "fetch failed"
+    },
+    {
+      "company": "T. Rowe Price",
+      "error": "fetch failed"
     },
     {
       "company": "MUFG",
       "error": "HTTP 429 Too Many Requests"
+    },
+    {
+      "company": "Wellington Management (Campus)",
+      "error": "fetch failed"
+    },
+    {
+      "company": "Wellington Management",
+      "error": "fetch failed"
     },
     {
       "company": "Lombard Odier",
@@ -83,35 +115,27 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
-      "company": "Invesco",
+      "company": "Blackstone (Campus)",
+      "error": "fetch failed"
+    },
+    {
+      "company": "PIMCO",
+      "error": "fetch failed"
+    },
+    {
+      "company": "Fidelity International",
       "error": "HTTP 429 Too Many Requests"
     },
     {
-      "company": "Invesco (Early Careers)",
-      "error": "HTTP 429 Too Many Requests"
+      "company": "Dimensional Fund Advisors",
+      "error": "fetch failed"
     },
     {
-      "company": "Aviva Investors",
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
-      "company": "Franklin Templeton",
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
-      "company": "Vanguard",
-      "error": "HTTP 429 Too Many Requests"
+      "company": "MFS",
+      "error": "fetch failed"
     },
     {
       "company": "Baillie Gifford",
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
-      "company": "T. Rowe Price",
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
-      "company": "Wellington Management",
       "error": "HTTP 429 Too Many Requests"
     },
     {
@@ -119,31 +143,7 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
-      "company": "Wellington Management (Campus)",
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
-      "company": "PIMCO",
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
-      "company": "MFS",
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
-      "company": "Dimensional Fund Advisors",
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
       "company": "Blackstone",
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
-      "company": "Blackstone (Campus)",
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
-      "company": "Hargreaves Lansdown",
       "error": "HTTP 429 Too Many Requests"
     },
     {
@@ -151,19 +151,19 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
-      "company": "ICG",
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
       "company": "Bain Capital",
       "error": "HTTP 429 Too Many Requests"
     },
     {
-      "company": "Ardian",
+      "company": "ICG",
       "error": "HTTP 429 Too Many Requests"
     },
     {
-      "company": "Brevan Howard",
+      "company": "Hargreaves Lansdown",
+      "error": "fetch failed"
+    },
+    {
+      "company": "Ardian",
       "error": "HTTP 429 Too Many Requests"
     },
     {
@@ -171,12 +171,24 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
+      "company": "Brevan Howard",
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
       "company": "S&P Global",
+      "error": "fetch failed"
+    },
+    {
+      "company": "LSEG",
       "error": "HTTP 429 Too Many Requests"
     },
     {
       "company": "Nasdaq",
       "error": "HTTP 429 Too Many Requests"
+    },
+    {
+      "company": "Simply Business",
+      "error": "fetch failed"
     },
     {
       "company": "CME Group",
@@ -195,8 +207,20 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
-      "company": "Simply Business",
+      "company": "CMC Markets",
       "error": "HTTP 429 Too Many Requests"
+    },
+    {
+      "company": "Marsh McLennan",
+      "error": "fetch failed"
+    },
+    {
+      "company": "Mastercard",
+      "error": "fetch failed"
+    },
+    {
+      "company": "PayPal",
+      "error": "fetch failed"
     },
     {
       "company": "Hiscox",
@@ -205,6 +229,14 @@
     {
       "company": "Lloyd's of London",
       "error": "HTTP 429 Too Many Requests"
+    },
+    {
+      "company": "Visa",
+      "error": "fetch failed"
+    },
+    {
+      "company": "Lendable",
+      "error": "HTTP 404 Not Found"
     },
     {
       "company": "PwC (Experienced)",
@@ -219,23 +251,7 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
-      "company": "Visa",
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
-      "company": "Lendable",
-      "error": "HTTP 404 Not Found"
-    },
-    {
-      "company": "Accenture",
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
       "company": "Worldpay",
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
-      "company": "PayPal",
       "error": "HTTP 429 Too Many Requests"
     },
     {
@@ -243,11 +259,11 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
-      "company": "AstraZeneca (Emerging Talent)",
+      "company": "AstraZeneca",
       "error": "HTTP 429 Too Many Requests"
     },
     {
-      "company": "AstraZeneca",
+      "company": "AstraZeneca (Emerging Talent)",
       "error": "HTTP 429 Too Many Requests"
     },
     {
@@ -255,7 +271,15 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
+      "company": "Houlihan Lokey (Campus)",
+      "error": "fetch failed"
+    },
+    {
       "company": "Unilever (Early Careers)",
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
+      "company": "Diageo",
       "error": "HTTP 429 Too Many Requests"
     },
     {
@@ -267,19 +291,19 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
-      "company": "Rolls-Royce",
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
-      "company": "Houlihan Lokey (Campus)",
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
       "company": "Houlihan Lokey (Lateral)",
       "error": "HTTP 429 Too Many Requests"
     },
     {
+      "company": "Rolls-Royce",
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
       "company": "Sky",
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
+      "company": "BBVA",
       "error": "HTTP 429 Too Many Requests"
     },
     {
@@ -291,10 +315,6 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
-      "company": "Universal Music UK",
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
       "company": "MS Amlin",
       "error": "HTTP 429 Too Many Requests"
     },
@@ -303,7 +323,7 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
-      "company": "Landsec",
+      "company": "Universal Music UK",
       "error": "HTTP 429 Too Many Requests"
     },
     {
@@ -312,6 +332,14 @@
     },
     {
       "company": "OSB Group",
+      "error": "fetch failed"
+    },
+    {
+      "company": "Landsec",
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
+      "company": "Perella Weinberg",
       "error": "fetch failed"
     },
     {
@@ -343,6 +371,10 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
+      "company": "Calastone",
+      "error": "fetch failed"
+    },
+    {
       "company": "M&G",
       "error": "HTTP 429 Too Many Requests"
     },
@@ -351,16 +383,16 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
+      "company": "ICF",
+      "error": "fetch failed"
+    },
+    {
       "company": "AXA UK",
       "error": "fetch failed"
     },
     {
       "company": "Bank of America",
       "error": "HTTP 403 Forbidden"
-    },
-    {
-      "company": "Kearney",
-      "error": "HTTP 429 Too Many Requests"
     }
   ]
 }

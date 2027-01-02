@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T07:25:54.899Z",
+ "generated_at": "2027-01-02T08:25:59.042Z",
  "order": [
   "finance",
   "credit",
@@ -4093,11 +4093,6 @@
    "id": "other",
    "cv": "Other (fits no CV closely, may still be worth a look)",
    "score": 0
-  },
-  "https://www.reed.co.uk/jobs/finance-business-partner/57650114": {
-   "id": "finance",
-   "cv": "Finance (FP&A) CV",
-   "score": 10
   },
   "https://www.linkedin.com/jobs/view/valuations-analyst-graduate-scheme-aca-thames-valley-september-2027-at-targetjobs-uk-4497516679": {
    "id": "other",

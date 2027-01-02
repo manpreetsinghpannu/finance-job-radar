@@ -1,6 +1,6 @@
 # Finance jobs found
 
-Updated **Sat 2 Jan, 07:25** (UK time) · **2039 open roles** at 1245 firms · the radar checks every board at about 17 minutes past each hour.
+Updated **Sat 2 Jan, 08:25** (UK time) · **2038 open roles** at 1245 firms · the radar checks every board at about 17 minutes past each hour.
 
 Postings that are taken down are removed automatically: every listed role is re-checked about every 3 hours (JPMorgan, Next and other Oracle sites included; a few custom sites like Morgan Stanley's can't be checked).
 
@@ -10,13 +10,9 @@ Each role is filed under the **one CV it fits best**, or under **Other**. ✅ = 
 
 ## Latest scan
 
-**Sat 2 Jan, 07:14** · hourly scan · checked 204 boards · **1 new role**
+**Sat 2 Jan, 08:13** · hourly scan · checked 204 boards · **0 new roles**
 
-### Equity CV: 1
-
-| Posted | Role | Firm | Location | Sponsor |
-|---|---|---|---|---|
-| — | [Web Survey Associate Equity Research](https://www.s1jobs.com/job/web-survey-associate-equity-research-127957700) | S1Jobs | Scotland | ❔ |
+Nothing new this time. The last scan that found something was **Sat 2 Jan, 07:14** (1: Equity 1); open it in the scan log below.
 
 ## Top picks for each CV
 
@@ -62,6 +58,8 @@ Best two open roles for each CV from the last 21 days at firms with a sponsor li
 Newest first. Tap a scan to see what it found. Scans that found nothing are listed on one line per day.
 
 ### Saturday 2 January
+
+<sub>Nothing new at: 08:13</sub>
 
 <details>
 <summary><b>07:14</b> · hourly scan · <b>1 new</b> → Equity 1</summary>
@@ -1280,13 +1278,13 @@ Newest first. Tap a scan to see what it found. Scans that found nothing are list
 
 </details>
 
-<sub>Nothing new at: 09:41, 08:14</sub>
+<sub>Nothing new at: 09:41</sub>
 
 ## All open roles by CV
 
-Everything matched so far, newest first within each CV: [Finance (1314)](#finance-fpa-cv-1314) · [Credit (185)](#credit-cv-185) · [Equity (53)](#equity-cv-53) · [Investment (182)](#investment-ib--pe-cv-182) · [Consulting (32)](#consulting-cv-32) · [Real Estate (35)](#real-estate-cv-35) · [Fund (43)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-43) · [Other (195)](#other-fits-no-cv-closely-may-still-be-worth-a-look-195)
+Everything matched so far, newest first within each CV: [Finance (1313)](#finance-fpa-cv-1313) · [Credit (185)](#credit-cv-185) · [Equity (53)](#equity-cv-53) · [Investment (182)](#investment-ib--pe-cv-182) · [Consulting (32)](#consulting-cv-32) · [Real Estate (35)](#real-estate-cv-35) · [Fund (43)](#fund-cv-written-for-india-tweak-the-header-for-uk-roles-43) · [Other (195)](#other-fits-no-cv-closely-may-still-be-worth-a-look-195)
 
-### Finance (FP&A) CV: 1314
+### Finance (FP&A) CV: 1313
 
 | Posted | Role | Firm | Location | Sponsor |
 |---|---|---|---|---|
@@ -2145,7 +2143,6 @@ Everything matched so far, newest first within each CV: [Finance (1314)](#financ
 | 2026-12-04 | [Assistant Accountant](https://www.linkedin.com/jobs/view/assistant-accountant-at-taxassist-accountants-4498516360) | TaxAssist Accountants | Peterborough, England, United Kingdom | ✅ |
 | 2026-12-04 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-the-roof-gardens-4497597060) | The Roof Gardens | London, England, United Kingdom | ❔ |
 | 2026-12-04 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-white-horse-employment-4495781847) | White Horse Employment | Chippenham, England, United Kingdom | ❔ |
-| — | [Finance Business Partner](https://www.reed.co.uk/jobs/finance-business-partner/57650114) | Farrer Barnes Limited | Sittingbourne, Kent | ❔ |
 | 2026-12-04 | [Finance Business Partner](https://www.linkedin.com/jobs/view/finance-business-partner-at-tiptopjob-4498535518) | TipTopJob | Lincolnshire, England, United Kingdom | ❔ |
 | 2026-12-04 | [Branch Finance Business Partner](https://www.linkedin.com/jobs/view/branch-finance-business-partner-at-the-vella-group-repair-centres-4498536525) | The Vella Group Repair Centres | Bristol, England, United Kingdom | ❔ |
 | 2026-12-04 | [Management Accountant](https://www.linkedin.com/jobs/view/management-accountant-at-lusona-consultancy-4496109186) | Lusona Consultancy | Glasgow, Scotland, United Kingdom | ❔ |
@@ -3368,10 +3365,11 @@ Everything matched so far, newest first within each CV: [Finance (1314)](#financ
 ## Removed: posting closed (last 7 days)
 
 <details>
-<summary>353 roles taken off the list because the firm closed the posting</summary>
+<summary>352 roles taken off the list because the firm closed the posting</summary>
 
 | Closed (UK time) | Role | Firm |
 |---|---|---|
+| Sat 2 Jan, 08:23 | Finance Business Partner | Farrer Barnes Limited |
 | Sat 2 Jan, 07:17 | Strategic Finance Associate UK | Prima |
 | Sat 2 Jan, 07:17 | Corporate Finance / M&A Associate | Headpoint Advisors |
 | Sat 2 Jan, 07:16 | Risk Analyst | Arcadis |
@@ -3723,7 +3721,5 @@ Everything matched so far, newest first within each CV: [Finance (1314)](#financ
 | Sat 26 Dec, 10:33 | Portfolio Financing and Optimization Trader | Citi |
 | Sat 26 Dec, 10:32 | Financial Control Accountant | ACCA Careers |
 | Sat 26 Dec, 10:32 | Market Risk Analyst | RJC Group |
-| Sat 26 Dec, 08:20 | Pricing Analyst | Vermelo RPO |
-| Sat 26 Dec, 08:17 | Management Accountant | Ashley Kate HR & Finance |
 
 </details>
